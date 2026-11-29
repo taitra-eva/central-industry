@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T00:46:40.080396+00:00",
+  "updated_at": "2026-11-29T00:34:59.518365+00:00",
   "method": "editorial_summary_based_on_extracted_publisher_content_not_automated_ai",
   "items": [
     {
@@ -1830,6 +1830,36 @@
       "generated_at": "2026-11-28T00:46:25.080281+00:00",
       "source_url": "https://roboticsandautomationnews.com/2026/11/27/turning-industrial-knowledge-into-robotic-skills-neura-robotics-partners-with-costa-group-to-develop-aragons-physical-ai-ambitions/107778/",
       "confidence": "中"
+    },
+    {
+      "article_ids": [
+        "c7e6962bbb5f16ddeab0"
+      ],
+      "title": "下周油價凍漲 中油累計吸收363.9億元",
+      "summary": "台灣中油於28日宣布，為穩定國內物價及減輕民眾負擔，自30日凌晨至12月6日午夜，汽、柴油價格將維持不調整。自2月28日啟動專案平穩措施以來，累計吸收金額已達363.9億元。下周92無鉛汽油每公升31.2元、95無鉛汽油32.7元、98無鉛汽油34.7元，超級柴油29.9元。政府與中油合計每公升吸收汽油5.5元、柴油5.3元，以維持油價不變。",
+      "observation": "此公告顯示中油已持續吸收成本以抑制油價波動，累計吸收金額已達363.9億元。觀察重點應追蹤：1) 國際油價持續高漲對成本壓力之影響；2) 政府與中油吸收機制是否足以維持油價穩定；3) 未來是否會延長不調整期限或調整吸收比例。證據僅來自公告，無法評估長期可持續性。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-11-29T00:34:28.930995+00:00",
+      "source_url": "https://www.ctee.com.tw/news/20261128700536-430104",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "74b105611bb52e14bde2"
+      ],
+      "title": "中油：30日起汽柴油價格維持不調整",
+      "summary": "中油於11月30日至12月6日期間，汽油與柴油價格維持不調整，並於此期間再加碼吸收5.5元（汽油）及5.3元（柴油），以維持亞鄰最低價。自2月28日至11月29日，汽柴油合計吸收約363.9億元。參考零售價格為92無鉛汽油31.2元、95無鉛汽油32.7元、98無鉛汽油34.7元、超級柴油29.9元。中油表示將持續掌握國際油價及市場供需變化，並配合政府穩定物價政策。",
+      "observation": "此公告顯示中油在短期內維持油價不調整，並透過吸收成本方式平抑物價。觀察重點包括：1) 近期油價是否因國際油價波動而持續維持；2) 中油吸收成本的持續性與政府補貼政策的變化；3) 可能對台灣汽車、物流及能源消費者的成本影響。需追蹤未來公告是否調整吸收幅度或改變價格維持策略。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-11-29T00:34:44.518221+00:00",
+      "source_url": "https://www.cna.com.tw/news/ahel/202611280091.aspx",
+      "confidence": "高"
     }
   ]
 }

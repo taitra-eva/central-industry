@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-28T00:46:40.827503+00:00",
+  "generated_at": "2026-11-29T00:35:00.090386+00:00",
   "method": "rule_based_source_backed_grouping_no_generative_ai",
-  "articles_total": 228,
-  "readable_total": 112,
+  "articles_total": 230,
+  "readable_total": 114,
   "sectors": [
     {
       "name": "總體情勢",
@@ -11,8 +11,8 @@
     },
     {
       "name": "機械與金屬加工",
-      "articles": 45,
-      "readable": 41
+      "articles": 46,
+      "readable": 42
     },
     {
       "name": "自行車",
@@ -21,8 +21,8 @@
     },
     {
       "name": "汽配",
-      "articles": 16,
-      "readable": 11
+      "articles": 17,
+      "readable": 12
     },
     {
       "name": "手工具",
@@ -36,6 +36,40 @@
     }
   ],
   "events": [
+    {
+      "id": "article-c7e6962bbb5f16ddeab0",
+      "title": "下周油價凍漲 中油累計吸收363.9億元",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工"
+      ],
+      "preview": "國際油價高檔震盪，國內油價持續凍漲！台灣中油28日宣布，為穩定國內物價及減輕民眾負擔，自30日凌晨零時起至12月6日午夜止，汽、柴油價格均維持不調整。中油自2月28日啟動專案平穩措施以來，累計吸收金額已達363.9億元。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "c7e6962bbb5f16ddeab0"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-11-28T17:36:16+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-74b105611bb52e14bde2",
+      "title": "中油：30日起汽柴油價格維持不調整",
+      "sector": "汽配",
+      "sectors": [
+        "汽配"
+      ],
+      "preview": "（中央社記者曾筠庭台北28日電）台灣中油公司今天表示，為平穩物價及照顧民生，自11月30日凌晨零時起至12月6日晚上12時止，汽、柴油價格維持不調整；自2月28日至11月29日執行專案平穩各項措施期間，汽、柴油合計擴大吸收約新台幣363.9億元。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "74b105611bb52e14bde2"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-11-28T09:11:05+00:00",
+      "taiwan_focus": true
+    },
     {
       "id": "article-285be726853cbf7317be",
       "title": "市場交投清淡　油價震盪收低",
