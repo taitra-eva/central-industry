@@ -1,9 +1,51 @@
 {
-  "updated_at": "2026-11-28T00:19:15.542313+00:00",
+  "updated_at": "2026-11-29T00:13:35.376151+00:00",
   "status": "ok",
   "sources_checked": 24,
   "sources_successful": 24,
   "items": [
+    {
+      "id": "c7e6962bbb5f16ddeab0",
+      "title": "下周油價凍漲 中油累計吸收363.9億元",
+      "url": "https://www.ctee.com.tw/news/20261128700536-430104",
+      "source_url": "https://www.ctee.com.tw/news/20261128700536-430104",
+      "source": "工商時報",
+      "published_at": "2026-11-28T17:36:16+00:00",
+      "discovered_at": "2026-11-29T00:12:35.196623+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "國際情勢與能源",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "國際油價高檔震盪，國內油價持續凍漲！台灣中油28日宣布，為穩定國內物價及減輕民眾負擔，自30日凌晨零時起至12月6日午夜止，汽、柴油價格均維持不調整。中油自2月28日啟動專案平穩措施以來，累計吸收金額已達363.9億元。 下周92無鉛汽油每公升維持31.2元、95無鉛汽油32.7元、98無鉛汽油34.7元，超級柴油則為29.9元。 中油表示，近期中東地區能源設施及船舶遇襲事件頻傳，國際",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "74b105611bb52e14bde2",
+      "title": "中油：30日起汽柴油價格維持不調整",
+      "url": "https://www.cna.com.tw/news/ahel/202611280091.aspx",
+      "source_url": "https://www.cna.com.tw/news/ahel/202611280091.aspx",
+      "source": "中央社 CNA",
+      "published_at": "2026-11-28T09:11:05+00:00",
+      "discovered_at": "2026-11-29T00:12:35.196623+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "國際情勢與能源",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "（中央社記者曾筠庭台北28日電）台灣中油公司今天表示，為平穩物價及照顧民生，自11月30日凌晨零時起至12月6日晚上12時止，汽、柴油價格維持不調整；自2月28日至11月29日執行專案平穩各項措施期間，汽、柴油合計擴大吸收約新台幣363.9億元。",
+      "publisher_excerpt_source": "official_rss"
+    },
     {
       "id": "285be726853cbf7317be",
       "title": "市場交投清淡　油價震盪收低",
