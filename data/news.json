@@ -1,9 +1,31 @@
 {
-  "updated_at": "2026-11-29T00:13:35.376151+00:00",
-  "status": "ok",
+  "updated_at": "2026-11-30T00:15:53.207745+00:00",
+  "status": "partial",
   "sources_checked": 24,
-  "sources_successful": 24,
+  "sources_successful": 22,
   "items": [
+    {
+      "id": "878c7bc18fe675781756",
+      "title": "台灣搶美無人機關稅利多　業者：拚進核心供應鏈",
+      "url": "https://www.cna.com.tw/news/afe/202611290032.aspx",
+      "source_url": "https://www.cna.com.tw/news/afe/202611290032.aspx",
+      "source": "中央社 CNA",
+      "published_at": "2026-11-29T01:40:07+00:00",
+      "discovered_at": "2026-11-30T00:14:44.764443+00:00",
+      "industries": [
+        "總體情勢",
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "政策與貿易措施",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "（中央社記者江明晏台北29日電）美國無人機關稅出爐，台灣與日韓、歐盟等國同享15%低稅率，相較其他競爭對手具優勢，為台廠搶攻美國非紅供應鏈開啟機會。台灣無人機業者指出，關稅利多只是入場券，進入核心供應鏈才是長期價值，「台灣要爭取的是不可取代的產業地位」。",
+      "publisher_excerpt_source": "official_rss"
+    },
     {
       "id": "c7e6962bbb5f16ddeab0",
       "title": "下周油價凍漲 中油累計吸收363.9億元",
@@ -38,7 +60,8 @@
       "published_at": "2026-11-28T09:11:05+00:00",
       "discovered_at": "2026-11-29T00:12:35.196623+00:00",
       "industries": [
-        "汽配"
+        "汽配",
+        "總體情勢"
       ],
       "tags": [],
       "priority": "international",
@@ -555,6 +578,24 @@
       "summary_zh": "（中央社記者吳家豪台北26日電）美國擬依301條款對14個經濟體加徵關稅，越南最高恐達35%，印度也面臨稅率變數，市場關注對蘋果供應鏈衝擊。分析師認為，台廠因配合大型客戶為主，直接承受關稅壓力有限，反而是當地法規、人員培訓與基建落後等隱形成本，讓台廠在印度與拉丁美洲布局短中期「基本上都會是個虧本的盤子」，相較之下越南情勢會好一些。\n\n美國貿易代表署（USTR）在美東時間25日公布結構性產能過剩調查結果，擬依「1974年貿易法」301條款對14個經濟體加徵關稅，目前對台灣建議稅率為15%不疊加最惠國（MFN）關稅。\n\n雖然伺服器、智慧手機、個人電腦（PC）及晶片等科技產品可望獲得豁免，但耳機並未列入豁免名單。由於蘋果（Apple）近年將生產重心從中國分散至越南與印度，AirPods耳機多在越南生產，輸美恐面臨最高35%關稅衝擊；印度則是進口商品稅率仍有變數，引發外界對「非中製造」基地風險的討論。\n\n市場研究機構Counterpoint Research資深分析師林科宇接受中央社採訪指出，台系供應鏈在全球硬體相關供應鏈中，一直以來都處於「除了關鍵零組件之外的頂端」，相較於中國廠商，台廠在整體轉型速度、前置戰略與部署等層面都更具優勢。\n\n林科宇也說，不過，這幾年台系廠商因為各種地緣政治因素，加上對利潤率的追求，逐漸更偏向跟隨歐美製造業需求訂單為主，而中國廠商在取得來自中國本土的訂單上相對",
       "summary_status": "source_excerpt_translated",
       "ai_summary_status": "generated_unreviewed"
+    },
+    {
+      "id": "f9df4d3960e369a7474e",
+      "title": "DMG Mori advances metal 3D printing for industrial production || Picture 1 / 2 - ETMM",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORWNpMmdTQkdPQzJqTHdDdkhOZ0R4eGZCNWthYjl0d3pnVENRQW9KU0xZbkNXRER6aVVVLWV4ejJ2VGdKWnQ5ek9WS0FYNEdVTXd0bEZIazBfYWZHV1FIZHNPamFqRWdkSTNJVEJZS08zbVJPcGxpTFlNS3JEbmo2cV95MjhhNXBsYXBHd2hxbkVaUFVHOHdaWFFIOWVDVmJLeXZyV1ZxLWZTMmVkWFE2X19YVFctQU1KOENqUmlvSEhwZVZEdEE?oc=5",
+      "source": "ETMM",
+      "published_at": "2026-11-26T10:52:40+00:00",
+      "discovered_at": "2026-11-30T00:15:53.207745+00:00",
+      "industries": [
+        "機械與金屬加工"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "北美",
+      "language_hint": null,
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": ""
     },
     {
       "id": "3182182e16eba95ba10a",
