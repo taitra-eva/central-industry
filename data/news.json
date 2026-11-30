@@ -19,12 +19,16 @@
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "政策與貿易措施",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "台灣搶美無人機關稅利多",
       "publisher_excerpt": "（中央社記者江明晏台北29日電）美國無人機關稅出爐，台灣與日韓、歐盟等國同享15%低稅率，相較其他競爭對手具優勢，為台廠搶攻美國非紅供應鏈開啟機會。台灣無人機業者指出，關稅利多只是入場券，進入核心供應鏈才是長期價值，「台灣要爭取的是不可取代的產業地位」。",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-11-30T00:38:14.226839+00:00",
+      "body_length": 1236,
+      "summary_zh": "（中央社記者江明晏台北29日電）美國無人機關稅出爐，台灣與日韓、歐盟等國同享15%低稅率，相較其他競爭對手具優勢，為台廠搶攻美國非紅供應鏈開啟機會。台灣無人機業者指出，關稅利多只是入場券，進入核心供應鏈才是長期價值，「台灣要爭取的是不可取代的產業地位」。\n\n美國政府依據「1962年貿易擴張法」第232條，針對全球進口無人機系統（UAS）及其零組件對美國國家安全的影響展開調查。台灣與日本、韓國、歐盟、瑞士等同列15%關稅組別，相較越南的25%至100.17%、中國的50%至125.17%，具備相對有利的出口條件。\n\n碳基科技執行長游沛文對中央社記者表示，美國將無人機定位為國安戰略產業，台灣取得相對有利的關稅條件，有助競爭力；不過，關稅讓台灣拿到入場券，能否站穩國際市場，更重要的是加速建立自主、可追溯且可信賴的供應鏈體系。\n\n她提醒，日本、韓國及歐盟同樣享有低關稅優惠，台灣若只停留在替代供應商的角色，很容易再次陷入價格競爭；「進入核心供應鏈才是長期價值。台灣要爭取的，不只是一張訂單，而是不可取代的產業地位。」\n\n此外，美國實施無人機關稅是否帶動美國本土製造，業者看法不一。漢翔表示，若美國客戶提出在地製造需求，且有實際訂單，會評估在美國生產無人機。\n\n國內無人機業者提醒，關稅政策具有保護美國本土產業、鼓勵供應鏈在地化的效果；但若美國本土業者的產品成本及競爭力尚不足以取代進口，提高關稅先受",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "c7e6962bbb5f16ddeab0",
@@ -150,7 +154,7 @@
       "topic": "物流與航運",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:34:09.875147+00:00",
+      "read_checked_at": "2026-11-30T00:38:35.787849+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article",
       "title_zh": "美國關稅提案有可能進一步擾亂汽車供應鏈----汽車物流",
       "translation_method": "argos_offline_machine_translation"
@@ -330,7 +334,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-11-29T00:33:52.120139+00:00",
+      "read_checked_at": "2026-11-30T00:38:14.805629+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -349,7 +353,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-11-29T00:33:52.539448+00:00",
+      "read_checked_at": "2026-11-30T00:38:15.282164+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -368,7 +372,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-11-29T00:33:53.014085+00:00",
+      "read_checked_at": "2026-11-30T00:38:15.755165+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -387,7 +391,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-11-29T00:33:53.493119+00:00",
+      "read_checked_at": "2026-11-30T00:38:16.235181+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -518,7 +522,7 @@
       "topic": "技術發展與產業轉型",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:34:03.584174+00:00",
+      "read_checked_at": "2026-11-30T00:38:28.224583+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article",
       "title_zh": "通用機器人將Inbolt的3D AI視覺直接帶到其Gen 7機器人上——機器人與自動化新聞",
       "translation_method": "argos_offline_machine_translation"
@@ -594,8 +598,12 @@
       "region": "北美",
       "language_hint": null,
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": ""
+      "access_status": "unresolved",
+      "excerpt": "",
+      "read_checked_at": "2026-11-30T00:38:36.421104+00:00",
+      "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article",
+      "title_zh": "DMG Mori為工業生產推進金屬3D列印 圖片 1 / 2 - ETMM",
+      "translation_method": "argos_offline_machine_translation"
     },
     {
       "id": "3182182e16eba95ba10a",
@@ -689,7 +697,7 @@
       "topic": "政策與貿易措施",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:34:10.361788+00:00",
+      "read_checked_at": "2026-11-30T00:38:37.040903+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article",
       "title_zh": "關稅者再次罷工----外交政策",
       "translation_method": "argos_offline_machine_translation"
@@ -865,7 +873,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-11-29T00:33:53.949687+00:00",
+      "read_checked_at": "2026-11-30T00:38:16.646167+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -884,7 +892,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-11-29T00:33:54.440424+00:00",
+      "read_checked_at": "2026-11-30T00:38:17.112407+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -1075,11 +1083,11 @@
       "topic": "產業動態",
       "access_status": "unresolved",
       "excerpt": "Universal Robots and Inbolt make AI-powered 3D vision guidance easier to deploy and scale with native Gen 7 robot integration Process and Control Today",
-      "read_checked_at": "2026-11-29T00:34:04.091711+00:00",
+      "read_checked_at": "2026-11-30T00:38:28.930832+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article",
       "title_zh": "Universal Robots and Inbolt使AI動力的3D視覺指導更容易與原生的Gen 7機器人整合一起部署和規模化 - 程序與控制今日",
       "translation_method": "argos_offline_machine_translation",
-      "excerpt_translation_zh": "Universal Robots and Inbolt 使得AI動力的3D視覺指導更容易與原生的Gen 7機器人整合過程和控制一起部署和規模化",
+      "excerpt_translation_zh": "Universal Robots and Inbolt使得AI動力的3D視覺指導更容易與原生的Gen 7機器人整合過程和控制一起部署和規模化.",
       "excerpt_translation_status": "machine_translation_of_source_excerpt"
     },
     {
@@ -1247,7 +1255,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-11-29T00:33:54.938403+00:00",
+      "read_checked_at": "2026-11-30T00:38:17.600838+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -1267,7 +1275,7 @@
       "topic": "國際情勢與能源",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:34:10.846378+00:00",
+      "read_checked_at": "2026-11-30T00:38:37.662257+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article",
       "title_zh": "綠色科技貿易戰沒有贏家 - Tech Xplore",
       "translation_method": "argos_offline_machine_translation"
@@ -1289,7 +1297,7 @@
       "topic": "國際情勢與能源",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:34:11.408476+00:00",
+      "read_checked_at": "2026-11-30T00:38:38.334364+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article",
       "title_zh": "臺灣選展館在越南硬體與手工具博覽會2026展出18家公司-www.torque-expo.com",
       "translation_method": "argos_offline_machine_translation"
@@ -1427,7 +1435,7 @@
       "topic": "產業動態",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:33:55.663638+00:00",
+      "read_checked_at": "2026-11-30T00:38:18.661689+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article"
     },
     {
@@ -1538,7 +1546,7 @@
       "topic": "產業動態",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:34:11.960896+00:00",
+      "read_checked_at": "2026-11-30T00:38:38.951267+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article",
       "title_zh": "Skydio Extens Automic Drone Freet 配有固定翼 F10 輕跑手 (Video) - 托馬斯網",
       "translation_method": "argos_offline_machine_translation"
@@ -1585,7 +1593,7 @@
       "topic": "產業動態",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:34:12.486937+00:00",
+      "read_checked_at": "2026-11-30T00:38:39.581811+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article",
       "title_zh": "Axon在Skydio投資1.2B,成為美國和加拿大的獨家公共安全無人機經銷商——無人機女孩",
       "translation_method": "argos_offline_machine_translation"
@@ -1638,7 +1646,7 @@
       "topic": "政策與貿易措施",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:34:13.022632+00:00",
+      "read_checked_at": "2026-11-30T00:38:40.233723+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article",
       "title_zh": "貿易增值如何使關稅圖象----稅收基金會複雜化",
       "translation_method": "argos_offline_machine_translation"
@@ -2124,7 +2132,7 @@
       "topic": "政策與貿易措施",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:34:13.572783+00:00",
+      "read_checked_at": "2026-11-30T00:38:40.909999+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article",
       "title_zh": "製藥和醫療器械公司不斷演變的關稅格局的最新情況-PwC",
       "translation_method": "argos_offline_machine_translation"
@@ -2246,7 +2254,7 @@
       "topic": "產業動態",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:33:56.119686+00:00",
+      "read_checked_at": "2026-11-30T00:38:19.271622+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article"
     },
     {
@@ -2266,7 +2274,7 @@
       "topic": "進出口與訂單趨勢",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:34:04.619405+00:00",
+      "read_checked_at": "2026-11-30T00:38:29.559207+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article",
       "title_zh": "機器工具製造者尋求3 000克羅爾基金,以減少對進口的依賴----商業標準",
       "translation_method": "argos_offline_machine_translation"
@@ -2288,7 +2296,7 @@
       "topic": "國際情勢與能源",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:34:05.117736+00:00",
+      "read_checked_at": "2026-11-30T00:38:30.161914+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article",
       "title_zh": "特朗普-普丁基峰會2026年:全球貿易,烏克蘭戰爭和印度影響-中小企業街頭",
       "translation_method": "argos_offline_machine_translation"
@@ -2336,7 +2344,7 @@
       "topic": "國際情勢與能源",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:34:17.541093+00:00",
+      "read_checked_at": "2026-11-30T00:38:45.319863+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article",
       "title_zh": "伊朗戰爭可能使消費者面臨多年的能源成本不確定性-KATU",
       "translation_method": "argos_offline_machine_translation"
@@ -2358,7 +2366,7 @@
       "topic": "政策與貿易措施",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:34:14.067522+00:00",
+      "read_checked_at": "2026-11-30T00:38:41.548499+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article",
       "title_zh": "更多選民指責特朗普提高生活成本的關稅,",
       "translation_method": "argos_offline_machine_translation"
@@ -2380,7 +2388,7 @@
       "topic": "技術發展與產業轉型",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:34:05.624940+00:00",
+      "read_checked_at": "2026-11-30T00:38:30.808162+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article",
       "title_zh": "波士頓動力公司推出下一代伸展機器人 具有重大可靠性升級 - 機器人與自動化新聞",
       "translation_method": "argos_offline_machine_translation"
@@ -2426,7 +2434,7 @@
       "topic": "政策與貿易措施",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:34:14.576503+00:00",
+      "read_checked_at": "2026-11-30T00:38:42.204976+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article",
       "title_zh": "為什麼關稅不能把工廠帶回美國——哈佛商業評論",
       "translation_method": "argos_offline_machine_translation"
@@ -2448,7 +2456,7 @@
       "topic": "產業動態",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:34:15.097382+00:00",
+      "read_checked_at": "2026-11-30T00:38:42.823930+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article",
       "title_zh": "德國腳踏車工業損失了20億歐元的收入和2 400個就業崗位作為後流行貧民窟的延續-多多山腳踏車",
       "translation_method": "argos_offline_machine_translation"
@@ -2470,7 +2478,7 @@
       "topic": "供應鏈與原物料",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:34:15.610076+00:00",
+      "read_checked_at": "2026-11-30T00:38:48.524641+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article",
       "title_zh": "為其計劃中的美國無人機生產,J-Star旨在從美國供應商那裡源出所有特有材料. - 泰坦魚",
       "translation_method": "argos_offline_machine_translation"
@@ -2543,7 +2551,7 @@
       "topic": "產業動態",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:34:06.122230+00:00",
+      "read_checked_at": "2026-11-30T00:38:31.420698+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article",
       "title_zh": "ARX 機器人名稱 空中客車 退伍軍人 Mirko Reuter 作為新CTO - DroneXL",
       "translation_method": "argos_offline_machine_translation"
@@ -2565,7 +2573,7 @@
       "topic": "進出口與訂單趨勢",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:34:20.267966+00:00",
+      "read_checked_at": "2026-11-30T00:38:49.171963+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article",
       "title_zh": "Makera為 A1S 桌面 CNC 開啟全球預發指令,將金屬切入 Maker 的會席 - PR Newswire UK",
       "translation_method": "argos_offline_machine_translation"
@@ -2587,7 +2595,7 @@
       "topic": "國際情勢與能源",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:34:20.819015+00:00",
+      "read_checked_at": "2026-11-30T00:38:49.783215+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article",
       "title_zh": "特朗普貿易戰的法案即將出臺 — — 國內外—財富",
       "translation_method": "argos_offline_machine_translation"
@@ -2609,7 +2617,7 @@
       "topic": "物流與航運",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:34:18.038414+00:00",
+      "read_checked_at": "2026-11-30T00:38:45.940180+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article",
       "title_zh": "石油價格比貿易商高 中東航運風險 - WSJ",
       "translation_method": "argos_offline_machine_translation"
@@ -2631,7 +2639,7 @@
       "topic": "匯率與出口競爭力",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:33:56.797207+00:00",
+      "read_checked_at": "2026-11-30T00:38:19.898227+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article"
     },
     {
@@ -2651,7 +2659,7 @@
       "topic": "國際情勢與能源",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:34:18.562602+00:00",
+      "read_checked_at": "2026-11-30T00:38:46.595816+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article",
       "title_zh": "中東衝突引發有史以來全球石油貿易的最大破壞,",
       "translation_method": "argos_offline_machine_translation"
@@ -2703,11 +2711,11 @@
       "topic": "產業動態",
       "access_status": "unresolved",
       "excerpt": "Hanwha demonstrates counter-drone and GRUNT robotic systems’ integration with Romanian military networks in exercise Defence Industry Europe",
-      "read_checked_at": "2026-11-29T00:34:06.649611+00:00",
+      "read_checked_at": "2026-11-30T00:38:32.039327+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article",
       "title_zh": "Hanwha演示了反龍和GRUNT機器人系統與羅馬尼亞軍事網路的整合 -- -- 歐洲國防工業",
       "translation_method": "argos_offline_machine_translation",
-      "excerpt_translation_zh": "Hanwha演示了反龍和GRUNT機器人系統與羅馬尼亞軍事網路的融合,以進行歐洲國防工業演習",
+      "excerpt_translation_zh": "Hanwha演示反龍和GRUNT機器人系統與羅馬尼亞軍事網路的融合,以進行歐洲國防工業",
       "excerpt_translation_status": "machine_translation_of_source_excerpt"
     },
     {
@@ -2727,7 +2735,7 @@
       "topic": "技術發展與產業轉型",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:34:21.369976+00:00",
+      "read_checked_at": "2026-11-30T00:38:50.431069+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article",
       "title_zh": "無人機通訊方面的PDW & Sine工程合夥人-無人機系統技術",
       "translation_method": "argos_offline_machine_translation"
@@ -2749,7 +2757,7 @@
       "topic": "市場需求與景氣",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:34:22.018533+00:00",
+      "read_checked_at": "2026-11-30T00:38:51.061316+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article",
       "title_zh": "O'Reilly Wants to Buy NAP Auto Parts, Create An An Aftermarket Giant - Motor1.com 網際網路檔案館的存檔,存檔日期2013-12-22. 網際網路檔案館的存檔,存檔日期2013-12-21. 網際網路檔案館的存檔,存檔日期2013-12-22. .",
       "translation_method": "argos_offline_machine_translation"
@@ -2771,7 +2779,7 @@
       "topic": "物流與航運",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:34:19.105337+00:00",
+      "read_checked_at": "2026-11-30T00:38:47.224637+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article",
       "title_zh": "隨著中東航運攻擊逆向供應盈餘的前景而油價上升-路透社",
       "translation_method": "argos_offline_machine_translation"
@@ -2818,7 +2826,7 @@
       "topic": "產業動態",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:33:57.281869+00:00",
+      "read_checked_at": "2026-11-30T00:38:20.543084+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article"
     },
     {
@@ -2864,7 +2872,7 @@
       "topic": "技術發展與產業轉型",
       "access_status": "unresolved",
       "excerpt": "Kawasaki Robotics launches F Series S-type controller with integrated safety and cybersecurity Robotics & Automation News",
-      "read_checked_at": "2026-11-29T00:34:07.153478+00:00",
+      "read_checked_at": "2026-11-30T00:38:32.668733+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article",
       "title_zh": "川崎機器人發射 F 系列 S 型控制器與綜合安全與網路安全 - 機器人與自動化新聞",
       "translation_method": "argos_offline_machine_translation",
@@ -2888,11 +2896,11 @@
       "topic": "物流與航運",
       "access_status": "unresolved",
       "excerpt": "Einride reports 76 percent growth in contracted revenue as autonomous freight operations expand Robotics & Automation News",
-      "read_checked_at": "2026-11-29T00:34:07.697640+00:00",
+      "read_checked_at": "2026-11-30T00:38:33.284926+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article",
       "title_zh": "Einride報告說,隨著自主貨運業務的擴大,合同收入增長了76% -- -- 機器人和自動化新聞",
       "translation_method": "argos_offline_machine_translation",
-      "excerpt_translation_zh": "Einride報道,由於自主貨運業務擴充套件了機器人和自動化新聞,合同收入增長76%",
+      "excerpt_translation_zh": "Einride報道,由於自主貨運業務擴充套件了機器人和自動化新聞,合同收入增長了76%。",
       "excerpt_translation_status": "machine_translation_of_source_excerpt"
     },
     {
@@ -2910,7 +2918,7 @@
       "title_zh": "DRiV 與 XGM 成立合資公司，擴充北美汽車售後市場的自有品牌車輛懸吊控制產品",
       "translation_method": "manual_headline_translation",
       "access_status": "unresolved",
-      "read_checked_at": "2026-11-29T00:34:22.590077+00:00",
+      "read_checked_at": "2026-11-30T00:38:51.681931+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article",
       "tags": []
     },
@@ -2931,7 +2939,7 @@
       "topic": "政策與貿易措施",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:34:23.095288+00:00",
+      "read_checked_at": "2026-11-30T00:38:52.317210+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article",
       "title_zh": "關稅回收方案將產生非常不同的價格影響-稅收政策中心",
       "translation_method": "argos_offline_machine_translation"
@@ -2951,7 +2959,7 @@
       "title_zh": "從資本市場寵兒到四年內破產重整：這家自行車企業出了什麼問題？",
       "translation_method": "manual_headline_translation",
       "access_status": "unresolved",
-      "read_checked_at": "2026-11-29T00:34:08.193691+00:00",
+      "read_checked_at": "2026-11-30T00:38:33.935380+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article",
       "tags": []
     },
@@ -3012,7 +3020,7 @@
       "topic": "匯率與出口競爭力",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:33:57.855171+00:00",
+      "read_checked_at": "2026-11-30T00:38:21.154194+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article"
     },
     {
@@ -3032,7 +3040,7 @@
       "topic": "產業動態",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:33:58.316455+00:00",
+      "read_checked_at": "2026-11-30T00:38:21.727886+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article"
     },
     {
@@ -3052,7 +3060,7 @@
       "topic": "產業動態",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:33:58.778194+00:00",
+      "read_checked_at": "2026-11-30T00:38:22.313463+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article"
     },
     {
@@ -3097,7 +3105,7 @@
       "topic": "政策與貿易措施",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:34:23.600321+00:00",
+      "read_checked_at": "2026-11-30T00:38:53.112473+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article",
       "title_zh": "評論:特朗普的進口關稅政策失敗 通貨膨脹增加-拉斯維加斯評論-雜誌",
       "translation_method": "argos_offline_machine_translation"
@@ -3119,7 +3127,7 @@
       "topic": "供應鏈與原物料",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:33:59.281208+00:00",
+      "read_checked_at": "2026-11-30T00:38:22.874795+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article"
     },
     {
@@ -3139,7 +3147,7 @@
       "topic": "產業動態",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:33:59.755828+00:00",
+      "read_checked_at": "2026-11-30T00:38:23.461428+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article"
     },
     {
@@ -3247,7 +3255,7 @@
       "excerpt": "",
       "title_zh": "整個系列的汽車零件廠商的重新理解 將模型和未來s整合起來? - M&A Online",
       "translation_method": "argos_offline_machine_translation",
-      "read_checked_at": "2026-11-29T00:34:16.093658+00:00",
+      "read_checked_at": "2026-11-30T00:38:43.359424+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article"
     },
     {
@@ -3267,7 +3275,7 @@
       "topic": "國際情勢與能源",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:34:19.633150+00:00",
+      "read_checked_at": "2026-11-30T00:38:47.899557+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article",
       "title_zh": "石油價格隨海灣襲擊而波動 -- -- Rigzone",
       "translation_method": "argos_offline_machine_translation"
@@ -3289,7 +3297,7 @@
       "topic": "技術發展與產業轉型",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:34:08.756145+00:00",
+      "read_checked_at": "2026-11-30T00:38:34.563496+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article",
       "title_zh": "會議報告:處於機器人革命邊緣的建築業-機器人與自動化新聞",
       "translation_method": "argos_offline_machine_translation"
@@ -3311,7 +3319,7 @@
       "topic": "技術發展與產業轉型",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:34:09.369952+00:00",
+      "read_checked_at": "2026-11-30T00:38:35.198703+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article",
       "title_zh": "會議報告:建築業準備實現機器人突破-機器人與自動化新聞",
       "translation_method": "argos_offline_machine_translation"
@@ -3454,7 +3462,7 @@
       "topic": "政策與貿易措施",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:34:00.334341+00:00",
+      "read_checked_at": "2026-11-30T00:38:24.063308+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article"
     },
     {
@@ -3474,7 +3482,7 @@
       "topic": "產業動態",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:34:24.120132+00:00",
+      "read_checked_at": "2026-11-30T00:38:53.822510+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article",
       "title_zh": "波士頓動態公司 阿特拉斯人造陸生第一次非自體試驗——機器人報告",
       "translation_method": "argos_offline_machine_translation"
@@ -3496,7 +3504,7 @@
       "topic": "政策與貿易措施",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:34:00.796897+00:00",
+      "read_checked_at": "2026-11-30T00:38:24.701842+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article"
     },
     {
@@ -3597,7 +3605,7 @@
       "topic": "產業動態",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:34:01.519536+00:00",
+      "read_checked_at": "2026-11-30T00:38:25.258610+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article"
     },
     {
@@ -3648,7 +3656,7 @@
       "topic": "匯率與出口競爭力",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:34:02.043961+00:00",
+      "read_checked_at": "2026-11-30T00:38:25.838436+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article"
     },
     {
@@ -3787,7 +3795,7 @@
       "topic": "匯率與出口競爭力",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:34:02.616699+00:00",
+      "read_checked_at": "2026-11-30T00:38:26.381592+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article"
     },
     {
@@ -3807,7 +3815,7 @@
       "topic": "產業動態",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:34:03.091456+00:00",
+      "read_checked_at": "2026-11-30T00:38:26.944072+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article"
     },
     {
@@ -3827,7 +3835,7 @@
       "topic": "產業動態",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-25T00:42:38.439100+00:00",
+      "read_checked_at": "2026-11-30T00:38:27.567740+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article"
     },
     {
@@ -4743,7 +4751,7 @@
       "topic": "技術發展與產業轉型",
       "access_status": "unresolved",
       "excerpt": "",
-      "read_checked_at": "2026-11-29T00:34:16.548833+00:00",
+      "read_checked_at": "2026-11-30T00:38:43.943578+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article",
       "title_zh": "鑽石黃金新聞",
       "translation_method": "argos_offline_machine_translation"
@@ -5086,7 +5094,7 @@
       "excerpt": "",
       "title_zh": "2026 腳踏車產業貿易和關稅最新訊息 - People Forbikes",
       "translation_method": "argos_offline_machine_translation",
-      "read_checked_at": "2026-11-29T00:34:17.032661+00:00",
+      "read_checked_at": "2026-11-30T00:38:44.661170+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article"
     },
     {

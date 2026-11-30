@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T00:34:59.518365+00:00",
+  "updated_at": "2026-11-30T00:39:17.666839+00:00",
   "method": "editorial_summary_based_on_extracted_publisher_content_not_automated_ai",
   "items": [
     {
@@ -1860,6 +1860,21 @@
       "generated_at": "2026-11-29T00:34:44.518221+00:00",
       "source_url": "https://www.cna.com.tw/news/ahel/202611280091.aspx",
       "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "878c7bc18fe675781756"
+      ],
+      "title": "台灣搶美無人機關稅利多　業者：拚進核心供應鏈",
+      "summary": "美國針對全球進口無人機系統及其零組件實施15%低稅率，台灣與日本、韓國、歐盟、瑞士同列。台灣無人機業者指出，關稅利多只是入場券，核心供應鏈才是長期價值。業者呼籲建立台美分工模式，深化合作，並強調符合美國資安及供應鏈規範、Green UAS認證及FCC Covered List管制為進入美國市場關鍵。工研院已與美國無人機產業協會簽署Green UAS授權評鑑協議，漢翔已攜手學界送驗首件無人機。整體看好台灣無人機產業在美國非紅供應鏈帶來的市場機會，但能否轉化為穩定訂單仍取決於技術自主、供應鏈韌性及規模化交付能力。",
+      "observation": "關稅利多為台灣無人機業者進入美國市場的入場券，但長期競爭力取決於能否進入核心供應鏈、符合美國資安與供應鏈規範、取得Green UAS認證及遵守FCC Covered List。業者需追蹤美國本土製造需求、供應鏈在地化趨勢，以及美國政府對非紅供應鏈的採購政策變動。證據顯示台灣已取得關稅優勢，但尚無實際訂單數據，需進一步觀察訂單轉化率與成本效益。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-11-30T00:39:02.666716+00:00",
+      "source_url": "https://www.cna.com.tw/news/afe/202611290032.aspx",
+      "confidence": "中"
     }
   ]
 }
