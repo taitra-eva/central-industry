@@ -17,9 +17,11 @@ import requests
 from bs4 import BeautifulSoup
 import feedparser
 
-from read_articles import ROOT, DB, google_link, story_title, title_matches
+from read_articles import ROOT, DB, google_link, story_title, title_matches, publisher_url
 
 MAX=int(os.environ.get("DIRECT_LINK_MAX","55"))
+GOOGLE_BACKUP_MAX=int(os.environ.get("GOOGLE_BACKUP_MAX","5"))
+CANDIDATES=ROOT/"data/candidates.json"
 DELAY=float(os.environ.get("DIRECT_LINK_DELAY","1.2"))
 AGENT={"User-Agent":"Mozilla/5.0 (compatible; CentralIndustryLinks/1.0)", "Accept-Language":"zh-TW,zh;q=0.9,en;q=0.8"}
 HOSTS={
@@ -126,19 +128,50 @@ def verify_article(url,title,hosts,client):
         if not any(title_matches(title,x,minimum=.71) for x in candidates):return None
         return r.url
     except requests.RequestException:return None
+def official_feed_urls(items,client):
+    """Publisher RSS originals may be verified without touching Google redirects."""
+    source_file=ROOT/"config/direct_sources.json"
+    if not source_file.exists():
+        return {}
+    configs=json.loads(source_file.read_text(encoding="utf-8")).get("sources",[])
+    needed={x.get("source") for x in items}
+    matches={}
+    for cfg in configs:
+        if cfg.get("type")!="rss" or cfg.get("name") not in needed:
+            continue
+        try:
+            r=client.get(cfg["url"],headers=AGENT,timeout=15)
+            r.raise_for_status()
+            feed=feedparser.parse(r.content)
+            for entry in feed.entries[:60]:
+                link=entry.get("link","")
+                if not host_allowed(link,cfg.get("hosts",[])):
+                    continue
+                for item in items:
+                    if item["id"] in matches or item.get("source")!=cfg["name"]:
+                        continue
+                    if title_matches(item.get("title",""),entry.get("title","")):
+                        matches[item["id"]]=link
+        except (requests.RequestException,ValueError,KeyError) as exc:
+            print("OFFICIAL_RSS_LOOKUP_ERROR",cfg.get("name"),str(exc)[:140])
+    print("OFFICIAL_RSS_CANDIDATE_MATCHES",len(matches))
+    return matches
+
 PATCH=ROOT/".resolved_links_patch.json"
 
 def apply_patch():
-    """Merge only verified links into the latest news snapshot by article ID."""
+    """Promote only title-and-host-verified links to the newest public snapshot."""
     changes=json.loads(PATCH.read_text(encoding="utf-8")) if PATCH.exists() else {}
     doc=json.loads(DB.read_text(encoding="utf-8"))
+    pending=json.loads(CANDIDATES.read_text(encoding="utf-8")) if CANDIDATES.exists() else {"items":[]}
+    public={x["id"]:x for x in doc.get("items",[])}
+    waiting={x["id"]:x for x in pending.get("items",[])}
     added=0
-    for row in doc.get("items",[]):
-        patch=changes.get(row.get("id"))
-        if not patch:
+    for identifier,patch in changes.items():
+        row=public.get(identifier) or waiting.get(identifier)
+        if not row:
             continue
         existing=row.get("source_url") or row.get("url") or ""
-        # Never overwrite a link independently recovered by the morning collector.
         if existing and not google_link(existing):
             continue
         hosts=article_hosts(row)
@@ -148,48 +181,84 @@ def apply_patch():
         row["source_url"]=link
         row["original_url_status"]="publisher_title_verified"
         row["original_url_checked_at"]=patch["checked_at"]
+        row["access_status"]="not_verified"
+        row.pop("read_reason",None)
+        waiting.pop(identifier,None)
+        public[identifier]=row
         added+=1
     if added:
+        doc["items"]=list(public.values())
+        pending["items"]=list(waiting.values())
         DB.write_text(json.dumps(doc,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+        CANDIDATES.write_text(json.dumps(pending,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print("DIRECT_LINK_APPLIED",added,"of",len(changes),"verified URLs to latest news")
     return added
 
 def main():
     doc=json.loads(DB.read_text(encoding="utf-8"))
-    rows=doc.get("items",[])
+    queue=json.loads(CANDIDATES.read_text(encoding="utf-8")) if CANDIDATES.exists() else {"items":[]}
+    items={x["id"]:x for x in doc.get("items",[])}
+    for x in queue.get("items",[]):
+        if x.get("id") not in items:
+            items[x["id"]]=x
     selected=[]
-    for x in rows:
+    for x in items.values():
         src=x.get("source_url") or x.get("url") or ""
-        if src and not google_link(src):continue
-        hosts=article_hosts(x)
-        if not hosts:continue
-        if len(story_title(x.get("title","")))<10:continue
+        if src and not google_link(src):
+            continue
+        if not article_hosts(x) or len(story_title(x.get("title","")))<10:
+            continue
         selected.append(x)
-    # Prioritize newer unresolved reports; do not strand fresh articles behind old ones.
-    selected.sort(key=lambda x:(x.get("published_at") or x.get("discovered_at") or ""),reverse=True)
+    # Prioritize relevant source-specific events and recent reports.
+    from select_daily import score, relevant_to_sector, SECTORS
+    def priority(x):
+        sector_evidence=sum(1 for sector in x.get("industries",[])
+                            if sector in SECTORS and relevant_to_sector(x,sector,set()))
+        return (bool(sector_evidence),min(sector_evidence,2),
+                score(x,set())[2:5], x.get("published_at") or x.get("discovered_at") or "")
+    selected.sort(key=priority,reverse=True)
+    selected=selected[:MAX]
     stats=Counter()
     verified={}
+    google_attempts=0
+    google_blocked=False
     with requests.Session() as client:
-        for item in selected[:MAX]:
+        rss_matches=official_feed_urls(selected,client)
+        for item in selected:
             hosts=article_hosts(item)
             matched=None
-            for url in bing_results(item.get("title",""),hosts,client):
-                matched=verify_article(url,item.get("title",""),hosts,client)
-                if matched:break
+            rss_url=rss_matches.get(item["id"])
+            if rss_url:
+                matched=verify_article(rss_url,item.get("title",""),hosts,client)
+            if not matched:
+                for url in bing_results(item.get("title",""),hosts,client):
+                    matched=verify_article(url,item.get("title",""),hosts,client)
+                    if matched:break
+            if not matched and not google_blocked and google_attempts<GOOGLE_BACKUP_MAX:
+                google_attempts+=1
+                # Decoding is a last resort, never the main crawl method.
+                try:
+                    url=publisher_url(item.get("url",""))
+                    if url and host_allowed(url,hosts):
+                        matched=verify_article(url,item.get("title",""),hosts,client)
+                except Exception as exc:
+                    if "429" in str(exc) or "Too Many Requests" in str(exc):
+                        google_blocked=True
+                        print("GOOGLE_BACKUP_RATE_LIMIT: stop further decoding")
+                    else:
+                        print("GOOGLE_BACKUP_ERROR",str(exc)[:130])
             if matched:
-                checked_at=datetime.now(timezone.utc).isoformat()
-                verified[item["id"]]={"source_url":matched,"checked_at":checked_at}
+                verified[item["id"]]={"source_url":matched,
+                    "checked_at":datetime.now(timezone.utc).isoformat()}
                 stats["resolved"]+=1
                 print("DIRECT_LINK_RESOLVED",item["id"],item["source"],matched)
             else:
                 stats["unresolved"]+=1
                 print("DIRECT_LINK_NOT_FOUND",item["id"],item["source"])
-    diagnostics={"checked":min(len(selected),MAX),
-       "resolved":stats["resolved"],"unresolved":stats["unresolved"],
-       "remaining_candidates":max(0,len(selected)-MAX),
-       "checked_at":datetime.now(timezone.utc).isoformat()}
-    # Diagnostics belong in Actions logs. A zero-result run must never
-    # rewrite news.json just to update a timestamp.
+    diagnostics={"checked":len(selected),"resolved":stats["resolved"],
+                 "unresolved":stats["unresolved"],"google_backup_calls":google_attempts,
+                 "remaining_candidates":max(0,len(items)-len(selected)),
+                 "checked_at":datetime.now(timezone.utc).isoformat()}
     print("DIRECT_LINK_DIAGNOSTICS",json.dumps(diagnostics,ensure_ascii=False))
     if verified:
         PATCH.write_text(json.dumps(verified,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
