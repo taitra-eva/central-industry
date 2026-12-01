@@ -56,7 +56,7 @@ def article_hosts(item):
     source=(item.get("source") or "").strip().lower()
     # Google News often names the publisher using its public domain.
     # Never infer a host from an arbitrary company or news headline.
-    if re.fullmatch(r"(?:www\\.)?[a-z0-9][a-z0-9-]*(?:\\.[a-z0-9-]+)+",source) and "." in source:
+    if re.fullmatch(r"(?:www\.)?[a-z0-9][a-z0-9-]*(?:\.[a-z0-9-]+)+",source) and "." in source:
         return [source.removeprefix("www.")]
     return []
 
