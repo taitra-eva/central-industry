@@ -9,6 +9,7 @@ Rules:
 """
 import json
 import re
+from urllib.parse import urlparse
 from collections import defaultdict
 from industry_entities import entity_event, has as precise_match
 from relevance import ict_out_of_scope
@@ -18,6 +19,9 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 DB=ROOT/"data/news.json"
 INSIGHTS=ROOT/"data/insights.json"
+PENDING=ROOT/"data/candidates.json"
+PENDING_DAYS=14
+PENDING_LIMIT=250
 CAP=8
 SECTORS=("總體情勢","機械與金屬加工","自行車","汽配","手工具","無人載具及機器人")
 SECTOR_TERMS={
@@ -72,9 +76,45 @@ def score(article,verified):
       timestamp(article),
     )
 
+def original_url(article):
+    """Only direct publisher URLs count as publishable source links."""
+    url=article.get("source_url") or article.get("url") or ""
+    try:
+        parsed=urlparse(url)
+        host=(parsed.hostname or "").lower()
+        return (parsed.scheme=="https" and bool(host)
+                and host not in {"news.google.com","google.com","www.google.com",
+                                 "bing.com","www.bing.com"}
+                and not host.endswith(".news.google.com"))
+    except (ValueError,TypeError):
+        return False
+
+def is_pending(article):
+    # Keep link-only or unverified candidates out of the public archive.
+    return not original_url(article) or article.get("source_content_policy")=="link_only"
+
 def main():
     data=json.loads(DB.read_text(encoding="utf-8"))
     articles=data.get("items",[])
+    prior=json.loads(PENDING.read_text(encoding="utf-8")) if PENDING.exists() else {"items":[]}
+    pending={x["id"]:x for x in prior.get("items",[]) if x.get("id")}
+    cutoff=datetime.now(timezone.utc)-timedelta(days=PENDING_DAYS)
+    withheld=0
+    eligible=[]
+    for article in articles:
+        if is_pending(article):
+            published=article.get("published_at") or article.get("discovered_at") or ""
+            try: recent=datetime.fromisoformat(published)>=cutoff
+            except (ValueError,TypeError): recent=False
+            if recent and article.get("source_content_policy")!="link_only":
+                pending[article["id"]]=article
+            withheld+=1
+        else:
+            pending.pop(article["id"],None)
+            eligible.append(article)
+    # A former pending record is deleted when a verified publisher URL
+    # enters the public records; other pending records remain available.
+    articles=eligible
     verified=set()
     if INSIGHTS.exists():
         i=json.loads(INSIGHTS.read_text(encoding="utf-8"))
@@ -106,6 +146,23 @@ def main():
             for sector in available:per_sector[sector]+=1
         print("Daily selection",day,json.dumps(dict(per_sector),ensure_ascii=False))
     data["items"]=sorted(retained,key=timestamp,reverse=True)
+    active_ids={x["id"] for x in data["items"]}
+    pending_items=[]
+    for article in pending.values():
+        if article["id"] in active_ids or article.get("source_content_policy")=="link_only":
+            continue
+        published=article.get("published_at") or article.get("discovered_at") or ""
+        try: recent=datetime.fromisoformat(published)>=cutoff
+        except (ValueError,TypeError): recent=False
+        if recent and is_pending(article):
+            pending_items.append(article)
+    # Prioritize strongly sector-relevant, newer candidates for later URL recovery.
+    pending_items.sort(key=lambda x:score(x,verified),reverse=True)
+    PENDING.write_text(json.dumps({"updated_at":datetime.now(timezone.utc).isoformat(),
+       "retention_days":PENDING_DAYS,"items":pending_items[:PENDING_LIMIT]},
+       ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    print("Original-link gate:",withheld,"withheld;",len(pending_items[:PENDING_LIMIT]),
+          "pending verification; publishable:",len(articles))
     data["daily_category_cap"]=CAP
     data["daily_selection_limit_note"]="每個產業以原始發布日期計算，每日最多8則；最近14天新聞可補抓，舊日新聞在30日內保留"
     DB.write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
