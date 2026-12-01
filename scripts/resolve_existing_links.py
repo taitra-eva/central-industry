@@ -37,7 +37,29 @@ HOSTS={
  "Bicycle Retailer & Industry News":["bicycleretailer.com"],
  "ETMM":["etmm-online.com"],
  "taiwandrones.org":["taiwandrones.org"],
+
+ # Additional free public publishers found in the current 30-day archive.
+ "www.torque-expo.com":["torque-expo.com"],
+ "Automotive Logistics":["automotivelogistics.media","automotivelogistics.com"],
+ "Process and Control Today":["processandcontroltoday.com"],
+ "Tax Foundation":["taxfoundation.org"],
+ "DroneXL":["dronexl.co"],
+ "PR Newswire":["prnewswire.com"],
+ "PR Newswire UK":["prnewswire.co.uk","prnewswire.com"],
 }
+
+def article_hosts(item):
+    """Only use a declared publisher mapping or an explicit source hostname."""
+    hosts=HOSTS.get(item.get("source"),[])
+    if hosts:
+        return hosts
+    source=(item.get("source") or "").strip().lower()
+    # Google News often names the publisher using its public domain.
+    # Never infer a host from an arbitrary company or news headline.
+    if re.fullmatch(r"(?:www\\.)?[a-z0-9][a-z0-9-]*(?:\\.[a-z0-9-]+)+",source) and "." in source:
+        return [source.removeprefix("www.")]
+    return []
+
 def host_allowed(url,hosts):
     p=urlparse(url)
     h=(p.hostname or "").lower()
@@ -110,22 +132,16 @@ def main():
     for x in rows:
         src=x.get("source_url") or x.get("url") or ""
         if src and not google_link(src):continue
-        hosts=HOSTS.get(x.get("source"))
+        hosts=article_hosts(x)
         if not hosts:continue
         if len(story_title(x.get("title","")))<10:continue
         selected.append(x)
-    # First correct direct links for articles with summaries; then other news.
-    summarized=set()
-    insights=ROOT/"data/insights.json"
-    if insights.exists():
-        d=json.loads(insights.read_text(encoding="utf-8"))
-        summarized={a for item in d.get("items",[]) for a in item.get("article_ids",[])}
-    selected.sort(key=lambda x:(x.get("id") not in summarized,
-            -(datetime.fromisoformat(x.get("published_at") or x.get("discovered_at")).timestamp())))
+    # Prioritize newer unresolved reports; do not strand fresh articles behind old ones.
+    selected.sort(key=lambda x:(x.get("published_at") or x.get("discovered_at") or ""),reverse=True)
     stats=Counter()
     with requests.Session() as client:
         for item in selected[:MAX]:
-            hosts=HOSTS[item["source"]]
+            hosts=article_hosts(item)
             matched=None
             for url in bing_results(item.get("title",""),hosts,client):
                 matched=verify_article(url,item.get("title",""),hosts,client)
