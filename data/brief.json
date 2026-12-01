@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-01T00:59:03.066402+00:00",
+  "generated_at": "2026-12-01T06:30:00+00:00",
   "method": "rule_based_source_backed_grouping_no_generative_ai",
-  "articles_total": 237,
+  "articles_total": 147,
   "readable_total": 119,
   "sectors": [
     {
       "name": "總體情勢",
-      "articles": 92,
+      "articles": 61,
       "readable": 37
     },
     {
       "name": "機械與金屬加工",
-      "articles": 49,
+      "articles": 44,
       "readable": 44
     },
     {
       "name": "自行車",
-      "articles": 21,
+      "articles": 13,
       "readable": 13
     },
     {
       "name": "汽配",
-      "articles": 17,
+      "articles": 12,
       "readable": 12
     },
     {
       "name": "手工具",
-      "articles": 4,
+      "articles": 2,
       "readable": 1
     },
     {
       "name": "無人載具及機器人",
-      "articles": 87,
+      "articles": 48,
       "readable": 43
     }
   ],
