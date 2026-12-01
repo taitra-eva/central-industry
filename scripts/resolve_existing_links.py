@@ -5,6 +5,7 @@ run. Published links are direct publisher URLs and must pass same-host and
 article-title validation. No URL guessing, Google News redirect, or paywall bypass.
 """
 import json
+import sys
 import os
 import re
 import time
@@ -125,6 +126,34 @@ def verify_article(url,title,hosts,client):
         if not any(title_matches(title,x,minimum=.71) for x in candidates):return None
         return r.url
     except requests.RequestException:return None
+PATCH=ROOT/".resolved_links_patch.json"
+
+def apply_patch():
+    """Merge only verified links into the latest news snapshot by article ID."""
+    changes=json.loads(PATCH.read_text(encoding="utf-8")) if PATCH.exists() else {}
+    doc=json.loads(DB.read_text(encoding="utf-8"))
+    added=0
+    for row in doc.get("items",[]):
+        patch=changes.get(row.get("id"))
+        if not patch:
+            continue
+        existing=row.get("source_url") or row.get("url") or ""
+        # Never overwrite a link independently recovered by the morning collector.
+        if existing and not google_link(existing):
+            continue
+        hosts=article_hosts(row)
+        link=patch["source_url"]
+        if not hosts or not host_allowed(link,hosts):
+            continue
+        row["source_url"]=link
+        row["original_url_status"]="publisher_title_verified"
+        row["original_url_checked_at"]=patch["checked_at"]
+        added+=1
+    if added:
+        DB.write_text(json.dumps(doc,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+    print("DIRECT_LINK_APPLIED",added,"of",len(changes),"verified URLs to latest news")
+    return added
+
 def main():
     doc=json.loads(DB.read_text(encoding="utf-8"))
     rows=doc.get("items",[])
@@ -139,6 +168,7 @@ def main():
     # Prioritize newer unresolved reports; do not strand fresh articles behind old ones.
     selected.sort(key=lambda x:(x.get("published_at") or x.get("discovered_at") or ""),reverse=True)
     stats=Counter()
+    verified={}
     with requests.Session() as client:
         for item in selected[:MAX]:
             hosts=article_hosts(item)
@@ -147,18 +177,29 @@ def main():
                 matched=verify_article(url,item.get("title",""),hosts,client)
                 if matched:break
             if matched:
-                item["source_url"]=matched
-                item["original_url_status"]="publisher_title_verified"
-                item["original_url_checked_at"]=datetime.now(timezone.utc).isoformat()
+                checked_at=datetime.now(timezone.utc).isoformat()
+                verified[item["id"]]={"source_url":matched,"checked_at":checked_at}
                 stats["resolved"]+=1
                 print("DIRECT_LINK_RESOLVED",item["id"],item["source"],matched)
             else:
                 stats["unresolved"]+=1
                 print("DIRECT_LINK_NOT_FOUND",item["id"],item["source"])
-    doc["direct_link_diagnostics"]={"checked":min(len(selected),MAX),
+    diagnostics={"checked":min(len(selected),MAX),
        "resolved":stats["resolved"],"unresolved":stats["unresolved"],
        "remaining_candidates":max(0,len(selected)-MAX),
        "checked_at":datetime.now(timezone.utc).isoformat()}
-    DB.write_text(json.dumps(doc,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-    print("DIRECT_LINK_DIAGNOSTICS",json.dumps(doc["direct_link_diagnostics"],ensure_ascii=False))
-if __name__=="__main__":main()
+    # Diagnostics belong in Actions logs. A zero-result run must never
+    # rewrite news.json just to update a timestamp.
+    print("DIRECT_LINK_DIAGNOSTICS",json.dumps(diagnostics,ensure_ascii=False))
+    if verified:
+        PATCH.write_text(json.dumps(verified,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+        print("DIRECT_LINK_PATCH_READY",len(verified))
+    elif PATCH.exists():
+        PATCH.unlink()
+
+if __name__=="__main__":
+    if "--apply-patch" in sys.argv:
+        apply_patch()
+    else:
+        main()
+
