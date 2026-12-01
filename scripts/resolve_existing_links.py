@@ -150,7 +150,7 @@ def apply_patch():
         row["original_url_checked_at"]=patch["checked_at"]
         added+=1
     if added:
-        DB.write_text(json.dumps(doc,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+        DB.write_text(json.dumps(doc,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print("DIRECT_LINK_APPLIED",added,"of",len(changes),"verified URLs to latest news")
     return added
 
@@ -192,7 +192,7 @@ def main():
     # rewrite news.json just to update a timestamp.
     print("DIRECT_LINK_DIAGNOSTICS",json.dumps(diagnostics,ensure_ascii=False))
     if verified:
-        PATCH.write_text(json.dumps(verified,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+        PATCH.write_text(json.dumps(verified,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
         print("DIRECT_LINK_PATCH_READY",len(verified))
     elif PATCH.exists():
         PATCH.unlink()
