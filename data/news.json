@@ -5579,5 +5579,12 @@
     }
   ],
   "daily_category_cap": 8,
-  "daily_selection_limit_note": "每個產業以原始發布日期計算，每日最多8則；最近14天新聞可補抓，舊日新聞在30日內保留"
+  "daily_selection_limit_note": "每個產業以原始發布日期計算，每日最多8則；最近14天新聞可補抓，舊日新聞在30日內保留",
+  "direct_link_diagnostics": {
+    "checked": 40,
+    "resolved": 0,
+    "unresolved": 40,
+    "remaining_candidates": 15,
+    "checked_at": "2026-12-01T05:58:41.840923+00:00"
+  }
 }
