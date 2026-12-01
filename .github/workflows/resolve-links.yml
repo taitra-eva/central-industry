@@ -25,11 +25,12 @@ jobs:
       - name: Install URL search and HTML validation dependencies
         run: pip install requests==2.32.3 feedparser==6.0.12 beautifulsoup4 trafilatura charset-normalizer googlenewsdecoder
       - name: Validate link-only code syntax
-        run: python -m py_compile scripts/resolve_existing_links.py scripts/read_articles.py
+        run: python -m py_compile scripts/resolve_existing_links.py scripts/read_articles.py scripts/select_daily.py
       - name: Search Bing and verify publisher URLs for existing articles only
         env:
           DIRECT_LINK_MAX: '65'
           DIRECT_LINK_DELAY: '1.2'
+          GOOGLE_BACKUP_MAX: '5'
         run: python scripts/resolve_existing_links.py
       - name: Merge verified links into latest news without overwriting newer updates
         run: |
@@ -43,7 +44,8 @@ jobs:
             git fetch origin main
             git reset --hard origin/main
             python scripts/resolve_existing_links.py --apply-patch
-            git add data/news.json
+            python scripts/select_daily.py
+            git add data/news.json data/candidates.json
             if git diff --cached --quiet; then
               echo "All verified links already exist; nothing to commit."
               exit 0
