@@ -25,7 +25,9 @@ jobs:
       - name: Install URL search and HTML validation dependencies
         run: pip install requests==2.32.3 feedparser==6.0.12 beautifulsoup4 trafilatura charset-normalizer googlenewsdecoder
       - name: Validate link-only code syntax
-        run: python -m py_compile scripts/resolve_existing_links.py scripts/read_articles.py scripts/select_daily.py
+        run: |
+          python -m py_compile scripts/resolve_existing_links.py scripts/read_articles.py scripts/select_daily.py
+          python scripts/test_candidate_gate.py
       - name: Search Bing and verify publisher URLs for existing articles only
         env:
           DIRECT_LINK_MAX: '65'
