@@ -1421,15 +1421,17 @@
       ],
       "tags": [],
       "priority": "international",
-      "region": "北美",
+      "region": "歐洲",
       "language_hint": null,
-      "topic": "國際情勢與能源",
-      "access_status": "unresolved",
+      "topic": "產業動態",
+      "access_status": "not_verified",
       "excerpt": "",
       "read_checked_at": "2026-12-01T00:57:36.154077+00:00",
-      "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article",
       "title_zh": "臺灣選展館在越南硬體與手工具博覽會2026展出18家公司-www.torque-expo.com",
-      "translation_method": "argos_offline_machine_translation"
+      "translation_method": "argos_offline_machine_translation",
+      "source_url": "https://www.torque-expo.com/article/taiwan-select-pavilion-to-showcase-18-companies-at-vietnam-hardware-hand-tools-expo-2026/",
+      "original_url_status": "publisher_title_verified",
+      "original_url_checked_at": "2026-12-01T00:00:00+00:00"
     },
     {
       "id": "e87d33b4c6935891b370",
