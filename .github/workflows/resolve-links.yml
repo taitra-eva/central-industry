@@ -4,6 +4,9 @@ on:
     branches: [main]
     paths:
       - scripts/resolve_existing_links.py
+  schedule:
+    - cron: '45 8 * * *'
+      timezone: 'Asia/Taipei'
   workflow_dispatch:
 permissions:
   contents: write
@@ -25,7 +28,7 @@ jobs:
         run: python -m py_compile scripts/resolve_existing_links.py scripts/read_articles.py
       - name: Search Bing and verify publisher URLs for existing articles only
         env:
-          DIRECT_LINK_MAX: '40'
+          DIRECT_LINK_MAX: '65'
           DIRECT_LINK_DELAY: '1.2'
         run: python scripts/resolve_existing_links.py
       - name: Commit verified original links (no Groq and no new news)
