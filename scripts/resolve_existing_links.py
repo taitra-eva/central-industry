@@ -178,6 +178,13 @@ def apply_patch():
         link=patch["source_url"]
         if not hosts or not host_allowed(link,hosts):
             continue
+        # If an independently collected publisher record already has this URL,
+        # this candidate is the same article and must not appear twice.
+        if any(other_id!=identifier and
+               (other.get("source_url") or other.get("url"))==link
+               for other_id,other in public.items()):
+            waiting.pop(identifier,None)
+            continue
         row["source_url"]=link
         row["original_url_status"]="publisher_title_verified"
         row["original_url_checked_at"]=patch["checked_at"]
@@ -217,6 +224,7 @@ def main():
         return (bool(sector_evidence),min(sector_evidence,2),
                 score(x,set())[2:5], x.get("published_at") or x.get("discovered_at") or "")
     selected.sort(key=priority,reverse=True)
+    unresolved_total=len(selected)
     selected=selected[:MAX]
     stats=Counter()
     verified={}
@@ -257,7 +265,7 @@ def main():
                 print("DIRECT_LINK_NOT_FOUND",item["id"],item["source"])
     diagnostics={"checked":len(selected),"resolved":stats["resolved"],
                  "unresolved":stats["unresolved"],"google_backup_calls":google_attempts,
-                 "remaining_candidates":max(0,len(items)-len(selected)),
+                 "remaining_candidates":max(0,unresolved_total-len(selected)),
                  "checked_at":datetime.now(timezone.utc).isoformat()}
     print("DIRECT_LINK_DIAGNOSTICS",json.dumps(diagnostics,ensure_ascii=False))
     if verified:
