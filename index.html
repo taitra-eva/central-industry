@@ -85,7 +85,7 @@ let records=[],brief={events:[],sectors:[]},insights={items:[]},TOPICS=['產業�
 const $=id=>document.getElementById(id),PAGE=30;
 function node(tag,text,cls){const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e}
 function link(text,url,external){
- if(!url){const label=node('span',text,'unavailable-original');label.title='尚未取得已核對的原媒體文章網址；不再導向 Google News 中轉頁';return label}
+ if(!url){const label=node('span',text==='閱讀原文'?'原文連結待確認':text,'unavailable-original');label.title='尚未取得已核對的原媒體文章網址；不會連向 Google News 中轉頁';return label}
  const a=node('a',text);a.href=url;if(external){a.target='_blank';a.rel='noopener noreferrer'}return a
 }
 function twDateTime(s){if(!s)return "日期未確認";const d=new Date(s);return isNaN(d)?"日期未確認":d.toLocaleString("zh-TW",{timeZone:"Asia/Taipei",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hour12:false})}
