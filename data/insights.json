@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T00:39:17.666839+00:00",
+  "updated_at": "2026-12-01T00:59:02.268985+00:00",
   "method": "editorial_summary_based_on_extracted_publisher_content_not_automated_ai",
   "items": [
     {
@@ -1875,6 +1875,66 @@
       "generated_at": "2026-11-30T00:39:02.666716+00:00",
       "source_url": "https://www.cna.com.tw/news/afe/202611290032.aspx",
       "confidence": "中"
+    },
+    {
+      "article_ids": [
+        "6211f58d1b26a65e0d8b"
+      ],
+      "title": "中東地區供應持續回升　國際油價下滑",
+      "summary": "中東地區原油供應量持續回升，俄羅斯出口維持高檔，導致全球石油市場預測供應過剩，國際油價隨之走跌。紐約商品交易所西德州中級原油2027年1月交割價下跌0.8%至每桶82.40美元，倫敦北海布倫特原油2027年2月交割價下滑0.4%至每桶90.44美元。",
+      "observation": "供應回升與俄羅斯出口持續高檔可能使市場進一步走向過剩，需持續追蹤中東供應量變化、俄羅斯出口數據及油價波動。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-01T00:58:00.464266+00:00",
+      "source_url": "https://www.cna.com.tw/news/afe/202612010007.aspx",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "1fba69f74db6f9268085"
+      ],
+      "title": "巴拿馬立場大轉彎 反對徵收航運碳稅 站隊沙國、美國陣線",
+      "summary": "巴拿馬在即將召開的國際海事組織（IMO）會議前，表態反對徵收全球航運碳稅，並與沙烏地阿拉伯及美國站在同一陣線。巴拿馬已向IMO表示不支持透過向航運業者收費籌措資金的方案，並提交一份業界文件，呼籲建立鼓勵減排及提升能源效率的制度，同時避免產生不成比例成本。該文件已獲逾100家航運公司簽署，主要來自希臘、德國及波斯灣地區。巴拿馬船籍註冊制度涵蓋全球約15%的船隊，近年來其立場出現重大轉變，從曾與賴比瑞亞、馬紹爾群島共同呼籲全球統一碳稅，轉向反對此舉，凸顯美國及主要船舶所有權國家對其施加的壓力。",
+      "observation": "此新聞顯示巴拿馬在航運碳稅議題上與沙烏地阿拉伯及美國形成聯盟，可能對全球航運業的減碳路徑產生影響。觀察重點應追蹤IMO會議決議、巴拿馬船籍註冊業務對其經濟的實際影響，以及其他主要船籍註冊國是否會跟隨其立場變化。證據不足以推斷此立場變化對台灣船籍註冊或相關產業的直接影響。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-01T00:58:16.223214+00:00",
+      "source_url": "https://money.udn.com/money/story/5599/9911781",
+      "confidence": "中"
+    },
+    {
+      "article_ids": [
+        "7458bf344dc8d6fd3ef8"
+      ],
+      "title": "愛立信推出ISAC系統 將無人機偵測功能導入行動網路",
+      "summary": "愛立信正式推出「愛立信ISAC系統」，將感測功能導入現有5G行動網路，以補足大範圍低空、高速飛行物件（如無人機）的偵測缺口。系統採用多站式感測架構，結合AI與訊號處理，可在公里級距離內穩定偵測並追蹤微型無人機，並提供精準3D定位。預計於2027年與部分客戶展開小規模商用測試，未來數年擴大部署，並在6G演進時加入整合通訊功能。",
+      "observation": "此方案可協助公共安全及關鍵基礎建設單位偵測未連網物件，並與雷達等感測器互補。觀察重點應追蹤：1) 2027年商用測試的實際客戶與部署範圍；2) 系統在不同環境與無人機型態下的偵測穩定性；3) 與現有5G基礎建設整合的成本與效益；4) 6G時期是否能加入通訊功能。證據不足於說明具體市場需求或台灣本土採用情形。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-01T00:58:31.786362+00:00",
+      "source_url": "https://www.ctimes.com.tw/26112718231Q.shtml",
+      "confidence": "中"
+    },
+    {
+      "article_ids": [
+        "5adb60f213868144028c"
+      ],
+      "title": "編輯政策的改變:為什麼我們現在要報道軍事AI和機器人",
+      "summary": "自2015年創刊以來，Robotics & Automation News 以輕鬆風格報導機器人與人工智慧，避免軍事應用。隨著軍事衝突中機器人與 AI 的角色日益突出，以及民用與軍用技術交叉，該媒體認為忽視此領域已不再可行。為此，新聞網站宣布將新增「軍事 AI 與機器人」編輯分類，重點仍在技術、工程與相關公司，但語氣將更嚴肅。",
+      "observation": "此政策變動顯示機器人與 AI 在軍事領域的影響力日益顯著，未來報導將可能涵蓋更多軍事裝備開發、技術突破與公司參與。觀察重點應聚焦於新報導的頻率、內容深度及是否影響業界對軍事應用的看法。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-01T00:58:47.268851+00:00",
+      "source_url": "https://roboticsandautomationnews.com/2026/11/30/change-of-editorial-policy-why-we-will-now-cover-military-ai-and-robotics/107857/",
+      "confidence": "高"
     }
   ]
 }

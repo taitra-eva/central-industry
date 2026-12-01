@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-11-30T00:39:18.135277+00:00",
+  "generated_at": "2026-12-01T00:59:03.066402+00:00",
   "method": "rule_based_source_backed_grouping_no_generative_ai",
-  "articles_total": 232,
-  "readable_total": 115,
+  "articles_total": 237,
+  "readable_total": 119,
   "sectors": [
     {
       "name": "總體情勢",
-      "articles": 89,
-      "readable": 35
+      "articles": 92,
+      "readable": 37
     },
     {
       "name": "機械與金屬加工",
-      "articles": 47,
-      "readable": 42
+      "articles": 49,
+      "readable": 44
     },
     {
       "name": "自行車",
@@ -31,11 +31,45 @@
     },
     {
       "name": "無人載具及機器人",
-      "articles": 85,
-      "readable": 41
+      "articles": 87,
+      "readable": 43
     }
   ],
   "events": [
+    {
+      "id": "article-6211f58d1b26a65e0d8b",
+      "title": "中東地區供應持續回升　國際油價下滑",
+      "sector": "總體情勢",
+      "sectors": [
+        "總體情勢"
+      ],
+      "preview": "（中央社紐約30日綜合外電報導）中東地區原油供應量持續回升，加上俄羅斯出口維持高檔，愈來愈多分析師預測全球石油市場將重現供應過剩的情況，使國際油價今天走跌。 倫敦北海布倫特原油2027年2月交割價下滑0.4%，來到每桶90.44美元。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "6211f58d1b26a65e0d8b"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-11-30T22:04:05+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-1fba69f74db6f9268085",
+      "title": "巴拿馬立場大轉彎 反對徵收航運碳稅 站隊沙國、美國陣線",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工"
+      ],
+      "preview": "在航運界本周即將召開攸關減少碳排規範的重要會議前，全球最大船舶註冊國之一巴拿馬表態，反對徵收全球航運碳稅，與沙烏地阿拉伯及美國站在同一陣線。 英國金融時報報導，巴拿馬已向國際海事組織（IMO）表示，不支持透過向航運業者收取費用來籌措資金的方案。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "1fba69f74db6f9268085"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-11-30T16:00:00+00:00",
+      "taiwan_focus": true
+    },
     {
       "id": "article-878c7bc18fe675781756",
       "title": "台灣搶美無人機關稅利多　業者：拚進核心供應鏈",
@@ -151,6 +185,24 @@
       "body_status": "publisher_excerpt_not_ai_summary",
       "article_ids": [
         "d61f57b8eae2c3dec329"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-11-27T00:00:00+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-7458bf344dc8d6fd3ef8",
+      "title": "愛立信推出ISAC系統 將無人機偵測功能導入行動網路",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "具備感知功能的行動網路將是未來6G技術的一大重點。經過數月測試並成功驗證整合感測與通訊技術（ ISAC）後，愛立信正式推出「愛立信ISAC系統」，能透過現有行動網路補足在大範圍內偵測無人機等低空、高速飛行物件的技術缺口。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "7458bf344dc8d6fd3ef8"
       ],
       "readable_sources": 1,
       "source_count": 1,
@@ -1271,6 +1323,24 @@
       "source_count": 1,
       "latest_at": "2026-11-05T16:00:00+00:00",
       "taiwan_focus": true
+    },
+    {
+      "id": "article-5adb60f213868144028c",
+      "title": "編輯政策的改變:為什麼我們現在要報道軍事AI和機器人",
+      "sector": "總體情勢",
+      "sectors": [
+        "總體情勢",
+        "無人載具及機器人"
+      ],
+      "preview": "自2015年推出起,\"機器人與自動化新聞\"普遍避免報道機器人和人工智慧的軍事應用. 其中一個原因是,我們想對機器人學這個主題保持相對輕心的方法,我們覺得寫出軍事技術時有些事是不恰當的. 然而,機器人和AI在最近的衝突中日益突出的作用,以及民",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "5adb60f213868144028c"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-11-30T11:44:25+00:00",
+      "taiwan_focus": false
     },
     {
       "id": "article-77a17efadb02895b13f8",
