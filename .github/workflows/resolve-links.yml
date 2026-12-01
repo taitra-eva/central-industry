@@ -31,9 +31,28 @@ jobs:
           DIRECT_LINK_MAX: '65'
           DIRECT_LINK_DELAY: '1.2'
         run: python scripts/resolve_existing_links.py
-      - name: Commit verified original links (no Groq and no new news)
+      - name: Merge verified links into latest news without overwriting newer updates
         run: |
+          if [ ! -s .resolved_links_patch.json ]; then
+            echo "No newly verified links; news.json remains untouched."
+            exit 0
+          fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/news.json
-          git diff --cached --quiet || (git commit -m 'data: verify direct original publisher links' && git pull --rebase origin main && git push)
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            python scripts/resolve_existing_links.py --apply-patch
+            git add data/news.json
+            if git diff --cached --quiet; then
+              echo "All verified links already exist; nothing to commit."
+              exit 0
+            fi
+            git commit -m 'data: merge verified original publisher links'
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Concurrent update detected; retrying merge on newest news.json."
+          done
+          echo "::error::Unable to merge verified links after 3 attempts."
+          exit 1
