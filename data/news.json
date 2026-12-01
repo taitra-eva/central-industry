@@ -1,9 +1,86 @@
 {
-  "updated_at": "2026-11-30T00:15:53.207745+00:00",
-  "status": "partial",
+  "updated_at": "2026-12-01T00:19:12.950702+00:00",
+  "status": "ok",
   "sources_checked": 24,
-  "sources_successful": 22,
+  "sources_successful": 24,
   "items": [
+    {
+      "id": "6211f58d1b26a65e0d8b",
+      "title": "中東地區供應持續回升　國際油價下滑",
+      "url": "https://www.cna.com.tw/news/afe/202612010007.aspx",
+      "source_url": "https://www.cna.com.tw/news/afe/202612010007.aspx",
+      "source": "中央社 CNA",
+      "published_at": "2026-11-30T22:04:05+00:00",
+      "discovered_at": "2026-12-01T00:18:13.596541+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "國際情勢與能源",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "",
+      "publisher_excerpt_source": ""
+    },
+    {
+      "id": "1fba69f74db6f9268085",
+      "title": "巴拿馬立場大轉彎 反對徵收航運碳稅 站隊沙國、美國陣線",
+      "url": "https://money.udn.com/money/story/5599/9911781",
+      "source": "經濟日報",
+      "published_at": "2026-11-30T16:00:00+00:00",
+      "date_precision": "itis_index_date_not_original_pubdate",
+      "discovered_at": "2026-12-01T00:18:48.164956+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "region": "台灣",
+      "topic": "物流與航運",
+      "access_status": "not_verified",
+      "discovery_source": "ITIS 每日重點新聞",
+      "tags": []
+    },
+    {
+      "id": "4c7f2bb36cddb3d2ba6a",
+      "title": "Roundup: Tariff tensions / Cyber Monday frenzy / Offshore ambitions - Baton Rouge Business Report",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMG5SZmd6UEo5bjJqYlhKZG1aUS1ENzNnLVF0V0VGZGtlbVBNOW0tSHpCMnZJNk01VGdjVnJ3bmRUWXZObldISC14ZkV5WFpmSHJKSGR3eUVOOGNIVGFhQ1lPaXJtckg4VUN3WGxoeHZzRUZLNU5scUk4cmctdjdKTktZN2tZbjY0Q1BLMjIzeXoxbWUtN1ZBS2tn?oc=5",
+      "source": "Baton Rouge Business Report",
+      "published_at": "2026-11-30T15:54:09+00:00",
+      "discovered_at": "2026-12-01T00:19:12.950702+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "北美",
+      "language_hint": null,
+      "topic": "政策與貿易措施",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
+      "id": "5adb60f213868144028c",
+      "title": "Change of editorial policy: Why we will now cover military AI and robotics",
+      "url": "https://roboticsandautomationnews.com/2026/11/30/change-of-editorial-policy-why-we-will-now-cover-military-ai-and-robotics/107857/",
+      "source_url": "https://roboticsandautomationnews.com/2026/11/30/change-of-editorial-policy-why-we-will-now-cover-military-ai-and-robotics/107857/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-11-30T11:44:25+00:00",
+      "discovered_at": "2026-12-01T00:18:13.596541+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "Since its launch in 2015, Robotics & Automation News has generally avoided covering military applications of robotics and artificial intelligence. One of the reasons was that we wanted to retain a relatively light-hearted approach to the subject of robotics, something we felt would be inappropriate when writing about military technology. However, the increasingly prominent role […]",
+      "publisher_excerpt_source": "official_rss"
+    },
     {
       "id": "878c7bc18fe675781756",
       "title": "台灣搶美無人機關稅利多　業者：拚進核心供應鏈",
@@ -266,6 +343,27 @@
       "summary_zh": "隨著醫療照護人力短缺及醫院營運效率需求提高，智慧醫療正由資訊系統、輔助診斷延伸至具備自主移動與任務執行能力的實體機器人。仁寶電腦宣布，將於12月初舉辦的2026台灣醫療科技展展示自主研發的智慧醫療機器人平台PolyMedX，並結合國科會「2026 AI創新獎」頒獎活動，呈現實體人工智慧（Physical AI）與智慧醫院的整合應用成果。\n\n仁寶先前透過產學合作，與台北醫學大學大數據研究團隊開發急診智慧決策系統（AIDE），並將相關技術延伸至PolyMedX服務傳送機器人，串聯醫療資訊分析、臨床決策支援及實體任務執行，推動急診與門診作業流程智慧化。\n\n| 智慧醫療正由資訊系統、輔助診斷延伸至具備自主移動與任務執行能力的實體機器人。自主研發醫療機器人促進精密機電與智慧醫院加速整合效益。 |\n\n仁寶於今年5月與中山醫學大學及其附設醫院合作，首階段鎖定急診送藥與醫療物流，透過自主移動機器人（AMR）、智慧任務派遣、物流追蹤及數位管理系統，建構急診室與藥局之間的閉環配送流程，後續規劃延伸至全院物流及營運管理。\n\n相較一般工業機器人，醫療服務機器人須適應人員頻繁移動、空間配置複雜及任務需求高度變動的醫院環境，對自主導航、環境辨識、障礙物偵測、精密運動控制及人機安全提出更高要求。機器人與醫院資訊系統、智慧藥局及門禁設備之間的互通能力，亦是實際導入的重要技術課題。\n\n智慧醫療的競爭重心正由單一設備",
       "summary_status": "source_excerpt_translated",
       "ai_summary_status": "generated_unreviewed"
+    },
+    {
+      "id": "7458bf344dc8d6fd3ef8",
+      "title": "愛立信推出ISAC系統 將無人機偵測功能導入行動網路",
+      "url": "https://www.ctimes.com.tw/26112718231Q.shtml",
+      "source_url": "https://www.ctimes.com.tw/26112718231Q.shtml",
+      "source": "CTIMES",
+      "published_at": "2026-11-27T00:00:00+00:00",
+      "discovered_at": "2026-12-01T00:18:18.914939+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "region": "台灣",
+      "priority": "taiwan",
+      "topic": "產業動態",
+      "tags": [],
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "",
+      "publisher_excerpt_source": "",
+      "source_content_policy": ""
     },
     {
       "id": "fab98c31381bd03d1327",
