@@ -225,7 +225,24 @@ def main():
                 score(x,set())[2:5], x.get("published_at") or x.get("discovered_at") or "")
     selected.sort(key=priority,reverse=True)
     unresolved_total=len(selected)
-    selected=selected[:MAX]
+    # Always prioritize high-value industry news, but rotate the remainder:
+    # otherwise the same top 65 failures would starve all other candidates.
+    top_count=min(20,MAX)
+    head=selected[:top_count]
+    tail=selected[top_count:]
+    slots=max(0,MAX-len(head))
+    if tail and slots:
+        offset=(datetime.now(timezone.utc).date().toordinal()*slots)%len(tail)
+        selected=head+(tail[offset:]+tail[:offset])[:slots]
+    else:
+        selected=head
+    # The Google fallback is likewise rotated across eligible stories,
+    # instead of repeatedly trying the same five failures every day.
+    fallback_ids=set()
+    if selected and GOOGLE_BACKUP_MAX>0:
+        start=(datetime.now(timezone.utc).date().toordinal()*GOOGLE_BACKUP_MAX)%len(selected)
+        fallback_ids={selected[(start+i)%len(selected)]["id"]
+                      for i in range(min(GOOGLE_BACKUP_MAX,len(selected)))}
     stats=Counter()
     verified={}
     google_attempts=0
@@ -242,7 +259,8 @@ def main():
                 for url in bing_results(item.get("title",""),hosts,client):
                     matched=verify_article(url,item.get("title",""),hosts,client)
                     if matched:break
-            if not matched and not google_blocked and google_attempts<GOOGLE_BACKUP_MAX:
+            if (not matched and not google_blocked and google_attempts<GOOGLE_BACKUP_MAX
+                    and item["id"] in fallback_ids):
                 google_attempts+=1
                 # Decoding is a last resort, never the main crawl method.
                 try:
