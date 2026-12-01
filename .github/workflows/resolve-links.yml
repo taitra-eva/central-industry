@@ -47,7 +47,8 @@ jobs:
             git reset --hard origin/main
             python scripts/resolve_existing_links.py --apply-patch
             python scripts/select_daily.py
-            git add data/news.json data/candidates.json
+            python scripts/build_brief.py
+            git add data/news.json data/candidates.json data/brief.json
             if git diff --cached --quiet; then
               echo "All verified links already exist; nothing to commit."
               exit 0
