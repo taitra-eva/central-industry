@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T00:59:02.268985+00:00",
+  "updated_at": "2026-12-02T01:29:55.035257+00:00",
   "method": "editorial_summary_based_on_extracted_publisher_content_not_automated_ai",
   "items": [
     {
@@ -1935,6 +1935,171 @@
       "generated_at": "2026-12-01T00:58:47.268851+00:00",
       "source_url": "https://roboticsandautomationnews.com/2026/11/30/change-of-editorial-policy-why-we-will-now-cover-military-ai-and-robotics/107857/",
       "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "feea1f687548e79e36dd"
+      ],
+      "title": "波斯灣頻傳油輪遇襲　國際油價勁揚",
+      "summary": "波斯灣近來頻傳油輪遭襲事件，導致市場對石油供應風險擔憂升高，國際油價隨即大幅攀升。紐約商品交易所西德州中級原油2027年1月交割價上漲4.01美元（4.87%），至每桶86.41美元；倫敦北海布倫特原油2027年2月交割價上升4.35美元（4.81%），至每桶94.79美元。",
+      "observation": "油輪襲擊事件顯示中東地區供應不穩定，可能對全球能源市場造成持續波動。需追蹤油價走勢、供應鏈影響及各國能源政策調整。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-02T01:27:03.569523+00:00",
+      "source_url": "https://www.cna.com.tw/news/afe/202612020011.aspx",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "daeeb30477250620a0b3"
+      ],
+      "title": "輝達財務長：公司成長不受出口管制影響、未見AI支出見頂",
+      "summary": "輝達財務長克瑞斯於美國亞利桑那州瑞銀全球科技與人工智慧大會上表示，受美國商務部出口管制新規影響，預估明年75%營收成長仍無疑慮，且未見AI資本支出在未來兩年見頂。她指出需求仍超過供給，部分大型雲端服務業者雖有面向中國市場的算力供應安排，但多數業者表示新規影響不大，且公司將持續調度供應鏈以維持營運。",
+      "observation": "克瑞斯的發言顯示，雖出口管制可能改變產業運作模式，但目前需求面仍強勁，未見明顯營收成長阻力。應追蹤未來兩年AI資本支出趨勢及供應鏈調度情況，以評估是否真正維持預估成長。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-02T01:27:19.075578+00:00",
+      "source_url": "https://www.cna.com.tw/news/aopl/202612020009.aspx",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "c3eed044f66888020c5b"
+      ],
+      "title": "陸機器人出口管制封殺全球供應 台廠迎轉單",
+      "summary": "大陸12月29日公布腿式機器人出口管制新制，針對四足及人形機器人，限制重量、速度、續航、溫度、衛星通訊等條件，並將高扭矩關節、作業系統、模擬軟體等關鍵技術納管。此舉導致全球約九成市場份額的陸企被封殺，台灣四足機器人國家隊（英業達、仁寶、東元、所羅門等）迎來轉單機會。經濟部與工研院已於7月推出國產研發平台，完成兩款原型機並驗證地下涵洞巡檢與多機協作搬運。台廠正加速開發高扭矩關節模組、模擬平台及MIT認證，以滿足歐美客戶對資安與非紅供應鏈的需求。",
+      "observation": "此管制可能使台灣機器人廠商在短期內獲得轉單機會，但需面對技術轉移、成本上升與客戶信任重建等挑戰。觀察重點包括：1) 台廠是否能在規定時間內完成合規改造；2) 轉單量是否能持續；3) 供應鏈是否能維持穩定；4) 競爭對手是否有類似技術。證據不足時應追蹤台廠公告與客戶訂單數據。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-02T01:27:34.869709+00:00",
+      "source_url": "https://money.udn.com/money/story/5612/9914342",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "2058b1a9334a876ac602"
+      ],
+      "title": "陸祭機器人出口管制 凌華、新漢、研華、凌群出頭天",
+      "summary": "大陸近日實施腿式機器人出口管制，並同步限制作業系統與模擬軟體，對台灣機器人相關廠商造成重大影響。凌華（6166）以邊緣AI為核心，提供機器人AI大腦、工業電腦、控制平台與感測整合，並已進行十個機器人專案；新漢（8234）以創博子公司安全控制核心為技術骨幹，提供開放模組化研發架構，整體訂單能見度達八個月；研華（2395）與凌群（2453）亦在機器人系統與軟體領域布局，凌群以ROS打造Ayuda智慧服務型機器人，結合生成式AI、IoT、雲端與邊緣運算。業界預測，隨著出口管制的推行，台灣廠商將有機會在中國與非中國兩大市場分化中，獲得新一波機器人系統與軟體訂單。",
+      "observation": "此新聞顯示大陸出口管制將直接影響台灣機器人產業鏈，尤其是凌華、新漢、研華、凌群等公司。觀察重點應追蹤：1) 各公司在新制下的實際訂單變化與轉單情況；2) 供應鏈對於作業系統與模擬軟體的依賴度；3) 美國對陸製機器人零組件禁令對新漢與創博的潛在利好。證據不足於說明具體營收或訂單數字，需進一步資料確認。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-02T01:27:50.613076+00:00",
+      "source_url": "https://money.udn.com/money/story/5612/9914340",
+      "confidence": "中"
+    },
+    {
+      "article_ids": [
+        "7a189ecf9a739e559c3f"
+      ],
+      "title": "陸管制機器人出口 凌華、新漢、研華大搶商機",
+      "summary": "大陸近日實施「腿式機器人」出口管制，並同步限制作業系統與模擬軟體，為台灣機器人廠商帶來轉單機會。凌華（股票代號6166）以邊緣AI為切入點，提供機器人AI大腦、工業電腦、控制平台與感測整合，並與輝達合作布局Jetson Orin、Jetson Thor及IGX Thor等平台，目前正進行十個機器人專案。新漢則以子公司創博的安全控制核心為技術骨幹，打造開放模組化且高度安全的研發架構，已表示整體訂單能見度達八個月，預期明年上半年營運表現良好。新漢亦指出，美國對陸製機器人及零組件的禁令將有利其進入美國市場，提供「大腦、小腦與安全端」模組化零組件。",
+      "observation": "此新聞顯示大陸出口管制可能為台灣機器人廠商帶來轉單機會，尤其是凌華與新漢。觀察重點應追蹤：1) 大陸管制的具體範圍與執行時間；2) 兩家公司實際獲得的訂單數量與客戶；3) 美國禁令對新漢與創博的實際影響。證據不足於判斷訂單金額或營收變化，需進一步資料。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-02T01:28:06.305328+00:00",
+      "source_url": "https://money.udn.com/money/story/5612/9914212",
+      "confidence": "中"
+    },
+    {
+      "article_ids": [
+        "055f1c5aaf9d47b3e4f0"
+      ],
+      "title": "震驚業界！陸無預警管制機器人出口 台灣四足機器人國家隊樂",
+      "summary": "大陸12月29日起公布腿式機器人出口管制新制，針對四足機器人及人形機器人，限制重量、速度、續航、溫度、衛星通訊等條件，並將高扭矩關節、作業系統、模擬軟體、靈巧手等關鍵技術納管。此舉將封殺全球約九成的陸企產品，台灣四足機器人國家隊（英業達、仁寶、東元、所羅門等）迎來轉單機會，並已參與國產研發平台完成兩款原型機，推動地下涵洞巡檢、消防救災等應用。",
+      "observation": "此管制可能使台灣廠商在歐美市場獲得新訂單，尤其在資安與非紅供應鏈需求上。需追蹤台灣廠商實際轉單量、客戶回應及技術整合進度；目前僅有公告與平台完成原型的資訊，缺乏實際營收或訂單數據。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-02T01:28:21.863125+00:00",
+      "source_url": "https://money.udn.com/money/story/5612/9914206",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "c7d8bb8bb9b129f5e2b8"
+      ],
+      "title": "陸祭機器人出口管制 關節等零組件供應拉警報 上銀集團大贏家",
+      "summary": "大陸12月29日起實施腿式機器人出口管制，關節等關鍵零組件亦受限，全球機器人供應鏈面臨重組。台灣上銀集團（2049）已獲美國人形機器人大廠五位數零組件訂單，成為大贏家；富田（4590）亦將迎北美機器狗大廠驗廠，顯示台廠卡位優勢。上銀董事長卓文恒透露，已分批出貨小型滾珠螺桿及線性滑軌，合計下單數量達五位數。上銀與大銀近年積極布局人形機器人及四足機器狗市場，產品涵蓋滾珠螺桿、行星式滾柱螺桿、諧波減速機、線性滑軌、驅動器、關節模組及精密運動控制系統。富田則鎖定整合式關節動力模組商機，北美機器狗大廠將赴富田驗廠，並已開始出貨第二代關節模組。",
+      "observation": "本新聞顯示台灣機器人零組件供應商因中國出口管制而獲得轉單機會，尤其上銀集團在美國人形機器人市場取得五位數訂單，預估機器人相關營收占比將突破12%。富田則在關節動力模組領域與北美機器狗大廠接軌，可能提升其海外訂單基礎。觀察重點應追蹤：1) 上銀實際出貨量與客戶名單的變化；2) 富田第二代關節模組的交付進度與驗廠結果；3) 中國出口管制對全球供應鏈的長期影響。證據不足於評估未來營收具體數字或市場佔有率。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-02T01:28:37.618806+00:00",
+      "source_url": "https://money.udn.com/money/story/5612/9914344",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "f13356289e709217783c"
+      ],
+      "title": "陸管制機器人出口 上銀、大銀微、富田有優勢",
+      "summary": "中國大陸宣布管制部分腿式機器人及關鍵零組件出口，全球機器人供應鏈面臨重組。台灣三大廠商上銀（2049）、大銀微、富田有望搶占轉單商機。上銀已獲美系人形機器人大廠五位數零組件訂單，並開始分批出貨小型滾珠螺桿及線性滑軌；富田則將迎來北美機器狗大廠驗廠，未來可能在台灣組裝出貨。",
+      "observation": "本報顯示台灣機器人零組件供應商因中國管制而獲得新訂單機會，尤其上銀在美系人形機器人下肢零件方面已達五位數訂單，富田則在機器狗關節模組上有北美驗廠進度。觀察重點應追蹤：1) 上銀滾珠螺桿及線性滑軌的實際出貨量與客戶名單；2) 富田機器狗關節模組的驗廠結果及後續組裝量；3) 大銀微在四足機器狗市場的具體訂單進度。證據不足於評估未來營收或市場佔有率。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-02T01:28:53.214080+00:00",
+      "source_url": "https://money.udn.com/money/story/5612/9914208",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "363c4f8af83dfac3cda6"
+      ],
+      "title": "與Turul Robotics合作的感官機器人,為機器人機械操作帶來無圍欄的安全",
+      "summary": "Sensory Robotics 與 Turul Robotics 合作，將 SR‑1 無圍欄安全系統整合進機器人機械加工應用。SR‑1 透過 3D 時間飛行感測器建立可配置的虛擬安全區域，當人員進入指定區域即自動減速或停止機器人，減少傳統安全籠所佔用的工廠空間，提升設備存取便利。Turul 專注於高精度機器人加工系統，結合 Siemens Sinumerik One CNC 控制器與 NX CAM 軟體，將傳統 CNC 程式化流程帶入機器人加工。此合作將由 Turul 指定、整合並支援 SR‑1 技術，並由 Sensory Robotics 提供工程與技術支援。",
+      "observation": "此合作主要針對大型零件加工廠商，解決傳統安全籠造成的空間與成本限制。觀察重點應追蹤：1) SR‑1 在實際機器人加工單元的部署情況與效能；2) 產能提升與空間節省的具體數據；3) 客戶採用率與滿意度；4) 任何安全事件或合規問題。證據顯示系統已獲 cULus 與 CE 認證，符合 ISO 13849‑1/2 的 PLd 水準，但尚未提供實際案例數據。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-02T01:29:08.823787+00:00",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/01/sensory-robotics-partners-with-turul-robotics-to-bring-fenceless-safety-to-robotic-machining/107904/",
+      "confidence": "中"
+    },
+    {
+      "article_ids": [
+        "87b15510eb2cfa911d9f"
+      ],
+      "title": "你是什麼型別的市場領袖?",
+      "summary": "本篇文章探討後市場領導者的兩種主要風格：敏捷領導與指揮控制。敏捷領導強調給予團隊明確目標與自主決策空間，適用於快速變化、資訊不完整的環境；指揮控制則依賴明確程序與嚴格檢查，適合安全、法規或財務風險高的製造流程。作者以北伍德大學與AWDA的專家為例，說明在不同情境與部門中，領導風格需靈活調整，並指出隨著員工經驗累積，領導者可逐步改變監督程度。",
+      "observation": "文章主要說明兩種領導風格的適用情境，並未提及具體台灣製造業公司、數字或訂單資訊。對於台灣後市場企業而言，關鍵觀察點在於：1) 是否已建立敏捷或指揮控制的流程；2) 在COVID-19、關稅或品牌變動等VUCA環境下，領導者如何調整決策權限；3) 需要追蹤的問題包括：領導風格對產品安全與一致性的影響、員工自主決策對創新速度的貢獻。由於缺乏具體實例，觀察結論以「可能」或「應追蹤」標示。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-02T01:29:24.479316+00:00",
+      "source_url": "https://www.aftermarketnews.com/type-aftermarket-leader/",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "2fd483a3a5b7f96c72a2"
+      ],
+      "title": "臺灣選展館在越南硬體與手工具博覽會2026展出18家公司-www.torque-expo.com",
+      "summary": "臺灣選展館將於2026年12月3日至5日在胡志明市西貢展覽中心舉辦的越南硬體與手工具博覽會上，展示18間台灣公司，涵蓋五大類別：螺絲刀、扳手與扭矩工具（Win Features、Kheiron、Mr. Monkey、Stand Tools）；汽車維修與氣動工具（Tone Will、Arestool、Es Jintzan、Kaupa、Kymyo）；切割與園藝工具（Handsam、Shuh Dean、Manor、Greenlawn）；鑽孔、緊固件與刀片（Sheh Kai、Champ Blade、Helic）；工具儲存與工業標記（Spoty、Sunny Pro）。參展目標為加強與越南買家連結、尋求分銷合作並擴大區域硬體市場機會。",
+      "observation": "此展會為台灣硬體與手工具企業進入越南市場的窗口，觀察重點應追蹤參展後的訂單洽談進度、合作夥伴建立情形及市場接受度。由於目前僅有展會安排與公司名單，尚無實際交易或銷售數據，故對於營收影響的推論需謹慎，建議後續關注展後報告與業界媒體。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-02T01:29:40.035083+00:00",
+      "source_url": "https://www.torque-expo.com/article/taiwan-select-pavilion-to-showcase-18-companies-at-vietnam-hardware-hand-tools-expo-2026/",
+      "confidence": "中"
     }
   ]
 }

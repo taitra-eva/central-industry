@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-01T06:29:34.455Z",
+  "generated_at": "2026-12-02T01:29:55.355214+00:00",
   "method": "rule_based_source_backed_grouping_no_generative_ai",
-  "articles_total": 147,
-  "readable_total": 119,
+  "articles_total": 157,
+  "readable_total": 130,
   "sectors": [
     {
       "name": "總體情勢",
-      "articles": 61,
-      "readable": 37
+      "articles": 64,
+      "readable": 40
     },
     {
       "name": "機械與金屬加工",
-      "articles": 44,
-      "readable": 44
+      "articles": 49,
+      "readable": 49
     },
     {
       "name": "自行車",
@@ -21,21 +21,159 @@
     },
     {
       "name": "汽配",
-      "articles": 12,
-      "readable": 12
+      "articles": 13,
+      "readable": 13
     },
     {
       "name": "手工具",
       "articles": 2,
-      "readable": 1
+      "readable": 2
     },
     {
       "name": "無人載具及機器人",
-      "articles": 48,
-      "readable": 43
+      "articles": 55,
+      "readable": 50
     }
   ],
   "events": [
+    {
+      "id": "article-feea1f687548e79e36dd",
+      "title": "波斯灣頻傳油輪遇襲　國際油價勁揚",
+      "sector": "總體情勢",
+      "sectors": [
+        "總體情勢"
+      ],
+      "preview": "（中央社紐約1日綜合外電報導）波斯灣（Persian Gulf）近來頻傳油輪遇襲事件，再度引發市場對於石油供應風險的擔憂，這使國際油價今天大幅攀漲。 倫敦北海布倫特原油2027年2月交割價上揚4.35美元或4.81%，來到每桶94.79美元。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "feea1f687548e79e36dd"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-01T21:26:41+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-daeeb30477250620a0b3",
+      "title": "輝達財務長：公司成長不受出口管制影響、未見AI支出見頂",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工"
+      ],
+      "preview": "（中央社記者張欣瑜舊金山1日專電）輝達執行長黃仁勳今天赴國會接受約談，財務長克瑞斯則在一場科技與AI大會上表示，在美國商務部出口管制新規下，預估明年75%的營收成長在需求面並無疑慮，並指出沒有任何數據顯示AI資本支出可能在未來2年見頂。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "daeeb30477250620a0b3"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-01T20:02:35+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-c3eed044f66888020c5b",
+      "title": "陸機器人出口管制封殺全球供應 台廠迎轉單",
+      "sector": "無人載具及機器人",
+      "sectors": [
+        "無人載具及機器人"
+      ],
+      "preview": "大陸官方無預警公布「腿式機器人」出口管制新制，12月29日起實施，由於陸企產品全球市占率上看九成，穩居第一，此舉等於封殺全球供應，震驚業界，趕緊急找新供應商，達明（4585），以及「台灣四足機器人國家隊」英業達（2356）、仁寶（2324）、東元（1504）、所羅門等迎來轉單。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "c3eed044f66888020c5b"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-01T16:00:00+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-2058b1a9334a876ac602",
+      "title": "陸祭機器人出口管制 凌華、新漢、研華、凌群出頭天",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "大陸無預警祭出「腿式機器人」出口管制新制，對作業系統、模擬軟體同步設限，讓在相關領域布局多時的凌華（6166）、新漢（8234）、研華（2395）、凌群（2453）等台廠都緊牽輝達，也有機會大顯身手，同步搭上這一波轉單潮商機。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "2058b1a9334a876ac602"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-01T16:00:00+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-7a189ecf9a739e559c3f",
+      "title": "陸管制機器人出口 凌華、新漢、研華大搶商機",
+      "sector": "無人載具及機器人",
+      "sectors": [
+        "無人載具及機器人"
+      ],
+      "preview": "大陸無預警祭出「腿式機器人」出口管制新制，對作業系統、模擬軟體同步設限，讓在相關領域布局多時的凌華（6166）、新漢、研華、凌群等台廠也有機會大顯身手，同步搭上這一波轉單潮商機。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "7a189ecf9a739e559c3f"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-01T16:00:00+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-055f1c5aaf9d47b3e4f0",
+      "title": "震驚業界！陸無預警管制機器人出口 台灣四足機器人國家隊樂",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "大陸官方無預警公布「腿式機器人」出口管制新制，12月29日起實施，由於陸企產品全球市占率上看九成，穩居第一，此舉等於封殺全球供應，震驚業界，趕緊急找新供應商，達明、以及「台灣四足機器人國家隊」英業達（2356）、仁寶、東元、所羅門等迎來轉單。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "055f1c5aaf9d47b3e4f0"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-01T16:00:00+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-c7d8bb8bb9b129f5e2b8",
+      "title": "陸祭機器人出口管制 關節等零組件供應拉警報 上銀集團大贏家",
+      "sector": "無人載具及機器人",
+      "sectors": [
+        "無人載具及機器人"
+      ],
+      "preview": "大陸無預警公布「腿式機器人」出口管制新制，12月29日起實施，關節等關鍵零組件出口也受限，全球機器人供應鏈面臨重組，整體供應拉警報，台廠迎轉單，上銀（2049）集團已獲美系人形機器人大廠五位數零組件訂單，接單量能豐沛，成為大贏家；富田（4590）近日也將迎來北美機器狗大廠驗廠，台廠卡位優勢浮現。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "c7d8bb8bb9b129f5e2b8"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-01T16:00:00+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-f13356289e709217783c",
+      "title": "陸管制機器人出口 上銀、大銀微、富田有優勢",
+      "sector": "無人載具及機器人",
+      "sectors": [
+        "無人載具及機器人"
+      ],
+      "preview": "中國大陸宣布管制部分腿式機器人及關鍵零組件出口，全球機器人供應鏈面臨重組，上銀（2049）、大銀微、富田三大台廠可望搶占轉單商機。其中，上銀已獲美系人形機器人大廠五位數零組件訂單，富田近日也將迎來北美機器狗大廠驗廠，台廠卡位優勢浮現。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "f13356289e709217783c"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-01T16:00:00+00:00",
+      "taiwan_focus": true
+    },
     {
       "id": "article-6211f58d1b26a65e0d8b",
       "title": "中東地區供應持續回升　國際油價下滑",
@@ -56,8 +194,9 @@
     {
       "id": "article-1fba69f74db6f9268085",
       "title": "巴拿馬立場大轉彎 反對徵收航運碳稅 站隊沙國、美國陣線",
-      "sector": "機械與金屬加工",
+      "sector": "總體情勢",
       "sectors": [
+        "總體情勢",
         "機械與金屬加工"
       ],
       "preview": "在航運界本周即將召開攸關減少碳排規範的重要會議前，全球最大船舶註冊國之一巴拿馬表態，反對徵收全球航運碳稅，與沙烏地阿拉伯及美國站在同一陣線。 英國金融時報報導，巴拿馬已向國際海事組織（IMO）表示，不支持透過向航運業者收取費用來籌措資金的方案。",
@@ -1325,6 +1464,42 @@
       "taiwan_focus": true
     },
     {
+      "id": "article-363c4f8af83dfac3cda6",
+      "title": "與Turul Robotics合作的感官機器人,為機器人機械操作帶來無圍欄的安全",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "Sensory Robotics與Turul Robotics合作,將其SR-1無柵欄安全系統整合到機器人機械化應用中,使製造商能夠減少被傳統安全屏障佔據的地板空間,並改善生產裝置的獲取. Sensory Robotics是辛辛那提大學18",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "363c4f8af83dfac3cda6"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-01T13:08:05+00:00",
+      "taiwan_focus": false
+    },
+    {
+      "id": "article-87b15510eb2cfa911d9f",
+      "title": "你是什麼型別的市場領袖?",
+      "sector": "總體情勢",
+      "sectors": [
+        "總體情勢",
+        "汽配"
+      ],
+      "preview": "你的團隊給你帶來了一個問題 你的公司從來沒有遇到過。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "87b15510eb2cfa911d9f"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-01T00:00:00+00:00",
+      "taiwan_focus": false
+    },
+    {
       "id": "article-5adb60f213868144028c",
       "title": "編輯政策的改變:為什麼我們現在要報道軍事AI和機器人",
       "sector": "總體情勢",
@@ -1516,6 +1691,24 @@
       "readable_sources": 1,
       "source_count": 1,
       "latest_at": "2026-11-25T07:21:55+00:00",
+      "taiwan_focus": false
+    },
+    {
+      "id": "article-2fd483a3a5b7f96c72a2",
+      "title": "臺灣選展館在越南硬體與手工具博覽會2026展出18家公司-www.torque-expo.com",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "手工具"
+      ],
+      "preview": "臺灣選擇展館將在2026年越南硬體與手工具博覽會上展示18家臺灣公司, 展覽定於12月3日至5日在越南胡志明市西貢展覽和會議中心(SECC)舉行,第11期展覽作為一個商業平臺,連線國際供應商與越南進口商、分銷商、製造商和行業專業人員。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "2fd483a3a5b7f96c72a2"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-11-24T10:53:20+00:00",
       "taiwan_focus": false
     },
     {
