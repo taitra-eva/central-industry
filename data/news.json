@@ -1,9 +1,196 @@
 {
-  "updated_at": "2026-12-01T00:19:12.950702+00:00",
+  "updated_at": "2026-12-02T01:07:32.462115+00:00",
   "status": "ok",
   "sources_checked": 24,
   "sources_successful": 24,
   "items": [
+    {
+      "id": "feea1f687548e79e36dd",
+      "title": "波斯灣頻傳油輪遇襲　國際油價勁揚",
+      "url": "https://www.cna.com.tw/news/afe/202612020011.aspx",
+      "source_url": "https://www.cna.com.tw/news/afe/202612020011.aspx",
+      "source": "中央社 CNA",
+      "published_at": "2026-12-01T21:26:41+00:00",
+      "discovered_at": "2026-12-02T01:06:30.113879+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "國際情勢與能源",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "",
+      "publisher_excerpt_source": ""
+    },
+    {
+      "id": "daeeb30477250620a0b3",
+      "title": "輝達財務長：公司成長不受出口管制影響、未見AI支出見頂",
+      "url": "https://www.cna.com.tw/news/aopl/202612020009.aspx",
+      "source_url": "https://www.cna.com.tw/news/aopl/202612020009.aspx",
+      "source": "中央社 CNA",
+      "published_at": "2026-12-01T20:02:35+00:00",
+      "discovered_at": "2026-12-02T01:06:30.113879+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "政策與貿易措施",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "（中央社記者張欣瑜舊金山1日專電）輝達執行長黃仁勳今天赴國會接受約談，財務長克瑞斯則在一場科技與AI大會上表示，在美國商務部出口管制新規下，預估明年75%的營收成長在需求面並無疑慮，並指出沒有任何數據顯示AI資本支出可能在未來2年見頂。",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "c3eed044f66888020c5b",
+      "title": "陸機器人出口管制封殺全球供應 台廠迎轉單",
+      "url": "https://money.udn.com/money/story/5612/9914342",
+      "source": "經濟日報",
+      "published_at": "2026-12-01T16:00:00+00:00",
+      "date_precision": "itis_index_date_not_original_pubdate",
+      "discovered_at": "2026-12-02T01:07:00.115911+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "region": "台灣",
+      "topic": "政策與貿易措施",
+      "access_status": "not_verified",
+      "discovery_source": "ITIS 每日重點新聞",
+      "tags": []
+    },
+    {
+      "id": "2058b1a9334a876ac602",
+      "title": "陸祭機器人出口管制 凌華、新漢、研華、凌群出頭天",
+      "url": "https://money.udn.com/money/story/5612/9914340",
+      "source": "經濟日報",
+      "published_at": "2026-12-01T16:00:00+00:00",
+      "date_precision": "itis_index_date_not_original_pubdate",
+      "discovered_at": "2026-12-02T01:07:00.115911+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "region": "台灣",
+      "topic": "政策與貿易措施",
+      "access_status": "not_verified",
+      "discovery_source": "ITIS 每日重點新聞",
+      "tags": []
+    },
+    {
+      "id": "7a189ecf9a739e559c3f",
+      "title": "陸管制機器人出口 凌華、新漢、研華大搶商機",
+      "url": "https://money.udn.com/money/story/5612/9914212",
+      "source": "經濟日報",
+      "published_at": "2026-12-01T16:00:00+00:00",
+      "date_precision": "itis_index_date_not_original_pubdate",
+      "discovered_at": "2026-12-02T01:07:00.115911+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "region": "台灣",
+      "topic": "進出口與訂單趨勢",
+      "access_status": "not_verified",
+      "discovery_source": "ITIS 每日重點新聞",
+      "tags": []
+    },
+    {
+      "id": "055f1c5aaf9d47b3e4f0",
+      "title": "震驚業界！陸無預警管制機器人出口 台灣四足機器人國家隊樂",
+      "url": "https://money.udn.com/money/story/5612/9914206",
+      "source": "經濟日報",
+      "published_at": "2026-12-01T16:00:00+00:00",
+      "date_precision": "itis_index_date_not_original_pubdate",
+      "discovered_at": "2026-12-02T01:07:00.115911+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "region": "台灣",
+      "topic": "進出口與訂單趨勢",
+      "access_status": "not_verified",
+      "discovery_source": "ITIS 每日重點新聞",
+      "tags": []
+    },
+    {
+      "id": "c7d8bb8bb9b129f5e2b8",
+      "title": "陸祭機器人出口管制 關節等零組件供應拉警報 上銀集團大贏家",
+      "url": "https://money.udn.com/money/story/5612/9914344",
+      "source": "經濟日報",
+      "published_at": "2026-12-01T16:00:00+00:00",
+      "date_precision": "itis_index_date_not_original_pubdate",
+      "discovered_at": "2026-12-02T01:07:00.115911+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "region": "台灣",
+      "topic": "政策與貿易措施",
+      "access_status": "not_verified",
+      "discovery_source": "ITIS 每日重點新聞",
+      "tags": []
+    },
+    {
+      "id": "f13356289e709217783c",
+      "title": "陸管制機器人出口 上銀、大銀微、富田有優勢",
+      "url": "https://money.udn.com/money/story/5612/9914208",
+      "source": "經濟日報",
+      "published_at": "2026-12-01T16:00:00+00:00",
+      "date_precision": "itis_index_date_not_original_pubdate",
+      "discovered_at": "2026-12-02T01:07:00.115911+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "region": "台灣",
+      "topic": "進出口與訂單趨勢",
+      "access_status": "not_verified",
+      "discovery_source": "ITIS 每日重點新聞",
+      "tags": []
+    },
+    {
+      "id": "363c4f8af83dfac3cda6",
+      "title": "Sensory Robotics partners with Turul Robotics to bring fenceless safety to robotic machining",
+      "url": "https://roboticsandautomationnews.com/2026/12/01/sensory-robotics-partners-with-turul-robotics-to-bring-fenceless-safety-to-robotic-machining/107904/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/01/sensory-robotics-partners-with-turul-robotics-to-bring-fenceless-safety-to-robotic-machining/107904/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-01T13:08:05+00:00",
+      "discovered_at": "2026-12-02T01:06:30.113879+00:00",
+      "industries": [
+        "無人載具及機器人",
+        "機械與金屬加工"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "Sensory Robotics has partnered with Turul Robotics to integrate its SR-1 fenceless safety system into robotic machining applications, enabling manufacturers to reduce the floor space occupied by traditional safety barriers and improve access to production equipment. Sensory Robotics, a corporate partner of the University of Cincinnati’s 1819 Innovation Hub, is expanding its network of robotics […]",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "87b15510eb2cfa911d9f",
+      "title": "What Type of Aftermarket Leader Are You?",
+      "url": "https://www.aftermarketnews.com/type-aftermarket-leader/",
+      "source_url": "https://www.aftermarketnews.com/type-aftermarket-leader/",
+      "source": "AftermarketNews",
+      "published_at": "2026-12-01T00:00:00+00:00",
+      "discovered_at": "2026-12-02T01:06:35.071310+00:00",
+      "industries": [
+        "汽配"
+      ],
+      "region": "北美",
+      "priority": "international",
+      "topic": "產業動態",
+      "tags": [],
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "",
+      "publisher_excerpt_source": "",
+      "source_content_policy": ""
+    },
     {
       "id": "6211f58d1b26a65e0d8b",
       "title": "中東地區供應持續回升　國際油價下滑",
@@ -38,7 +225,8 @@
       "date_precision": "itis_index_date_not_original_pubdate",
       "discovered_at": "2026-12-01T00:18:48.164956+00:00",
       "industries": [
-        "機械與金屬加工"
+        "機械與金屬加工",
+        "總體情勢"
       ],
       "region": "台灣",
       "topic": "物流與航運",
@@ -1267,7 +1455,7 @@
       "priority": "international",
       "region": "歐洲",
       "language_hint": null,
-      "topic": "產業動態",
+      "topic": "國際情勢與能源",
       "access_status": "not_verified",
       "excerpt": "",
       "read_checked_at": "2026-12-01T00:57:36.154077+00:00",
@@ -3682,12 +3870,5 @@
     }
   ],
   "daily_category_cap": 8,
-  "daily_selection_limit_note": "每個產業以原始發布日期計算，每日最多8則；最近14天新聞可補抓，舊日新聞在30日內保留",
-  "direct_link_diagnostics": {
-    "checked": 40,
-    "resolved": 0,
-    "unresolved": 40,
-    "remaining_candidates": 15,
-    "checked_at": "2026-12-01T05:58:41.840923+00:00"
-  }
+  "daily_selection_limit_note": "每個產業以原始發布日期計算，每日最多8則；最近14天新聞可補抓，舊日新聞在30日內保留"
 }
