@@ -1,9 +1,89 @@
 {
-  "updated_at": "2026-12-02T01:07:32.462115+00:00",
+  "updated_at": "2026-12-03T01:25:09.780161+00:00",
   "status": "ok",
   "sources_checked": 24,
   "sources_successful": 24,
   "items": [
+    {
+      "id": "acb5adad2f165ec23934",
+      "title": "How Quick Turn PCB Assembly Accelerates Robotics Development",
+      "url": "https://roboticsandautomationnews.com/2026/12/02/how-quick-turn-pcb-assembly-accelerates-robotics-development/107968/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/02/how-quick-turn-pcb-assembly-accelerates-robotics-development/107968/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-02T22:43:31+00:00",
+      "discovered_at": "2026-12-03T01:24:03.798805+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "Robotics development relies on continuous hardware testing and design iterations. Delays in PCB assembly can slow the testing of motor-control circuits, sensor interfaces, and control boards. Quick turn PCB assembly helps engineering teams build prototypes faster, validate hardware, and refine designs before moving into low-volume production. Robotics PCB Applications Robotics systems commonly use three types […]",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "95a4c3e6ba42943dcfb6",
+      "title": "中東地緣政治風險未歇　國際油價震盪收高",
+      "url": "https://www.cna.com.tw/news/afe/202612030014.aspx",
+      "source_url": "https://www.cna.com.tw/news/afe/202612030014.aspx",
+      "source": "中央社 CNA",
+      "published_at": "2026-12-02T21:03:34+00:00",
+      "discovered_at": "2026-12-03T01:24:03.798805+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "國際情勢與能源",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "",
+      "publisher_excerpt_source": ""
+    },
+    {
+      "id": "48b4779a6cc3f9962387",
+      "title": "客戶購買力降 301關稅衝擊機械業",
+      "url": "https://www.chinatimes.com/newspapers/20261203000663-260110?utm_source=iii_news&utm_medium=rss",
+      "source": "chinatimes.com（原刊別待確認）",
+      "published_at": "2026-12-02T16:00:00+00:00",
+      "date_precision": "itis_index_date_not_original_pubdate",
+      "discovered_at": "2026-12-03T01:24:42.281941+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "region": "台灣",
+      "topic": "政策與貿易措施",
+      "access_status": "not_verified",
+      "discovery_source": "ITIS 每日重點新聞",
+      "tags": []
+    },
+    {
+      "id": "73d408fe0f8b1ff54921",
+      "title": "華新麗華航太材料賣到缺貨！英國廠產能拚翻倍 AI液冷、機器人商機接力",
+      "url": "https://money.udn.com/money/story/10871/9916566",
+      "source_url": "https://money.udn.com/money/story/10871/9916566",
+      "source": "經濟日報",
+      "published_at": "2026-12-02T14:51:54+00:00",
+      "discovered_at": "2026-12-03T01:24:03.798805+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "華新麗華（1605）說航太領域供不應求，規劃在英國擴產，原因是什麼，大家都很好奇。據悉，其中一個關鍵是，下游航太客戶需求強，現有產線做不夠。後續華新在各創新領域的利基，才是投資人最關注的地方，有哪些看點？",
+      "publisher_excerpt_source": "official_rss"
+    },
     {
       "id": "feea1f687548e79e36dd",
       "title": "波斯灣頻傳油輪遇襲　國際油價勁揚",
@@ -228,37 +308,6 @@
       "excerpt_translation_zh": "Sensory Robotics與Turul Robotics合作,將其SR-1無柵欄安全系統整合到機器人機械化應用中,使製造商能夠減少被傳統安全屏障佔據的地板空間,並改善生產裝置的獲取.\n感官機器人公司,",
       "excerpt_translation_status": "machine_translation_of_source_excerpt",
       "summary_zh": "Sensory Robotics與Turul Robotics合作,將其SR-1無柵欄安全系統整合到機器人機械化應用中,使製造商能夠減少被傳統安全屏障佔據的地板空間,並改善生產裝置的獲取.\n\nSensory Robotics是辛辛那提大學1819年創新樞紐公司的一個合作伙伴,正在擴大其機器人整合器網路,以應對與工業自動化相關的空間和安全挑戰.\n\nTurul Robotics專門為製造商提供高精度的機器人機械製造系統,這些製造商從事大部件和複雜生產要求方面的工作.\n\n其系統結合了Siemens Sinumerik One CNC控制器和NX CAM機器人軟體,將常規的CNC程式設計和操作工作流程帶到機器人機械化.\n\n傳統的安全籠可以佔據很大的廠房地板空間,並限制裝卸零件,固定裝置,設定和檢查等日常任務的准入.\n\nSR-1系統使用3D的飛行時間感應,圍繞工業機器人建立可配置的虛擬安全區. 當一個人進入指定區域時,系統啟動適當的安全響應,減緩或阻止機器人.\n\nTurul Robotics公司總裁Bryce Keeler說:“當常規的機械方法在距離、地板或成本方面製造障礙時,我們的客戶轉向Turul。 無柵欄的安全為這種靈活性增加了另一個方面。”\n\n今年早些時候,SR-1獲得了承銷商實驗室和CE標記的cULus認證. 該系統透過與ISO 13849-1和ISO 13849-2一致的方法實現了效能等級d(PLd).",
-      "summary_status": "source_excerpt_translated",
-      "ai_summary_status": "generated_unreviewed"
-    },
-    {
-      "id": "87b15510eb2cfa911d9f",
-      "title": "What Type of Aftermarket Leader Are You?",
-      "url": "https://www.aftermarketnews.com/type-aftermarket-leader/",
-      "source_url": "https://www.aftermarketnews.com/type-aftermarket-leader/",
-      "source": "AftermarketNews",
-      "published_at": "2026-12-01T00:00:00+00:00",
-      "discovered_at": "2026-12-02T01:06:35.071310+00:00",
-      "industries": [
-        "汽配",
-        "總體情勢"
-      ],
-      "region": "北美",
-      "priority": "international",
-      "topic": "產業動態",
-      "tags": [],
-      "access_status": "readable",
-      "excerpt": "Your team brings you a problem your company has never faced before. You can work through the details yourself, set the procedures and approve each step. Or, you can also establish the objective and give experienced people room to find a solution. The choice reveals something about how you lead and whether your",
-      "publisher_excerpt": "",
-      "publisher_excerpt_source": "",
-      "source_content_policy": "",
-      "read_checked_at": "2026-12-02T01:26:48.143580+00:00",
-      "body_length": 3657,
-      "title_zh": "你是什麼型別的市場領袖?",
-      "translation_method": "argos_offline_machine_translation",
-      "excerpt_translation_zh": "你的團隊給你帶來了一個問題 你的公司從來沒有遇到過。 你可以自己透過細節,設定程式,批准每個步驟. 或者,你也可以確定目標,並給有經驗的人找到解決辦法的空間. 選擇揭示了一些東西 關於你如何領導 以及你是否",
-      "excerpt_translation_status": "machine_translation_of_source_excerpt",
-      "summary_zh": "你的團隊給你帶來了一個問題 你的公司從來沒有遇到過。 你可以自己透過細節,設定程式,批准每個步驟. 或者,你也可以確定目標,並給有經驗的人找到解決辦法的空間. 選擇揭示了一些你如何領導 以及你的方法是否適合情況\n\n這是由Northwood大學的Aftermarket大學公司教育主任James O'Dell和高階社群參與主任兼AWDA執行董事Ted Hughes領導的討論的核心。 兩人參觀了我們的Babcox媒體總部,\n\n這是美國陸軍戰爭學院課程的縮寫, 描述變化迅速, 資訊不全, 因素相互作用, 為了後市目的,VUCA代表:波動性,不確定性,混淆和模糊. 該術語有軍事淵源,出現在1980年代末期的美國陸軍戰爭學院課程教材中.\n\nO ' Dell指出COVID-19、關稅和第一品牌集團的情況, 敏捷的領導給予各小組一個明確的目標和根據情況發展作出反應的權力。 領導人消除障礙,鼓勵思想,支援僱員作出更接近工作的決策.\n\nO ' Dell說,“你在那裡設定里程標,然後支援和鼓勵你的團隊朝他們前進。”",
       "summary_status": "source_excerpt_translated",
       "ai_summary_status": "generated_unreviewed"
     },

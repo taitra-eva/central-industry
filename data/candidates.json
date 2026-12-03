@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T01:29:55.306630+00:00",
+  "updated_at": "2026-12-03T01:25:45.447029+00:00",
   "retention_days": 30,
   "items": [
     {
@@ -1418,6 +1418,24 @@
       "excerpt": ""
     },
     {
+      "id": "8d01765a586414c43f1f",
+      "title": "‘It’s Really Hard to See How Trump’s Tariff Regime Survives’ - Talking Points Memo",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ncVVLbmlENXdyTHhIWnk1NmFIREpZRWJsaVlnLUFNbFJORTBpX3Y1QXkzQzlkVEl2NWZRTXlzcjNUSGkyOXhMeWJjYmE3U2RaVG53MENqUl9wUlY5TlUycTJsVkxnN25jQW1VZzdiR2I?oc=5",
+      "source": "Talking Points Memo",
+      "published_at": "2026-12-02T18:08:00+00:00",
+      "discovered_at": "2026-12-03T01:25:09.780161+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "北美",
+      "language_hint": null,
+      "topic": "政策與貿易措施",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
       "id": "536a56aac6c6bbfffadd",
       "title": "Tariff-ied! – USTR Proposes Wide‑Ranging Section 301 Manufacturing Overcapacity Tariffs - The National Law Review",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTk5yaWpoTDhKXzc5ZVJfRzhCU2lDWnpzcjVDRXB1OHE0SHdLNVdPNW5IelJJTUc3T1lCZDdOM1RIMXhwQXhXWGxEVkxVV285REZ0NkFPQWRLVEF1dnZhcWpONkFuWTlKZHBIMXJPZjRqNTlzXzhQbEtOODdiMG4zZ3dyNGpyQlhvUVlzSDhQSld1bEUzdTl6cXlVM2xnTk02dUZIaUZiRG5yc3pIWWfSAbMBQVVfeXFMTWt3LTE1MHlJa0x4NTRsUWNLeFVnam14eGJaSkYtaDI4WXBoeTdjNzQtMXlMSjVSWTVXZmY0SU5GTWQ2T3d0X1VMekZLUklCYmVDdjFoLTF1SjRkZ09yTElkbUhkUmhBeWUwSFp6MkNCRGNWT2NsYkRWQzBUeDd4MFlBRC1hYnAzTGd6MmtHdDBmNEdSbUZmNmVWajlOemQyYjVSaU9jOEI3RGNzN3hYSUxFSk0?oc=5",
@@ -1441,7 +1459,7 @@
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYTJqeGFMYkQ2NDN3WmZEazZCeS1FN0Z4bVdiRlA3ZHNwMHRLcFVNbWtDWEI2NWw1RmNIZExzc3dmeS1FLWM5eHNDaVhNRHRqbE51RUJTdEJmSmNlbkw3endnRE9DQ1hEbnljZ0FOdERFNXhGTjlUZ3ZtM2t3RU5xZW1xYzhoa0owbmFYZHZOVnRTNzUxU3M0elZYQlBsQ01IYlJERURLNjBsbVBlWjBPWmFyVENPWHdYY1kxTTIydHVaMDJvcmNvTkF4UzJTdw?oc=5",
       "source": "pv magazine USA",
       "published_at": "2026-11-30T12:56:09+00:00",
-      "discovered_at": "2026-12-02T01:07:32.462115+00:00",
+      "discovered_at": "2026-12-03T01:25:09.780161+00:00",
       "industries": [
         "總體情勢"
       ],
@@ -1459,7 +1477,7 @@
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNlEtV2tBc1NFNEljeWxmUHZuaEVCVUw5S1hia2g1M2xrbVhCa280cXVRYnBSekdVOVZJUkRKd08xcnQ4Wmp4Tll3OHJZTTJTTm5QSldhZ3prS0RyclAxd0dPcTliUzlMT0RzWEcyelp2R2J1aS1nVGpKMjkzOXFncWFTVTF5bGFmNlBoUVBIa3pPanE4aExTeUZkUk5FdnpBRXlsdF9GYUFuYjJFT0xOdlFVTHQtZDFEaFZNX082X3BCdERlb0dIVmk5Sms?oc=5",
       "source": "Robotics & Automation News",
       "published_at": "2026-11-26T11:59:22+00:00",
-      "discovered_at": "2026-12-02T01:07:32.462115+00:00",
+      "discovered_at": "2026-12-03T01:25:09.780161+00:00",
       "industries": [
         "無人載具及機器人"
       ],
@@ -1862,6 +1880,114 @@
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article"
     },
     {
+      "id": "7058b8931363ca4b83ae",
+      "title": "近所の移動だけじゃ“もったいない”！ 休日の遠出も坂道もラクラクこなせる 国内メーカーの本格「E-バイク」3選 - VAGUE(ヴァーグ)",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE83Z2hpcjVRTzdKZ19DZWhvYnh3SThGVWY1QkZJbFlnbmY4OUdtZG8zOWhSSm9lT0YwLUFQV0hIVERfQzJZWHc?oc=5",
+      "source": "VAGUE(ヴァーグ)",
+      "published_at": "2026-12-03T00:33:45+00:00",
+      "discovered_at": "2026-12-03T01:25:09.780161+00:00",
+      "industries": [
+        "自行車"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "亞洲",
+      "language_hint": "ja",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
+      "id": "b2173db3d247b05756f4",
+      "title": "J.D. Vance Just Explained Why Trump's New Tariffs Might Be Illegal - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPay1CdDhhaEhOSDhGMGdoSkpzSWFaU1BWb19vWG5uTHlYTnBGa0NZSktldktwUTJFUUZfbkcyd2JXSXpIaUxlN1FUVC0tejlTbDQ3eEtDWHA5T1czRnM1NmFYbkU4Z2syVVByN19maTRJM3h2cUctZW45SlRqNDAxbm5YZnQ3RGdRd1ktQg?oc=5",
+      "source": "Yahoo",
+      "published_at": "2026-12-02T19:05:45+00:00",
+      "discovered_at": "2026-12-03T01:25:09.780161+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "北美",
+      "language_hint": null,
+      "topic": "政策與貿易措施",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
+      "id": "3ff473f0ffd9b05f67ec",
+      "title": "Trump: US ‘respected again’ because of tariffs - The Hill",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qQ1V5bmVMY1RtNGZ2WXB6U1ktNnJtaGhlWGdqNmFhS3pySmRGbE15ZFJCWDEyQ3ZjdUdPdENJdmdxdWNtUUQ2LUp4V0J1dW1VbXVxN2o1SVVscmtLRThUamZveEpFdm5PYVNTZFc2bjMzSm1rMmfSAXtBVV95cUxOdmNnM0k0LVhQZTBtb3JOQXc2YzZmd21BanVqT2ZYYjB1ZEZreFFtV0k3LVd5LVl0dFRtUkQ4dFpQY1YzSDRYcEVqSlhfWklzOE5BeXVldVQ1eTE3dHJxX1ZTLTdkT1ZwMHNaQlJkek9SYUtLZTNjZ0Rtb0U?oc=5",
+      "source": "The Hill",
+      "published_at": "2026-12-02T17:08:00+00:00",
+      "discovered_at": "2026-12-03T01:25:09.780161+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "北美",
+      "language_hint": null,
+      "topic": "政策與貿易措施",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
+      "id": "68929a48cad56d7235da",
+      "title": "Taiwan Industry Week ends with with significant visitor and exhibitor growth - DIY International",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQaThwM2U1STNqbGJhZkkwZFhRVl9PNkwtNXBYY1ZSS2hBR21PRVp1ZXBlYzZjakNyNzExc1JVQUlEV2UyVzh5OEZUZ3EyMDZKdFR1QkVsT1FpWXg2VzI4SFJvejlaQjZLR3lNMmlCXy1XNlY0NHZrSG5rM2szVlhQeEdnWGN2YVRicnlOUVhNUlExRVczaWRwZl9rc0NvUjBzOUJjODA0T1FxMEtsX0xSdkx1Wnl1ZGs0eWhuRno1a2QxZWQ1N2xONGh3ME1WSjJ3NWd6UUZWZ3dFRHROMDB0bjM4TUE1dXpKLWc?oc=5",
+      "source": "DIY International",
+      "published_at": "2026-12-02T13:51:49+00:00",
+      "discovered_at": "2026-12-03T01:25:09.780161+00:00",
+      "industries": [
+        "手工具"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "北美",
+      "language_hint": null,
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
+      "id": "4b032ef1d56006580b5f",
+      "title": "Sonic Tools USA Names GreatNeckTools as Automotive Distribution Partner - PR Newswire",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORzRyZ3NrTmpsdFBNMnB4dkdaWU1hOG8zS2lIalQ1WWo0bzVwODkyRGZaa2ZfbmlleGN5MWxfTzdGbmhKS0dsckFqLVhBdFJmWFE5V1pKZ1Z2QmFrbldyeGIwTDJ5T1RYejdkbDhUdWxfLXBidV80cnNEOUdmcENYTWp5dElhbHh4UGZNVmE5Y3ZIX21zR3ZXSlRCYWFBaU5jcXN6QW9HdG9LbHdnMWYxNTJfeHg3SUVUVl91U3BySVVDWnVsN0E?oc=5",
+      "source": "PR Newswire",
+      "published_at": "2026-12-02T13:01:00+00:00",
+      "discovered_at": "2026-12-03T01:25:09.780161+00:00",
+      "industries": [
+        "手工具"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "北美",
+      "language_hint": null,
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
+      "id": "9a2f9a21070254c9ea77",
+      "title": "Tariffs and taxes push battery prices up, but maybe not for long - TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSkpDZy1Ic2pxTjV0ZEtyOVhKdERvLUVCbVVtN29KdkNyN2J6UWRsN09kVjlJUm9NWnBFdmN3MHpQREhydEhEWmg0WURHZTdiNHpWdzVhc1VmZVRzUGRCSmdwZDVoM2Zybk5WZUw4a1ZiLVp5UTl5LXlabWZJV1YxdV9Jd0xyUGc1ck9QTVJSX05weFZOODdnV3NpM2t5SHM?oc=5",
+      "source": "TechCrunch",
+      "published_at": "2026-12-01T23:00:00+00:00",
+      "discovered_at": "2026-12-03T01:25:09.780161+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "北美",
+      "language_hint": null,
+      "topic": "政策與貿易措施",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
       "id": "68155dfba19cad09fbe1",
       "title": "The Trump administration considers 2 new rounds of tariffs - Nation’s Restaurant News",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeFN0SHFGcnFwSC12ZzJ5YWdac0EtWTFkZlR2NXpjZWFIRmpRTHFCYWlCb2R6dm5QVUZyd2JiWldPRGF0Z1NkMFB1a1JNVlMxVm54OGk4cXBoUFQyUVZWWkhQenpaSXUwcVRyYTdFVDVCSk5BSkEtQWYycklrZVBXcjJwRExxSEkzaXIyUXptcHdUYkNXRVA5a3ZrX2RBSmhDV3FVZg?oc=5",
@@ -1880,6 +2006,24 @@
       "excerpt": ""
     },
     {
+      "id": "57f5512f6b00b169e701",
+      "title": "Trump, the trade deficit and AI: goods imports hit a record $365 billion as his pet policy ruins his hatred of free trade - Fortune",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40bEIyeWpfZGlQZFpOaXpiMnNPd1hlRWJVSFVjNUZac0NQeHpVZks3dmI5M19reGx2M0NKcnFNcmY4djNnQU5RNjg5YVgwd2lmWHdKRG96XzhvQjMxbnZVMHVCZ1JPS0U1Z3BlZlBlSUlLSFNrTU1zaGRR?oc=5",
+      "source": "Fortune",
+      "published_at": "2026-12-01T19:29:00+00:00",
+      "discovered_at": "2026-12-03T01:25:09.780161+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "北美",
+      "language_hint": null,
+      "topic": "進出口與訂單趨勢",
+      "access_status": "not_verified",
+      "excerpt": "Trump, the trade deficit and AI: goods imports hit a record $365 billion as his pet policy ruins his hatred of free trade Fortune"
+    },
+    {
       "id": "351c2f7900a86fc7bb14",
       "title": "Trump says tariffs making US rich, claims over USD 22 trillion in manufacturing investments - The Economic Times",
       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQQldrcUMzTEFjSmtncDY0bk1od0RDQzNRbUUybm1Dc2o1YndIQW80QTRDemxUWVlwMUJnbnRUTXFTXzQyd2JKTWNrZ2ZFMFB0bDFadWpZNVdSTS13X1dSZmFOVXNYQ3dTOVpLNUI3SFRQcjlpUk1VUmxWY2VPblBQT0V1YnJDUVRna0p4MkdYa3pKY1FpWktxT20zNmZra0pLd3o3eVcxRVQ5dUppRHdFWW5nRXRqaWNMaDk4ZHlyeXVWNmFuTkhNdlFZWlRoTHF3NU5ESVhlNDYycUFIa3FIaUVIS1dSTElVWVlKbUV0RUVGZ2tael9BMDYtbVk4UzdUT2xhetIBigJBVV95cUxPRU5WSU05U1FyRmJ2YmI2RVR0d3A5Z3oxU0JlQktkUzI1RmpucE5uclNiNkFGQWV2d0xRU2s0S2dPNndrbU92NjRSWVpVNmpYR1JBNmlvNlFzdjVxcmp4SkNPUUNmUFctTmNxdndBRGZrRFFBUVExdDhieVppVXp3YVprTzFmNHFtMDlKRENWY2tHZ0JaR2RwSWRfYlJNTElTeklncmMzcVU1QXVFc3lJeHRfdmRFSWhUQ0diMFNtVWJQbXJWaThWdUstMTFITEhyRGJIV0VPU2VBUTVHY3hSQ0trNEZyMi1Ncl94dVZBdXVORndMdGktcXlQQjJhZFhNVk5FSS1fLWNZQQ?oc=5",
@@ -1894,6 +2038,24 @@
       "region": "北美",
       "language_hint": null,
       "topic": "政策與貿易措施",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
+      "id": "014fedf575f4ed446d5e",
+      "title": "Eurozone PMI Hits 53.0, a 54-Month High on AI Demand - shattered.io",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZUNfOURKeFN6Q1ZfMTlYUlp6S3pTRGl0V2NodWZpSHhSVklEWUduUVJma2dxMUxkQTA2SWZvNEtTZktEdHpsWElwek5PR0NxNUc0SmcwNDZqdUNZV181SnhHa2JsQzVjNGZQR1oyT0NJeTZuMzVTVy15NW1yLWp0YW1DdjRLYVJQTVh0NGdaczVGc1dnWE9NbXU3RUh3cnM?oc=5",
+      "source": "shattered.io",
+      "published_at": "2026-12-01T16:50:28+00:00",
+      "discovered_at": "2026-12-03T01:25:09.780161+00:00",
+      "industries": [
+        "機械與金屬加工"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": null,
+      "topic": "市場需求與景氣",
       "access_status": "not_verified",
       "excerpt": ""
     },
@@ -1916,12 +2078,48 @@
       "excerpt": "Africa’s richest country takes the lead in advanced manufacturing as an aerospace company installs Africa's first robotic metal-printing system Business Insider Africa"
     },
     {
+      "id": "2b3d621f01365d4402c9",
+      "title": "First Solar Stock And Other U.S. Solar Names Facing New Trade Rules - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQelJoaVpWc243azU5S0M4R3g4bkNkTkFPZ1BmMUQ3ajdmbHJnTDRUVWUwckxIU0VEaXZfR1JKZWxvZl9GNzNGYWEwNlFSRV9PZ3VwVW1XMnRRejItaGlfOUlrc1JNcWRvb0ZlQmNtQ25HaFNWN1lTM0hZMUVqVW9mQzhxZkFPVlNoZUE?oc=5",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-01T15:14:27+00:00",
+      "discovered_at": "2026-12-03T01:25:09.780161+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "北美",
+      "language_hint": null,
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
+      "id": "41602bdf1aac173e954d",
+      "title": "Tesla plans EMAG acquisition as EU prepares vote on assisted-driving system - https://internationalfinance.com/",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMlNiajFma1JMVjBJM0ZwbWd5a05Pa2d3dWZTcGhWYzAzUTU4a0I4djIxYjNCak45emluSHZVTkt5a3lKWXhpQWxuQTdHZXd1Q0R1UnJROVhWbnBPTlZhcWFxSXFRM0RBUFFrYzlnaEZWeno0Vm9UaW9tb1l5RHVvRFZ3SHljNGJmTmk1X2V0Z2RkdDBKWUtWa1pmN0ZUdnFiMmlvSE1FN2RpcHYwZVRieDB0N2YxcFE5MHdB?oc=5",
+      "source": "https://internationalfinance.com/",
+      "published_at": "2026-12-01T08:40:52+00:00",
+      "discovered_at": "2026-12-03T01:25:09.780161+00:00",
+      "industries": [
+        "機械與金屬加工"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": null,
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
       "id": "a1c211870e3a766fb588",
       "title": "Trump auto tariffs on pace to crack $100B in charges by year's end - The Detroit News",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaHNpYnJINi1hbF9SVW1rSkZSUTZzc1BuYk9DcXFIcUJHUHBZUW5wU3NMVS1BVFRQMUd2MU91YW15MTBCM0FkT2M1Skg2dVpwTnlJQTh4Q1ZJaFdTRXd4ZkZsYjhBV0R2bXhNSk5EZ01ES0doUm9seXU4aURjX2hQZlZJRXJrNG5Edkw2Zlh4MDdtVUQ2RktpNkdxY1FlOEFJOFNScXhIQlJvNjVRbUZYZXcwRURGY3VxZ2xSbk4wUmdkZVI5WHZMWjlB?oc=5",
       "source": "The Detroit News",
       "published_at": "2026-12-01T05:01:00+00:00",
-      "discovered_at": "2026-12-02T01:07:32.462115+00:00",
+      "discovered_at": "2026-12-03T01:25:09.780161+00:00",
       "industries": [
         "總體情勢"
       ],
@@ -1957,7 +2155,7 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT19ZWE9ucnM2czZ1djlXMUI5bnlfcUJLTk1Fa0wxZzRSaDFsallkUjBrZEZtUTR5MUJYeVl3czMwSm05SWY2STBFekpIbjdtMUI0eHdGMU1BajNLdXkwOVlpT01seFJ0QTdTXzBqZTlJQ09CSFFTd0ZsTXNfdnFVaVdfYUlGdWdKVWp3NEt6M2dCZkZVNmNoZHVFSEZxR1FzUFdTWXI2UXk?oc=5",
       "source": "FreightWaves",
       "published_at": "2026-11-30T15:17:47+00:00",
-      "discovered_at": "2026-12-02T01:07:32.462115+00:00",
+      "discovered_at": "2026-12-03T01:25:09.780161+00:00",
       "industries": [
         "總體情勢"
       ],
@@ -1975,7 +2173,7 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNX2p5ME8xZG1vTTJMc2VHN0EwWkxlYlY5bG1JMW9qTXlzWW0tSzNMOFN4TlNZbTN4MW5BVWg2ZXlrX2lUWUJrVENrTW1RRXlaZHRkOUhveFYzOGdUOU94R2l3LTk2VWVGUXJQVEhDa25ZMGptSXJIYnhTVTl5UDhHRURTd1BOLWF3Y0ZzbDZTVUZrLWluZjJjVjdYRG1fWlhuTzBLWWh1cXhkTXRNWV9Fdg?oc=5",
       "source": "Politico",
       "published_at": "2026-11-30T15:00:00+00:00",
-      "discovered_at": "2026-12-02T01:07:32.462115+00:00",
+      "discovered_at": "2026-12-03T01:25:09.780161+00:00",
       "industries": [
         "總體情勢"
       ],
@@ -1993,7 +2191,7 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQazhyZm54RHJHbXdNamg1QmVCSktkbkNsMEFsRi1vRk4yeDJmWFFvTWNsRDJjYTgyTHp3QzlRcWU5YXdvdFFmWDAwZEU3VW04a2VWNWt4MThkTWJycTktNmxfdEpTVXNKeUJuZk9kUTJYNVd3cnYwY05BZm9ObmVrVXotVFp0Z2FGSDFpag?oc=5",
       "source": "Aerospace Manufacturing magazine",
       "published_at": "2026-11-30T14:50:53+00:00",
-      "discovered_at": "2026-12-02T01:07:32.462115+00:00",
+      "discovered_at": "2026-12-03T01:25:09.780161+00:00",
       "industries": [
         "無人載具及機器人"
       ],
@@ -2001,6 +2199,24 @@
       "priority": "international",
       "region": "歐洲",
       "language_hint": null,
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
+      "id": "62b75038caac3ae085d8",
+      "title": "メーカーの垣根を越えたクルマの「部品共通化」が始動！ ユーザーにどんなメリットがある？ まずは「鉄・樹脂・ワイヤーハーネス」から - くるまのニュース",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xUVpyNWV6OHFDSmZPcmJCamVCekxVbE9EM28zeHZ5YllrM01hWUpIZG5LMTh0eEY5eTd3WjVoS0NyMVA1SDc5Uk5uZw?oc=5",
+      "source": "くるまのニュース",
+      "published_at": "2026-11-30T11:10:00+00:00",
+      "discovered_at": "2026-12-03T01:25:09.780161+00:00",
+      "industries": [
+        "汽配"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "亞洲",
+      "language_hint": "ja",
       "topic": "產業動態",
       "access_status": "not_verified",
       "excerpt": ""
@@ -2101,7 +2317,7 @@
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORWNpMmdTQkdPQzJqTHdDdkhOZ0R4eGZCNWthYjl0d3pnVENRQW9KU0xZbkNXRER6aVVVLWV4ejJ2VGdKWnQ5ek9WS0FYNEdVTXd0bEZIazBfYWZHV1FIZHNPamFqRWdkSTNJVEJZS08zbVJPcGxpTFlNS3JEbmo2cV95MjhhNXBsYXBHd2hxbkVaUFVHOHdaWFFIOWVDVmJLeXZyV1ZxLWZTMmVkWFE2X19YVFctQU1KOENqUmlvSEhwZVZEdEE?oc=5",
       "source": "ETMM",
       "published_at": "2026-11-26T10:52:40+00:00",
-      "discovered_at": "2026-12-02T01:07:32.462115+00:00",
+      "discovered_at": "2026-12-03T01:25:09.780161+00:00",
       "industries": [
         "機械與金屬加工"
       ],
@@ -2137,7 +2353,7 @@
       "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPOWpQa3RXM0lDaDVzc0EzTDhXd2tfNHdvMGtJVGxZdnY4clVQdXVOaWNZTXo2ZmhiVnBMbWVCNm5NZ3RUNVBFa2xIbVpLamxQdUtkZDlxYkEwM0pZZWl5T1JudXh0WFlieGwyOVZQUldHZXN2SkNVYWNZTEk3UnVCd1huOWQxbE5BTzgwdEo4c0tyUWIycGl0WTZpeEgwUE9FV2dWaHowbjNkYW5PT2ZwRGpOaXNMUlNlMVNxX1NXNGtSQTdpdFRpNTdQYXNBYzFWaW1mMlFsMjhGbEFxUnlmZzZkcDlIYWk4eE9UX2JmR21WbnJrY05LV0k4SHM5Wk5hS183M2pvMFZXRzNsRmFOQ09QQWQydw?oc=5",
       "source": "Morningstar",
       "published_at": "2026-11-24T14:00:00+00:00",
-      "discovered_at": "2026-12-02T01:07:32.462115+00:00",
+      "discovered_at": "2026-12-03T01:25:09.780161+00:00",
       "industries": [
         "無人載具及機器人"
       ],
@@ -2191,7 +2407,7 @@
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9RMGwxTW4xM2cwSkdBMVF1YXVjZU1Ib2o0alh2UC1CNVJKSXQ1RWhqVWNlbFZoZk9XXzFURTk5M2JmQmt4UUdEZ1NDakpaR1VvekhVOHdJMkx1MHRYTTJFT1UzU1BKd1U?oc=5",
       "source": "朝日新聞",
       "published_at": "2026-11-19T08:00:00+00:00",
-      "discovered_at": "2026-12-02T01:07:32.462115+00:00",
+      "discovered_at": "2026-12-03T01:25:09.780161+00:00",
       "industries": [
         "汽配"
       ],
@@ -2209,7 +2425,25 @@
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE54S1NWS0NncUNUOFNLUzM3WHU0XzFRck1iMWxJeHYxS1d2ek1JR2taNGRxMzM1YlVDdzZEN3ZfdjJjQzFIV2xYczlXWW41dTktRWlhZ0VWdTRBdVh2NHc?oc=5",
       "source": "テレ東BIZ",
       "published_at": "2026-11-19T08:00:00+00:00",
-      "discovered_at": "2026-12-02T01:07:32.462115+00:00",
+      "discovered_at": "2026-12-03T01:25:09.780161+00:00",
+      "industries": [
+        "汽配"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "亞洲",
+      "language_hint": "ja",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
+      "id": "180fb5811452c818c03f",
+      "title": "自動車部品を一部共通化 競争力強化へ垣根越え連携―自工会 - 時事ドットコム",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBRRFVFbzhUd0dvRzkxQnF3cTNORFY5bFlRNzF0a1VxT1l2dFJfVzl4OUZVN2prXzBfSHVxbkp1QXZiZWdlTXhBSGp3S3hwUlZ3bE1EVXB3NnpWQl9IQnYxT2FOYw?oc=5",
+      "source": "時事ドットコム",
+      "published_at": "2026-11-19T08:00:00+00:00",
+      "discovered_at": "2026-12-03T01:25:09.780161+00:00",
       "industries": [
         "汽配"
       ],
