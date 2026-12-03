@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T01:29:55.035257+00:00",
+  "updated_at": "2026-12-03T01:48:17.386019+00:00",
   "method": "editorial_summary_based_on_extracted_publisher_content_not_automated_ai",
   "items": [
     {
@@ -2099,6 +2099,36 @@
       "model": "openai/gpt-oss-20b",
       "generated_at": "2026-12-02T01:29:40.035083+00:00",
       "source_url": "https://www.torque-expo.com/article/taiwan-select-pavilion-to-showcase-18-companies-at-vietnam-hardware-hand-tools-expo-2026/",
+      "confidence": "中"
+    },
+    {
+      "article_ids": [
+        "95a4c3e6ba42943dcfb6"
+      ],
+      "title": "中東地緣政治風險未歇　國際油價震盪收高",
+      "summary": "中東地緣政治風險未歇，國際油價震盪收高。紐約商品交易所西德州中級原油2027年1月交割價上漲0.7%，至每桶86.99美元；倫敦北海布倫特原油2027年2月交割價上揚0.6%，至每桶95.33美元。",
+      "observation": "油價上漲顯示市場對中東地緣政治風險的擔憂仍在，可能影響台灣製造業能源成本與供應鏈。需追蹤油價波動對原料成本及製造成本的影響，以及相關企業是否已調整能源採購策略。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-03T01:47:46.224656+00:00",
+      "source_url": "https://www.cna.com.tw/news/afe/202612030014.aspx",
+      "confidence": "中"
+    },
+    {
+      "article_ids": [
+        "acb5adad2f165ec23934"
+      ],
+      "title": "如何快速轉動多氯聯苯組裝加速機器人發展",
+      "summary": "本篇文章說明快速 PCB 組裝對機器人開發的重要性，指出快速組裝可將原型製作時間縮短至 3–4 天，若零件與製造檔案已備妥，甚至可縮至 2–3 天。文章列舉機器人常用的三類 PCB（控制板、運動控制板、感測器介面板），並說明各類板的組裝重點：細針腳元件（BGA、QFN）、熱管理、連接器對齊等。快速組裝服務提供 12 區氮氣回流、3D SPI、3D AOI、X 光檢測以及 ICT/功能測試，並強調製造檔案完整、元件可用性、SMT 控制與檢測流程對於確保品質與加速迭代的關鍵。最後提到從原型到低量產時，版面修訂控制、首件檢驗與追蹤紀錄對維持一致品質的重要性。",
+      "observation": "文章顯示快速 PCB 組裝能顯著縮短機器人硬體驗證週期，對於需要頻繁迭代的機器人研發團隊而言，縮短 1–2 天的組裝時間可直接提升開發效率。觀察重點應追蹤：1) 快速組裝服務的實際交付時間與品質指標（如返工率、測試合格率）；2) 元件供應鏈風險管理，尤其是高需求的 BGA/QFN 及專用處理器；3) 低量產階段的版面修訂與首件檢驗流程是否能維持與原型相同的品質。證據不足之處：文章未提供具體案例數據或客戶實際經驗，亦未說明成本差異或長期量產的可行性。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-03T01:48:02.385872+00:00",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/02/how-quick-turn-pcb-assembly-accelerates-robotics-development/107968/",
       "confidence": "中"
     }
   ]

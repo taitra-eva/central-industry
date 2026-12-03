@@ -13,17 +13,27 @@
       "published_at": "2026-12-02T22:43:31+00:00",
       "discovered_at": "2026-12-03T01:24:03.798805+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "歐洲",
       "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "Robotics development relies on continuous hardware testing and design iterations. Delays in PCB assembly can slow the testing of motor-control circuits, sensor interfaces, and control boards.\nQuick turn PCB assembly helps engineering teams build prototypes faster, validate hardware, and refine designs before moving",
       "publisher_excerpt": "Robotics development relies on continuous hardware testing and design iterations. Delays in PCB assembly can slow the testing of motor-control circuits, sensor interfaces, and control boards. Quick turn PCB assembly helps engineering teams build prototypes faster, validate hardware, and refine designs before moving into low-volume production. Robotics PCB Applications Robotics systems commonly use three types […]",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-03T01:47:35.808013+00:00",
+      "body_length": 8688,
+      "title_zh": "如何快速轉動多氯聯苯組裝加速機器人發展",
+      "translation_method": "argos_offline_machine_translation",
+      "excerpt_translation_zh": "機器人開發依賴於連續的硬體測試和設計迭代. PCB組裝的延遲可以減緩對運動控制電路,感測器介面,以及控制板的測試.\n快速轉彎PCB組裝有助於工程團隊在移動前更快地構建原型,驗證硬體,並完善設計.",
+      "excerpt_translation_status": "machine_translation_of_source_excerpt",
+      "summary_zh": "機器人開發依賴於連續的硬體測試和設計迭代. PCB組裝的延遲可以減緩對運動控制電路,感測器介面,以及控制板的測試.\n\n快速轉彎的PCB組裝有助於工程團隊在轉向低容量生產之前更快地構建原型,驗證硬體,並完善設計.\n\n機器人系統通常使用三種多氯聯苯:控制板、運動控制板和感測器介面板。 每個部分都有不同的元件和組裝要求.\n\n控制板協調機器人操作,處理感測器資料,管理電子模組之間的通訊. 它們一般包含處理器,記憶體裝置,通訊IC,電源管理元件,以及高密度聯結器.\n\n- 精細pitch元件:BGA和QFN包需要精確的solder-paste列印和元件放置.\n\n- 熱管理:電力管理部件需要適當的熱設計。\n\n- 聯結器對齊:電源和通訊聯結器必須匹配機械介面.\n\n運動控制板驅動馬達,助動器,和機器人關節. 它們通常包含MOSFET,閘門驅動器,電流感測器,保護電路,以及動力元件.",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "95a4c3e6ba42943dcfb6",
@@ -39,12 +49,16 @@
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "國際情勢與能源",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "中東地緣政治風險未歇 國際油價震盪收高\n（中央社紐約2日綜合外電報導）交易員仔細研判好壞參雜的美國石油供應報告，同時評估中東地區持續存在的地緣政治風險，國際油價今天震盪收高。\n紐約商品交易所西德州中級原油2027年1月交割價上漲0.7%，來到每桶86.99美元。\n倫敦北海布倫特原油2027年2月交割價上揚0.6%，來到每桶95.33美元。（編譯：陳正健）1151203\n本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意上述規範。\n Your browser does not appear to support Traditional Chinese. Would you",
       "publisher_excerpt": "",
-      "publisher_excerpt_source": ""
+      "publisher_excerpt_source": "",
+      "read_checked_at": "2026-12-03T01:47:30.333379+00:00",
+      "body_length": 414,
+      "summary_zh": "（中央社紐約2日綜合外電報導）交易員仔細研判好壞參雜的美國石油供應報告，同時評估中東地區持續存在的地緣政治風險，國際油價今天震盪收高。\n\n本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意上述規範。\n\nYour browser does not appear to support Traditional Chinese. Would you like to go to CNA’s English website, “Focus Taiwan”?",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "48b4779a6cc3f9962387",
@@ -59,9 +73,11 @@
       ],
       "region": "台灣",
       "topic": "政策與貿易措施",
-      "access_status": "not_verified",
+      "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
-      "tags": []
+      "tags": [],
+      "read_checked_at": "2026-12-03T01:47:30.819937+00:00",
+      "read_reason": "Article body is behind subscription/login"
     },
     {
       "id": "73d408fe0f8b1ff54921",
@@ -77,12 +93,13 @@
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
+      "access_status": "insufficient_text",
       "excerpt": "",
       "publisher_excerpt": "華新麗華（1605）說航太領域供不應求，規劃在英國擴產，原因是什麼，大家都很好奇。據悉，其中一個關鍵是，下游航太客戶需求強，現有產線做不夠。後續華新在各創新領域的利基，才是投資人最關注的地方，有哪些看點？",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-03T01:47:31.646255+00:00",
+      "read_reason": "Page retrieved but substantial article body not extracted"
     },
     {
       "id": "feea1f687548e79e36dd",
@@ -727,7 +744,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-02T01:26:41.899574+00:00",
+      "read_checked_at": "2026-12-03T01:47:32.102998+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -746,7 +763,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-02T01:26:42.294754+00:00",
+      "read_checked_at": "2026-12-03T01:47:32.616910+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -765,7 +782,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-02T01:26:42.757053+00:00",
+      "read_checked_at": "2026-12-03T01:47:33.151710+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -784,7 +801,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-02T01:26:43.231304+00:00",
+      "read_checked_at": "2026-12-03T01:47:33.709147+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -1200,7 +1217,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-02T01:26:43.634955+00:00",
+      "read_checked_at": "2026-12-03T01:47:34.189237+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -1219,7 +1236,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-02T01:26:44.021740+00:00",
+      "read_checked_at": "2026-12-03T01:47:34.649872+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -1558,7 +1575,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-02T01:26:44.440290+00:00",
+      "read_checked_at": "2026-12-03T01:47:35.130753+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {

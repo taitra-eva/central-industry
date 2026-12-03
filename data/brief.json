@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-02T01:29:55.355214+00:00",
+  "generated_at": "2026-12-03T01:48:17.749611+00:00",
   "method": "rule_based_source_backed_grouping_no_generative_ai",
-  "articles_total": 157,
-  "readable_total": 130,
+  "articles_total": 160,
+  "readable_total": 131,
   "sectors": [
     {
       "name": "總體情勢",
-      "articles": 64,
+      "articles": 65,
       "readable": 40
     },
     {
       "name": "機械與金屬加工",
-      "articles": 49,
-      "readable": 49
+      "articles": 50,
+      "readable": 50
     },
     {
       "name": "自行車",
@@ -21,8 +21,8 @@
     },
     {
       "name": "汽配",
-      "articles": 13,
-      "readable": 13
+      "articles": 12,
+      "readable": 12
     },
     {
       "name": "手工具",
@@ -31,11 +31,28 @@
     },
     {
       "name": "無人載具及機器人",
-      "articles": 55,
-      "readable": 50
+      "articles": 57,
+      "readable": 51
     }
   ],
   "events": [
+    {
+      "id": "article-95a4c3e6ba42943dcfb6",
+      "title": "中東地緣政治風險未歇　國際油價震盪收高",
+      "sector": "總體情勢",
+      "sectors": [
+        "總體情勢"
+      ],
+      "preview": "（中央社紐約2日綜合外電報導）交易員仔細研判好壞參雜的美國石油供應報告，同時評估中東地區持續存在的地緣政治風險，國際油價今天震盪收高。 本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "95a4c3e6ba42943dcfb6"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-02T21:03:34+00:00",
+      "taiwan_focus": true
+    },
     {
       "id": "article-feea1f687548e79e36dd",
       "title": "波斯灣頻傳油輪遇襲　國際油價勁揚",
@@ -1464,6 +1481,24 @@
       "taiwan_focus": true
     },
     {
+      "id": "article-acb5adad2f165ec23934",
+      "title": "如何快速轉動多氯聯苯組裝加速機器人發展",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "機器人開發依賴於連續的硬體測試和設計迭代. PCB組裝的延遲可以減緩對運動控制電路,感測器介面,以及控制板的測試. 快速轉彎的PCB組裝有助於工程團隊在轉向低容量生產之前更快地構建原型,驗證硬體,並完善設計. 機器人系統通常使用三種多氯聯苯:控制板、運動控制板和感測器介面板。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "acb5adad2f165ec23934"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-02T22:43:31+00:00",
+      "taiwan_focus": false
+    },
+    {
       "id": "article-363c4f8af83dfac3cda6",
       "title": "與Turul Robotics合作的感官機器人,為機器人機械操作帶來無圍欄的安全",
       "sector": "機械與金屬加工",
@@ -1479,24 +1514,6 @@
       "readable_sources": 1,
       "source_count": 1,
       "latest_at": "2026-12-01T13:08:05+00:00",
-      "taiwan_focus": false
-    },
-    {
-      "id": "article-87b15510eb2cfa911d9f",
-      "title": "你是什麼型別的市場領袖?",
-      "sector": "總體情勢",
-      "sectors": [
-        "總體情勢",
-        "汽配"
-      ],
-      "preview": "你的團隊給你帶來了一個問題 你的公司從來沒有遇到過。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "87b15510eb2cfa911d9f"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-12-01T00:00:00+00:00",
       "taiwan_focus": false
     },
     {
