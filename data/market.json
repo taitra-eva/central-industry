@@ -1,38 +1,38 @@
 {
-  "checked_at": "2026-12-02T18:48:38+08:00",
+  "checked_at": "2026-12-03T11:51:58+08:00",
   "fx": {
     "source": "玉山銀行",
     "quote_type": "即期買入",
-    "quote_time": "2026/12/02 18:48",
+    "quote_time": "2026/12/03 11:51",
     "source_url": "https://accessible.esunbank.com.tw/Accessibility/ForeignExchangeRate",
     "currency": "TWD",
     "rates": {
-      "CNY": 4.93,
-      "EUR": 35.65,
-      "JPY": 0.2027,
-      "USD": 32.96
+      "CNY": 4.925,
+      "EUR": 35.49,
+      "JPY": 0.2031,
+      "USD": 32.93
     },
     "data_status": "official_esun_spot_buying_board",
-    "fetched_at": "2026-12-02T18:48:38+08:00"
+    "fetched_at": "2026-12-03T11:51:58+08:00"
   },
   "oil": {
     "source": "美國能源資訊署 EIA（官方網站）",
     "benchmark": "Brent",
     "quote_type": "歐洲布蘭特原油現貨 FOB",
-    "quote_date": "2026-11-24",
-    "price_usd_per_barrel": 91.8,
+    "quote_date": "2026-12-01",
+    "price_usd_per_barrel": 98.28,
     "change_week": {
-      "pct": -1.23,
-      "base_date": "2026-11-17",
-      "base_price": 92.94
+      "pct": 7.06,
+      "base_date": "2026-11-24",
+      "base_price": 91.8
     },
     "change_month": {
-      "pct": -28.35,
-      "base_date": "2026-10-26",
-      "base_price": 128.12
+      "pct": -8.48,
+      "base_date": "2026-11-02",
+      "base_price": 107.39
     },
     "source_url": "https://www.eia.gov/dnav/pet/hist/RBRTED.htm",
-    "fetched_at": "2026-12-02T18:48:38+08:00"
+    "fetched_at": "2026-12-03T11:51:58+08:00"
   },
   "fetch_failed": [],
   "status": "ok"
