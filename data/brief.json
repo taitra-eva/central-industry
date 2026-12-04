@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-03T01:48:17.749611+00:00",
+  "generated_at": "2026-12-04T01:54:09.263996+00:00",
   "method": "rule_based_source_backed_grouping_no_generative_ai",
-  "articles_total": 160,
-  "readable_total": 131,
+  "articles_total": 169,
+  "readable_total": 140,
   "sectors": [
     {
       "name": "總體情勢",
-      "articles": 65,
-      "readable": 40
+      "articles": 66,
+      "readable": 41
     },
     {
       "name": "機械與金屬加工",
-      "articles": 50,
-      "readable": 50
+      "articles": 56,
+      "readable": 56
     },
     {
       "name": "自行車",
@@ -21,8 +21,8 @@
     },
     {
       "name": "汽配",
-      "articles": 12,
-      "readable": 12
+      "articles": 13,
+      "readable": 13
     },
     {
       "name": "手工具",
@@ -31,11 +31,28 @@
     },
     {
       "name": "無人載具及機器人",
-      "articles": 57,
-      "readable": 51
+      "articles": 64,
+      "readable": 58
     }
   ],
   "events": [
+    {
+      "id": "article-d715414d268fbd1fb0a7",
+      "title": "美國庫存增加且產量創高　國際油價走跌",
+      "sector": "總體情勢",
+      "sectors": [
+        "總體情勢"
+      ],
+      "preview": "（中央社紐約3日綜合外電報導）國際油價今天收盤每桶下跌約2美元，主因美國原油庫存增加且國內產量創新高，影響超越市場對於波斯灣（Persian Gulf）油輪遇襲的憂慮。 本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "d715414d268fbd1fb0a7"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-03T21:09:15+00:00",
+      "taiwan_focus": true
+    },
     {
       "id": "article-95a4c3e6ba42943dcfb6",
       "title": "中東地緣政治風險未歇　國際油價震盪收高",
@@ -1481,6 +1498,131 @@
       "taiwan_focus": true
     },
     {
+      "id": "article-8b0bc6cec828075b3bee",
+      "title": "與Budde Group的機器人合作伙伴,在歐洲擴大倉庫自動化",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "Unbox Robotics是一家位於印度的倉庫機器人和自動分揀系統的開發商,它與德國內科技術公司Budde Group結成了戰略伙伴關係,以擴充套件其在整個歐洲的業務. 該夥伴關係將Unbox Robotics的模組化機器人分揀技術與Bu",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "8b0bc6cec828075b3bee"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-04T00:08:32+00:00",
+      "taiwan_focus": false
+    },
+    {
+      "id": "article-4028cfda66d766d00d31",
+      "title": "機器人為油箱檢查機器人商業化籌集了500萬美元",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "A系列 \" 應用撞擊機器人 \" 籌集了500萬美元的資金,用於推動研製和商業化一個用於檢查原油儲油罐的機器人,同時不中斷作業或要求工人進入儲油罐。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "4028cfda66d766d00d31"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-03T23:44:28+00:00",
+      "taiwan_focus": false
+    },
+    {
+      "id": "article-917123c1b649b137c0ed",
+      "title": "Asylon Robotics贏得了價值數百萬美元的美國空軍合同,將Agility的人造機器人納入飛機檢查中",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "Asylon Robotics被美國空軍授予一項價值數百萬美元的合同,將Agility Robotics的Digit人造機器人納入自主的飛機檢查系統,標誌著人造機器人在軍事維護和後勤方面的顯著擴充套件. 為期18個月的專案將把空中機器人,四",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "917123c1b649b137c0ed"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-03T23:39:37+00:00",
+      "taiwan_focus": false
+    },
+    {
+      "id": "article-9eb330ae89149c3c2d26",
+      "title": "海機公司推出自主裝置,將現有船隻改裝成無人駕駛船隻",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "海機機器人公司是自主海洋技術的開發商,已經為其海洋飛行-遠航Kit(MFAK)揭幕,該系統旨在一天之內將現有船隻改裝成無人駕駛水面船隻。 這套裝備針對的是試圖引進自主能力的軍事操作人員,而不涉及專門建造的無人駕駛船隻的費用和冗長的購置時限。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "9eb330ae89149c3c2d26"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-03T22:35:02+00:00",
+      "taiwan_focus": false
+    },
+    {
+      "id": "article-e3dfe8c19257e4f54374",
+      "title": "PIA自動化和西門子在現場生產線上測試人造機器人",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "PIA自動化公司正與西門子公司合作,在德國工業技術巨頭安培格工廠的現實世界製造條件下測試AI動力人造機器人,目的是在2027年上半年實現完全的工業準備狀態. 共同概念驗證專案涉及將PIA Automation的I-Bot 2.0人造機器人整",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "e3dfe8c19257e4f54374"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-03T22:21:17+00:00",
+      "taiwan_focus": false
+    },
+    {
+      "id": "article-73708d6149bf1870a4c0",
+      "title": "SICK 感測器幫助 AND&OR 開發可擴充套件移動機器人解決方案",
+      "sector": "無人載具及機器人",
+      "sectors": [
+        "無人載具及機器人"
+      ],
+      "preview": "西班牙工業自動化公司AND&OR正在使用來自SICK的感測器和安全技術開發適應性和可伸縮的自主移動機器人(AMR)和用於工業應用的自動制導車(AGV). AND&OR專門研究包裝、裝填和玻璃工業的自動化解決方案,近年來擴大了其移動機器人組合,以滿足日益多樣化的客戶需求。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "73708d6149bf1870a4c0"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-03T22:04:33+00:00",
+      "taiwan_focus": false
+    },
+    {
+      "id": "article-92ccff4d7ce3213cb6ef",
+      "title": "Cenotian籌集了4 800萬美元,用於資助工業機器人和自動化專案",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "Cenotian是一個為機器人產業開發金融基礎設施的創業者,已經籌集了4800萬美元的種子前資金,幫助機器製造者承擔更多的專案,製造商加速全歐和美國的自動化. 融資回合由Plural領導,由股本和債務組合組成,將用於擴大Cenotian的團",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "92ccff4d7ce3213cb6ef"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-03T19:22:34+00:00",
+      "taiwan_focus": false
+    },
+    {
       "id": "article-acb5adad2f165ec23934",
       "title": "如何快速轉動多氯聯苯組裝加速機器人發展",
       "sector": "機械與金屬加工",
@@ -1514,6 +1656,23 @@
       "readable_sources": 1,
       "source_count": 1,
       "latest_at": "2026-12-01T13:08:05+00:00",
+      "taiwan_focus": false
+    },
+    {
+      "id": "article-87b15510eb2cfa911d9f",
+      "title": "你是什麼型別的市場領袖?",
+      "sector": "汽配",
+      "sectors": [
+        "汽配"
+      ],
+      "preview": "你的團隊給你帶來了一個問題 你的公司從來沒有遇到過。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "87b15510eb2cfa911d9f"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-01T00:00:00+00:00",
       "taiwan_focus": false
     },
     {
