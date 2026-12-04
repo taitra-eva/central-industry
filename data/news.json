@@ -1,9 +1,177 @@
 {
-  "updated_at": "2026-12-03T01:25:09.780161+00:00",
-  "status": "ok",
+  "updated_at": "2026-12-04T01:36:50.811007+00:00",
+  "status": "partial",
   "sources_checked": 24,
-  "sources_successful": 24,
+  "sources_successful": 23,
   "items": [
+    {
+      "id": "8b0bc6cec828075b3bee",
+      "title": "Unbox Robotics partners with Budde Group to expand warehouse automation in Europe",
+      "url": "https://roboticsandautomationnews.com/2026/12/04/unbox-robotics-partners-with-budde-group-to-expand-warehouse-automation-in-europe/108031/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/04/unbox-robotics-partners-with-budde-group-to-expand-warehouse-automation-in-europe/108031/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-04T00:08:32+00:00",
+      "discovered_at": "2026-12-04T01:35:57.686693+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "國際情勢與能源",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "Unbox Robotics, an India-based developer of warehouse robotics and automated sortation systems, has formed a strategic partnership with German intralogistics technology company Budde Group to expand its operations across Europe. The partnership combines Unbox Robotics’ modular robotic sortation technology with Budde Group’s nearly 75 years of experience in logistics automation and systems integration. Europe is […]",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "4028cfda66d766d00d31",
+      "title": "Applied Impact Robotics raises $5 million to commercialize oil tank inspection robot",
+      "url": "https://roboticsandautomationnews.com/2026/12/03/applied-impact-robotics-raises-5-million-to-commercialize-oil-tank-inspection-robot/108019/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/03/applied-impact-robotics-raises-5-million-to-commercialize-oil-tank-inspection-robot/108019/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-03T23:44:28+00:00",
+      "discovered_at": "2026-12-04T01:35:57.686693+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "Applied Impact Robotics has raised $5 million in Series A funding to advance the development and commercialization of a robot designed to inspect crude oil storage tanks without interrupting operations or requiring workers to enter the tanks. The funding round was led by Chrysalix Venture Capital, with participation from new investor Cottonwood Technology Fund, alongside […]",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "917123c1b649b137c0ed",
+      "title": "Asylon Robotics wins multi-million-dollar US Air Force contract to integrate Agility’s humanoid robot into aircraft inspections",
+      "url": "https://roboticsandautomationnews.com/2026/12/03/asylon-robotics-wins-multi-million-dollar-us-air-force-contract-to-integrate-agilitys-humanoid-robot-into-aircraft-inspections/108014/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/03/asylon-robotics-wins-multi-million-dollar-us-air-force-contract-to-integrate-agilitys-humanoid-robot-into-aircraft-inspections/108014/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-03T23:39:37+00:00",
+      "discovered_at": "2026-12-04T01:35:57.686693+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "Asylon Robotics has been awarded a multi-million-dollar contract by the US Air Force to integrate Agility Robotics’ Digit humanoid robot into an autonomous aircraft inspection system, marking a significant expansion of humanoid robotics into military maintenance and logistics. The 18-month project will bring together aerial robots, quadruped robots and humanoid robots at the Warner Robins […]",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "9eb330ae89149c3c2d26",
+      "title": "Sea Machines unveils autonomy kit to convert existing vessels into unmanned craft",
+      "url": "https://roboticsandautomationnews.com/2026/12/03/sea-machines-unveils-autonomy-kit-to-convert-existing-vessels-into-unmanned-craft/108009/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/03/sea-machines-unveils-autonomy-kit-to-convert-existing-vessels-into-unmanned-craft/108009/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-03T22:35:02+00:00",
+      "discovered_at": "2026-12-04T01:35:57.686693+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "Sea Machines Robotics, a developer of autonomous marine technology, has unveiled its Marine Fly-Away Kit (MFAK), a system designed to convert existing vessels into unmanned surface vessels (USVs) within a day. The kit is aimed at military operators seeking to introduce autonomous capabilities without the expense and lengthy acquisition timelines associated with purpose-built unmanned vessels. […]",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "e3dfe8c19257e4f54374",
+      "title": "PIA Automation and Siemens test humanoid robot on live production line",
+      "url": "https://roboticsandautomationnews.com/2026/12/03/pia-automation-and-siemens-test-humanoid-robot-on-live-production-line/108003/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/03/pia-automation-and-siemens-test-humanoid-robot-on-live-production-line/108003/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-03T22:21:17+00:00",
+      "discovered_at": "2026-12-04T01:35:57.686693+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "技術發展與產業轉型",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "PIA Automation is working with Siemens to test AI-powered humanoid robotics under real-world manufacturing conditions at the German industrial technology giant’s Amberg plant, with the aim of achieving full industrial readiness in the first half of 2027. The joint proof-of-concept project involves integrating PIA Automation’s I-Bot 2.0 humanoid robot into an existing production line to […]",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "73708d6149bf1870a4c0",
+      "title": "SICK sensors help AND&OR develop scalable mobile robotics solutions",
+      "url": "https://roboticsandautomationnews.com/2026/12/03/sick-sensors-help-andor-develop-scalable-mobile-robotics-solutions/107997/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/03/sick-sensors-help-andor-develop-scalable-mobile-robotics-solutions/107997/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-03T22:04:33+00:00",
+      "discovered_at": "2026-12-04T01:35:57.686693+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "Spanish industrial automation company AND&OR is using sensor and safety technology from SICK to develop adaptable and scalable autonomous mobile robots (AMRs) and automated guided vehicles (AGVs) for industrial applications. AND&OR, which specializes in automation solutions for the packaging, filling and glass industries, has expanded its mobile robotics portfolio in recent years to address increasingly […]",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "d715414d268fbd1fb0a7",
+      "title": "美國庫存增加且產量創高　國際油價走跌",
+      "url": "https://www.cna.com.tw/news/afe/202612040014.aspx",
+      "source_url": "https://www.cna.com.tw/news/afe/202612040014.aspx",
+      "source": "中央社 CNA",
+      "published_at": "2026-12-03T21:09:15+00:00",
+      "discovered_at": "2026-12-04T01:35:57.686693+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "國際情勢與能源",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "（中央社紐約3日綜合外電報導）國際油價今天收盤每桶下跌約2美元，主因美國原油庫存增加且國內產量創新高，影響超越市場對於波斯灣（Persian Gulf）油輪遇襲的憂慮。",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "92ccff4d7ce3213cb6ef",
+      "title": "Cenotian raises $48 million to finance industrial robotics and automation projects",
+      "url": "https://roboticsandautomationnews.com/2026/12/03/cenotian-raises-48-million-to-finance-industrial-robotics-and-automation-projects/107994/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/03/cenotian-raises-48-million-to-finance-industrial-robotics-and-automation-projects/107994/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-03T19:22:34+00:00",
+      "discovered_at": "2026-12-04T01:35:57.686693+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "技術發展與產業轉型",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "Cenotian, a startup developing financial infrastructure for the robotics industry, has raised $48 million in pre-seed funding to help machine builders take on more projects and manufacturers accelerate automation across Europe and the US. The funding round, led by Plural, comprises a combination of equity and debt and will be used to expand Cenotian’s team, […]",
+      "publisher_excerpt_source": "official_rss"
+    },
     {
       "id": "acb5adad2f165ec23934",
       "title": "How Quick Turn PCB Assembly Accelerates Robotics Development",
@@ -327,6 +495,27 @@
       "summary_zh": "Sensory Robotics與Turul Robotics合作,將其SR-1無柵欄安全系統整合到機器人機械化應用中,使製造商能夠減少被傳統安全屏障佔據的地板空間,並改善生產裝置的獲取.\n\nSensory Robotics是辛辛那提大學1819年創新樞紐公司的一個合作伙伴,正在擴大其機器人整合器網路,以應對與工業自動化相關的空間和安全挑戰.\n\nTurul Robotics專門為製造商提供高精度的機器人機械製造系統,這些製造商從事大部件和複雜生產要求方面的工作.\n\n其系統結合了Siemens Sinumerik One CNC控制器和NX CAM機器人軟體,將常規的CNC程式設計和操作工作流程帶到機器人機械化.\n\n傳統的安全籠可以佔據很大的廠房地板空間,並限制裝卸零件,固定裝置,設定和檢查等日常任務的准入.\n\nSR-1系統使用3D的飛行時間感應,圍繞工業機器人建立可配置的虛擬安全區. 當一個人進入指定區域時,系統啟動適當的安全響應,減緩或阻止機器人.\n\nTurul Robotics公司總裁Bryce Keeler說:“當常規的機械方法在距離、地板或成本方面製造障礙時,我們的客戶轉向Turul。 無柵欄的安全為這種靈活性增加了另一個方面。”\n\n今年早些時候,SR-1獲得了承銷商實驗室和CE標記的cULus認證. 該系統透過與ISO 13849-1和ISO 13849-2一致的方法實現了效能等級d(PLd).",
       "summary_status": "source_excerpt_translated",
       "ai_summary_status": "generated_unreviewed"
+    },
+    {
+      "id": "87b15510eb2cfa911d9f",
+      "title": "What Type of Aftermarket Leader Are You?",
+      "url": "https://www.aftermarketnews.com/type-aftermarket-leader/",
+      "source_url": "https://www.aftermarketnews.com/type-aftermarket-leader/",
+      "source": "AftermarketNews",
+      "published_at": "2026-12-01T00:00:00+00:00",
+      "discovered_at": "2026-12-04T01:36:02.847589+00:00",
+      "industries": [
+        "汽配"
+      ],
+      "region": "北美",
+      "priority": "international",
+      "topic": "產業動態",
+      "tags": [],
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "James O’Dell and Ted Hughes discuss how clear direction, employee experience and business risk should shape an executive’s approach to leadership. December 1, 2026",
+      "publisher_excerpt_source": "publisher_news_listing",
+      "source_content_policy": ""
     },
     {
       "id": "6211f58d1b26a65e0d8b",
