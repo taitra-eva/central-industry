@@ -18,12 +18,16 @@
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "國際情勢與能源",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "股市受挫及年末交投清淡構成壓力 油價跌\n（中央社紐約4日綜合外電報導）避險情緒令全球市場普遍承壓，加上接近年底，交易員紛紛退場觀望，市場流動性降低，油價今天下跌。\n紐約市場西德州中級原油的1月期貨價格下跌1.4%，收在每桶83.15美元。\n倫敦市場北海布倫特原油的2月期貨價格下跌1.4%，收在每桶91.63美元。（編譯：徐睿承）1151205\n本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意上述規範。\n Your browser does not appear to support Traditional Chinese. Would you like to go to",
       "publisher_excerpt": "",
-      "publisher_excerpt_source": ""
+      "publisher_excerpt_source": "",
+      "read_checked_at": "2026-12-05T00:52:35.284532+00:00",
+      "body_length": 401,
+      "summary_zh": "（中央社紐約4日綜合外電報導）避險情緒令全球市場普遍承壓，加上接近年底，交易員紛紛退場觀望，市場流動性降低，油價今天下跌。\n\n本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意上述規範。\n\nYour browser does not appear to support Traditional Chinese. Would you like to go to CNA’s English website, “Focus Taiwan”?",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "9d21c0168e6e3fc7e353",
@@ -34,17 +38,27 @@
       "published_at": "2026-12-04T17:32:42+00:00",
       "discovered_at": "2026-12-05T00:22:51.781769+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "歐洲",
       "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "As robots move beyond the relatively structured environments of factories and warehouses into commercial and public spaces, their ability to understand human behavior is becoming an increasingly important area of technological development.\nWhile advances in artificial intelligence have significantly improved robotic",
       "publisher_excerpt": "As robots move beyond the relatively structured environments of factories and warehouses into commercial and public spaces, their ability to understand human behavior is becoming an increasingly important area of technological development. While advances in artificial intelligence have significantly improved robotic perception, navigation and manipulation, understanding the intentions of people and responding appropriately to social […]",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-05T00:52:42.880218+00:00",
+      "body_length": 14702,
+      "title_zh": "對GMEX機器人總裁的採訪:`我們看到擴大機器人組合的機會'",
+      "translation_method": "argos_offline_machine_translation",
+      "excerpt_translation_zh": "隨著機器人超越工廠和倉庫相對結構化的環境進入商業和公共空間,他們瞭解人類行為的能力正成為越來越重要的技術發展領域.\n雖然人工智慧的進步大大改進了機器人",
+      "excerpt_translation_status": "machine_translation_of_source_excerpt",
+      "summary_zh": "隨著機器人超越工廠和倉庫相對結構化的環境進入商業和公共空間,他們瞭解人類行為的能力正成為越來越重要的技術發展領域.\n\n雖然人工智慧的進步大大改善了機器人的認知,導航和操縱,但理解人們的意圖和對社會狀況作出適當的反應卻提出了不同的挑戰.\n\nGMEX機器人公司已經從一家澳大利亞健身裝置公司發展成為以物理AI和機器人為重點的企業,正在透過其對社會智慧技術的投資探索這些挑戰.\n\n10月,該公司完成了對MediaMeta.ai公司30%股份的收購,這是一家開發人類行為模型和背景情報技術的AI公司.\n\n投資是對GMEQQs終端+腦架構的補充,將物理機器人硬體與共享智慧層分離,有可能使不同型別的機器人受益於共同的知識,技能和軟體的改進.\n\n該公司最初的商業重點是透過2F烹飪AI業務和Bon Vivant烹飪機器人平臺進行廚房自動化,協議的AU420萬美元至少覆蓋50個機器人.\n\n然而,GMEX在運輸,物流,工業自動化和資源探索方面看到了更長期的機會,以及社會智慧機器人在更以人為本的環境中執行的潛力.\n\n這種能力的發展也提出了關於隱私、同意、文化差異和人工智慧系統在解釋人類行為方面的可靠性的問題,特別是在醫院、學校和私人住宅等敏感環境中。",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "840e16e8de534da7b2b1",
@@ -55,17 +69,27 @@
       "published_at": "2026-12-04T12:54:11+00:00",
       "discovered_at": "2026-12-05T00:22:51.781769+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "歐洲",
       "language_hint": "en",
       "topic": "技術發展與產業轉型",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "Medical technology company BD (Becton, Dickinson and Company) and Diligent Robotics, a subsidiary of Serve Robotics, are exploring how advanced robotics and medication management technologies could work together to automate hospital pharmacy operations.\nThe companies will showcase a series of concepts at the American",
       "publisher_excerpt": "Medical technology company BD (Becton, Dickinson and Company) and Diligent Robotics, a subsidiary of Serve Robotics, are exploring how advanced robotics and medication management technologies could work together to automate hospital pharmacy operations. The companies will showcase a series of concepts at the American Society of Health-System Pharmacists (ASHP) 2026 Midyear Clinical Meeting and Exhibition, […]",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-05T00:52:43.432004+00:00",
+      "body_length": 2618,
+      "title_zh": "BD和勤奮機器人 探索醫院藥房業務的機器人自動化",
+      "translation_method": "argos_offline_machine_translation",
+      "excerpt_translation_zh": "醫療技術公司BD(Becton,Dickinson and Company)和服務機器人公司的子公司Dirigent Robotics正在探索先進的機器人和藥物管理技術如何合作實現醫院藥房業務自動化.\n公司將在美國展示一系列概念",
+      "excerpt_translation_status": "machine_translation_of_source_excerpt",
+      "summary_zh": "醫療技術公司BD(Becton,Dickinson and Company)和服務機器人公司的子公司Dirigent Robotics正在探索先進的機器人和藥物管理技術如何合作實現醫院藥房業務自動化.\n\n公司將在12月6日至9日在佛羅里達州奧蘭多舉行的2026年年中臨床會議和展覽會上展示一系列概念。\n\n該倡議旨在透過使日常的藥品處理和分發任務自動化,使藥店專業人員能夠將更多的時間用於病人的護理,從而解決醫護人員面臨的挑戰。\n\nBD的藥物管理解決方案總裁康納·貝茨(Connor Bates)說:“在BD,我們認為,最好的創新是與每天經歷這些挑戰的人們一起形成的。\n\n“直接從藥房專業人士那裡聽到,幫助我們瞭解機器人可以產生最大影響的地方,並告訴我們如何思考接下來會發生什麼。”\n\n將探索將移動機器人交付與BD現有藥品管理系統相結合的潛在工作流程。\n\n一個概念涉及Moxi從BD Pyxis自動配送系統運送藥品,幫助實現日常藥品儲備和配送過程自動化。\n\n另一個探索機器人如何將安全、自動的藥物配送更接近護理點,直接向臨床醫生或僅在病人室外提供針對病人的藥物。",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "5107b9fb8e3c4d5f5d6f",
@@ -76,17 +100,27 @@
       "published_at": "2026-12-04T12:25:55+00:00",
       "discovered_at": "2026-12-05T00:22:51.781769+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "歐洲",
       "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "Construction of the facility began in August 2026, with the project expected to create between 300 and 500 direct jobs in manufacturing and engineering, as well as generating opportunities for businesses across the regional supply chain.\nThe Austin facility will build on Amazon’s existing robotics manufacturing",
       "publisher_excerpt": "Construction of the facility began in August 2026, with the project expected to create between 300 and 500 direct jobs in manufacturing and engineering, as well as generating opportunities for businesses across the regional supply chain. The Austin facility will build on Amazon’s existing robotics manufacturing operations in Massachusetts, where the company says it has […]",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-05T00:52:43.991959+00:00",
+      "body_length": 7847,
+      "title_zh": "對機會奧斯汀COO的採訪:建立國家機器人制造中心",
+      "translation_method": "argos_offline_machine_translation",
+      "excerpt_translation_zh": "設施於2026年8月開始建設,預計該專案將在製造業和工程領域創造300至500個直接就業機會,併為整個區域供應鏈的企業創造機會.\n奧斯汀設施將建立在亞馬遜現有的機器人制造之上",
+      "excerpt_translation_status": "machine_translation_of_source_excerpt",
+      "summary_zh": "設施於2026年8月開始建設,預計該專案將在製造業和工程領域創造300至500個直接就業機會,併為整個區域供應鏈的企業創造機會.\n\n奧斯汀設施將建立在馬薩諸塞州亞馬遜現有的機器人製造業務上,該公司稱已經制造了超過100萬臺移動機器人,供全球300多個設施使用.\n\n亞馬遜已經在奧斯汀僱用了17,000人, 以該地區的工程人才、大學夥伴關係和技術生態系統為關鍵因素,\n\n該專案是在奧斯汀確立自己為先進製造業主要中心,補充其作為技術樞紐的長期聲譽之時實施的。\n\n根據該地區經濟發展組織“機會奧斯汀”的說法,製造業就業在2015年至2025年期間增長了45%。 該部門現在僱用了70 000多人,包括5萬多人從事先進製造業。\n\n機器人制造的擴大也提出了技術工人的可用性,國內供應鏈的發展以及工業,學術研究和職業教育之間的關係等重要問題.\n\n亞馬遜已經透過其在得克薩斯大學奧斯汀分校的科學中心建立了研究夥伴關係,重點是機器學習和機器人,以及旨在發展該地區未來勞動力的教育倡議。",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "4e18f6b46bcfad9f5ec0",
@@ -97,17 +131,27 @@
       "published_at": "2026-12-04T11:55:12+00:00",
       "discovered_at": "2026-12-05T00:22:51.781769+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "歐洲",
       "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "The automotive industry has been at the forefront of industrial robotics for decades, pioneering many of the technologies and manufacturing techniques that have subsequently been adopted across other industrial sectors.\nHowever, while much of the investment in automotive automation has traditionally focused on",
       "publisher_excerpt": "The automotive industry has been at the forefront of industrial robotics for decades, pioneering many of the technologies and manufacturing techniques that have subsequently been adopted across other industrial sectors. However, while much of the investment in automotive automation has traditionally focused on production processes such as welding, painting and assembly, considerable opportunities remain in […]",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-05T00:52:44.558135+00:00",
+      "body_length": 12457,
+      "title_zh": "對Vecna機器人公司的採訪: \" 移動機器人將成為工業基礎設施的一部分 \"",
+      "translation_method": "argos_offline_machine_translation",
+      "excerpt_translation_zh": "汽車工業幾十年來一直處於工業機器人的前列,開創了後來在其他工業部門採用的許多技術和製造技術.\n然而,雖然汽車自動化方面的大部分投資傳統上側重於",
+      "excerpt_translation_status": "machine_translation_of_source_excerpt",
+      "summary_zh": "汽車工業幾十年來一直處於工業機器人的前列,開創了後來在其他工業部門採用的許多技術和製造技術.\n\n然而,雖然汽車自動化方面的大部分投資傳統上側重於焊接、油漆和裝配等生產工藝,但製造設施內材料的流通仍然有很大的機會。\n\n據路透社報道,通用汽車公司計劃到2028年將整個北美工廠的機器人和自動化使用量增加20%,預計自主移動機器人將構成這一擴張的一部分.\n\n據報道,全球機制打算在授予合同時考慮其供應商的自動化能力,這也許同樣重要,因為這可以在整個汽車供應鏈中加快對機器人的投資。\n\n能夠從這一趨勢中受益的公司包括Vecna Robotics,他是一位美國材料處理自動化專家,為製造、倉儲和分銷業務開發自主移動機器人和智慧管絃軟體。\n\n公司的技術旨在自動化材料的移動,同時協調機器人,人類工人和現有工業裝置的活動.\n\n由於人工智慧,機器感知和機隊管理軟體的進步使得移動機器人能夠在日益複雜的環境中執行,製造商也在探索各種機會,超越單個任務的自動化,轉向整個設施間物質流的智慧化編織.",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "8942f102e7a4e43f07ff",
@@ -118,17 +162,27 @@
       "published_at": "2026-12-04T11:32:30+00:00",
       "discovered_at": "2026-12-05T00:22:51.781769+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "歐洲",
       "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "The rapid development of physical AI is bringing together two areas of technology that have largely evolved independently – the vast computing resources of cloud-based artificial intelligence and the highly specialized control systems that enable robots to operate in the physical world.\nDetermining how to distribute",
       "publisher_excerpt": "The rapid development of physical AI is bringing together two areas of technology that have largely evolved independently – the vast computing resources of cloud-based artificial intelligence and the highly specialized control systems that enable robots to operate in the physical world. Determining how to distribute computing power between the cloud, local industrial infrastructure and […]",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-05T00:52:45.104234+00:00",
+      "body_length": 10325,
+      "title_zh": "對AMC機器人公司CTO的採訪: \" 讓機器人走出盒子 \"",
+      "translation_method": "argos_offline_machine_translation",
+      "excerpt_translation_zh": "物理AI的迅猛發展,將兩個基本上獨立發展的技術領域——雲基人工智慧的龐大計算資源以及高度專業化的控制系統,使得機器人能夠在物理世界中執行.\n確定如何分發",
+      "excerpt_translation_status": "machine_translation_of_source_excerpt",
+      "summary_zh": "物理AI的迅猛發展,將兩個基本上獨立發展的技術領域——雲基人工智慧的龐大計算資源以及高度專業化的控制系統,使得機器人能夠在物理世界中執行.\n\n確定如何在雲,當地工業基礎設施和個體機器人之間分配計算能力,正成為機器人產業面臨的最重要的工程問題之一.\n\n奧姆龍最近達成6.75億美元協議,收購美國工業計算專家OnLogic,凸顯了這一新興市場的商業意義。\n\n應對這些技術挑戰的公司包括AMC機器人公司,該公司為倉庫和工業應用開發AI動力機器人系統。\n\n其產品組合包括用於安全巡邏和檢查的自主四重奏機器人Kyro和用於包裹排序的機器人操縱系統NovaArm.\n\n公司正在推行一個計算架構,將基於雲的用於任務規劃的情報與用於實時執行的共享邊緣計算基礎設施和用於即時運動控制和安全的機載系統相結合.\n\nAMC機器人公司最近任命首席技術幹事Ang Li博士監督這些事態發展。\n\n作為馬里蘭大學的助理教授和Qualcomm AI Research的前研究員,李在開發能夠在實用計算限制下運作的AI系統方面有背景.",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "8b0bc6cec828075b3bee",
@@ -176,11 +230,20 @@
       "priority": "international",
       "topic": "產業動態",
       "tags": [],
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "Advance Auto Parts opened its newest store in Greenville, expanding access to parts, tools and expertise for local drivers and automotive professionals. The company marked the opening of the store at 3050 White Horse Rd. with a ribbon-cutting ceremony alongside local officials and representatives from Greenville",
       "publisher_excerpt": "",
       "publisher_excerpt_source": "",
-      "source_content_policy": ""
+      "source_content_policy": "",
+      "read_checked_at": "2026-12-05T00:52:45.402166+00:00",
+      "body_length": 1575,
+      "title_zh": "在格林維爾高階自動部件開啟新儲存器",
+      "translation_method": "argos_offline_machine_translation",
+      "excerpt_translation_zh": "Advance Auto Parts在格林維爾開設了其最新的商店,擴大了本地司機和汽車專業人員獲取零件,工具和專門知識的機會. 公司在30:50白馬Rd的店鋪開業時,與當地官員和格林維爾的代表一起舉行了剪彩儀式.",
+      "excerpt_translation_status": "machine_translation_of_source_excerpt",
+      "summary_zh": "Advance Auto Parts在格林維爾開設了其最新的商店,擴大了本地司機和汽車專業人員獲取零件,工具和專門知識的機會. 該公司在3050 White Horse Rd.的商店開業時,與當地官員和格林維爾技術學院的代表一起舉行了剪彩儀式,他們現場接受對學校汽車技術方案的捐款。\n\n這筆捐款將幫助學生透過學校的汽車技術計劃獲得實踐經驗、培訓和職業機會。 熟練的汽車技術員的需求仍然很高,據美國勞工統計局預測,到2034年每年約有70,000個開業.\n\n“這個新商店將使我們能夠更好地為格林維爾各地的客戶服務,同時為客戶提供更大的獲取這些零部件的機會,並支援我們的客戶,” “我們也自豪地慶祝這個開學典禮,支援格林維爾技術學院及其汽車方案在培養下一代熟練技術人員方面發揮的重要作用。”\n\n“與Advance Auto Parts等公司的夥伴關係有助於把我們的學生在課堂上學到的知識與他們準備進入的職業聯絡起來,” “我們讚賞先進汽車零部件的支援及其發展我們社群所需的熟練汽車勞動力的決心。",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "4028cfda66d766d00d31",
@@ -396,7 +459,7 @@
       "id": "cde046c0506f1cc544f0",
       "title": "打造安全可靠Physical AI 跨越機器人全生命週期",
       "url": "https://www.ctimes.com.tw/Physical-AI/機器人/2612031954EX.shtml",
-      "source_url": "https://www.ctimes.com.tw/Physical-AI/機器人/2612031954EX.shtml",
+      "source_url": "https://www.ctimes.com.tw/Physical-AI/%E6%A9%9F%E5%99%A8%E4%BA%BA/2612031954EX.shtml",
       "source": "CTIMES",
       "published_at": "2026-12-03T00:00:00+00:00",
       "discovered_at": "2026-12-05T00:22:56.374602+00:00",
@@ -407,11 +470,16 @@
       "priority": "taiwan",
       "topic": "產業動態",
       "tags": [],
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "當實體Physical AI已開始從封閉的實驗室、工廠，跨入民生、服務業，包含物流、智慧巡檢、長照服務等開放場域應用，AI模型與雲端運算也突破虛擬邊界、直接驅動實體時，任何資安漏洞或動力異常都將轉化為真實世界的物理危害。\n如今Physical",
       "publisher_excerpt": "",
       "publisher_excerpt_source": "",
-      "source_content_policy": ""
+      "source_content_policy": "",
+      "read_checked_at": "2026-12-05T00:52:37.461123+00:00",
+      "body_length": 4730,
+      "summary_zh": "當實體Physical AI已開始從封閉的實驗室、工廠，跨入民生、服務業，包含物流、智慧巡檢、長照服務等開放場域應用，AI模型與雲端運算也突破虛擬邊界、直接驅動實體時，任何資安漏洞或動力異常都將轉化為真實世界的物理危害。\n\n如今Physical AI資安不只是數位世界的問題，而是支撐實體系統安全、穩定，且可預期運作的關鍵基礎；進而加入軟硬體整合的合規需求，包含機器狗到人形機器人都不再只是單純執行重複動作的工具，而是具備感知、決策、行動力的物理攻防載體。\n\n因此，如何從底層動力系統、核心功能安全到上層資訊安全建立完整合規機制，並貫穿機器人設計、部署至退役的全生命週期，已成為產業規模化落地的首要關鍵。並透過產官學研結盟，協助企業理解AI機器人在部署前，應該如何評估資安對實體安全的影響。\n\n包含聚焦於AI感知、決策與行為鏈中的潛在攻擊面，識別可能影響系統穩定性、可預期性與安全邊界的風險；最終完成涵蓋隱私保護、資安合規與 AI 模型等關鍵面向的安全驗證。\n\n在今年10月舉行的「鴻海科技日」論壇上，工研院副院長胡竹生指出，因應目前大部份機器人應用已逐步從封閉場域的工廠，由受訓過的技術人員操作，移轉至半結構場域的商業服務、無論是否受過訓練的人員；以及非結構化場域的家庭服務、未受過訓練的一般民眾。他認為：「與人越來越接近的技能化、智慧化、擬人化、普及化程度越來越高，需求量最大，用來配合調適機器人",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "acb5adad2f165ec23934",
@@ -485,7 +553,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-04T01:51:20.680047+00:00",
+      "read_checked_at": "2026-12-05T00:52:38.001237+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -497,7 +565,8 @@
       "published_at": "2026-12-02T14:51:54+00:00",
       "discovered_at": "2026-12-03T01:24:03.798805+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
@@ -507,8 +576,9 @@
       "excerpt": "",
       "publisher_excerpt": "華新麗華（1605）說航太領域供不應求，規劃在英國擴產，原因是什麼，大家都很好奇。據悉，其中一個關鍵是，下游航太客戶需求強，現有產線做不夠。後續華新在各創新領域的利基，才是投資人最關注的地方，有哪些看點？",
       "publisher_excerpt_source": "official_rss",
-      "read_checked_at": "2026-12-04T01:51:20.991118+00:00",
-      "read_reason": "Page retrieved but substantial article body not extracted"
+      "read_checked_at": "2026-12-05T00:52:38.645203+00:00",
+      "read_reason": "Page retrieved but substantial article body not extracted",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "feea1f687548e79e36dd",
@@ -1182,7 +1252,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-04T01:51:21.465643+00:00",
+      "read_checked_at": "2026-12-05T00:52:39.152185+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -1201,7 +1271,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-04T01:51:21.913809+00:00",
+      "read_checked_at": "2026-12-05T00:52:39.666044+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -1220,7 +1290,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-04T01:51:22.418293+00:00",
+      "read_checked_at": "2026-12-05T00:52:40.179058+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -1239,7 +1309,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-04T01:51:22.929599+00:00",
+      "read_checked_at": "2026-12-05T00:52:40.707001+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -1655,7 +1725,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-04T01:51:23.364207+00:00",
+      "read_checked_at": "2026-12-05T00:52:41.190220+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -1674,7 +1744,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-04T01:51:23.880856+00:00",
+      "read_checked_at": "2026-12-05T00:52:41.711787+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2013,7 +2083,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-04T01:51:24.336856+00:00",
+      "read_checked_at": "2026-12-05T00:52:42.186960+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {

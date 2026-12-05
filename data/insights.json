@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T01:54:08.772646+00:00",
+  "updated_at": "2026-12-05T00:55:29.431043+00:00",
   "method": "editorial_summary_based_on_extracted_publisher_content_not_automated_ai",
   "items": [
     {
@@ -2249,6 +2249,141 @@
       "model": "openai/gpt-oss-20b",
       "generated_at": "2026-12-04T01:53:53.772492+00:00",
       "source_url": "https://roboticsandautomationnews.com/2026/12/03/cenotian-raises-48-million-to-finance-industrial-robotics-and-automation-projects/107994/",
+      "confidence": "中"
+    },
+    {
+      "article_ids": [
+        "2d10f0a08c1dd2483781"
+      ],
+      "title": "股市受挫及年末交投清淡構成壓力　油價跌",
+      "summary": "股市受挫及年末交投清淡構成壓力，油價下跌。避險情緒令全球市場普遍承壓，加上接近年底，交易員紛紛退場觀望，市場流動性降低，油價今天下跌。紐約市場西德州中級原油1月期貨價格下跌1.4%，收在每桶83.15美元；倫敦市場北海布倫特原油2月期貨價格下跌1.4%，收在每桶91.63美元。",
+      "observation": "本報顯示全球市場因避險情緒與年底交投清淡而流動性下降，油價亦同步下跌。觀察焦點應追蹤年底後市場流動性恢復情形、避險需求變化及油價走勢對相關產業（如能源、運輸）的影響。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-05T00:53:07.895040+00:00",
+      "source_url": "https://www.cna.com.tw/news/afe/202612050008.aspx",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "cde046c0506f1cc544f0"
+      ],
+      "title": "打造安全可靠Physical AI 跨越機器人全生命週期",
+      "summary": "本篇報導聚焦於Physical AI（實體人工智慧）在機器人全生命週期中的安全與合規需求。文章指出，隨著機器人從封閉工廠轉向民生、物流、長照等開放場域，AI模型與雲端運算直接驅動實體時，資安漏洞將轉化為實體危害。工研院副院長胡竹生在鴻海科技日論壇上強調，機器人安全須涵蓋上層雲端AI與底層硬體防線，並建立雙重防護機制。報導亦提及台灣智動化檢測驗證聯盟（TAICA）與國際標準接軌、ISO 10218-2修訂、IEC 62443-4-2認證等。最後，機器人動力系統安全與鋰電池管理亦被納入討論，Figure AI人形機器人退役案例與台塑新智能電池全生命週期管理計畫皆作為實例。",
+      "observation": "報導主要說明機器人安全與資安合規的全生命週期需求，並列舉工研院、TAICA、ISO 10218、IEC 62443等標準與實務案例。可追蹤的面向包括：1) 產業對於機器人安全標準的更新進度與實施情形；2) 台灣機器人廠商是否已取得IEC 62443-4-2或ISO 10218認證；3) 鋰電池安全管理與認證進度。證據不足之處：報導未提及具體台灣廠商的合規成效或實際投資數字，亦未說明機器人安全事件的實際發生率。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-05T00:53:23.956364+00:00",
+      "source_url": "https://www.ctimes.com.tw/Physical-AI/%E6%A9%9F%E5%99%A8%E4%BA%BA/2612031954EX.shtml",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "73d408fe0f8b1ff54921"
+      ],
+      "title": "華新麗華航太材料賣到缺貨！英國廠產能拚翻倍 AI液冷、機器人商機接力",
+      "summary": "【媒體公開簡介整理，非全文摘要】華新麗華（1605）表示航太領域供不應求，計畫在英國擴產。主要原因是下游航太客戶需求強，現有產線無法滿足。",
+      "observation": "此簡介僅提及需求與擴產計畫，未說明具體產能數字、投資金額或合作細節。需追蹤華新麗華後續公告或財報以確認產能提升幅度、投資規模及合作夥伴。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_excerpt",
+      "evidence_type": "publisher_excerpt",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-05T00:53:40.032427+00:00",
+      "source_url": "https://money.udn.com/money/story/10871/9916566",
+      "confidence": "低"
+    },
+    {
+      "article_ids": [
+        "9d21c0168e6e3fc7e353"
+      ],
+      "title": "對GMEX機器人總裁的採訪:`我們看到擴大機器人組合的機會'",
+      "summary": "GMEX Robotics 由澳洲健身設備公司轉型為專注於物理 AI 與機器人的企業，近期完成對 MediaMeta.ai 30% 股權收購，該 AI 企業專研人類行為建模與情境智慧。GMEX 的 Terminal+Brain 架構將硬體與共享智慧層分離，允許不同機器人透過軟體共享知識與學習。首個商業產品為 2F Culinary AI，已簽訂 AU$4.2 百萬合約，至少 50 台廚房機器人。公司視交通、物流、工業自動化及資源探勘為長期機會，並強調社會智能在公共空間機器人應用中的重要性。",
+      "observation": "GMEX 正在探索社會智能技術，尤其是透過 MediaMeta.ai 的人行為模型來提升機器人對人類意圖的理解。其 Terminal+Brain 架構可能使不同型號機器人共享任務知識，縮短新功能上線時間。首批 50 台廚房機器人已進入商業測試，未來需觀察其在高溫、高負荷環境下的可靠性與人機協作效能。長期而言，GMEX 目標擴展至北美及其他市場，需持續追蹤其在物流、工業及資源探勘領域的進展與市場接受度。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-05T00:53:55.865374+00:00",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/04/interview-with-gmex-robotics-president-we-see-opportunities-to-expand-our-robotics-portfolio/108086/",
+      "confidence": "中"
+    },
+    {
+      "article_ids": [
+        "840e16e8de534da7b2b1"
+      ],
+      "title": "BD和勤奮機器人 探索醫院藥房業務的機器人自動化",
+      "summary": "醫療科技公司BD（Becton, Dickinson and Company）與Diligent Robotics（Serve Robotics子公司）正探索先進機器人與藥物管理技術結合，以自動化醫院藥房作業。兩家公司將於12月6日至9日在佛羅里達州奧蘭多舉行的美國健康系統藥劑師協會（ASHP）2026年中期臨床會議與展覽上展示概念。示範將以Diligent Robotics的Moxi自主配送機器人為核心，探討其與BD Pyxis自動分藥系統的協同工作，並試驗將安全自動分藥帶到臨床照護點的可能性。此舉旨在解決醫療人力挑戰，讓藥房專業人員能將更多時間投入病患照護。",
+      "observation": "此新聞僅為概念展示，並未宣布任何商業化產品或訂單。觀察重點應追蹤：1) 參與者對於Moxi與Pyxis整合的實際可行性與成本效益評估；2) 會議後是否有進一步合作協議或試點計畫；3) BD與Serve Robotics在藥房自動化領域的技術進展與市場需求。證據不足時，需直接指出。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-05T00:54:11.529540+00:00",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/04/bd-and-diligent-robotics-explore-robotic-automation-of-hospital-pharmacy-operations/108075/",
+      "confidence": "中"
+    },
+    {
+      "article_ids": [
+        "5107b9fb8e3c4d5f5d6f"
+      ],
+      "title": "對機會奧斯汀COO的採訪:建立國家機器人制造中心",
+      "summary": "Amazon於2026年12月在奧斯汀啟動新機器人製造中心，建設於8月開始，預計直接創造300至500個製造與工程工作機會，並帶動區域供應鏈企業。此設施將延伸Amazon在馬薩諸塞州已經建立的機器人製造業務，該公司已為全球300多個設施製造超過百萬台移動機器人。奧斯汀擁有17,000名Amazon員工，並因工程人才、學術合作與科技生態系統而被選為投資地點。Opportunity Austin指出，2015至2025年間製造業就業增長45%，目前超過70,000人，其中超過50,000人從事先進製造。此擴張引發對技術工人供應、國內供應鏈發展及產學合作的關注。",
+      "observation": "此新聞主要說明Amazon在奧斯汀投資機器人製造中心的規模與預期產業影響，並強調區域人才培育與供應鏈需求。觀察重點應追蹤：1) 直接與間接就業創造數據是否符合預估；2) 供應鏈企業的實際參與度與需求變化；3) 技術工人短缺情況及學校、社區學院的培訓成效。證據不足於說明具體的投資金額、稅收優惠或已簽訂的供應合約，亦無法推斷此投資對奧斯汀整體經濟的長期影響。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-05T00:54:27.166256+00:00",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/04/interview-with-opportunity-austin-coo-building-a-national-center-for-robotics-manufacturing/108058/",
+      "confidence": "中"
+    },
+    {
+      "article_ids": [
+        "4e18f6b46bcfad9f5ec0"
+      ],
+      "title": "對Vecna機器人公司的採訪: \" 移動機器人將成為工業基礎設施的一部分 \"",
+      "summary": "在本次採訪中，Vecna Robotics 首席營運官 Michael Helmbrecht 探討了 GM 於 2028 年前將北美工廠機械化率提升 20% 的計畫，以及 GM 可能將供應商自動化能力納入合約評估的做法。Helmbrecht 指出，汽車產業在焊接、噴漆等製程已具備高度自動化，但在工廠內部物料搬運仍有大量機會。Vecna 的自主移動機器人（AMR）與智能編排軟體可協調機器人、人員與現有設備，並透過 AI、感知與車隊管理提升作業效率。採訪中提到，對於小型供應商而言，彈性自動化、機器人即服務（RaaS）與持續支援可降低進入門檻。Helmbrecht 強調，投資回報評估應涵蓋即時物料交付、庫存可用性、停機時間、產能利用率與安全事件等指標，並考量整體擁有成本。最後，他預測到 2030 年，AMR 將不僅執行傳統搬運任務，更將成為工廠物流與生產組織的核心基礎設施。",
+      "observation": "本篇新聞主要說明 GM 的自動化擴張計畫及其對供應鏈的影響，並聚焦 Vecna Robotics 在自主移動機器人領域的技術與市場機會。觀察重點包括：1) GM 可能成為汽車產業自動化的風向標，促使其他 OEM 與供應商加速投資；2) 小型供應商面臨的進入門檻與解決方案（彈性自動化、RaaS）；3) AMR 在物料搬運中的高頻、重複性工作優勢；4) 投資回報評估需涵蓋多項運營指標；5) 互操作性與 ISO 21423:2026 標準對於整合現有設備的重要性。需要進一步追蹤 GM 具體投資數額、供應商評分標準，以及 AMR 在實際工廠中的部署案例。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-05T00:54:43.143222+00:00",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/04/interview-with-vecna-robotics-coo-mobile-robots-will-become-part-of-industrial-infrastructure/108050/",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "8942f102e7a4e43f07ff"
+      ],
+      "title": "對AMC機器人公司CTO的採訪: \" 讓機器人走出盒子 \"",
+      "summary": "AMC Robotics的首席技術官Ang Li在Robotics & Automation News採訪中闡述公司在倉儲與工業應用的AI機器人開發策略。公司產品包括四足巡邏機器人Kyro與包裹分揀機器人NovaArm，採用雲端規劃、邊緣執行與機器人本體即時控制的混合計算架構。Li強調物理AI的關鍵挑戰在於即時感知與動作同步、在變化環境中保持效能，以及從人類介入中學習。公司正聚焦於將視覺-語言-動作模型與3D感測結合，以提升機器人自動化與適應性。",
+      "observation": "此新聞主要說明AMC Robotics在物理AI領域的技術路線與挑戰，並提及Omron收購OnLogic的案例作為行業趨勢。觀察重點應追蹤：1) 產品Kyro與NovaArm在實際倉儲環境中的試點表現（如每小時正確分揀率、故障率）。2) 公司計算架構的成本與能耗分配，尤其是邊緣與雲端協同的效益。3) AI模型從人類介入學習的實際案例與更新頻率。證據不足之處：無具體數據顯示已完成的商業部署或客戶案例，亦未提及具體的安全標準或合規要求。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-05T00:54:59.011628+00:00",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/04/interview-with-amc-robotics-cto-getting-a-robot-to-work-out-of-the-box/108043/",
+      "confidence": "中"
+    },
+    {
+      "article_ids": [
+        "54893c18db9074c362e0"
+      ],
+      "title": "在格林維爾高階自動部件開啟新儲存器",
+      "summary": "Advance Auto Parts於格林維爾開設新店，地址為3050 White Horse Rd。開幕式由公司高層Mike Fogarty主持，並與格林維爾技術學院代表共同剪彩，並捐贈資金支持學院汽車技術課程。此舉旨在提升當地車主與汽車專業人士的零件與工具可及性，並培養未來技術人員。",
+      "observation": "此新聞主要說明公司擴大零售網絡並支持地方教育，對台灣製造業影響有限。可能需要追蹤Advance Auto Parts在美國市場的營運策略與供應鏈變動，以評估其對全球汽配供應鏈的影響。證據不足以推斷對台灣廠商的直接影響。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-05T00:55:14.430930+00:00",
+      "source_url": "https://www.aftermarketnews.com/advance-auto-parts-opens-new-store-in-greenville/",
       "confidence": "中"
     }
   ]

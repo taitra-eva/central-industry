@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-04T01:54:09.263996+00:00",
+  "generated_at": "2026-12-05T00:55:29.864153+00:00",
   "method": "rule_based_source_backed_grouping_no_generative_ai",
-  "articles_total": 169,
-  "readable_total": 140,
+  "articles_total": 177,
+  "readable_total": 148,
   "sectors": [
     {
       "name": "總體情勢",
-      "articles": 66,
-      "readable": 41
+      "articles": 67,
+      "readable": 42
     },
     {
       "name": "機械與金屬加工",
-      "articles": 56,
-      "readable": 56
+      "articles": 62,
+      "readable": 61
     },
     {
       "name": "自行車",
@@ -21,8 +21,8 @@
     },
     {
       "name": "汽配",
-      "articles": 13,
-      "readable": 13
+      "articles": 14,
+      "readable": 14
     },
     {
       "name": "手工具",
@@ -31,11 +31,28 @@
     },
     {
       "name": "無人載具及機器人",
-      "articles": 64,
-      "readable": 58
+      "articles": 70,
+      "readable": 64
     }
   ],
   "events": [
+    {
+      "id": "article-2d10f0a08c1dd2483781",
+      "title": "股市受挫及年末交投清淡構成壓力　油價跌",
+      "sector": "總體情勢",
+      "sectors": [
+        "總體情勢"
+      ],
+      "preview": "（中央社紐約4日綜合外電報導）避險情緒令全球市場普遍承壓，加上接近年底，交易員紛紛退場觀望，市場流動性降低，油價今天下跌。 本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "2d10f0a08c1dd2483781"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-04T21:23:02+00:00",
+      "taiwan_focus": true
+    },
     {
       "id": "article-d715414d268fbd1fb0a7",
       "title": "美國庫存增加且產量創高　國際油價走跌",
@@ -51,6 +68,23 @@
       "readable_sources": 1,
       "source_count": 1,
       "latest_at": "2026-12-03T21:09:15+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-cde046c0506f1cc544f0",
+      "title": "打造安全可靠Physical AI 跨越機器人全生命週期",
+      "sector": "無人載具及機器人",
+      "sectors": [
+        "無人載具及機器人"
+      ],
+      "preview": "當實體Physical AI已開始從封閉的實驗室、工廠，跨入民生、服務業，包含物流、智慧巡檢、長照服務等開放場域應用，AI模型與雲端運算也突破虛擬邊界、直接驅動實體時，任何資安漏洞或動力異常都將轉化為真實世界的物理危害。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "cde046c0506f1cc544f0"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-03T00:00:00+00:00",
       "taiwan_focus": true
     },
     {
@@ -1498,6 +1532,96 @@
       "taiwan_focus": true
     },
     {
+      "id": "article-9d21c0168e6e3fc7e353",
+      "title": "對GMEX機器人總裁的採訪:`我們看到擴大機器人組合的機會'",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "隨著機器人超越工廠和倉庫相對結構化的環境進入商業和公共空間,他們瞭解人類行為的能力正成為越來越重要的技術發展領域. 雖然人工智慧的進步大大改善了機器人的認知,導航和操縱,但理解人們的意圖和對社會狀況作出適當的反應卻提出了不同的挑戰. GME",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "9d21c0168e6e3fc7e353"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-04T17:32:42+00:00",
+      "taiwan_focus": false
+    },
+    {
+      "id": "article-840e16e8de534da7b2b1",
+      "title": "BD和勤奮機器人 探索醫院藥房業務的機器人自動化",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "醫療技術公司BD(Becton,Dickinson and Company)和服務機器人公司的子公司Dirigent Robotics正在探索先進的機器人和藥物管理技術如何合作實現醫院藥房業務自動化. 公司將在12月6日至9日在佛羅里達州奧蘭多舉行的2026年年中臨床會議和展覽會上展示一系列概念。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "840e16e8de534da7b2b1"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-04T12:54:11+00:00",
+      "taiwan_focus": false
+    },
+    {
+      "id": "article-5107b9fb8e3c4d5f5d6f",
+      "title": "對機會奧斯汀COO的採訪:建立國家機器人制造中心",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "設施於2026年8月開始建設,預計該專案將在製造業和工程領域創造300至500個直接就業機會,併為整個區域供應鏈的企業創造機會. 奧斯汀設施將建立在馬薩諸塞州亞馬遜現有的機器人製造業務上,該公司稱已經制造了超過100萬臺移動機器人,供全球3",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "5107b9fb8e3c4d5f5d6f"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-04T12:25:55+00:00",
+      "taiwan_focus": false
+    },
+    {
+      "id": "article-4e18f6b46bcfad9f5ec0",
+      "title": "對Vecna機器人公司的採訪: \" 移動機器人將成為工業基礎設施的一部分 \"",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "汽車工業幾十年來一直處於工業機器人的前列,開創了後來在其他工業部門採用的許多技術和製造技術. 然而,雖然汽車自動化方面的大部分投資傳統上側重於焊接、油漆和裝配等生產工藝,但製造設施內材料的流通仍然有很大的機會。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "4e18f6b46bcfad9f5ec0"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-04T11:55:12+00:00",
+      "taiwan_focus": false
+    },
+    {
+      "id": "article-8942f102e7a4e43f07ff",
+      "title": "對AMC機器人公司CTO的採訪: \" 讓機器人走出盒子 \"",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "物理AI的迅猛發展,將兩個基本上獨立發展的技術領域——雲基人工智慧的龐大計算資源以及高度專業化的控制系統,使得機器人能夠在物理世界中執行. 確定如何在雲,當地工業基礎設施和個體機器人之間分配計算能力,正成為機器人產業面臨的最重要的工程問題之一. 奧姆龍最近達成6.75億美元協議,收購美國工業計算專家OnLogic,凸顯了這一新興市場的商業意義。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "8942f102e7a4e43f07ff"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-04T11:32:30+00:00",
+      "taiwan_focus": false
+    },
+    {
       "id": "article-8b0bc6cec828075b3bee",
       "title": "與Budde Group的機器人合作伙伴,在歐洲擴大倉庫自動化",
       "sector": "機械與金屬加工",
@@ -1513,6 +1637,23 @@
       "readable_sources": 1,
       "source_count": 1,
       "latest_at": "2026-12-04T00:08:32+00:00",
+      "taiwan_focus": false
+    },
+    {
+      "id": "article-54893c18db9074c362e0",
+      "title": "在格林維爾高階自動部件開啟新儲存器",
+      "sector": "汽配",
+      "sectors": [
+        "汽配"
+      ],
+      "preview": "Advance Auto Parts在格林維爾開設了其最新的商店,擴大了本地司機和汽車專業人員獲取零件,工具和專門知識的機會. 該公司在3050 White Horse Rd.的商店開業時,與當地官員和格林維爾技術學院的代表一起舉行了剪彩儀式,他們現場接受對學校汽車技術方案的捐款。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "54893c18db9074c362e0"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-04T00:00:00+00:00",
       "taiwan_focus": false
     },
     {
