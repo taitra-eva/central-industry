@@ -1,9 +1,135 @@
 {
-  "updated_at": "2026-12-04T01:36:50.811007+00:00",
-  "status": "partial",
+  "updated_at": "2026-12-05T00:23:41.965079+00:00",
+  "status": "ok",
   "sources_checked": 24,
-  "sources_successful": 23,
+  "sources_successful": 24,
   "items": [
+    {
+      "id": "2d10f0a08c1dd2483781",
+      "title": "股市受挫及年末交投清淡構成壓力　油價跌",
+      "url": "https://www.cna.com.tw/news/afe/202612050008.aspx",
+      "source_url": "https://www.cna.com.tw/news/afe/202612050008.aspx",
+      "source": "中央社 CNA",
+      "published_at": "2026-12-04T21:23:02+00:00",
+      "discovered_at": "2026-12-05T00:22:51.781769+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "國際情勢與能源",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "",
+      "publisher_excerpt_source": ""
+    },
+    {
+      "id": "9d21c0168e6e3fc7e353",
+      "title": "Interview with GMEX Robotics president: ‘We see opportunities to expand our robotics portfolio’",
+      "url": "https://roboticsandautomationnews.com/2026/12/04/interview-with-gmex-robotics-president-we-see-opportunities-to-expand-our-robotics-portfolio/108086/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/04/interview-with-gmex-robotics-president-we-see-opportunities-to-expand-our-robotics-portfolio/108086/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-04T17:32:42+00:00",
+      "discovered_at": "2026-12-05T00:22:51.781769+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "As robots move beyond the relatively structured environments of factories and warehouses into commercial and public spaces, their ability to understand human behavior is becoming an increasingly important area of technological development. While advances in artificial intelligence have significantly improved robotic perception, navigation and manipulation, understanding the intentions of people and responding appropriately to social […]",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "840e16e8de534da7b2b1",
+      "title": "BD and Diligent Robotics explore robotic automation of hospital pharmacy operations",
+      "url": "https://roboticsandautomationnews.com/2026/12/04/bd-and-diligent-robotics-explore-robotic-automation-of-hospital-pharmacy-operations/108075/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/04/bd-and-diligent-robotics-explore-robotic-automation-of-hospital-pharmacy-operations/108075/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-04T12:54:11+00:00",
+      "discovered_at": "2026-12-05T00:22:51.781769+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "技術發展與產業轉型",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "Medical technology company BD (Becton, Dickinson and Company) and Diligent Robotics, a subsidiary of Serve Robotics, are exploring how advanced robotics and medication management technologies could work together to automate hospital pharmacy operations. The companies will showcase a series of concepts at the American Society of Health-System Pharmacists (ASHP) 2026 Midyear Clinical Meeting and Exhibition, […]",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "5107b9fb8e3c4d5f5d6f",
+      "title": "Interview with Opportunity Austin COO: Building a national center for robotics manufacturing",
+      "url": "https://roboticsandautomationnews.com/2026/12/04/interview-with-opportunity-austin-coo-building-a-national-center-for-robotics-manufacturing/108058/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/04/interview-with-opportunity-austin-coo-building-a-national-center-for-robotics-manufacturing/108058/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-04T12:25:55+00:00",
+      "discovered_at": "2026-12-05T00:22:51.781769+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "Construction of the facility began in August 2026, with the project expected to create between 300 and 500 direct jobs in manufacturing and engineering, as well as generating opportunities for businesses across the regional supply chain. The Austin facility will build on Amazon’s existing robotics manufacturing operations in Massachusetts, where the company says it has […]",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "4e18f6b46bcfad9f5ec0",
+      "title": "Interview with Vecna Robotics COO: ‘Mobile robots will become part of industrial infrastructure’",
+      "url": "https://roboticsandautomationnews.com/2026/12/04/interview-with-vecna-robotics-coo-mobile-robots-will-become-part-of-industrial-infrastructure/108050/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/04/interview-with-vecna-robotics-coo-mobile-robots-will-become-part-of-industrial-infrastructure/108050/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-04T11:55:12+00:00",
+      "discovered_at": "2026-12-05T00:22:51.781769+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "The automotive industry has been at the forefront of industrial robotics for decades, pioneering many of the technologies and manufacturing techniques that have subsequently been adopted across other industrial sectors. However, while much of the investment in automotive automation has traditionally focused on production processes such as welding, painting and assembly, considerable opportunities remain in […]",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "8942f102e7a4e43f07ff",
+      "title": "Interview with AMC Robotics CTO: ‘Getting a robot to work out of the box’",
+      "url": "https://roboticsandautomationnews.com/2026/12/04/interview-with-amc-robotics-cto-getting-a-robot-to-work-out-of-the-box/108043/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/04/interview-with-amc-robotics-cto-getting-a-robot-to-work-out-of-the-box/108043/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-04T11:32:30+00:00",
+      "discovered_at": "2026-12-05T00:22:51.781769+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "The rapid development of physical AI is bringing together two areas of technology that have largely evolved independently – the vast computing resources of cloud-based artificial intelligence and the highly specialized control systems that enable robots to operate in the physical world. Determining how to distribute computing power between the cloud, local industrial infrastructure and […]",
+      "publisher_excerpt_source": "official_rss"
+    },
     {
       "id": "8b0bc6cec828075b3bee",
       "title": "Unbox Robotics partners with Budde Group to expand warehouse automation in Europe",
@@ -34,6 +160,27 @@
       "summary_zh": "Unbox Robotics是一家位於印度的倉庫機器人和自動分揀系統的開發商,它與德國內科技術公司Budde Group結成了戰略伙伴關係,以擴充套件其在整個歐洲的業務.\n\n該夥伴關係將Unbox Robotics的模組化機器人分揀技術與Budde集團近75年的物流自動化和系統整合經驗結合起來.\n\n歐洲目前是Unbox Robotics最大且增長最快的市場,全區域有12個活躍場所,設施分佈在義大利,西班牙,比利時,英國和荷蘭.\n\n超過70%的公司1000多臺機器人跨越現有和即將到來的裝置,\n\n這一夥伴關係將使兩家公司能夠共同開展倉庫自動化專案,特別是在零售和電子商務部門,因為那裡訂單量不斷增加,勞動力短缺,驅動了對靈活自動化系統的需求。\n\nUnbox Robotics的創始人兼執行長普拉莫德·加奇(Pramod Ghadge)說 : “ 歐洲是我們增長的核心,當我們致力於深化我們在該地區的存在時,BUDDE集團在物流技術方面的豐富經驗使得它們成為我們透過機器人技術合作實現未來防禦和自動化歐洲倉庫的完美夥伴。\n\n“我們期待著探索模組機器人分類如何為廣泛的行業服務,並透過技術幫助倉庫和終端消費者。”\n\n成立於2019年,總部位於印度浦那,Unbox Robotics開發了模組化,垂直的包裹分揀系統,由swarm智慧提供動力.",
       "summary_status": "source_excerpt_translated",
       "ai_summary_status": "generated_unreviewed"
+    },
+    {
+      "id": "54893c18db9074c362e0",
+      "title": "Advance Auto Parts Opens New Store in Greenville",
+      "url": "https://www.aftermarketnews.com/advance-auto-parts-opens-new-store-in-greenville/",
+      "source_url": "https://www.aftermarketnews.com/advance-auto-parts-opens-new-store-in-greenville/",
+      "source": "AftermarketNews",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "discovered_at": "2026-12-05T00:22:56.374602+00:00",
+      "industries": [
+        "汽配"
+      ],
+      "region": "北美",
+      "priority": "international",
+      "topic": "產業動態",
+      "tags": [],
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "",
+      "publisher_excerpt_source": "",
+      "source_content_policy": ""
     },
     {
       "id": "4028cfda66d766d00d31",
@@ -244,6 +391,27 @@
       "summary_zh": "Cenotian是一個為機器人產業開發金融基礎設施的創業者,已經籌集了4800萬美元的種子前資金,幫助機器製造者承擔更多的專案,製造商加速全歐和美國的自動化.\n\n融資回合由Plural領導,由股本和債務組合組成,將用於擴大Cenotian的團隊,推出其AI動力承銷平臺,併為工業自動化專案融資.\n\nCenotian於2026年4月由Patric Hellermann和Shub Bhattacharya創立,旨在解決工業自動化的重大障礙 — — 獲得融資。\n\n定製的機器人系統和複雜的工程要求可能使傳統放款人難以評估自動化專案的技術和商業風險。\n\n機器製造者還常常必須在收到客戶付款前幾個月支付裝置和工程費用,這限制了他們開展額外專案的能力。\n\nCenotian的平臺將AI動力承銷與工業專家進行的技術驗證相結合.\n\n該平臺評估擬議的機器人系統是否能夠滿足製造商的生產要求。 Cenotian公司隨後為已核准的專案提供資金,使工程公司能夠提前收到付款,而製造商則將自動化費用分期支付。\n\nCenotian的創始人Patric Hellermann說 : “ 我們正在為機器人建造市場製造器,以便將資本重新投入工業,並加速整個歐洲和美國的自動化,因為硬體不再是瓶頸;部署就是瓶頸。 ”",
       "summary_status": "source_excerpt_translated",
       "ai_summary_status": "generated_unreviewed"
+    },
+    {
+      "id": "cde046c0506f1cc544f0",
+      "title": "打造安全可靠Physical AI 跨越機器人全生命週期",
+      "url": "https://www.ctimes.com.tw/Physical-AI/機器人/2612031954EX.shtml",
+      "source_url": "https://www.ctimes.com.tw/Physical-AI/機器人/2612031954EX.shtml",
+      "source": "CTIMES",
+      "published_at": "2026-12-03T00:00:00+00:00",
+      "discovered_at": "2026-12-05T00:22:56.374602+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "region": "台灣",
+      "priority": "taiwan",
+      "topic": "產業動態",
+      "tags": [],
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "",
+      "publisher_excerpt_source": "",
+      "source_content_policy": ""
     },
     {
       "id": "acb5adad2f165ec23934",

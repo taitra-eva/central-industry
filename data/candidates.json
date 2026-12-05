@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T01:54:09.152157+00:00",
+  "updated_at": "2026-12-05T00:24:15.658605+00:00",
   "retention_days": 30,
   "items": [
     {
@@ -1434,6 +1434,24 @@
       "excerpt": ""
     },
     {
+      "id": "3e32625c07e7e28668cd",
+      "title": "ICC Chief: New US Tariffs Unlikely to Spark Broader Trade War - Global Trade Magazine",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUXhFcDJqSUhfem5TZUxTdkhCWmdLTVY4aHZUVGR2c3o4Sm1sc3Fna18yMGo3SXNFMHFLWU4wazNfSkpTN0FOTkRSQ2lIcFl5YXA0S1U2ZWpnOXhQRkVwTlNqZmVMLVVGSWNyVkdVZTZ4RjBYVkhzOHBHYkZQV0Z0eWdDY0FFcjV5Wk9la3hhNERWY2p4QlBR?oc=5",
+      "source": "Global Trade Magazine",
+      "published_at": "2026-12-02T10:35:24+00:00",
+      "discovered_at": "2026-12-05T00:23:41.965079+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "北美",
+      "language_hint": null,
+      "topic": "政策與貿易措施",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
       "id": "536a56aac6c6bbfffadd",
       "title": "Tariff-ied! – USTR Proposes Wide‑Ranging Section 301 Manufacturing Overcapacity Tariffs - The National Law Review",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTk5yaWpoTDhKXzc5ZVJfRzhCU2lDWnpzcjVDRXB1OHE0SHdLNVdPNW5IelJJTUc3T1lCZDdOM1RIMXhwQXhXWGxEVkxVV285REZ0NkFPQWRLVEF1dnZhcWpONkFuWTlKZHBIMXJPZjRqNTlzXzhQbEtOODdiMG4zZ3dyNGpyQlhvUVlzSDhQSld1bEUzdTl6cXlVM2xnTk02dUZIaUZiRG5yc3pIWWfSAbMBQVVfeXFMTWt3LTE1MHlJa0x4NTRsUWNLeFVnam14eGJaSkYtaDI4WXBoeTdjNzQtMXlMSjVSWTVXZmY0SU5GTWQ2T3d0X1VMekZLUklCYmVDdjFoLTF1SjRkZ09yTElkbUhkUmhBeWUwSFp6MkNCRGNWT2NsYkRWQzBUeDd4MFlBRC1hYnAzTGd6MmtHdDBmNEdSbUZmNmVWajlOemQyYjVSaU9jOEI3RGNzN3hYSUxFSk0?oc=5",
@@ -1475,7 +1493,7 @@
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNlEtV2tBc1NFNEljeWxmUHZuaEVCVUw5S1hia2g1M2xrbVhCa280cXVRYnBSekdVOVZJUkRKd08xcnQ4Wmp4Tll3OHJZTTJTTm5QSldhZ3prS0RyclAxd0dPcTliUzlMT0RzWEcyelp2R2J1aS1nVGpKMjkzOXFncWFTVTF5bGFmNlBoUVBIa3pPanE4aExTeUZkUk5FdnpBRXlsdF9GYUFuYjJFT0xOdlFVTHQtZDFEaFZNX082X3BCdERlb0dIVmk5Sms?oc=5",
       "source": "Robotics & Automation News",
       "published_at": "2026-11-26T11:59:22+00:00",
-      "discovered_at": "2026-12-04T01:36:50.811007+00:00",
+      "discovered_at": "2026-12-05T00:23:41.965079+00:00",
       "industries": [
         "無人載具及機器人"
       ],
@@ -1534,12 +1552,30 @@
       "translation_method": "argos_offline_machine_translation"
     },
     {
+      "id": "707a36efa2e778fb43cb",
+      "title": "Bicycle Derailleur Market Size, Forecasts Report 2026-2035 - Global Market Insights Inc.",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9fZ1ZRSW9pcFFydlJrdllONnhZZTVxSFhZUmhxakcyR3R1WDc1NF9mdnVaZ1F0RnZVOGVycFA4VGpYd00yZ2RRR1licldXaFN0YmduRzNnYWNvLUZaeERabHdmb2RpdXBwS3JBdWtTYzZ2SVVBOGVyYndB?oc=5",
+      "source": "Global Market Insights Inc.",
+      "published_at": "2026-11-24T04:01:37+00:00",
+      "discovered_at": "2026-12-05T00:23:41.965079+00:00",
+      "industries": [
+        "自行車"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "北美",
+      "language_hint": null,
+      "topic": "市場需求與景氣",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
       "id": "bdac44cc8300f4ddff49",
       "title": "Skydio Expands Autonomous Drone Fleet with Fixed-Wing F10 Lightrunner (Video) - Thomasnet",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xLWxiNTVoaUlrUHpwMncxTnJKazJoYjBFLUVIZGZtNk5EM203Nm0xOVN0ZkRuU3ZfY2F3Wm1yUV9vNTJaOHNQelk4NVNodC1ZanhJM0NDZEJ4RTg0b0ROd1NvaGZDREEzeGc?oc=5",
       "source": "Thomasnet",
       "published_at": "2026-11-23T21:59:10+00:00",
-      "discovered_at": "2026-12-04T01:36:50.811007+00:00",
+      "discovered_at": "2026-12-05T00:23:41.965079+00:00",
       "industries": [
         "無人載具及機器人"
       ],
@@ -1557,7 +1593,7 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOam5neDVGWjhMYkJkaW1hTkN2VGNlTGlLdm02VEQzSmxSdFlZempsTXJSNjVEb3k3Z2tudVZRZXNQZjRIYkpIdW40VUN1V1hUb2ZYdE1GeFo0UE9faGl3M29IbWpHQWF3VFZsdFNscGFtYWx1R0pUMnZhb1pHRmxfcUlIZ1JTU3Z5aFZLelBJekVNbk1KWHRkUlM3Q3BmNDVZbWg3ZmtkSkg3RDNN0gGsAUFVX3lxTE5qbmd4NUZaOExiQmRpbWFOQ3ZUY2VMaUt2bTZURDNKbFJ0WVl6amxNclI2NURveTdna251VlFlc1BmNEhiSkh1bjRVQ3VXWFRvZlh0TUZ4WjRQT19oaXczb0htakdBYXdUVmx0U2xwYW1hbHVHSlQydmFvWkdGbF9xSUhnUlNTdnloVkt6UEl6RU1uTUpYdGRSUzdDcGY0NVltaDdma2RKSDdEM00?oc=5",
       "source": "The Drone Girl",
       "published_at": "2026-11-23T21:11:05+00:00",
-      "discovered_at": "2026-12-04T01:36:50.811007+00:00",
+      "discovered_at": "2026-12-05T00:23:41.965079+00:00",
       "industries": [
         "無人載具及機器人"
       ],
@@ -1878,6 +1914,24 @@
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article"
     },
     {
+      "id": "cca44549a0b64cea9687",
+      "title": "智能載具衍生基礎建設商機 - CTIMES",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBoNXhMOVhKNEt3c0I1VGpwbWxpTmdFU1ZvbnJwWVJTamJ6dEZWeV9FMEpTYXY0WWUzSzNjT0lFNUh0QXhaRUcycm5wdkZzQmVXRUpwV01DaV9fS1RFOEdXRnhTRVU1d1ZmaHRTZk9IWVZaS0Q3?oc=5",
+      "source": "CTIMES",
+      "published_at": "2026-12-03T15:53:34+00:00",
+      "discovered_at": "2026-12-05T00:23:41.965079+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "taiwan",
+      "region": "台灣",
+      "language_hint": null,
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
       "id": "35bb6413f3d67816875a",
       "title": "電子產業社群平台- 元件、次系統、自動控制 - CTIMES",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeHkwN19DZG5iSEZpWFhaQjdRVzdmN3A5MThydFRvZXRSU2RTekhObzJxZzB2ZVFvdXR4dVFlN3NFY2RBZFZjU2YwUzFONFFQOHpGVXZwc1l6Zks3aUhFek9OSUJ3d3pHWDZxa1VkbU5MZk14SVRjby1lLWxWQTkxYkhCSkxJcy11RU1WVml3ejlZTzduMjc1NzBBcUZDSjQ5YUJYaC1OcVRVMjEz?oc=5",
@@ -1896,12 +1950,66 @@
       "excerpt": ""
     },
     {
+      "id": "95d91704e57d1350f794",
+      "title": "TSMC Groundbreaking: How Manufacturing Has Changed Across US Under Trump - Newsweek",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObUxVV29neTJlUl90YURqZlp6ZTdKcVozMjNPcHEtX2N6a2wtOHllZFNKTl9BbHFlSGZJWGIwY2R5TlMteXNXV1R4RmFJQXlVMUthNEYybmthVVZTeG15cWxNT3dzOEJmeXN6YmFYcDQ3RGtFTnBNdUpZWWRIUFByV29NX1FLOHU1aGNJd3RyNDdhZnJ3MDY4RGE1VTlUUGN1SjFpZnV6Ql8?oc=5",
+      "source": "Newsweek",
+      "published_at": "2026-12-04T20:24:00+00:00",
+      "discovered_at": "2026-12-05T00:23:41.965079+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "北美",
+      "language_hint": null,
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
+      "id": "119079d8cc81044191e5",
+      "title": "Trump’s tariffs have a congressional Achilles’ heel - The Hill",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUnBZamhsVDhBMkJBRC1iU2U2aE52VzZ3Z29JT0tudHFaejUxeWJMdkdwR3dYUTF5X2FxbUN3Q3ZkdzJlR3EtNWpVVjNoSjJ5NktPNGdINU44WlFxem1wUVNrM0tZdXh5NlFWdHl2NDZVSmJOcnpHMHdiR1o0RU5qLXoxMGE4SnMzelBYTHA4Z3PSAZYBQVVfeXFMT1dvSTg0Z1Z5RlZScHVtcmpNcVJudXlEUVktOTFJWHFHcTktZUFmaUxWSW55VnBwcXpCZndBNFViZlZoR2ZLeXlTcmp5bzFuUzYtLTVrSHpNR3hLa05sSFE4SGFCTTNaSm9qOXIyOEpQS2ZTdjhOdWF3RnFNekdWTFMtbUxKdDI3RGl4NVJmLS1jOWp2cE5B?oc=5",
+      "source": "The Hill",
+      "published_at": "2026-12-04T15:00:00+00:00",
+      "discovered_at": "2026-12-05T00:23:41.965079+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "北美",
+      "language_hint": null,
+      "topic": "政策與貿易措施",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
+      "id": "fe7a3f95ce03d89a3d36",
+      "title": "Manufacturers’ Outlook Survey Reveals Widespread Cost Pressures - National Association of Manufacturers - NAM",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbTB0dFh2Q253ZkQtb2JDZWpBOTk1SU92c1VKcmVxdXRLSnNnZVU5UGVkazJ3Nm5pYTNWbUtEUGt6M3FDRVl4c0x3Umx1WUJHRkM2MjE0cTlLLTBBT0RScFZjY2pjOHBmbXl1Rlo4RWhVcGxIazByTTBMY3JqYjNfN1dZWEVWUQ?oc=5",
+      "source": "National Association of Manufacturers - NAM",
+      "published_at": "2026-12-04T14:39:30+00:00",
+      "discovered_at": "2026-12-05T00:23:41.965079+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "北美",
+      "language_hint": null,
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
       "id": "349cec2ad3a5df0bcc4a",
       "title": "自動車部品・ベアリング業界の統合とカーブアウト史 NSK×NTN連携・ユタカ技研・車体シール統合 - RAXUS INC.",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbXdZMFRtUzROTUZsTzVranIwYVhhY2dnV2kyODlUNWtyM1IwS0FRRFZSbGdUVkUtakU5N3RZQ3VaR2l3UkF4bnMzRzNVTWVCZnBzYkhhekFTVUo1Qk40a1lyeGdUQjlKeDVNUUU3NDRIRUhnRkZ5bXJ5MFR1MlpvcVVxM292NEtS?oc=5",
       "source": "RAXUS INC.",
       "published_at": "2026-12-04T00:00:00+00:00",
-      "discovered_at": "2026-12-04T01:36:50.811007+00:00",
+      "discovered_at": "2026-12-05T00:23:41.965079+00:00",
       "industries": [
         "汽配"
       ],
@@ -1914,12 +2022,30 @@
       "excerpt": ""
     },
     {
+      "id": "b105be8faedb16f246b7",
+      "title": "How America’s solar industry is reacting as big new tariffs set in - Canary Media",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOallHUFB1Zmk4bTg2QTRoMHhxVVZhOWVOVGhtZzFDeV84VGJ2ZEg2WWx2M3BQTUg1M21UcGY5aWctc3hiaklZeldvNWFaODF0cUpPR0xJRlNBZXBWNGRaSFVjazB6RGhxQjhmcF96UGFWS1gxcktVWTJBakxUeHYxdnc1UQ?oc=5",
+      "source": "Canary Media",
+      "published_at": "2026-12-03T22:00:00+00:00",
+      "discovered_at": "2026-12-05T00:23:41.965079+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "北美",
+      "language_hint": null,
+      "topic": "政策與貿易措施",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
       "id": "39eb8313ad7f0a7da69c",
       "title": "Reshoring Manufacturing and Building a Resilient Supply Chain - The National Law Review",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaGo2Y1Q0SnVUZWg1WTlSbU5oY3pwT2Z5cTZKU2xaVDlLYTNNM2ttOEJ3VWZtTmhCSjl4THlpdHJRWHJhMXowWFR4SGc5dG4ySF9sbF9QM2MzdUN3VW1JcGdubGM1QTQ2OHlFTDVMRkc1NFZkeDdOazVGYXczYXM0WGFheXo2RVgxTkVYX2lERkZoZ0tuZVZv0gGcAUFVX3lxTE15NGVFLVQ2S3d6aEE2M3RVX0JrcTlidVk1b280aTUwT1ZIRXRkT1Jva3VOTm9idzd3WWZ3dVloRlp0RFVlOGdFWU5Nb09NR09zcGtRSVZCamVDVlJsOFpwZTVwTVdGMll6SE5BY0hESFpjd000Q2RvdEYtV2RNRWhYbTI5SUozTzdNTXIyaVVQTWVLbVhWbjVTbzFUTw?oc=5",
       "source": "The National Law Review",
       "published_at": "2026-12-03T20:27:43+00:00",
-      "discovered_at": "2026-12-04T01:36:50.811007+00:00",
+      "discovered_at": "2026-12-05T00:23:41.965079+00:00",
       "industries": [
         "總體情勢"
       ],
@@ -1984,6 +2110,24 @@
       "topic": "產業動態",
       "access_status": "not_verified",
       "excerpt": "CEA publishes 2026 Sector Report as UK retains its position as Europe’s leading construction equipment producer Rail Business Daily"
+    },
+    {
+      "id": "3448f050ef3e5bc8613a",
+      "title": "UBS Raises Valeo to Buy, Citing Cost Controls and AI Data-Center Cooling Potential - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVTdGNzlrY2ozUFlYbGRjY3F2TW8xTWtub0hzWW5oTjRBWjdGUm5UOHNBc2F0R3pRTUtkS2ZJVkY2UGxYb1RQamJuX2VvcGdGMjkzSzlBUXhxQ3UxYlBydHdFcGM4XzZWVHI5bmZCMEI3a0xGVnU2dGxrZktyMzlzeHhQRVRZam1kS0U3VU44Q0pCZV90cUhZUG1FMmhwZkJwUE4zLV9BQnZRdkYwR0RVWlpSbUh6ZVV2Z3dCempsamgzRHhCMWtkZnpjcVBpZGVpdlU2MU5rNXM2Wk9B?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-03T08:19:11+00:00",
+      "discovered_at": "2026-12-05T00:23:41.965079+00:00",
+      "industries": [
+        "汽配"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": null,
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": ""
     },
     {
       "id": "7058b8931363ca4b83ae",
@@ -2099,7 +2243,7 @@
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORzRyZ3NrTmpsdFBNMnB4dkdaWU1hOG8zS2lIalQ1WWo0bzVwODkyRGZaa2ZfbmlleGN5MWxfTzdGbmhKS0dsckFqLVhBdFJmWFE5V1pKZ1Z2QmFrbldyeGIwTDJ5T1RYejdkbDhUdWxfLXBidV80cnNEOUdmcENYTWp5dElhbHh4UGZNVmE5Y3ZIX21zR3ZXSlRCYWFBaU5jcXN6QW9HdG9LbHdnMWYxNTJfeHg3SUVUVl91U3BySVVDWnVsN0E?oc=5",
       "source": "PR Newswire",
       "published_at": "2026-12-02T13:01:00+00:00",
-      "discovered_at": "2026-12-04T01:36:50.811007+00:00",
+      "discovered_at": "2026-12-05T00:23:41.965079+00:00",
       "industries": [
         "手工具"
       ],
@@ -2118,6 +2262,24 @@
       "source": "pv magazine Global",
       "published_at": "2026-12-02T11:06:19+00:00",
       "discovered_at": "2026-12-04T01:36:50.811007+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "北美",
+      "language_hint": null,
+      "topic": "政策與貿易措施",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
+      "id": "42075663276b5291639f",
+      "title": "Trump claims his tariffs have bought trillions of dollars into the country in late night rant on economy - The Independent",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYlVRc2xrclY2ZXFLR2tZbFU4cklBQ1FEX084VDdlM3VXTldwU21oOUtJaVBTcllOSk0yWG5ZczhqdVZXanp2b3F1NUZOMmxteERlRWxCRlA0VHd0Nm1iQzI1YzF0d1VNRVBMUUxiNVpRSEpXc3l6SmdyUlhpRGFCSHdNazF5V3ZQUkh0MTh1TllzX2lEWU9DaDlVN2dnd19XUEpiNGNPYzkzTDRocVprc2JwdkI?oc=5",
+      "source": "The Independent",
+      "published_at": "2026-12-02T10:04:00+00:00",
+      "discovered_at": "2026-12-05T00:23:41.965079+00:00",
       "industries": [
         "總體情勢"
       ],
@@ -2238,6 +2400,24 @@
       "excerpt": ""
     },
     {
+      "id": "dabd7b80093a9db1ae64",
+      "title": "AI Demand Lifts Eurozone PMI to 53.0, a 54-Month High - shattered.io",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZUNfOURKeFN6Q1ZfMTlYUlp6S3pTRGl0V2NodWZpSHhSVklEWUduUVJma2dxMUxkQTA2SWZvNEtTZktEdHpsWElwek5PR0NxNUc0SmcwNDZqdUNZV181SnhHa2JsQzVjNGZQR1oyT0NJeTZuMzVTVy15NW1yLWp0YW1DdjRLYVJQTVh0NGdaczVGc1dnWE9NbXU3RUh3cnM?oc=5",
+      "source": "shattered.io",
+      "published_at": "2026-12-01T16:50:28+00:00",
+      "discovered_at": "2026-12-05T00:23:41.965079+00:00",
+      "industries": [
+        "機械與金屬加工"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": null,
+      "topic": "市場需求與景氣",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
       "id": "77afa4fa0479762dda07",
       "title": "Africa’s richest country takes the lead in advanced manufacturing as an aerospace company installs Africa's first robotic metal-printing system - Business Insider Africa",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORnItUF9jN2MwX2JpVXQ0RVVpczVmMXViNE1QcjQ5dGFQSFJicHI3OUFVQTFBMWFqYVVlVEQzNmFHdTRYV18xcXVmWHctWmZRNEE0bEhUYXJJUEJ3UkpEQWJqczZDTGdpcEx6Z0pmS3BiNVFwUllmWVZ6cWx3ajMwWi1qcFluNUZhNkRERjNvQ3N0bVF1N0NaNmhBT3ZhcXJqTG9MNms5Y1dlN2MwUmNMNVRfUkY4WVliMnAxb0VFdHpRbTFhQ050eFRfR19xNUd3MXc5V09tTnh1UQ?oc=5",
@@ -2261,7 +2441,7 @@
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQelJoaVpWc243azU5S0M4R3g4bkNkTkFPZ1BmMUQ3ajdmbHJnTDRUVWUwckxIU0VEaXZfR1JKZWxvZl9GNzNGYWEwNlFSRV9PZ3VwVW1XMnRRejItaGlfOUlrc1JNcWRvb0ZlQmNtQ25HaFNWN1lTM0hZMUVqVW9mQzhxZkFPVlNoZUE?oc=5",
       "source": "Yahoo Finance",
       "published_at": "2026-12-01T15:14:27+00:00",
-      "discovered_at": "2026-12-04T01:36:50.811007+00:00",
+      "discovered_at": "2026-12-05T00:23:41.965079+00:00",
       "industries": [
         "總體情勢"
       ],
@@ -2287,6 +2467,24 @@
       "priority": "international",
       "region": "歐洲",
       "language_hint": null,
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
+      "id": "d742219b1dc3cf85de23",
+      "title": "レポートオーシャン株式会社プレスリリース :日本オートバイ用タイヤ市場、2035年に4億30万米ドルへ拡大｜CAGR - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaQlRLMlF1dW43dF9XcjhMRC0yLUZUUzdLQUZMWnQwY2swcmZpZEljRW9tRG1vRmVONm5VSUdtMUxZUWMyeXhPdDQ3dnItS0R3UFJkX0Z1LW5iTEJMX2FOZ2Y1Sk1JUlJNUlowdkpncl9PYklXOHc?oc=5",
+      "source": "ニコニコニュース",
+      "published_at": "2026-12-01T07:36:23+00:00",
+      "discovered_at": "2026-12-05T00:23:41.965079+00:00",
+      "industries": [
+        "自行車"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "亞洲",
+      "language_hint": "ja",
       "topic": "產業動態",
       "access_status": "not_verified",
       "excerpt": ""
@@ -2387,7 +2585,7 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQazhyZm54RHJHbXdNamg1QmVCSktkbkNsMEFsRi1vRk4yeDJmWFFvTWNsRDJjYTgyTHp3QzlRcWU5YXdvdFFmWDAwZEU3VW04a2VWNWt4MThkTWJycTktNmxfdEpTVXNKeUJuZk9kUTJYNVd3cnYwY05BZm9ObmVrVXotVFp0Z2FGSDFpag?oc=5",
       "source": "Aerospace Manufacturing magazine",
       "published_at": "2026-11-30T14:50:53+00:00",
-      "discovered_at": "2026-12-04T01:36:50.811007+00:00",
+      "discovered_at": "2026-12-05T00:23:41.965079+00:00",
       "industries": [
         "無人載具及機器人"
       ],
@@ -2405,7 +2603,7 @@
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xUVpyNWV6OHFDSmZPcmJCamVCekxVbE9EM28zeHZ5YllrM01hWUpIZG5LMTh0eEY5eTd3WjVoS0NyMVA1SDc5Uk5uZw?oc=5",
       "source": "くるまのニュース",
       "published_at": "2026-11-30T11:10:00+00:00",
-      "discovered_at": "2026-12-03T01:25:09.780161+00:00",
+      "discovered_at": "2026-12-05T00:23:41.965079+00:00",
       "industries": [
         "汽配"
       ],
@@ -2454,12 +2652,30 @@
       "excerpt": ""
     },
     {
+      "id": "643ee61b1ff607940ec1",
+      "title": "社説（１１月３０日）車部品共通化方針 中小企業に具体策示せ - 静岡新聞DIGITAL",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zTmFCcmJZclh5ejVpQ2ZPaG9fMHRBdlIxUXliaDlvREpOT1g1ZXpoUEJZaUUxVGhvVGRiTkRMelNRdVdnMU9rUVgzWFlFZw?oc=5",
+      "source": "静岡新聞DIGITAL",
+      "published_at": "2026-11-29T20:00:00+00:00",
+      "discovered_at": "2026-12-05T00:23:41.965079+00:00",
+      "industries": [
+        "汽配"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "亞洲",
+      "language_hint": "ja",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
       "id": "85b1834e19cc00b933bf",
       "title": "なぜ「日本のバイク」は世界を制覇できたのか？ 戦後20年で生産300万台！ 航空機技術者が築いた驚異の量産力 - au Webポータル",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCVHl6S2FaVW9rVHg2eGFjNHhtT3NrLXRMdWg0cXBWY0hLdXVKRjloaE5IdjNEQ3lNY3UtWmxTQ0ZucXVfUWZMM2RxZFZjYXdDbUU4Z1YzMHlEbmxiWkdLYWQ5bWYyN3JBVHJJbGZR?oc=5",
       "source": "au Webポータル",
       "published_at": "2026-11-28T11:51:00+00:00",
-      "discovered_at": "2026-12-02T01:07:32.462115+00:00",
+      "discovered_at": "2026-12-05T00:23:41.965079+00:00",
       "industries": [
         "自行車"
       ],
@@ -2477,7 +2693,7 @@
       "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE04Mm9CSk53LXdna1MxNVJhcnJ0ZXNNWmFXX1Yzdk5iRWRjU0VBeUtMZ2dYWFdtRFNKSDRORQ?oc=5",
       "source": "マイベスト",
       "published_at": "2026-11-27T15:00:00+00:00",
-      "discovered_at": "2026-12-02T01:07:32.462115+00:00",
+      "discovered_at": "2026-12-05T00:23:41.965079+00:00",
       "industries": [
         "手工具"
       ],
@@ -2513,7 +2729,7 @@
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56b3ZYQjV0bG5YOXBRMGtmalM0c2VLY3E4ajg2Z3FJWnJFWGd4bUdTZEtmUXNNLU9WMzQ0Y01rdzVqMFNSeS1IWGNkZndLNmt6TjhudkhpT3NkYlloeFhPWGo1NlNYV01ISjhWcg?oc=5",
       "source": "日本経済新聞",
       "published_at": "2026-11-26T20:00:00+00:00",
-      "discovered_at": "2026-12-04T01:36:50.811007+00:00",
+      "discovered_at": "2026-12-05T00:23:41.965079+00:00",
       "industries": [
         "汽配"
       ],
@@ -2531,7 +2747,7 @@
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORWNpMmdTQkdPQzJqTHdDdkhOZ0R4eGZCNWthYjl0d3pnVENRQW9KU0xZbkNXRER6aVVVLWV4ejJ2VGdKWnQ5ek9WS0FYNEdVTXd0bEZIazBfYWZHV1FIZHNPamFqRWdkSTNJVEJZS08zbVJPcGxpTFlNS3JEbmo2cV95MjhhNXBsYXBHd2hxbkVaUFVHOHdaWFFIOWVDVmJLeXZyV1ZxLWZTMmVkWFE2X19YVFctQU1KOENqUmlvSEhwZVZEdEE?oc=5",
       "source": "ETMM",
       "published_at": "2026-11-26T10:52:40+00:00",
-      "discovered_at": "2026-12-04T01:36:50.811007+00:00",
+      "discovered_at": "2026-12-05T00:23:41.965079+00:00",
       "industries": [
         "機械與金屬加工"
       ],
@@ -2548,8 +2764,8 @@
       "title": "EUがハイブリッド車の緊急輸入制限を12月発動へ。日本製HV・自動車部品業界への影響は？ - MSRweb",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9aS2YzYWtPMVl4LTJzRlJILWFxQ1ZTZ3N1UFRqZFhtT3JrMmpubE5SUkFHWnlfYXZodFdSVnJnRGs4Q0htcVdF?oc=5",
       "source": "MSRweb",
-      "published_at": "2026-11-25T03:07:18+00:00",
-      "discovered_at": "2026-12-04T01:36:50.811007+00:00",
+      "published_at": "2026-11-25T08:00:00+00:00",
+      "discovered_at": "2026-12-05T00:23:41.965079+00:00",
       "industries": [
         "汽配"
       ],
@@ -2567,7 +2783,7 @@
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUkViVW13VzViWDc4U0dtV2NTdVhYT055U1FYdHBHR0hic0xfQm1wcGU3VXBJTHJoNWFzMDdjbGNkTFdTZGQ3V3E0Wmhna0YwN0QyRFNsajVrSFBEaWFwQk9FNHdmUlBYLUY5dVBlNGZMOURWbHpLWTV5dlo0Q0tmOV9Db1h5N1U?oc=5",
       "source": "Reuters",
       "published_at": "2026-11-25T00:51:00+00:00",
-      "discovered_at": "2026-12-02T01:07:32.462115+00:00",
+      "discovered_at": "2026-12-05T00:23:41.965079+00:00",
       "industries": [
         "無人載具及機器人"
       ],
@@ -2585,7 +2801,7 @@
       "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPOWpQa3RXM0lDaDVzc0EzTDhXd2tfNHdvMGtJVGxZdnY4clVQdXVOaWNZTXo2ZmhiVnBMbWVCNm5NZ3RUNVBFa2xIbVpLamxQdUtkZDlxYkEwM0pZZWl5T1JudXh0WFlieGwyOVZQUldHZXN2SkNVYWNZTEk3UnVCd1huOWQxbE5BTzgwdEo4c0tyUWIycGl0WTZpeEgwUE9FV2dWaHowbjNkYW5PT2ZwRGpOaXNMUlNlMVNxX1NXNGtSQTdpdFRpNTdQYXNBYzFWaW1mMlFsMjhGbEFxUnlmZzZkcDlIYWk4eE9UX2JmR21WbnJrY05LV0k4SHM5Wk5hS183M2pvMFZXRzNsRmFOQ09QQWQydw?oc=5",
       "source": "Morningstar",
       "published_at": "2026-11-24T14:00:00+00:00",
-      "discovered_at": "2026-12-04T01:36:50.811007+00:00",
+      "discovered_at": "2026-12-05T00:23:41.965079+00:00",
       "industries": [
         "無人載具及機器人"
       ],
