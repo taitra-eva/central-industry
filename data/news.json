@@ -1,9 +1,51 @@
 {
-  "updated_at": "2026-12-05T00:23:41.965079+00:00",
+  "updated_at": "2026-12-06T00:10:57.508832+00:00",
   "status": "ok",
   "sources_checked": 24,
   "sources_successful": 24,
   "items": [
+    {
+      "id": "d8f938ad095525b40f56",
+      "title": "中油：12/7起汽柴油價格不調整　累計吸收逾370億元",
+      "url": "https://www.cna.com.tw/news/ahel/202612050177.aspx",
+      "source_url": "https://www.cna.com.tw/news/ahel/202612050177.aspx",
+      "source": "中央社 CNA",
+      "published_at": "2026-12-05T09:15:15+00:00",
+      "discovered_at": "2026-12-06T00:09:58.854990+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "國際情勢與能源",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "（中央社記者呂晏慈台北5日電）台灣中油公司今天宣布，12月7日凌晨零時起至12月13日晚上12時止，汽、柴油價格維持不調整；統計2月28日至12月6日執行專案平穩各項措施期間，汽、柴油合計擴大吸收約新台幣370.7億元。",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "b54aa50945c496208df1",
+      "title": "台灣出口成長寫下最長紀錄！從AI訂單到關稅變數 2027年三大看點",
+      "url": "https://www.ctee.com.tw/news/20261205700012-430104",
+      "source_url": "https://www.ctee.com.tw/news/20261205700012-430104",
+      "source": "工商時報",
+      "published_at": "2026-12-05T08:06:30+00:00",
+      "discovered_at": "2026-12-06T00:09:58.854990+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "政策與貿易措施",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "根據財政部海關進出口貿易統計，台灣出口在年增率從2023年11月開始由負轉正，截至2026年10月已寫下連續36個月正成長的史上最長上升週期。2025年3月出口達495.7億美元，年增18.6%，正式超越2022年疫情紅利時期的歷史高點。2025年5月至8月受惠AI伺服器放量與對等關稅生效前的備貨效應，出口金額連續四個月創下歷史新高。 同年10月出口跳升至618億美元，11月進一步推升至",
+      "publisher_excerpt_source": "official_rss"
+    },
     {
       "id": "2d10f0a08c1dd2483781",
       "title": "股市受挫及年末交投清淡構成壓力　油價跌",
