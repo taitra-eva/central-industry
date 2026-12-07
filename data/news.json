@@ -1,9 +1,102 @@
 {
-  "updated_at": "2026-12-06T00:10:57.508832+00:00",
+  "updated_at": "2026-12-07T00:14:33.200293+00:00",
   "status": "ok",
   "sources_checked": 24,
   "sources_successful": 24,
   "items": [
+    {
+      "id": "f9dc307937afe1d3f837",
+      "title": "川普再提關稅 未赴美設廠最高課徵300% 三星、SK 海力士壓力大",
+      "url": "https://money.udn.com/money/story/5599/9923895",
+      "source": "經濟日報",
+      "published_at": "2026-12-06T16:00:00+00:00",
+      "date_precision": "itis_index_date_not_original_pubdate",
+      "discovered_at": "2026-12-07T00:14:01.711483+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "region": "台灣",
+      "topic": "政策與貿易措施",
+      "access_status": "not_verified",
+      "discovery_source": "ITIS 每日重點新聞",
+      "tags": []
+    },
+    {
+      "id": "f8fce525a9f505dc7ff3",
+      "title": "川普：未在美設廠 最高300％關稅",
+      "url": "https://udn.com/news/story/6811/9923902",
+      "source": "聯合新聞網",
+      "published_at": "2026-12-06T16:00:00+00:00",
+      "date_precision": "itis_index_date_not_original_pubdate",
+      "discovered_at": "2026-12-07T00:14:01.711483+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "region": "台灣",
+      "topic": "政策與貿易措施",
+      "access_status": "not_verified",
+      "discovery_source": "ITIS 每日重點新聞",
+      "tags": []
+    },
+    {
+      "id": "a8d6cc0337286e847731",
+      "title": "茂林揮軍CPO、機器人 董座李滿祥預告明年營運向好",
+      "url": "https://udn.com/news/story/7252/9923606",
+      "source": "聯合新聞網",
+      "published_at": "2026-12-06T16:00:00+00:00",
+      "date_precision": "itis_index_date_not_original_pubdate",
+      "discovered_at": "2026-12-07T00:14:01.711483+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "region": "台灣",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "discovery_source": "ITIS 每日重點新聞",
+      "tags": []
+    },
+    {
+      "id": "bf0d72e60282f50a0369",
+      "title": "MassRobotics partners with ClimaTech 2027 to advance robotics in climate technology",
+      "url": "https://roboticsandautomationnews.com/2026/12/06/massrobotics-partners-with-climatech-2027-to-advance-robotics-in-climate-technology/108157/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/06/massrobotics-partners-with-climatech-2027-to-advance-robotics-in-climate-technology/108157/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-06T03:21:14+00:00",
+      "discovered_at": "2026-12-07T00:13:31.080343+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "MassRobotics has partnered with Forge’s ClimaTech to develop a dedicated conference track exploring the role of robotics and physical artificial intelligence in addressing climate challenges. The Climate x Robotics track will form part of ClimaTech 2027, the flagship conference of Boston Climate Week, taking place May 17-18 at the Boston Center for the Arts campus. […]",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "12bcc22c436c6796b2c4",
+      "title": "Agility Robotics CEO Peggy Johnson to keynote CES 2027 as robotics takes center stage",
+      "url": "https://roboticsandautomationnews.com/2026/12/06/agility-robotics-ceo-peggy-johnson-to-keynote-ces-2027-as-robotics-takes-center-stage/108140/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/06/agility-robotics-ceo-peggy-johnson-to-keynote-ces-2027-as-robotics-takes-center-stage/108140/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-06T02:13:28+00:00",
+      "discovered_at": "2026-12-07T00:13:31.080343+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "Peggy Johnson, CEO of humanoid robot manufacturer Agility Robotics, will deliver a keynote at the CES 2027 Leaders in Technology Dinner, as the annual technology exhibition expands its focus on robotics and physical artificial intelligence. The invitation-only event, scheduled for January 7 in Las Vegas, will bring together policymakers, technology executives, entrepreneurs and media representatives. […]",
+      "publisher_excerpt_source": "official_rss"
+    },
     {
       "id": "d8f938ad095525b40f56",
       "title": "中油：12/7起汽柴油價格不調整　累計吸收逾370億元",
