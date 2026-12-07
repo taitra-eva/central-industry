@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T00:37:27.224582+00:00",
+  "updated_at": "2026-12-07T00:38:02.225019+00:00",
   "method": "editorial_summary_based_on_extracted_publisher_content_not_automated_ai",
   "items": [
     {
@@ -2414,6 +2414,81 @@
       "model": "openai/gpt-oss-20b",
       "generated_at": "2026-12-06T00:37:12.224413+00:00",
       "source_url": "https://www.ctee.com.tw/news/20261205700012-430104",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "f9dc307937afe1d3f837"
+      ],
+      "title": "川普再提關稅 未赴美設廠最高課徵300% 三星、SK 海力士壓力大",
+      "summary": "美國總統川普於4月在加州雷根總統圖書館發表演說，重申若非在美國設廠，將對韓國、中國、日本、墨西哥及加拿大等國家產品徵收最高300%關稅，並以此作為外交談判工具。此舉對三星電子與SK海力士造成壓力，兩家公司已在美國設廠但未涉及記憶體晶片製造。SK海力士美國子公司Solidigm已放棄在紐約興建450億美元NAND快閃記憶體晶片廠的計畫，因難以取得美國對晶片製造設備出口至中國的批准。美國貿易代表署（USTR）在301條款調查中指出，兩家南韓企業掌控全球70% DRAM市場與51%快閃記憶體銷售，可能為華府施壓南韓晶片製造商投資美國提供籌碼。",
+      "observation": "此新聞顯示美國對南韓晶片製造商的關稅威脅升級，可能影響其在美投資決策。觀察重點應追蹤：1) 三星與SK海力士在美投資進度及是否因關稅威脅調整計畫；2) 美國對晶片製造設備出口管制的具體規範變化；3) USTR 301條款調查結果是否進一步推動關稅或其他限制措施。證據不足於判斷兩家公司是否已正式取消或延後投資計畫，亦無法確定關稅實際執行時間表。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-07T00:36:44.893712+00:00",
+      "source_url": "https://money.udn.com/money/story/5599/9923895",
+      "confidence": "中"
+    },
+    {
+      "article_ids": [
+        "f8fce525a9f505dc7ff3"
+      ],
+      "title": "川普：未在美設廠 最高300％關稅",
+      "summary": "美國總統川普於加州錫米谷雷根圖書館發表演說，重申除非在美國設廠，否則將對輸美商品課徵最高300％關稅。川普點名南韓、中國大陸、日本、墨西哥及加拿大，並表示若企業在美國銷售但不聘僱美國勞工、不透過美國企業、亦不設廠，將依產業別面臨100％、200％或300％關稅。此舉被視為將關稅作為談判籌碼，並在韓美自貿協定已取消大部分關稅的情況下，仍維持關稅武器化政策。",
+      "observation": "此發言可能影響台灣製造業出口至美國的產品，尤其若未在美國設廠或未聘僱美國勞工，將面臨高額關稅。需追蹤美國對台灣相關產業（如機械、汽配、電子等）的關稅政策變動，以及台灣企業是否加速在美設廠或調整供應鏈。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-07T00:37:00.407632+00:00",
+      "source_url": "https://udn.com/news/story/6811/9923902",
+      "confidence": "中"
+    },
+    {
+      "article_ids": [
+        "a8d6cc0337286e847731"
+      ],
+      "title": "茂林揮軍CPO、機器人 董座李滿祥預告明年營運向好",
+      "summary": "茂林（股票代號4935）在第三季營收結構調整，IT應用占比降至49%，消費性與高階穿戴裝置占比提升至30%與21%。董事長李滿祥預告2027年營運向好，並強調公司已進入生物醫療檢測與機器人應用領域，產品已逐步出貨。毛利率達15.44%為五季來最佳，稅後純益4,425萬元，季增24.2倍。公司亦轉投資鴻林堂生技，並在越南小量生產，未來將擴大產品線。",
+      "observation": "茂林正透過多元化產品線（穿戴、車載、電子書、機器人、醫療檢測）降低對美系客戶的依賴，可能提升毛利率與營運穩定性。需追蹤2027年營運預測的實際表現、機器人與醫療檢測產品的市場接受度，以及越南廠的產能擴張進度。證據不足以評估未來營收成長幅度。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-07T00:37:15.893486+00:00",
+      "source_url": "https://udn.com/news/story/7252/9923606",
+      "confidence": "中"
+    },
+    {
+      "article_ids": [
+        "bf0d72e60282f50a0369"
+      ],
+      "title": "與ClimaTech 2027公司合作推動氣候技術方面的機器人",
+      "summary": "MassRobotics 與 ClimaTech 2027 合作，推出 Climate x Robotics 會議軌道，聚焦機器人與物理人工智慧在氣候挑戰中的角色。此軌道將於 2027 年 5 月 17-18 日於波士頓藝術中心舉行，目標連結機器人創業公司、研究人員、技術開發者與企業買家、投資者及政策制定者，促進氣候相關應用的商業化。應用領域包括可再生能源基礎設施建設與維護、農業廢棄物減量、工業製造與回收。MassRobotics 代表美國麻州機器人生態系統，擁有 500 家以上公司與 35 個研發計畫；2026 年上半年物理 AI 初創公司共籌集 47.4 億美元。ClimaTech 2026 於 1,600 名註冊參與者中，來自 920 家以上公司與 20 個國家，60% 為高階主管。",
+      "observation": "此合作主要推動機器人技術在氣候領域的商業化，可能帶動台灣機器人與環保產業的合作機會。需追蹤 ClimaTech 2027 參與者結構、投資者興趣及實際試點案例，以評估台灣企業參與的可行性。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-07T00:37:31.553780+00:00",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/06/massrobotics-partners-with-climatech-2027-to-advance-robotics-in-climate-technology/108157/",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "12bcc22c436c6796b2c4"
+      ],
+      "title": "敏捷機器人執行長Peggy Johnson 發表主題演講 CES 2027 隨著機器人進入中心舞臺",
+      "summary": "Peggy Johnson, CEO of Agility Robotics,將於2027年1月7日在拉斯維加斯舉行的CES 2027 Leaders in Technology Dinner主題演講，聚焦機器人與物理人工智慧。她將接受CNBC採訪，討論人形機器人商業化、勞動力整合及對全球供應鏈的影響。Agility將於CES 2027展示其最新一代Digit人形機器人，並與Deep Robotics、Haply Robotics、Neura Robotics、Sharpa等公司同台。CES 2027新增5萬平方英尺機器人展區及12萬平方英尺企業AI展區，並成立機器人工作組，成員包括Boston Dynamics、Agility Robotics、Nvidia、Intrinsic、Siemens及Sony Electronics。",
+      "observation": "此新聞主要說明Agility Robotics在CES 2027的參展與演講安排，並指出機器人技術正進入主流舞台。觀察重點應追蹤Agility的Digit機器人實際性能、商業化進度及其對製造、物流等產業的具體影響。由於新聞未提及訂單、產能或成本，無法評估其市場佔有率或財務表現。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-07T00:37:47.224882+00:00",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/06/agility-robotics-ceo-peggy-johnson-to-keynote-ces-2027-as-robotics-takes-center-stage/108140/",
       "confidence": "高"
     }
   ]

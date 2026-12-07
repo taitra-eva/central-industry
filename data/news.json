@@ -5,6 +5,31 @@
   "sources_successful": 24,
   "items": [
     {
+      "id": "a8d6cc0337286e847731",
+      "title": "茂林揮軍CPO、機器人 董座李滿祥預告明年營運向好",
+      "url": "https://udn.com/news/story/7252/9923606",
+      "source": "聯合新聞網",
+      "published_at": "2026-12-06T16:00:00+00:00",
+      "date_precision": "itis_index_date_not_original_pubdate",
+      "discovered_at": "2026-12-07T00:14:01.711483+00:00",
+      "industries": [
+        "無人載具及機器人",
+        "機械與金屬加工"
+      ],
+      "region": "台灣",
+      "topic": "產業動態",
+      "access_status": "readable",
+      "discovery_source": "ITIS 每日重點新聞",
+      "tags": [],
+      "read_checked_at": "2026-12-07T00:36:21.682743+00:00",
+      "source_url": "https://udn.com/news/story/7252/9923606",
+      "body_length": 878,
+      "excerpt": "茂林揮軍CPO、機器人",
+      "summary_zh": "茂林-KY（4935）揮軍當紅的共同封裝光學（CPO）領域，並投入機器人應用，在生物醫療檢測布局也有成果，董事長李滿祥預告，2027年營運向好。\n\n茂林是蘋果筆電背光鍵盤導光板供應商，蘋果是其最大客戶，過去IT應用營收占比一度高達逾七成。近年隨著茂林擴產電子書、穿戴裝置、車載等多元利基逐步發酵，今年第3季IT應用營收占比降至49％，消費性（如電子書、車用）等占比提高至30%、高階穿戴裝置（如電子表）約21%。\n\n李滿祥說，茂林延伸光學技術核心能力，除了既有IT、穿戴及車載之外，也投入生物醫療檢測及CPO布局，目前生物醫療檢測產品已逐步出貨，加上累計多年智能化及物流布局經驗，投入機器人應用，隨多元轉型展現成果，看好2027年營運。\n\n儘管筆電市況低迷，茂林在多元產品布局效益帶動下，第3季毛利率15.44%，為五季來最佳，並中止連三季營業淨損，稅後純益4,425萬元，季增24.2倍，年減44%，每股純益0.34元；前三季稅後純益9,722萬元，年減26％，每股純益0.75元。\n\n茂林總經理蔡宗霖表示，今年IT產品因拉貨延遲，因稼動率下滑影響毛利率，不過，茂林藉由微結構光學製程衝刺穿戴及生技醫療產品。\n\n李滿祥表示，近年茂林因應穿戴大客戶至泰國設廠，預期在電子書、車用及穿戴裝置等應用占比持續拉升下，有助於淡化對美系客戶依賴，有利於毛利率逐步回升，至於生醫療檢測布局較慢，但今年已小量出貨，",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
+    },
+    {
       "id": "f9dc307937afe1d3f837",
       "title": "川普再提關稅 未赴美設廠最高課徵300% 三星、SK 海力士壓力大",
       "url": "https://money.udn.com/money/story/5599/9923895",
@@ -13,13 +38,20 @@
       "date_precision": "itis_index_date_not_original_pubdate",
       "discovered_at": "2026-12-07T00:14:01.711483+00:00",
       "industries": [
-        "總體情勢"
+        "機械與金屬加工"
       ],
       "region": "台灣",
       "topic": "政策與貿易措施",
-      "access_status": "not_verified",
+      "access_status": "readable",
       "discovery_source": "ITIS 每日重點新聞",
-      "tags": []
+      "tags": [],
+      "read_checked_at": "2026-12-07T00:36:20.203085+00:00",
+      "source_url": "https://money.udn.com/money/story/5599/9923895",
+      "body_length": 655,
+      "excerpt": "本文共601字\n美國總統川普再度威脅，除非在美國設廠，否則將課徵最高達300%的關稅，加重三星電子與SK海力士（SK",
+      "summary_zh": "美國總統川普再度威脅，除非在美國設廠，否則將課徵最高達300%的關稅，加重三星電子與SK海力士（SK Hynix）的壓力。\n\n川普4日在加州雷根總統圖書館發表演說時表示，「全世界都用關稅欺負我們」，並點名韓國、中國、日本、墨西哥及加拿大，「如果你想在美國銷售產品，卻不雇用美國勞工、不透過美國企業，也不在這裡設廠，就會依產業別面臨100%、200%或300%的關稅」。\n\n他也說，他將以關稅作為安全與外交談判的工具，「與外國政府就戰爭與和平等非貿易議題談判時，光是揚言加徵關稅，就能發揮決定性作用」。\n\n川普當天稍早參加台積電亞利桑那州晶圓廠擴廠的動土典禮，同日路透報導，SK海力士的美國子公司Solidigm，已放棄在紐約興建規模450億美元NAND快閃記憶體晶片廠區的計畫，因難以取得把晶片製造設備出貨到中國大陸的美國批准。但SK海力士表示，還沒敲定任何投資計畫。\n\n此前，美國貿易代表署（USTR）在針對產能過剩的301條款調查結果中，指控南韓人為擴大製造產能，犧牲美國企業與勞工，尤其點名記憶體晶片產業，指稱兩家南韓企業掌控了全球超過70%的DRAM市場、以及51%的快閃記憶體銷售。\n\n雖然半導體關稅被排除在美國貿易代表署提議的新關稅之外，但這些發現可能給予華府更多籌碼，加強施壓南韓晶片製造商投資美國。",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "f8fce525a9f505dc7ff3",
@@ -30,30 +62,20 @@
       "date_precision": "itis_index_date_not_original_pubdate",
       "discovered_at": "2026-12-07T00:14:01.711483+00:00",
       "industries": [
-        "總體情勢"
+        "機械與金屬加工"
       ],
       "region": "台灣",
       "topic": "政策與貿易措施",
-      "access_status": "not_verified",
+      "access_status": "readable",
       "discovery_source": "ITIS 每日重點新聞",
-      "tags": []
-    },
-    {
-      "id": "a8d6cc0337286e847731",
-      "title": "茂林揮軍CPO、機器人 董座李滿祥預告明年營運向好",
-      "url": "https://udn.com/news/story/7252/9923606",
-      "source": "聯合新聞網",
-      "published_at": "2026-12-06T16:00:00+00:00",
-      "date_precision": "itis_index_date_not_original_pubdate",
-      "discovered_at": "2026-12-07T00:14:01.711483+00:00",
-      "industries": [
-        "無人載具及機器人"
-      ],
-      "region": "台灣",
-      "topic": "產業動態",
-      "access_status": "not_verified",
-      "discovery_source": "ITIS 每日重點新聞",
-      "tags": []
+      "tags": [],
+      "read_checked_at": "2026-12-07T00:36:20.942661+00:00",
+      "source_url": "https://udn.com/news/story/6811/9923902",
+      "body_length": 664,
+      "excerpt": "聽新聞\n                \n                  \n                  \n                  \n                \n                \n                  \n                  \n                  \n                \n                \n                  0:00 /\n                  0:00\n                \n              \n              \n川普：未在美設廠",
+      "summary_zh": "美國總統川普四日在加州錫米谷的雷根圖書館發表演說時重申，除非在美國設廠，否則他將對輸美商品課徵最高百分之三百的關稅。他並點名南韓、中國大陸、日本、墨西哥及加拿大，而日韓加都是美國盟友。\n\n川普表示，「你想在美國賣東西，卻不聘僱美國勞工、不透過美國企業，也不在美國設廠，那（我）就會依產業別，使你面臨百分之百、百分之兩百或百分之三百的關稅」。\n\n韓媒報導，韓美自貿協定雖已取消兩國間大多數的關稅，但川普的發言反映出，即使共和黨在十一月美國期中選舉大敗，川普政府仍維持在關稅政策上的立場，並將關稅「武器化」當作談判籌碼。",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "bf0d72e60282f50a0369",
@@ -64,17 +86,27 @@
       "published_at": "2026-12-06T03:21:14+00:00",
       "discovered_at": "2026-12-07T00:13:31.080343+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "歐洲",
       "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "MassRobotics has partnered with Forge’s ClimaTech to develop a dedicated conference track exploring the role of robotics and physical artificial intelligence in addressing climate challenges.\nThe Climate x Robotics track will form part of ClimaTech 2027, the flagship conference of Boston Climate Week, taking place May",
       "publisher_excerpt": "MassRobotics has partnered with Forge’s ClimaTech to develop a dedicated conference track exploring the role of robotics and physical artificial intelligence in addressing climate challenges. The Climate x Robotics track will form part of ClimaTech 2027, the flagship conference of Boston Climate Week, taking place May 17-18 at the Boston Center for the Arts campus. […]",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-07T00:36:26.833071+00:00",
+      "body_length": 2121,
+      "title_zh": "與ClimaTech 2027公司合作推動氣候技術方面的機器人",
+      "translation_method": "argos_offline_machine_translation",
+      "excerpt_translation_zh": "MassRobotics與Forge的ClimaTech合作開發了專門的會道,探索機器人和物理人工智慧在應對氣候挑戰中的作用.\n氣候X機器人賽道將成為克利瑪科技2027的一部分,波士頓氣候周旗艦會議將於5月舉行.",
+      "excerpt_translation_status": "machine_translation_of_source_excerpt",
+      "summary_zh": "MassRobotics與Forge的ClimaTech合作開發了專門的會道,探索機器人和物理人工智慧在應對氣候挑戰中的作用.\n\n\"Climate x Robotics\"賽道將構成ClimaTech 2027的一部分,\"波士頓氣候周\"旗艦會議於5月17-18日在波士頓藝術中心校園舉行.\n\n該倡議旨在將機器人創業者、研究人員和技術開發者與企業購買者、投資者和決策者聯絡起來,以加快機器人解決方案在氣候應用方面的商業化。\n\n這些應用包括可再生能源基礎設施建設和維護、減少農業廢物、工業製造和再生利用。\n\nClimaTech的程式設計和品牌總監Maya Peleg表示:「氣候技術並非僅靠突破。\n\n“這一軌跡將建築商、買家和支持者放在一次談話中。 MassRobotics將創始人和專家帶來,而ClimaTech則將能夠將其技術投入工作的公司和投資者帶來。”\n\n該夥伴關係以馬薩諸塞州已建立的機器人生態系統為基礎,其中包括500多家機器人公司和35個機器人研發方案。\n\n整個美國,據Crunchbase News報道,在2026年上半年,實體AI啟動公司在521個交易中籌集了474億美元。",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "12bcc22c436c6796b2c4",
@@ -85,17 +117,27 @@
       "published_at": "2026-12-06T02:13:28+00:00",
       "discovered_at": "2026-12-07T00:13:31.080343+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "歐洲",
       "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "Peggy Johnson, CEO of humanoid robot manufacturer Agility Robotics, will deliver a keynote at the CES 2027 Leaders in Technology Dinner, as the annual technology exhibition expands its focus on robotics and physical artificial intelligence.\nThe invitation-only event, scheduled for January 7 in Las Vegas, will bring",
       "publisher_excerpt": "Peggy Johnson, CEO of humanoid robot manufacturer Agility Robotics, will deliver a keynote at the CES 2027 Leaders in Technology Dinner, as the annual technology exhibition expands its focus on robotics and physical artificial intelligence. The invitation-only event, scheduled for January 7 in Las Vegas, will bring together policymakers, technology executives, entrepreneurs and media representatives. […]",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-07T00:36:27.408864+00:00",
+      "body_length": 2097,
+      "title_zh": "敏捷機器人執行長Peggy Johnson 發表主題演講 CES 2027 隨著機器人進入中心舞臺",
+      "translation_method": "argos_offline_machine_translation",
+      "excerpt_translation_zh": "人造機器人製造商Agility Robotics的執行長佩吉·約翰遜(Peggy Johnson)將在CES 2027 Leaders in Technology Dinner上發表主旨演講,因為年度技術展覽將擴大對機器人和物理人工智慧的關注.\n原定於1月7日在拉斯維加斯舉行的 只邀請活動將帶來",
+      "excerpt_translation_status": "machine_translation_of_source_excerpt",
+      "summary_zh": "人造機器人製造商Agility Robotics的執行長佩吉·約翰遜(Peggy Johnson)將在CES 2027 Leaders in Technology Dinner上發表主旨演講,因為年度技術展覽將擴大對機器人和物理人工智慧的關注.\n\n原定於1月7日在拉斯維加斯舉行的只邀請活動將聚集決策者、技術主管、企業家和媒體代表。\n\nJohnson將接受CNBC資深媒體和技術通訊員Julia Boortin的採訪,討論人造機器人的商業化,勞動力整合以及實體AI對全球供應鏈的影響.\n\nKinsey Fabrizio是消費者技術協會(Consumer Technology Association, CETA)主席兼執行長,他表示:「機器人的創新正在擴大可能的範圍,而Agility等公司則展示人工智慧和人如何並肩工作,以解決人類的挑戰。\n\n“我們很高興歡迎敏捷的CEO佩吉·約翰遜來到LIT階段,分享在實體AI的前沿進行創新所需的東西,以及人造機器人如何重塑製造、銷售和物流。”\n\nAgility Robotics將在CES 2027上展示其最新一代的Digit人造機器人,之後在2026年的展覽會上首次亮相.\n\nJohnson說:“人類機器人正在搬出實驗室並進入真正的工作場所,幫助人們從事重複性、體力要求或難以填補的工作。\n\n“當我們把人造機器人融入更多工作場所時,CES是一個令人難以置信的平臺,可以探索機器人工業已經走了多遠,工作仍然在進行之中。”",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "d8f938ad095525b40f56",
@@ -696,7 +738,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-06T00:36:48.170164+00:00",
+      "read_checked_at": "2026-12-07T00:36:22.277153+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -719,7 +761,7 @@
       "excerpt": "",
       "publisher_excerpt": "華新麗華（1605）說航太領域供不應求，規劃在英國擴產，原因是什麼，大家都很好奇。據悉，其中一個關鍵是，下游航太客戶需求強，現有產線做不夠。後續華新在各創新領域的利基，才是投資人最關注的地方，有哪些看點？",
       "publisher_excerpt_source": "official_rss",
-      "read_checked_at": "2026-12-06T00:36:48.759058+00:00",
+      "read_checked_at": "2026-12-07T00:36:22.816565+00:00",
       "read_reason": "Page retrieved but substantial article body not extracted",
       "ai_summary_status": "generated_unreviewed"
     },
@@ -1395,7 +1437,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-06T00:36:49.258744+00:00",
+      "read_checked_at": "2026-12-07T00:36:23.314459+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -1414,7 +1456,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-06T00:36:49.781835+00:00",
+      "read_checked_at": "2026-12-07T00:36:23.785441+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -1433,7 +1475,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-06T00:36:50.272259+00:00",
+      "read_checked_at": "2026-12-07T00:36:24.226871+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -1452,7 +1494,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-06T00:36:50.748769+00:00",
+      "read_checked_at": "2026-12-07T00:36:24.744370+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -1868,7 +1910,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-06T00:36:51.189151+00:00",
+      "read_checked_at": "2026-12-07T00:36:25.216294+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -1887,7 +1929,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-06T00:36:51.668721+00:00",
+      "read_checked_at": "2026-12-07T00:36:25.661256+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2226,7 +2268,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-06T00:36:52.163717+00:00",
+      "read_checked_at": "2026-12-07T00:36:26.146497+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {

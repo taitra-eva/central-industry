@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-06T00:37:27.637401+00:00",
+  "generated_at": "2026-12-07T00:38:02.773493+00:00",
   "method": "rule_based_source_backed_grouping_no_generative_ai",
-  "articles_total": 179,
-  "readable_total": 150,
+  "articles_total": 184,
+  "readable_total": 155,
   "sectors": [
     {
       "name": "總體情勢",
@@ -11,8 +11,8 @@
     },
     {
       "name": "機械與金屬加工",
-      "articles": 63,
-      "readable": 62
+      "articles": 68,
+      "readable": 67
     },
     {
       "name": "自行車",
@@ -31,11 +31,63 @@
     },
     {
       "name": "無人載具及機器人",
-      "articles": 70,
-      "readable": 64
+      "articles": 73,
+      "readable": 67
     }
   ],
   "events": [
+    {
+      "id": "article-a8d6cc0337286e847731",
+      "title": "茂林揮軍CPO、機器人 董座李滿祥預告明年營運向好",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "茂林-KY（4935）揮軍當紅的共同封裝光學（CPO）領域，並投入機器人應用，在生物醫療檢測布局也有成果，董事長李滿祥預告，2027年營運向好。 茂林是蘋果筆電背光鍵盤導光板供應商，蘋果是其最大客戶，過去IT應用營收占比一度高達逾七成。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "a8d6cc0337286e847731"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-06T16:00:00+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-f9dc307937afe1d3f837",
+      "title": "川普再提關稅 未赴美設廠最高課徵300% 三星、SK 海力士壓力大",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工"
+      ],
+      "preview": "美國總統川普再度威脅，除非在美國設廠，否則將課徵最高達300%的關稅，加重三星電子與SK海力士（SK Hynix）的壓力。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "f9dc307937afe1d3f837"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-06T16:00:00+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-f8fce525a9f505dc7ff3",
+      "title": "川普：未在美設廠 最高300％關稅",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工"
+      ],
+      "preview": "美國總統川普四日在加州錫米谷的雷根圖書館發表演說時重申，除非在美國設廠，否則他將對輸美商品課徵最高百分之三百的關稅。他並點名南韓、中國大陸、日本、墨西哥及加拿大，而日韓加都是美國盟友。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "f8fce525a9f505dc7ff3"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-06T16:00:00+00:00",
+      "taiwan_focus": true
+    },
     {
       "id": "article-d8f938ad095525b40f56",
       "title": "中油：12/7起汽柴油價格不調整　累計吸收逾370億元",
@@ -1564,6 +1616,42 @@
       "source_count": 1,
       "latest_at": "2026-11-05T16:00:00+00:00",
       "taiwan_focus": true
+    },
+    {
+      "id": "article-bf0d72e60282f50a0369",
+      "title": "與ClimaTech 2027公司合作推動氣候技術方面的機器人",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "MassRobotics與Forge的ClimaTech合作開發了專門的會道,探索機器人和物理人工智慧在應對氣候挑戰中的作用. \"Climate x Robotics\"賽道將構成ClimaTech 2027的一部分,\"波士頓氣候周\"旗艦會議",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "bf0d72e60282f50a0369"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-06T03:21:14+00:00",
+      "taiwan_focus": false
+    },
+    {
+      "id": "article-12bcc22c436c6796b2c4",
+      "title": "敏捷機器人執行長Peggy Johnson 發表主題演講 CES 2027 隨著機器人進入中心舞臺",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "人造機器人製造商Agility Robotics的執行長佩吉·約翰遜(Peggy Johnson)將在CES 2027 Leaders in Technology Dinner上發表主旨演講,因為年度技術展覽將擴大對機器人和物理人工智慧的關注. 原定於1月7日在拉斯維加斯舉行的只邀請活動將聚集決策者、技術主管、企業家和媒體代表。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "12bcc22c436c6796b2c4"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-06T02:13:28+00:00",
+      "taiwan_focus": false
     },
     {
       "id": "article-9d21c0168e6e3fc7e353",
