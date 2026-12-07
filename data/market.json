@@ -1,19 +1,19 @@
 {
-  "checked_at": "2026-12-07T10:30:14+08:00",
+  "checked_at": "2026-12-07T13:36:48+08:00",
   "fx": {
     "source": "玉山銀行",
     "quote_type": "即期買入",
-    "quote_time": "2026/12/07 10:30",
+    "quote_time": "2026/12/07 13:36",
     "source_url": "https://accessible.esunbank.com.tw/Accessibility/ForeignExchangeRate",
     "currency": "TWD",
     "rates": {
-      "CNY": 4.923,
-      "EUR": 35.49,
-      "JPY": 0.2031,
-      "USD": 32.94
+      "CNY": 4.925,
+      "EUR": 35.53,
+      "JPY": 0.2033,
+      "USD": 32.95
     },
     "data_status": "official_esun_spot_buying_board",
-    "fetched_at": "2026-12-07T10:30:14+08:00"
+    "fetched_at": "2026-12-07T13:36:48+08:00"
   },
   "oil": {
     "source": "美國能源資訊署 EIA（官方網站）",
@@ -32,7 +32,7 @@
       "base_price": 107.39
     },
     "source_url": "https://www.eia.gov/dnav/pet/hist/RBRTED.htm",
-    "fetched_at": "2026-12-07T10:30:14+08:00"
+    "fetched_at": "2026-12-07T13:36:48+08:00"
   },
   "fetch_failed": [],
   "status": "ok"
