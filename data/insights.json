@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T00:38:02.225019+00:00",
+  "updated_at": "2026-12-08T00:48:25.287326+00:00",
   "method": "editorial_summary_based_on_extracted_publisher_content_not_automated_ai",
   "items": [
     {
@@ -2489,6 +2489,111 @@
       "model": "openai/gpt-oss-20b",
       "generated_at": "2026-12-07T00:37:47.224882+00:00",
       "source_url": "https://roboticsandautomationnews.com/2026/12/06/agility-robotics-ceo-peggy-johnson-to-keynote-ces-2027-as-robotics-takes-center-stage/108140/",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "16e4ce30d6aba46618ea"
+      ],
+      "title": "經濟部密切關注沙拉油價格 加強稽查維護市場秩序",
+      "summary": "經濟部針對近期沙拉油價格持續上漲的情形，表示已掌握國內三大製造商（大統益、長輝、台糖）並要求其以最大產能生產、全力出貨，確保出廠價格不超過每桶1,100元，並無囤貨或不合理調漲。行政院院長卓榮泰亦指出，市場行情約每桶900至1,000元，價格微幅超過1,000元尚可接受，超過1,200元則需追查。經濟部已掌握部分可能涉及價格異常的經銷商及批發商資訊，將配合法務部及公平會啟動聯合稽查，並呼籲通路商及用油業者依實際需求分批採購，避免囤貨或哄抬物價。",
+      "observation": "此新聞顯示政府正加強對沙拉油市場的監管，主要針對價格異常及囤貨行為。觀察重點應追蹤：1) 製造商是否持續以最大產能供應；2) 監管機關對經銷商的稽查進度與結果；3) 市場價格是否在1,100元基準內波動。證據不足以判斷實際市場需求變化或長期供應穩定性。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-08T00:46:36.504335+00:00",
+      "source_url": "https://www.ctee.com.tw/news/20261207701713-430104",
+      "confidence": "中"
+    },
+    {
+      "article_ids": [
+        "3bcf78fabf7556408216"
+      ],
+      "title": "鋼品反傾銷 劍指南韓、大陸 中鋼推進改善長期受低價進口品壓制的價格結構",
+      "summary": "財政部於7日公告，針對南韓與中國大陸製造的冷軋扁軋鋼品展開反傾銷調查。此案由中鋼提出，主張傾銷差率為中國大陸37.39%、韓國3.15%與32.55%。調查涵蓋41項稅則號別，產品厚度0.13–3.70毫米，主要應用於汽車、家電、電子、建築裝潢及一般工業。涉案廠商包括南韓浦項、現代鋼鐵等四家，以及大陸寶武、首鋼、鞍鋼、河鋼等21家。中鋼表示，若調查成立，可改善國內鋼材價格結構、提升產能利用率，並可能使部分進口訂單提前回流國內。",
+      "observation": "此新聞主要說明中鋼已向財政部提出反傾銷調查，並同步申請臨時及回溯課徵稅。觀察重點應追蹤調查進度、最終稅率確定、以及對進口商訂單與庫存的實際影響。由於目前僅處立案調查階段，尚無最終稅率，故對市場影響的推論只能說「可能」或「應追蹤」。此外，需留意下游加工業者可能面臨的原料成本上升。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-08T00:46:52.156775+00:00",
+      "source_url": "https://money.udn.com/money/story/10871/9925898",
+      "confidence": "中"
+    },
+    {
+      "article_ids": [
+        "b6bd29417a0d50df108a"
+      ],
+      "title": "歐盟「終止開關」擺脫對陸依賴 採用關稅、進口限額等措施",
+      "summary": "歐盟將提出新方案，利用關稅、進口限額等措施，減少對中國大陸供應關鍵產品的依賴。方案聚焦高風險戰略產業，首批鎖定永久磁鐵與逆變器，並計畫於2027年提供資助以加強稀土磁鐵採購與回收。歐盟亦提議「ReadyEU」快速執法行動與威懾工具（kill switch），可在無需會員國同意的情況下，對外國投資、服務、智慧財產權及公共標案施加限制。此舉旨在保護戰略產業並提升歐洲企業競爭力。",
+      "observation": "此政策主要針對電動車、風電機組等關鍵產業的供應鏈安全，可能對台灣相關零組件供應商造成影響。需追蹤歐盟對台灣企業的具體關稅或限制措施，以及是否有針對台灣的替代市場開放。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-08T00:47:07.606335+00:00",
+      "source_url": "https://money.udn.com/money/story/5599/9925835",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "a11dc2315bf5834ac518"
+      ],
+      "title": "Wing和DoorDash向美國10個城市的50個地點提供無人機",
+      "summary": "Wing 與 DoorDash 宣佈將於 2027 年擴大無人機配送合作，覆蓋美國 10 個都市區的 50 個地點，新增 7 個市場（休斯頓、辛辛那提、底特律、堪薩斯城、奧蘭多、鳳凰城、費城），並加入現有的達拉斯-沃斯堡、亞特蘭大、夏洛特。兩家公司表示 2026 年 5 月至 11 月期間每週無人機配送量已翻倍，現有網路已連結超過 600 家餐廳與商店。平均從餐廳到客戶住宅的飛行時間不到四分鐘。DoorDash 的 DashMart 位置將可同時配送雜貨與餐點。",
+      "observation": "此擴張顯示美國無人機配送市場快速成長，並可能對傳統地面配送產生替代效應。觀察重點包括：1) 2027 年新增市場的實際啟用時間與配送量；2) 無人機配送對餐廳營收的影響（如夏洛特三家餐廳增長 40% 但因其他因素可能影響）；3) 兩家公司如何調配人力、無人機、機器人等多元配送模式。需要追蹤的資料包括：各城市的實際配送頻率、客戶滿意度、成本結構及法規合規情況。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-08T00:47:23.427634+00:00",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/07/wing-and-doordash-to-expand-drone-delivery-to-50-sites-across-10-us-cities/108243/",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "81fc33e36624d88cb546"
+      ],
+      "title": "與RockED合作的Richtech Robotics公司持有經銷商機器人認證證書",
+      "summary": "Richtech Robotics 與汽車工作力訓練公司 RockED 宣佈合作，將於 2027 年 1 月在 RockED 認證中心推出名為「Robotics in the Modern Dealership」的機器人認證課程。課程聚焦於將 AI 服務機器人整合至零件與服務部門，協助技術人員搬運零件、輪胎等物資。Richtech 報告稱，過去一年其機器人已完成 688,844 次零件配送，McGovern Automotive Group 內六台機器人已完成約 16,000 次配送，行程超過 500 英里。",
+      "observation": "此合作主要針對汽車經銷商服務流程的自動化，可能提升零件配送效率與技術人員時間利用率。觀察重點應追蹤課程實施後的實際效益、經銷商採用率及成本回收情況。證據顯示機器人已在部分經銷商運作，但尚無完整數據顯示認證課程對整體營運的影響。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-08T00:47:38.915201+00:00",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/07/richtech-robotics-partners-with-rocked-on-dealership-robotics-certification/108230/",
+      "confidence": "中"
+    },
+    {
+      "article_ids": [
+        "ddfeea8bf605b53df340"
+      ],
+      "title": "瑞士保險業1B計劃人造機器人責任保險",
+      "summary": "瑞士保險科技公司1B於2026年8月成立，計畫於2027年初在歐盟推出針對人形機器人的責任保險產品HUMANO‑SURE。此保險模仿汽車第三方責任保險，覆蓋機器人對第三方造成的損害，並可向製造商追索產品缺陷責任。公司將以管理一般代理人身份運作，與既有保險公司共擔風險，並開發類似飛行記錄器的技術平台，利用人工智慧分析事故資料。此舉正值歐盟於12月9日完成修訂產品責任指令的轉換期限前，該指令將軟體納入產品責任範疇。1B亦在研發工業機器人、協作機器人等其他自動化系統的保險產品ROBO‑SURE。",
+      "observation": "此新聞顯示1B正積極進入機器人責任保險市場，並已與歐盟金融監管機構進行初步討論。觀察重點應追蹤：1B是否能在12月9日前完成歐盟指令的合規申請；其管理一般代理模式是否能獲得主要保險公司的合作；以及技術平台的資料安全與隱私合規性。證據不足於評估其產品定價、保費結構或市場接受度。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-08T00:47:54.664435+00:00",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/07/swiss-insurtech-1b-plans-liability-insurance-for-humanoid-robots/108229/",
+      "confidence": "中"
+    },
+    {
+      "article_ids": [
+        "cb4082b834e5da7d7014"
+      ],
+      "title": "ContiTech 推出新後市網站",
+      "summary": "ContiTech於美洲地區推出全新後市網站，旨在協助經銷商、安裝商、車隊專業人員及服務供應商快速尋找產品、辨識應用並存取技術資源。網站以客戶回饋為基礎，簡化導航、重新整理產品分類並提升技術資訊存取。新平台包含加強版零件搜尋器、重新組織的產品族群（如附件驅動元件、引擎元件、管線與連接件、氣彈簧、摩托車皮帶、園藝產品、工作工具、專用耗材）以及整合的技術資源區，提供影片、手冊、交叉參照、技術文件等。客戶亦可直接聯繫ContiTech後市團隊，獲得產品選擇與技術支援。此舉預期提升客戶對產品資訊的存取速度與信心，並為未來新增產品與數位支援服務奠定基礎。",
+      "observation": "ContiTech新後市網站的推出顯示其對美洲市場客戶需求的重視，尤其在零件搜尋與技術支援方面。觀察重點應包括：1) 網站使用者體驗與實際使用率；2) 產品分類與技術文件的完整度；3) 客戶對於即時支援與下載中心的滿意度。可能需要追蹤網站流量數據、客戶回饋與銷售影響，以評估此舉對後市業務的實際效益。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-08T00:48:10.287181+00:00",
+      "source_url": "https://www.aftermarketnews.com/contitech-launches-new-aftermarket-website/",
       "confidence": "高"
     }
   ]

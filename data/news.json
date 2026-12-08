@@ -20,10 +20,19 @@
       "region": "歐洲",
       "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "Wing and DoorDash have announced plans to expand their drone delivery partnership to 50 sites across 10 US metropolitan areas in 2027, bringing the service to seven new markets.\nHouston, Cincinnati, Detroit, Kansas City, Orlando, Phoenix and Philadelphia will join existing operations in Dallas-Fort Worth, Atlanta and",
       "publisher_excerpt": "Wing and DoorDash plan to expand drone delivery to 50 sites across 10 US metropolitan areas in 2027, adding seven new markets to their existing network.",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-08T00:46:07.614189+00:00",
+      "body_length": 1907,
+      "title_zh": "Wing和DoorDash向美國10個城市的50個地點提供無人機",
+      "translation_method": "argos_offline_machine_translation",
+      "excerpt_translation_zh": "Wing和DoorDash已宣佈計劃在2027年將其無人機交付夥伴關係擴大到美國10個大都會地區的50個站點,將服務帶入7個新市場.\n休斯敦、辛辛那提、底特律、堪薩斯城、奧蘭多、鳳凰城和費城將加入達拉斯-沃斯堡、亞特蘭大和",
+      "excerpt_translation_status": "machine_translation_of_source_excerpt",
+      "summary_zh": "Wing和DoorDash已宣佈計劃在2027年將其無人機交付夥伴關係擴大到美國10個大都會地區的50個站點,將服務帶入7個新市場.\n\n休斯敦,辛辛那提,底特律,堪薩斯城,奧蘭多,鳳凰城和費城將加入達拉斯-沃斯堡,亞特蘭大和夏洛特的現有業務.\n\n公司表示,2026年5月至11月期間,每週運送無人機的次數增加了一倍多,其現有的網路將600多家餐館和商店與當地居民連線.\n\nWing的CEO亞當·伍德沃思(Adam Woodworth)說 : “ Wing透過日復一日地證明我們的系統是安全的、無侵擾性的和真正有用的,建立了美國最大的無人機運送網路。 ”\n\n擴大範圍將包括DoorDash的DashMart地點,使顧客能夠訂購雜貨和家用必需品,以及參加餐廳的餐飲。\n\n這些公司說,從餐館到顧客家的平均飛行時間目前不到4分鐘。 這不包括訂貨準備時間。\n\n夏洛特的三家參與餐廳在推出無人駕駛飛機交付後,DoorDash訂貨量增加了近40%,不過公司承認其他因素可能促成了這一增加。\n\nStanley Tang,DoorDash聯合創始人兼DoorDash Labs的負責人說 : “ 自動交貨在這裡,我們正在迅速擴張,使空運與汽車交貨一樣無所不在。 ”",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "81fc33e36624d88cb546",
@@ -34,17 +43,27 @@
       "published_at": "2026-12-07T19:02:38+00:00",
       "discovered_at": "2026-12-08T00:18:33.941993+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "汽配"
       ],
       "tags": [],
       "priority": "international",
       "region": "歐洲",
       "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "Richtech Robotics and automotive workforce training company RockED have announced a partnership to develop a robotics certification program for automotive dealership employees.\nThe program, called Robotics in the Modern Dealership, is expected to launch in January 2027 through RockED’s Certification Center.\nTraining",
       "publisher_excerpt": "Richtech Robotics and RockED plan a January 2027 certification program to help automotive dealership employees integrate robots into parts and service operations.",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-08T00:46:10.721594+00:00",
+      "body_length": 2030,
+      "title_zh": "與RockED合作的Richtech Robotics公司持有經銷商機器人認證證書",
+      "translation_method": "argos_offline_machine_translation",
+      "excerpt_translation_zh": "Richtech Robotics和汽車勞動力培訓公司RockED宣佈建立夥伴關係,為汽車經銷商僱員開發機器人認證方案.\n該節目名為\"現代交易中的機器人\"(Robotics in the Modern Dealship),預計將於2027年1月透過RockED認證中心推出.\n培訓",
+      "excerpt_translation_status": "machine_translation_of_source_excerpt",
+      "summary_zh": "Richtech Robotics和汽車勞動力培訓公司RockED宣佈建立夥伴關係,為汽車經銷商僱員開發機器人認證方案.\n\n該節目名為\"現代交易中的機器人\"(Robotics in the Modern Dealship),預計將於2027年1月透過RockED認證中心推出.\n\n培訓將側重於將AI動力服務機器人整合到零件和服務部門,機器可以將部件和用品,包括輪胎,運送給在服務灣工作的技術人員.\n\n根據Richtech自己的業務資料,其機器人在過去一年裡完成了超過688,844個分件在經銷商服務部門的交付.\n\n在麥高文汽車集團,在4個服務部門工作的6個機器人自安裝起已完成約16000個出貨並出行了500多英里.\n\nRichtech Robotics公司COO的Phil Zheng說:“機器人在經銷商服務部門運作,僅在去年,我們與這些機器人合作交付了50多萬件零件。 交易商現在的問題是如何在自己的店鋪裡工作,而這種認證的目的是要回答這個問題。\n\n該課程將審查自動化零件運輸如何能適應現有的經銷商工作流程,從而有可能減少技術人員收集或等待部件的時間。\n\n它還將討論自動化如何使部分部門僱員能夠集中精力進行庫存管理、訂購和客戶要求。",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "ddfeea8bf605b53df340",
@@ -55,17 +74,27 @@
       "published_at": "2026-12-07T19:01:01+00:00",
       "discovered_at": "2026-12-08T00:18:33.941993+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "歐洲",
       "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "Swiss insurance technology company 1B plans to introduce a liability insurance product for humanoid robots in the European Union in early 2027, as former Commerzbank CEO Manfred Knof joins the company as co-founder and investor.\nFounded in August 2026, the company is developing its HUMANO-SURE insurance product for",
       "publisher_excerpt": "Swiss insurtech 1B plans to introduce humanoid robot liability insurance in early 2027 as European product liability rules expand to cover software.",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-08T00:46:13.055079+00:00",
+      "body_length": 2502,
+      "title_zh": "瑞士保險業1B計劃人造機器人責任保險",
+      "translation_method": "argos_offline_machine_translation",
+      "excerpt_translation_zh": "瑞士1B保險公司計劃在2027年初在歐盟引進人造機器人的責任保險產品,因為前CommerzbankCEO曼弗雷德·克諾夫作為聯合創始人和投資人加入公司.\n該公司成立於2026年8月,正在開發HOO-SURE保險產品。",
+      "excerpt_translation_status": "machine_translation_of_source_excerpt",
+      "summary_zh": "瑞士1B保險公司計劃在2027年初在歐盟引進人造機器人的責任保險產品,因為前CommerzbankCEO曼弗雷德·克諾夫作為聯合創始人和投資人加入公司.\n\n該公司成立於2026年8月,正在為運營人造機器人的企業和私人家庭開發HMO-SURE保險產品.\n\n該保單以機動車第三方責任保險為模式. 其目的是涵蓋被保險機器人給第三方所造成的損害,在產品有缺陷的情況下,保險人可以向製造商尋求追索。\n\n之前領導Allianz Suisse和Allianz Deutschland的克諾夫說:“機器人和數字資產將成為未來幾十年中最大的兩個保險市場。 無論誰用正確的資料和正確的產品提前移動,都會設定標準. 這支隊伍的速度使我信服。”\n\n1B在推出時計劃作為管理總代理運營,由已成立的保險公司承擔基本風險.\n\n公司正在開發一個技術平臺,以與飛機飛行記錄器相仿的方式記錄機器資料. 人工智慧用於分析資料,幫助確定事件發生後發生了什麼.\n\n1B的共同創始人Amir Awan說:“每個機器人都生成資料。 我們把這些資料變成反映實際風險而不是假設的保險。”\n\n公告提前了2026年12月9日歐盟成員國將修訂後的\"產品責任指令\"移植到國內法的最後期限. 該指令明確將軟體納入其產品定義,並適用於從該日起投放市場的產品.",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "16e4ce30d6aba46618ea",
@@ -76,17 +105,21 @@
       "published_at": "2026-12-07T18:16:41+00:00",
       "discovered_at": "2026-12-08T00:18:33.941993+00:00",
       "industries": [
-        "總體情勢"
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "國際情勢與能源",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "針對近期仍有攤商及餐飲業者反映沙拉油價格持續上漲現象，經濟部表示，目前掌握國內沙拉油製造商包括大統益、長輝及台糖等三家業者，均配合政府政策，以最大產能生產，全力出貨以穩定市場供應，且出廠價格均未超過每桶1,100元的價格基準，近期並無囤貨或不合理調漲情形。\n行政院院長卓榮泰上週在立法院答詢時指出，桶裝沙拉油過去市場行情約每桶900至1,000元，目前價格微幅超過1,000元尚屬可接受範圍，但市面上出現每桶1,300元已明顯異常，凡價格達1,200元以上，將要求法務部及公平會追查。\n經濟部表示，目前已初步掌握部分可能涉及價格異常的經銷商及批發商資訊，經濟部將配合法務部及公平會啟動聯合稽查。另並呼籲通路商及用油業者依實際需求分批採購，切",
       "publisher_excerpt": "針對近期仍有攤商及餐飲業者反映沙拉油價格持續上漲現象，經濟部表示，目前掌握國內沙拉油製造商包括大統益、長輝及台糖等三家業者，均配合政府政策，以最大產能生產，全力出貨以穩定市場供應，且出廠價格均未超過每桶1,100元的價格基準，近期並無囤貨或不合理調漲情形。 行政院院長卓榮泰上週在立法院答詢時指出，桶裝沙拉油過去市場行情約每桶900至1,000元，目前價格微幅超過1,000元尚屬可接受範圍，但",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-08T00:45:58.627820+00:00",
+      "body_length": 382,
+      "summary_zh": "針對近期仍有攤商及餐飲業者反映沙拉油價格持續上漲現象，經濟部表示，目前掌握國內沙拉油製造商包括大統益、長輝及台糖等三家業者，均配合政府政策，以最大產能生產，全力出貨以穩定市場供應，且出廠價格均未超過每桶1,100元的價格基準，近期並無囤貨或不合理調漲情形。\n\n行政院院長卓榮泰上週在立法院答詢時指出，桶裝沙拉油過去市場行情約每桶900至1,000元，目前價格微幅超過1,000元尚屬可接受範圍，但市面上出現每桶1,300元已明顯異常，凡價格達1,200元以上，將要求法務部及公平會追查。\n\n經濟部表示，目前已初步掌握部分可能涉及價格異常的經銷商及批發商資訊，經濟部將配合法務部及公平會啟動聯合稽查。另並呼籲通路商及用油業者依實際需求分批採購，切勿囤貨或哄抬物價，如查獲違法情事，將依法移請相關機關查處，絕不容許不法行為破壞市場秩序。",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "3bcf78fabf7556408216",
@@ -97,17 +130,21 @@
       "published_at": "2026-12-07T17:07:06+00:00",
       "discovered_at": "2026-12-08T00:18:33.941993+00:00",
       "industries": [
-        "總體情勢"
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "政策與貿易措施",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "本文共768字\n財政部昨（7）日公告，針對南韓、中國大陸產製的特定冷軋扁軋鋼品展開反傾銷調查。此案是由中鋼所提出，中鋼主張的傾銷差率為中國大陸",
       "publisher_excerpt": "財政部昨（7）日公告，針對南韓、中國大陸產製的特定冷軋扁軋鋼品展開反傾銷調查。此案是由中鋼所提出，中鋼主張的傾銷差率為中國大陸 37.39%、韓國3.15%與32.55%。若此案順利成立，將有助中鋼收復國內市占率、改善產品利差及提高產能利用率，為2027年營運增添結構性利基。",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-08T00:45:59.238326+00:00",
+      "body_length": 808,
+      "summary_zh": "財政部昨（7）日公告，針對南韓、中國大陸產製的特定冷軋扁軋鋼品展開反傾銷調查。此案是由中鋼所提出，中鋼主張的傾銷差率為中國大陸 37.39%、韓國3.15%與32.55%。若此案順利成立，將有助中鋼收復國內市占率、改善產品利差及提高產能利用率，為2027年營運增添結構性利基。\n\n財政部公布，反傾銷調查涵蓋41項稅則號別，涉案產品厚度介於0.13至3.70毫米，包括非合金鋼及其他合金鋼，主要應用於汽車、家電、電子產品、建築裝潢及一般工業用途，涉及南韓浦項、現代鋼鐵等四家，以及大陸寶武、首鋼、鞍鋼、河鋼等21家鋼廠，調查範圍相當廣泛。\n\n據中鋼提出的申請資料，2022年至2026年上半年，南韓及大陸涉案鋼品輸台數量顯著增加，市占率持續提高，且以低於國產品的價格銷售，導致國內鋼廠被迫降價競爭，仍難以阻止內銷量及市占率下滑，虧損情況持續擴大。\n\n上市鋼廠主管表示，若以進口冷軋鋼品來看，中國大陸傾銷差率37.39%；韓國 3.15%及32.55%（依 2025 年第3季至2026年第2季資料估算，目前尚處立案調查階段，非最終稅率），低價進口鋼材的競爭優勢將大幅削弱。\n\n值得注意的是，中鋼此次同步申請臨時及回溯課徵反傾銷稅，即使調查結果尚未出爐，也可能使進口商基於潛在稅負風險，降低長交期訂單及進口庫存，部分訂單有機會提前回流國內鋼廠。\n\n中鋼專家指出，全案啟動將改善長期受到低價進口鋼材壓制的價",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "b6bd29417a0d50df108a",
@@ -122,9 +159,16 @@
       ],
       "region": "台灣",
       "topic": "政策與貿易措施",
-      "access_status": "not_verified",
+      "access_status": "readable",
       "discovery_source": "ITIS 每日重點新聞",
-      "tags": []
+      "tags": [],
+      "read_checked_at": "2026-12-08T00:45:59.867432+00:00",
+      "source_url": "https://money.udn.com/money/story/5599/9925835",
+      "body_length": 805,
+      "excerpt": "本文共748字\n歐盟將提出新方案，使用關稅、進口限額等措施，減少依賴中國大陸供給關鍵產品。該案也會給予歐盟前所未見的權力，以「終止開關」（kill",
+      "summary_zh": "歐盟將提出新方案，使用關稅、進口限額等措施，減少依賴中國大陸供給關鍵產品。該案也會給予歐盟前所未見的權力，以「終止開關」（kill switch）來回應外國經濟干預、並保護戰略產業。與此同時，歐盟也要改革併購法規，藉此打造歐洲「冠軍企業」，與美中巨擘競爭。\n\n歐盟執委會發現，區內有835項產品高度仰賴外國供應商、本土供給有限。這些商品占歐盟進口約16%，其中將近半數來自中國。\n\n歐盟方案鎖定高風險的戰略產業，首先是永久磁鐵與逆變器，這些商品用於電動車、風電機組、工業機具等，可能因應措施包含關稅配額、設定最低價格、出口限制、公開採購優先權等。\n\n歐盟執委會考慮在2027年提供資助，向其他管道採購稀土磁鐵，並且限制廢棄磁鐵出口，來強化歐洲的回收產能。執委會將進一步評估其他八個領域，涵蓋鋰電池、半導體、港口起重機、濃縮鈾等。\n\n歐盟並提議「快速執法行動與威懾工具」（ReadyEU），作為貿易防禦措施的最後手段，也就是「終止開關」，來對抗經濟干預、保衛關鍵產業。\n\n據ReadyEU，歐盟有權開徵關稅、限制外國投資與服務、縮限智慧財產權保護、剔除外國供應商參與公共標案等。歐盟無須會員國同意，就能採行這些措施，須多數會員國否決，才能停止。\n\n歐盟另一提案則允許反傾銷與反補貼關稅，提前兩個月開徵。暫時性的財政援助將有助受創產業，讓業者能維持運作、同時獲取替代市場。\n\n上述提案顯示，歐盟全面調整貿",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "cb4082b834e5da7d7014",
@@ -141,11 +185,20 @@
       "priority": "international",
       "topic": "產業動態",
       "tags": [],
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "ContiTech has launched a new aftermarket website for customers across the Americas. The platform helps distributors, installers, fleet professionals and service providers find products, identify applications and access technical resources. ContiTech developed the website based on customer feedback and common user",
       "publisher_excerpt": "The website features enhanced parts searches, reorganized product categories and expanded technical resources. December 7, 2026",
       "publisher_excerpt_source": "publisher_news_listing",
-      "source_content_policy": ""
+      "source_content_policy": "",
+      "read_checked_at": "2026-12-08T00:46:13.342881+00:00",
+      "body_length": 2754,
+      "title_zh": "ContiTech 推出新後市網站",
+      "translation_method": "argos_offline_machine_translation",
+      "excerpt_translation_zh": "ContiTech為整個美洲的客戶推出了一個新的後市網站. 該平臺幫助分銷商,安裝商,車隊專業人員和服務提供商找到產品,識別應用並獲取技術資源. ContiTech根據客戶反饋和共同使用者開發了網站",
+      "excerpt_translation_status": "machine_translation_of_source_excerpt",
+      "summary_zh": "ContiTech為整個美洲的客戶推出了一個新的後市網站. 該平臺幫助分銷商,安裝商,車隊專業人員和服務提供商找到產品,識別應用並獲取技術資源. ContiTech根據客戶的反饋和共同使用者需求開發了該網站. 該平臺的特點是簡化導航,重組產品類別並改進技術資訊的獲取。\n\n“我們的客戶需要準確、實際和容易獲得的資訊,”Cal Ganda說, “新網站將我們的產品、應用資訊和技術資源彙集在一起,形成更直觀的經驗。 我們的目標是幫助他們更快、更有信心地獲得正確的資訊。”\n\n強化的部件查詢器允許客戶搜尋替換部件並審查應用程式和技術資訊。\n\n重組後的產品類別部分允許客戶瀏覽以下產品家族: 1.\n\n產品和類別頁提供關於應用、利益和效能特徵的資訊。 客戶可以從廣泛的產品類別到特定的替換部件。\n\n網站技術資源部分彙總了技術人員、經銷商、櫃檯專業人員和車隊維護團隊的資訊。 現有資源包括:\n\n該網站還將客戶連線到ContiTech的數字產品資訊資源,包括規格,應用程式和輔助檔案. 一個重新設計的下載中心按類別組織文獻,幫助客戶找到相關材料.",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "f9dc307937afe1d3f837",
@@ -883,7 +936,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-07T00:36:22.277153+00:00",
+      "read_checked_at": "2026-12-08T00:46:00.348270+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -906,7 +959,7 @@
       "excerpt": "",
       "publisher_excerpt": "華新麗華（1605）說航太領域供不應求，規劃在英國擴產，原因是什麼，大家都很好奇。據悉，其中一個關鍵是，下游航太客戶需求強，現有產線做不夠。後續華新在各創新領域的利基，才是投資人最關注的地方，有哪些看點？",
       "publisher_excerpt_source": "official_rss",
-      "read_checked_at": "2026-12-07T00:36:22.816565+00:00",
+      "read_checked_at": "2026-12-08T00:46:00.885931+00:00",
       "read_reason": "Page retrieved but substantial article body not extracted",
       "ai_summary_status": "generated_unreviewed"
     },
@@ -1582,7 +1635,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-07T00:36:23.314459+00:00",
+      "read_checked_at": "2026-12-08T00:46:01.311646+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -1601,7 +1654,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-07T00:36:23.785441+00:00",
+      "read_checked_at": "2026-12-08T00:46:01.778467+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -1620,7 +1673,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-07T00:36:24.226871+00:00",
+      "read_checked_at": "2026-12-08T00:46:02.297451+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -1639,7 +1692,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-07T00:36:24.744370+00:00",
+      "read_checked_at": "2026-12-08T00:46:02.828339+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2055,7 +2108,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-07T00:36:25.216294+00:00",
+      "read_checked_at": "2026-12-08T00:46:03.336969+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2074,7 +2127,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-07T00:36:25.661256+00:00",
+      "read_checked_at": "2026-12-08T00:46:03.814781+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2413,7 +2466,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-07T00:36:26.146497+00:00",
+      "read_checked_at": "2026-12-08T00:46:04.332107+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {

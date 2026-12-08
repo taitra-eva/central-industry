@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-07T00:38:02.773493+00:00",
+  "generated_at": "2026-12-08T00:48:25.874660+00:00",
   "method": "rule_based_source_backed_grouping_no_generative_ai",
-  "articles_total": 184,
-  "readable_total": 155,
+  "articles_total": 191,
+  "readable_total": 162,
   "sectors": [
     {
       "name": "總體情勢",
-      "articles": 68,
-      "readable": 43
+      "articles": 71,
+      "readable": 46
     },
     {
       "name": "機械與金屬加工",
-      "articles": 68,
-      "readable": 67
+      "articles": 71,
+      "readable": 70
     },
     {
       "name": "自行車",
@@ -21,8 +21,8 @@
     },
     {
       "name": "汽配",
-      "articles": 14,
-      "readable": 14
+      "articles": 16,
+      "readable": 16
     },
     {
       "name": "手工具",
@@ -31,11 +31,80 @@
     },
     {
       "name": "無人載具及機器人",
-      "articles": 73,
-      "readable": 67
+      "articles": 76,
+      "readable": 70
     }
   ],
   "events": [
+    {
+      "id": "article-16e4ce30d6aba46618ea",
+      "title": "經濟部密切關注沙拉油價格 加強稽查維護市場秩序",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工"
+      ],
+      "preview": "針對近期仍有攤商及餐飲業者反映沙拉油價格持續上漲現象，經濟部表示，目前掌握國內沙拉油製造商包括大統益、長輝及台糖等三家業者，均配合政府政策，以最大產能生產，全力出貨以穩定市場供應，且出廠價格均未超過每桶1,100元的價格基準，近期並無囤貨或不合理調漲情形。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "16e4ce30d6aba46618ea"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-07T18:16:41+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-3bcf78fabf7556408216",
+      "title": "鋼品反傾銷 劍指南韓、大陸 中鋼推進改善長期受低價進口品壓制的價格結構",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工"
+      ],
+      "preview": "財政部昨（7）日公告，針對南韓、中國大陸產製的特定冷軋扁軋鋼品展開反傾銷調查。此案是由中鋼所提出，中鋼主張的傾銷差率為中國大陸 37.39%、韓國3.15%與32.55%。若此案順利成立，將有助中鋼收復國內市占率、改善產品利差及提高產能利用率，為2027年營運增添結構性利基。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "3bcf78fabf7556408216"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-07T17:07:06+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-b6bd29417a0d50df108a",
+      "title": "歐盟「終止開關」擺脫對陸依賴 採用關稅、進口限額等措施",
+      "sector": "總體情勢",
+      "sectors": [
+        "總體情勢"
+      ],
+      "preview": "歐盟將提出新方案，使用關稅、進口限額等措施，減少依賴中國大陸供給關鍵產品。該案也會給予歐盟前所未見的權力，以「終止開關」（kill switch）來回應外國經濟干預、並保護戰略產業。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "b6bd29417a0d50df108a"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-07T16:00:00+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-f9dc307937afe1d3f837",
+      "title": "川普再提關稅 未赴美設廠最高課徵300% 三星、SK 海力士壓力大",
+      "sector": "總體情勢",
+      "sectors": [
+        "總體情勢",
+        "機械與金屬加工"
+      ],
+      "preview": "美國總統川普再度威脅，除非在美國設廠，否則將課徵最高達300%的關稅，加重三星電子與SK海力士（SK Hynix）的壓力。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "f9dc307937afe1d3f837"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-06T16:00:00+00:00",
+      "taiwan_focus": true
+    },
     {
       "id": "article-a8d6cc0337286e847731",
       "title": "茂林揮軍CPO、機器人 董座李滿祥預告明年營運向好",
@@ -55,27 +124,11 @@
       "taiwan_focus": true
     },
     {
-      "id": "article-f9dc307937afe1d3f837",
-      "title": "川普再提關稅 未赴美設廠最高課徵300% 三星、SK 海力士壓力大",
-      "sector": "機械與金屬加工",
-      "sectors": [
-        "機械與金屬加工"
-      ],
-      "preview": "美國總統川普再度威脅，除非在美國設廠，否則將課徵最高達300%的關稅，加重三星電子與SK海力士（SK Hynix）的壓力。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "f9dc307937afe1d3f837"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-12-06T16:00:00+00:00",
-      "taiwan_focus": true
-    },
-    {
       "id": "article-f8fce525a9f505dc7ff3",
       "title": "川普：未在美設廠 最高300％關稅",
-      "sector": "機械與金屬加工",
+      "sector": "總體情勢",
       "sectors": [
+        "總體情勢",
         "機械與金屬加工"
       ],
       "preview": "美國總統川普四日在加州錫米谷的雷根圖書館發表演說時重申，除非在美國設廠，否則他將對輸美商品課徵最高百分之三百的關稅。他並點名南韓、中國大陸、日本、墨西哥及加拿大，而日韓加都是美國盟友。",
@@ -1616,6 +1669,76 @@
       "source_count": 1,
       "latest_at": "2026-11-05T16:00:00+00:00",
       "taiwan_focus": true
+    },
+    {
+      "id": "article-a11dc2315bf5834ac518",
+      "title": "Wing和DoorDash向美國10個城市的50個地點提供無人機",
+      "sector": "無人載具及機器人",
+      "sectors": [
+        "無人載具及機器人"
+      ],
+      "preview": "Wing和DoorDash已宣佈計劃在2027年將其無人機交付夥伴關係擴大到美國10個大都會地區的50個站點,將服務帶入7個新市場. 休斯敦,辛辛那提,底特律,堪薩斯城,奧蘭多,鳳凰城和費城將加入達拉斯-沃斯堡,亞特蘭大和夏洛特的現有業務.",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "a11dc2315bf5834ac518"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-07T19:38:05+00:00",
+      "taiwan_focus": false
+    },
+    {
+      "id": "article-81fc33e36624d88cb546",
+      "title": "與RockED合作的Richtech Robotics公司持有經銷商機器人認證證書",
+      "sector": "汽配",
+      "sectors": [
+        "汽配",
+        "無人載具及機器人"
+      ],
+      "preview": "Richtech Robotics和汽車勞動力培訓公司RockED宣佈建立夥伴關係,為汽車經銷商僱員開發機器人認證方案. 該節目名為\"現代交易中的機器人\"(Robotics in the Modern Dealship),預計將於2027年",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "81fc33e36624d88cb546"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-07T19:02:38+00:00",
+      "taiwan_focus": false
+    },
+    {
+      "id": "article-ddfeea8bf605b53df340",
+      "title": "瑞士保險業1B計劃人造機器人責任保險",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "瑞士1B保險公司計劃在2027年初在歐盟引進人造機器人的責任保險產品,因為前CommerzbankCEO曼弗雷德·克諾夫作為聯合創始人和投資人加入公司. 該公司成立於2026年8月,正在為運營人造機器人的企業和私人家庭開發HMO-SURE保",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "ddfeea8bf605b53df340"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-07T19:01:01+00:00",
+      "taiwan_focus": false
+    },
+    {
+      "id": "article-cb4082b834e5da7d7014",
+      "title": "ContiTech 推出新後市網站",
+      "sector": "汽配",
+      "sectors": [
+        "汽配"
+      ],
+      "preview": "ContiTech為整個美洲的客戶推出了一個新的後市網站. 該平臺幫助分銷商,安裝商,車隊專業人員和服務提供商找到產品,識別應用並獲取技術資源. ContiTech根據客戶的反饋和共同使用者需求開發了該網站. 該平臺的特點是簡化導航,重組產品類別並改進技術資訊的獲取。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "cb4082b834e5da7d7014"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-07T00:00:00+00:00",
+      "taiwan_focus": false
     },
     {
       "id": "article-bf0d72e60282f50a0369",
