@@ -1,9 +1,177 @@
 {
-  "updated_at": "2026-12-07T00:14:33.200293+00:00",
+  "updated_at": "2026-12-08T00:19:32.343702+00:00",
   "status": "ok",
   "sources_checked": 24,
   "sources_successful": 24,
   "items": [
+    {
+      "id": "a11dc2315bf5834ac518",
+      "title": "Wing and DoorDash to expand drone delivery to 50 sites across 10 US cities",
+      "url": "https://roboticsandautomationnews.com/2026/12/07/wing-and-doordash-to-expand-drone-delivery-to-50-sites-across-10-us-cities/108243/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/07/wing-and-doordash-to-expand-drone-delivery-to-50-sites-across-10-us-cities/108243/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-07T19:38:05+00:00",
+      "discovered_at": "2026-12-08T00:18:33.941993+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "Wing and DoorDash plan to expand drone delivery to 50 sites across 10 US metropolitan areas in 2027, adding seven new markets to their existing network.",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "81fc33e36624d88cb546",
+      "title": "Richtech Robotics partners with RockED on dealership robotics certification",
+      "url": "https://roboticsandautomationnews.com/2026/12/07/richtech-robotics-partners-with-rocked-on-dealership-robotics-certification/108230/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/07/richtech-robotics-partners-with-rocked-on-dealership-robotics-certification/108230/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-07T19:02:38+00:00",
+      "discovered_at": "2026-12-08T00:18:33.941993+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "Richtech Robotics and RockED plan a January 2027 certification program to help automotive dealership employees integrate robots into parts and service operations.",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "ddfeea8bf605b53df340",
+      "title": "Swiss insurtech 1B plans liability insurance for humanoid robots",
+      "url": "https://roboticsandautomationnews.com/2026/12/07/swiss-insurtech-1b-plans-liability-insurance-for-humanoid-robots/108229/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/07/swiss-insurtech-1b-plans-liability-insurance-for-humanoid-robots/108229/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-07T19:01:01+00:00",
+      "discovered_at": "2026-12-08T00:18:33.941993+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "Swiss insurtech 1B plans to introduce humanoid robot liability insurance in early 2027 as European product liability rules expand to cover software.",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "16e4ce30d6aba46618ea",
+      "title": "經濟部密切關注沙拉油價格 加強稽查維護市場秩序",
+      "url": "https://www.ctee.com.tw/news/20261207701713-430104",
+      "source_url": "https://www.ctee.com.tw/news/20261207701713-430104",
+      "source": "工商時報",
+      "published_at": "2026-12-07T18:16:41+00:00",
+      "discovered_at": "2026-12-08T00:18:33.941993+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "國際情勢與能源",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "針對近期仍有攤商及餐飲業者反映沙拉油價格持續上漲現象，經濟部表示，目前掌握國內沙拉油製造商包括大統益、長輝及台糖等三家業者，均配合政府政策，以最大產能生產，全力出貨以穩定市場供應，且出廠價格均未超過每桶1,100元的價格基準，近期並無囤貨或不合理調漲情形。 行政院院長卓榮泰上週在立法院答詢時指出，桶裝沙拉油過去市場行情約每桶900至1,000元，目前價格微幅超過1,000元尚屬可接受範圍，但",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "3bcf78fabf7556408216",
+      "title": "鋼品反傾銷 劍指南韓、大陸 中鋼推進改善長期受低價進口品壓制的價格結構",
+      "url": "https://money.udn.com/money/story/10871/9925898",
+      "source_url": "https://money.udn.com/money/story/10871/9925898",
+      "source": "經濟日報",
+      "published_at": "2026-12-07T17:07:06+00:00",
+      "discovered_at": "2026-12-08T00:18:33.941993+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "政策與貿易措施",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "財政部昨（7）日公告，針對南韓、中國大陸產製的特定冷軋扁軋鋼品展開反傾銷調查。此案是由中鋼所提出，中鋼主張的傾銷差率為中國大陸 37.39%、韓國3.15%與32.55%。若此案順利成立，將有助中鋼收復國內市占率、改善產品利差及提高產能利用率，為2027年營運增添結構性利基。",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "b6bd29417a0d50df108a",
+      "title": "歐盟「終止開關」擺脫對陸依賴 採用關稅、進口限額等措施",
+      "url": "https://money.udn.com/money/story/5599/9925835",
+      "source": "經濟日報",
+      "published_at": "2026-12-07T16:00:00+00:00",
+      "date_precision": "itis_index_date_not_original_pubdate",
+      "discovered_at": "2026-12-08T00:19:00.584335+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "region": "台灣",
+      "topic": "政策與貿易措施",
+      "access_status": "not_verified",
+      "discovery_source": "ITIS 每日重點新聞",
+      "tags": []
+    },
+    {
+      "id": "cb4082b834e5da7d7014",
+      "title": "ContiTech Launches New Aftermarket Website",
+      "url": "https://www.aftermarketnews.com/contitech-launches-new-aftermarket-website/",
+      "source_url": "https://www.aftermarketnews.com/contitech-launches-new-aftermarket-website/",
+      "source": "AftermarketNews",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "discovered_at": "2026-12-08T00:18:38.298126+00:00",
+      "industries": [
+        "汽配"
+      ],
+      "region": "北美",
+      "priority": "international",
+      "topic": "產業動態",
+      "tags": [],
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "The website features enhanced parts searches, reorganized product categories and expanded technical resources. December 7, 2026",
+      "publisher_excerpt_source": "publisher_news_listing",
+      "source_content_policy": ""
+    },
+    {
+      "id": "f9dc307937afe1d3f837",
+      "title": "川普再提關稅 未赴美設廠最高課徵300% 三星、SK 海力士壓力大",
+      "url": "https://money.udn.com/money/story/5599/9923895",
+      "source": "經濟日報",
+      "published_at": "2026-12-06T16:00:00+00:00",
+      "date_precision": "itis_index_date_not_original_pubdate",
+      "discovered_at": "2026-12-07T00:14:01.711483+00:00",
+      "industries": [
+        "機械與金屬加工",
+        "總體情勢"
+      ],
+      "region": "台灣",
+      "topic": "政策與貿易措施",
+      "access_status": "readable",
+      "discovery_source": "ITIS 每日重點新聞",
+      "tags": [],
+      "read_checked_at": "2026-12-07T00:36:20.203085+00:00",
+      "source_url": "https://money.udn.com/money/story/5599/9923895",
+      "body_length": 655,
+      "excerpt": "本文共601字\n美國總統川普再度威脅，除非在美國設廠，否則將課徵最高達300%的關稅，加重三星電子與SK海力士（SK",
+      "summary_zh": "美國總統川普再度威脅，除非在美國設廠，否則將課徵最高達300%的關稅，加重三星電子與SK海力士（SK Hynix）的壓力。\n\n川普4日在加州雷根總統圖書館發表演說時表示，「全世界都用關稅欺負我們」，並點名韓國、中國、日本、墨西哥及加拿大，「如果你想在美國銷售產品，卻不雇用美國勞工、不透過美國企業，也不在這裡設廠，就會依產業別面臨100%、200%或300%的關稅」。\n\n他也說，他將以關稅作為安全與外交談判的工具，「與外國政府就戰爭與和平等非貿易議題談判時，光是揚言加徵關稅，就能發揮決定性作用」。\n\n川普當天稍早參加台積電亞利桑那州晶圓廠擴廠的動土典禮，同日路透報導，SK海力士的美國子公司Solidigm，已放棄在紐約興建規模450億美元NAND快閃記憶體晶片廠區的計畫，因難以取得把晶片製造設備出貨到中國大陸的美國批准。但SK海力士表示，還沒敲定任何投資計畫。\n\n此前，美國貿易代表署（USTR）在針對產能過剩的301條款調查結果中，指控南韓人為擴大製造產能，犧牲美國企業與勞工，尤其點名記憶體晶片產業，指稱兩家南韓企業掌控了全球超過70%的DRAM市場、以及51%的快閃記憶體銷售。\n\n雖然半導體關稅被排除在美國貿易代表署提議的新關稅之外，但這些發現可能給予華府更多籌碼，加強施壓南韓晶片製造商投資美國。",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
+    },
     {
       "id": "a8d6cc0337286e847731",
       "title": "茂林揮軍CPO、機器人 董座李滿祥預告明年營運向好",
@@ -30,30 +198,6 @@
       "ai_summary_status": "generated_unreviewed"
     },
     {
-      "id": "f9dc307937afe1d3f837",
-      "title": "川普再提關稅 未赴美設廠最高課徵300% 三星、SK 海力士壓力大",
-      "url": "https://money.udn.com/money/story/5599/9923895",
-      "source": "經濟日報",
-      "published_at": "2026-12-06T16:00:00+00:00",
-      "date_precision": "itis_index_date_not_original_pubdate",
-      "discovered_at": "2026-12-07T00:14:01.711483+00:00",
-      "industries": [
-        "機械與金屬加工"
-      ],
-      "region": "台灣",
-      "topic": "政策與貿易措施",
-      "access_status": "readable",
-      "discovery_source": "ITIS 每日重點新聞",
-      "tags": [],
-      "read_checked_at": "2026-12-07T00:36:20.203085+00:00",
-      "source_url": "https://money.udn.com/money/story/5599/9923895",
-      "body_length": 655,
-      "excerpt": "本文共601字\n美國總統川普再度威脅，除非在美國設廠，否則將課徵最高達300%的關稅，加重三星電子與SK海力士（SK",
-      "summary_zh": "美國總統川普再度威脅，除非在美國設廠，否則將課徵最高達300%的關稅，加重三星電子與SK海力士（SK Hynix）的壓力。\n\n川普4日在加州雷根總統圖書館發表演說時表示，「全世界都用關稅欺負我們」，並點名韓國、中國、日本、墨西哥及加拿大，「如果你想在美國銷售產品，卻不雇用美國勞工、不透過美國企業，也不在這裡設廠，就會依產業別面臨100%、200%或300%的關稅」。\n\n他也說，他將以關稅作為安全與外交談判的工具，「與外國政府就戰爭與和平等非貿易議題談判時，光是揚言加徵關稅，就能發揮決定性作用」。\n\n川普當天稍早參加台積電亞利桑那州晶圓廠擴廠的動土典禮，同日路透報導，SK海力士的美國子公司Solidigm，已放棄在紐約興建規模450億美元NAND快閃記憶體晶片廠區的計畫，因難以取得把晶片製造設備出貨到中國大陸的美國批准。但SK海力士表示，還沒敲定任何投資計畫。\n\n此前，美國貿易代表署（USTR）在針對產能過剩的301條款調查結果中，指控南韓人為擴大製造產能，犧牲美國企業與勞工，尤其點名記憶體晶片產業，指稱兩家南韓企業掌控了全球超過70%的DRAM市場、以及51%的快閃記憶體銷售。\n\n雖然半導體關稅被排除在美國貿易代表署提議的新關稅之外，但這些發現可能給予華府更多籌碼，加強施壓南韓晶片製造商投資美國。",
-      "summary_status": "source_excerpt_translated",
-      "ai_summary_status": "generated_unreviewed"
-    },
-    {
       "id": "f8fce525a9f505dc7ff3",
       "title": "川普：未在美設廠 最高300％關稅",
       "url": "https://udn.com/news/story/6811/9923902",
@@ -62,7 +206,8 @@
       "date_precision": "itis_index_date_not_original_pubdate",
       "discovered_at": "2026-12-07T00:14:01.711483+00:00",
       "industries": [
-        "機械與金屬加工"
+        "機械與金屬加工",
+        "總體情勢"
       ],
       "region": "台灣",
       "topic": "政策與貿易措施",
@@ -417,8 +562,8 @@
       "tags": [],
       "access_status": "readable",
       "excerpt": "Advance Auto Parts opened its newest store in Greenville, expanding access to parts, tools and expertise for local drivers and automotive professionals. The company marked the opening of the store at 3050 White Horse Rd. with a ribbon-cutting ceremony alongside local officials and representatives from Greenville",
-      "publisher_excerpt": "",
-      "publisher_excerpt_source": "",
+      "publisher_excerpt": "The South Carolina store’s ribbon cutting ceremony with local leaders included a donation to Greenville Technical College. December 4, 2026",
+      "publisher_excerpt_source": "publisher_news_listing",
       "source_content_policy": "",
       "read_checked_at": "2026-12-05T00:52:45.402166+00:00",
       "body_length": 1575,

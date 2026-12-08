@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T00:38:02.709546+00:00",
+  "updated_at": "2026-12-08T00:20:06.991108+00:00",
   "retention_days": 30,
   "items": [
     {
@@ -1305,7 +1305,7 @@
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4tN0tqdWJRMEpWS0xHeUJZVm11SmlwbkhMNGZtaE9MekszdUk3X0h4VmxEd1pPNE1YeERFbXRPMTBuenhQRXNUNEtwUy1DZ2hKZ0hqUXZB?oc=5",
       "source": "LINE TODAY",
       "published_at": "2026-12-05T00:41:11+00:00",
-      "discovered_at": "2026-12-07T00:14:33.200293+00:00",
+      "discovered_at": "2026-12-08T00:19:32.343702+00:00",
       "industries": [
         "無人載具及機器人"
       ],
@@ -1323,7 +1323,7 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0b0FjSk9xcEc0TW81SEVwMG41XzFKTWtULVQwbHN3VDZTOXJlaTNYWEVIR3k3dTNVRjF0UDhkQWt2Z2dQS05XcDFzcGwyb0NfYkhLUUltNDZ0TDg?oc=5",
       "source": "數位時代",
       "published_at": "2026-11-24T08:00:00+00:00",
-      "discovered_at": "2026-12-07T00:14:33.200293+00:00",
+      "discovered_at": "2026-12-08T00:19:32.343702+00:00",
       "industries": [
         "汽配"
       ],
@@ -1432,12 +1432,30 @@
       "excerpt": ""
     },
     {
+      "id": "9285a704377c59d26be5",
+      "title": "US President Trump’s 300% tariff threat piles pressure on Samsung, SK hynix - Asia News Network",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVVl2SU01dzZtenFZWmZNWmQyUVVEc19BYUdoenNmYWRxdFJDc19EelhaMlhzMFBtYlJRVGVzLVVXYlh6YTlzeGV3UUJfQ0VWQ1pGcHhHM0VUMFhTZFVaNnJZUlNnVHo5Zl8xaERUdzNsczROZGh2ZmprZHJVTDIySWVTZmJCeVJ3b0o0dW44d1RRQmhGSDR0V2pCMHhnWVE?oc=5",
+      "source": "Asia News Network",
+      "published_at": "2026-12-07T03:22:46+00:00",
+      "discovered_at": "2026-12-08T00:19:32.343702+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "北美",
+      "language_hint": null,
+      "topic": "政策與貿易措施",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
       "id": "51848d8576c8efefd213",
       "title": "Trump’s China trade war: Why tariffs really won’t bring back American manufacturing - Vox",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVklWSFdlZnl6T1JzSjJpZ29FRk11TmhYaVRKN1JwNV9ZZEhNWlIxM1pEWWhBMjhOb1ZmMDZfbTh0S2w0cnlod1NmOGp5cHVvTk1NcUM0cjFFTlZVODEwa3R6QkI2eHR2YkR0Tk5qYzVVS0J6a0doU2VIY3hhWFpnbkI2Tjg0RlN3S1VuWW9LTkc?oc=5",
       "source": "Vox",
       "published_at": "2026-12-05T12:00:00+00:00",
-      "discovered_at": "2026-12-07T00:14:33.200293+00:00",
+      "discovered_at": "2026-12-08T00:19:32.343702+00:00",
       "industries": [
         "總體情勢"
       ],
@@ -1527,7 +1545,7 @@
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNlEtV2tBc1NFNEljeWxmUHZuaEVCVUw5S1hia2g1M2xrbVhCa280cXVRYnBSekdVOVZJUkRKd08xcnQ4Wmp4Tll3OHJZTTJTTm5QSldhZ3prS0RyclAxd0dPcTliUzlMT0RzWEcyelp2R2J1aS1nVGpKMjkzOXFncWFTVTF5bGFmNlBoUVBIa3pPanE4aExTeUZkUk5FdnpBRXlsdF9GYUFuYjJFT0xOdlFVTHQtZDFEaFZNX082X3BCdERlb0dIVmk5Sms?oc=5",
       "source": "Robotics & Automation News",
       "published_at": "2026-11-26T11:59:22+00:00",
-      "discovered_at": "2026-12-07T00:14:33.200293+00:00",
+      "discovered_at": "2026-12-08T00:19:32.343702+00:00",
       "industries": [
         "無人載具及機器人"
       ],
@@ -1591,7 +1609,7 @@
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9fZ1ZRSW9pcFFydlJrdllONnhZZTVxSFhZUmhxakcyR3R1WDc1NF9mdnVaZ1F0RnZVOGVycFA4VGpYd00yZ2RRR1licldXaFN0YmduRzNnYWNvLUZaeERabHdmb2RpdXBwS3JBdWtTYzZ2SVVBOGVyYndB?oc=5",
       "source": "Global Market Insights Inc.",
       "published_at": "2026-11-24T04:01:37+00:00",
-      "discovered_at": "2026-12-07T00:14:33.200293+00:00",
+      "discovered_at": "2026-12-08T00:19:32.343702+00:00",
       "industries": [
         "自行車"
       ],
@@ -1948,6 +1966,24 @@
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article"
     },
     {
+      "id": "59f3ba6c2cc58096fea5",
+      "title": "元件 次系統 自動控制 - CTIMES",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeHkwN19DZG5iSEZpWFhaQjdRVzdmN3A5MThydFRvZXRSU2RTekhObzJxZzB2ZVFvdXR4dVFlN3NFY2RBZFZjU2YwUzFONFFQOHpGVXZwc1l6Zks3aUhFek9OSUJ3d3pHWDZxa1VkbU5MZk14SVRjby1lLWxWQTkxYkhCSkxJcy11RU1WVml3ejlZTzduMjc1NzBBcUZDSjQ5YUJYaC1OcVRVMjEz?oc=5",
+      "source": "CTIMES",
+      "published_at": "2026-12-03T23:03:45+00:00",
+      "discovered_at": "2026-12-08T00:19:32.343702+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "taiwan",
+      "region": "台灣",
+      "language_hint": null,
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
       "id": "cca44549a0b64cea9687",
       "title": "智能載具衍生基礎建設商機 - CTIMES",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBoNXhMOVhKNEt3c0I1VGpwbWxpTmdFU1ZvbnJwWVJTamJ6dEZWeV9FMEpTYXY0WWUzSzNjT0lFNUh0QXhaRUcycm5wdkZzQmVXRUpwV01DaV9fS1RFOEdXRnhTRVU1d1ZmaHRTZk9IWVZaS0Q3?oc=5",
@@ -1984,12 +2020,48 @@
       "excerpt": ""
     },
     {
+      "id": "0b710d55771437c6422c",
+      "title": "Toyota calls for a return to free trade as auto industry struggles - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOW1OTVpDVVJDM2l6YWRyVm0xMXFvbFpGaF9fcDk4OTdnZGQ0aHhwTFFCVFJqY0xpM3ZlNkM1RWxrNWQ1VzZnZUVqX05WaVJsUW0wVFpDcUZVU0pUcjBPZlNocmQxczN1LUdlSzlGaGVNNG40Mk5zWDFOSTdESlY5SHdIMFQ3V0huWE43S28yaFNCXzNXM3Y0d3MwQkRad0ZlQm9za2NGVi1IMkdZd2ptRV9yVm9Xd2Y1?oc=5",
+      "source": "The Globe and Mail",
+      "published_at": "2026-12-07T11:00:00+00:00",
+      "discovered_at": "2026-12-08T00:19:32.343702+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "北美",
+      "language_hint": null,
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
+      "id": "a72a70360e04c112a9aa",
+      "title": "韓国防衛産業、ドローン・無人車・無人艇で無人戦争市場を狙い撃ち - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwMi1BcXNLUmFkWFFVVmxRLVAzLW13T1FXS1ZFRWdiOGdubzFRRzdGOUdGTXhBRGJZWGZOT2MxclVjNEwxWHQyNWNzclM3MXRyN2xray1LT1RVRjU4RkxOVFVQaDQwUWhkMGZLRjQ4ZkZNVFNz?oc=5",
+      "source": "BigGo ファイナンス",
+      "published_at": "2026-12-07T09:35:00+00:00",
+      "discovered_at": "2026-12-08T00:19:32.343702+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "亞洲",
+      "language_hint": "ja",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
       "id": "e8535779bb5ce0d96968",
       "title": "Trump threatens tariffs of up to 300% without U.S. factories - upi",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU0YzUGp4UmZVdDY5UDFIZ1JZakptNzA2TUVieGtvb0JQcXQ0N1B4anhxaER5aWJqYV9NVVNyd1hmNFhIYzhKUkpPd21YV3VMcUY1N2NReUcxN2FlWVZ4ODFaUjdKUXlZWkQzNmdWTWlhQ003RVB0VjdtQUJIRG44Mm1Tc29KN0txcHB2WU44Y9IBlAFBVV95cUxPTUpzWmdId2NELXdJU2hGR3NiRFJsbk9EelduWU13Z0ZUZHllSVVBMnpCVUVkX0pRWjJlYkdxelZsekxhN1FuTTVrNDdrYzE2TVFXbks2c0dUYnlNMFF5T0FtaWp0SC1CblVuWDZMb1FpZm5ObUdOUU9rTVFWNVh4V0k0WlhnTmI0WUFubGVONW5WSkFn?oc=5",
       "source": "upi",
       "published_at": "2026-12-06T22:27:02+00:00",
-      "discovered_at": "2026-12-07T00:14:33.200293+00:00",
+      "discovered_at": "2026-12-08T00:19:32.343702+00:00",
       "industries": [
         "總體情勢"
       ],
@@ -2025,7 +2097,7 @@
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS3hIczhwYVFaLXV2OEg1VlI0M2M1VUNRa1MwVzlfTGllWkdsMlJmdEdNbUZ0MXBtVlJnR1FjZ19WRFBqZjFSMFFHcTZMTldIOFE1VU5KelJKalV3ZzF1VjU4SXVGS3cxM1B2OVluTldnY29mZTgwVlJHZ2VsWFotZlJwUGFFVk43VmNraFNoTjZQTEh1Y1pySHZyRWhUYXdLTDJpR0c4VWJOanVwcW8xdGNtY0pYb3k3Qm9SeU5RamhDdmRyaUNsbFRlTQ?oc=5",
       "source": "https://debuglies.com",
       "published_at": "2026-12-06T10:30:16+00:00",
-      "discovered_at": "2026-12-07T00:14:33.200293+00:00",
+      "discovered_at": "2026-12-08T00:19:32.343702+00:00",
       "industries": [
         "總體情勢"
       ],
@@ -2038,12 +2110,48 @@
       "excerpt": ""
     },
     {
+      "id": "5269352207e0352701f1",
+      "title": "Statistically, President Donald Trump's Tariffs Are Failing the U.S. Economy and Stock Market - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUXVsMVRiZHZ0Vnd5Slp1T0VuUE5sRHA4U283VGw4RmhYeGpNVlNNcWFjYkZEMGVZMHVsaGxyb18yeVlKbXJLRUg4YmMwWmtIY25lUktNNTNsVGtTWmlLRUdPdXpwQUpOeUdkejEtYVc0UW8xWXUxcFlvYnFzdVA0LXNaaHZSdEN6WFZCOUhQVGZQTnRPRFZDSnctSUNCT1ZOY0Qwd3Btb3pua0gtb3lF?oc=5",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-06T09:26:02+00:00",
+      "discovered_at": "2026-12-08T00:19:32.343702+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "北美",
+      "language_hint": null,
+      "topic": "政策與貿易措施",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
       "id": "ab48416f9498124ea952",
       "title": "AIで進化する「ロボット軍隊」 人はドローン戦争を制御できるか [高市政権の安保見直し][安全保障関連3文書] - 朝日新聞",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RM2dIcEVYNzhPM1VSZXJmWlF6Rmp1Z3VwM2U2eDJwT1dld0RkYUZjNW1FMnFySUg2ZUdxYTNyaHRKa0JlNzZXQnQ5X2hSTEZlT3NZZWJUc0tFZTZRWnJTM0w3YUtRTk0?oc=5",
       "source": "朝日新聞",
       "published_at": "2026-12-05T21:00:00+00:00",
       "discovered_at": "2026-12-06T00:10:57.508832+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "亞洲",
+      "language_hint": "ja",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
+      "id": "0ee26c38a92e957c73cc",
+      "title": "AIで「自律化」するドローン兵器 開発者が「死ぬほど恐れる」未来 [高市政権の安保見直し][安全保障関連3文書] - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80ZVQ4eGJUeTBiZnM1eUhHT3NzNVc0akhwRXZfWU1KSk83SUlab3IzSVAxc1JscmVZaUlJY25yYXhnR1M2dENkb0xVTVpuWGx0ZUpsb3hLVlJWa3k3OTdCNVV6YnhIRkk?oc=5",
+      "source": "朝日新聞",
+      "published_at": "2026-12-04T21:00:00+00:00",
+      "discovered_at": "2026-12-08T00:19:32.343702+00:00",
       "industries": [
         "無人載具及機器人"
       ],
@@ -2074,6 +2182,24 @@
       "excerpt": ""
     },
     {
+      "id": "1d2a7f658b199c08e890",
+      "title": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller - The Robot Report",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdjZWdEdHTXQ0bC1qWVhwbGZnWVhyTzhZRExEQTVhQ05rVV9lMWs3S0t2QmdpMUdsMVV4eFV4aHE5ZUtxWm9FMGQ4Y2d3OVZxUzZuNWhrNUI3VlYySGNZWXBJSXJSd210dk9WWC1uOXI1QWhfcjNHRHd1dDNBaFBrN2M5OF9oRzZnRFkwRGZYajBrUVV0?oc=5",
+      "source": "The Robot Report",
+      "published_at": "2026-12-04T19:39:14+00:00",
+      "discovered_at": "2026-12-08T00:19:32.343702+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": null,
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
       "id": "119079d8cc81044191e5",
       "title": "Trump’s tariffs have a congressional Achilles’ heel - The Hill",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUnBZamhsVDhBMkJBRC1iU2U2aE52VzZ3Z29JT0tudHFaejUxeWJMdkdwR3dYUTF5X2FxbUN3Q3ZkdzJlR3EtNWpVVjNoSjJ5NktPNGdINU44WlFxem1wUVNrM0tZdXh5NlFWdHl2NDZVSmJOcnpHMHdiR1o0RU5qLXoxMGE4SnMzelBYTHA4Z3PSAZYBQVVfeXFMT1dvSTg0Z1Z5RlZScHVtcmpNcVJudXlEUVktOTFJWHFHcTktZUFmaUxWSW55VnBwcXpCZndBNFViZlZoR2ZLeXlTcmp5bzFuUzYtLTVrSHpNR3hLa05sSFE4SGFCTTNaSm9qOXIyOEpQS2ZTdjhOdWF3RnFNekdWTFMtbUxKdDI3RGl4NVJmLS1jOWp2cE5B?oc=5",
@@ -2097,7 +2223,7 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbTB0dFh2Q253ZkQtb2JDZWpBOTk1SU92c1VKcmVxdXRLSnNnZVU5UGVkazJ3Nm5pYTNWbUtEUGt6M3FDRVl4c0x3Umx1WUJHRkM2MjE0cTlLLTBBT0RScFZjY2pjOHBmbXl1Rlo4RWhVcGxIazByTTBMY3JqYjNfN1dZWEVWUQ?oc=5",
       "source": "National Association of Manufacturers - NAM",
       "published_at": "2026-12-04T14:39:30+00:00",
-      "discovered_at": "2026-12-05T00:23:41.965079+00:00",
+      "discovered_at": "2026-12-08T00:19:32.343702+00:00",
       "industries": [
         "總體情勢"
       ],
@@ -2241,7 +2367,7 @@
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUmh5QUdyUnM2Z0EtM0U4T2k5X3p5SVlDdUpxQzhYcGtlZnlFU0RuLXJ6U1plUjNTc09KNWVuTUpVVFVGMVJuSkZTaVhGQ2ZLdVNzUGI1UWdoTy1qY1FELVZkY1hjUG1nUklHU0JTUC10RnpaTDdVQS10OVQwUlF0S3F6ci1Dc2xDcmVKamI2YWprVnIwcGJzY0tjYXZ3WE4yNzZoZnBZbElFUGxaNHdScEZOYmRabHBDOUtPZFpjZ2RHNzc3?oc=5",
       "source": "kalkine.ca",
       "published_at": "2026-12-03T16:34:00+00:00",
-      "discovered_at": "2026-12-07T00:14:33.200293+00:00",
+      "discovered_at": "2026-12-08T00:19:32.343702+00:00",
       "industries": [
         "總體情勢"
       ],
@@ -2277,7 +2403,7 @@
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVTdGNzlrY2ozUFlYbGRjY3F2TW8xTWtub0hzWW5oTjRBWjdGUm5UOHNBc2F0R3pRTUtkS2ZJVkY2UGxYb1RQamJuX2VvcGdGMjkzSzlBUXhxQ3UxYlBydHdFcGM4XzZWVHI5bmZCMEI3a0xGVnU2dGxrZktyMzlzeHhQRVRZam1kS0U3VU44Q0pCZV90cUhZUG1FMmhwZkJwUE4zLV9BQnZRdkYwR0RVWlpSbUh6ZVV2Z3dCempsamgzRHhCMWtkZnpjcVBpZGVpdlU2MU5rNXM2Wk9B?oc=5",
       "source": "TradingView",
       "published_at": "2026-12-03T08:19:11+00:00",
-      "discovered_at": "2026-12-07T00:14:33.200293+00:00",
+      "discovered_at": "2026-12-08T00:19:32.343702+00:00",
       "industries": [
         "汽配"
       ],
@@ -2403,7 +2529,7 @@
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORzRyZ3NrTmpsdFBNMnB4dkdaWU1hOG8zS2lIalQ1WWo0bzVwODkyRGZaa2ZfbmlleGN5MWxfTzdGbmhKS0dsckFqLVhBdFJmWFE5V1pKZ1Z2QmFrbldyeGIwTDJ5T1RYejdkbDhUdWxfLXBidV80cnNEOUdmcENYTWp5dElhbHh4UGZNVmE5Y3ZIX21zR3ZXSlRCYWFBaU5jcXN6QW9HdG9LbHdnMWYxNTJfeHg3SUVUVl91U3BySVVDWnVsN0E?oc=5",
       "source": "PR Newswire",
       "published_at": "2026-12-02T13:01:00+00:00",
-      "discovered_at": "2026-12-07T00:14:33.200293+00:00",
+      "discovered_at": "2026-12-08T00:19:32.343702+00:00",
       "industries": [
         "手工具"
       ],
@@ -2565,7 +2691,7 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZUNfOURKeFN6Q1ZfMTlYUlp6S3pTRGl0V2NodWZpSHhSVklEWUduUVJma2dxMUxkQTA2SWZvNEtTZktEdHpsWElwek5PR0NxNUc0SmcwNDZqdUNZV181SnhHa2JsQzVjNGZQR1oyT0NJeTZuMzVTVy15NW1yLWp0YW1DdjRLYVJQTVh0NGdaczVGc1dnWE9NbXU3RUh3cnM?oc=5",
       "source": "shattered.io",
       "published_at": "2026-12-01T16:50:28+00:00",
-      "discovered_at": "2026-12-07T00:14:33.200293+00:00",
+      "discovered_at": "2026-12-08T00:19:32.343702+00:00",
       "industries": [
         "機械與金屬加工"
       ],
@@ -2763,7 +2889,7 @@
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xUVpyNWV6OHFDSmZPcmJCamVCekxVbE9EM28zeHZ5YllrM01hWUpIZG5LMTh0eEY5eTd3WjVoS0NyMVA1SDc5Uk5uZw?oc=5",
       "source": "くるまのニュース",
       "published_at": "2026-11-30T11:10:00+00:00",
-      "discovered_at": "2026-12-07T00:14:33.200293+00:00",
+      "discovered_at": "2026-12-08T00:19:32.343702+00:00",
       "industries": [
         "汽配"
       ],
@@ -2817,7 +2943,7 @@
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zTmFCcmJZclh5ejVpQ2ZPaG9fMHRBdlIxUXliaDlvREpOT1g1ZXpoUEJZaUUxVGhvVGRiTkRMelNRdVdnMU9rUVgzWFlFZw?oc=5",
       "source": "静岡新聞DIGITAL",
       "published_at": "2026-11-29T20:00:00+00:00",
-      "discovered_at": "2026-12-06T00:10:57.508832+00:00",
+      "discovered_at": "2026-12-08T00:19:32.343702+00:00",
       "industries": [
         "汽配"
       ],
@@ -2870,8 +2996,8 @@
       "title": "ヘッジトリマー・生垣バリカンのおすすめ人気ランキング【庭木の剪定に！2026年11月】 - マイベスト",
       "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE04Mm9CSk53LXdna1MxNVJhcnJ0ZXNNWmFXX1Yzdk5iRWRjU0VBeUtMZ2dYWFdtRFNKSDRORQ?oc=5",
       "source": "マイベスト",
-      "published_at": "2026-11-27T15:00:00+00:00",
-      "discovered_at": "2026-12-07T00:14:33.200293+00:00",
+      "published_at": "2026-11-28T08:00:00+00:00",
+      "discovered_at": "2026-12-08T00:19:32.343702+00:00",
       "industries": [
         "手工具"
       ],
@@ -2889,7 +3015,7 @@
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56b3ZYQjV0bG5YOXBRMGtmalM0c2VLY3E4ajg2Z3FJWnJFWGd4bUdTZEtmUXNNLU9WMzQ0Y01rdzVqMFNSeS1IWGNkZndLNmt6TjhudkhpT3NkYlloeFhPWGo1NlNYV01ISjhWcg?oc=5",
       "source": "日本経済新聞",
       "published_at": "2026-11-27T08:00:00+00:00",
-      "discovered_at": "2026-12-07T00:14:33.200293+00:00",
+      "discovered_at": "2026-12-08T00:19:32.343702+00:00",
       "industries": [
         "汽配"
       ],
@@ -2925,7 +3051,7 @@
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53QnFvdzlDZ0hWc2RLQXZ6US1MMXltdDBlSFZNTnhVSHF5VWcwZDRkak1VYmZFcDh1YXlxcEc1SHJORHNMblpSUEZ0TjgyWm02Znh3Rw?oc=5",
       "source": "ニコニコニュース",
       "published_at": "2026-11-27T01:30:26+00:00",
-      "discovered_at": "2026-12-07T00:14:33.200293+00:00",
+      "discovered_at": "2026-12-08T00:19:32.343702+00:00",
       "industries": [
         "總體情勢"
       ],
@@ -2974,24 +3100,6 @@
       "excerpt": ""
     },
     {
-      "id": "c0fe5fc4f0272dbb472f",
-      "title": "訂正-焦点：自動車からドローンへ、日本の部品メーカーに地殻変動 防衛需要を取り込み | ロイター - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUkViVW13VzViWDc4U0dtV2NTdVhYT055U1FYdHBHR0hic0xfQm1wcGU3VXBJTHJoNWFzMDdjbGNkTFdTZGQ3V3E0Wmhna0YwN0QyRFNsajVrSFBEaWFwQk9FNHdmUlBYLUY5dVBlNGZMOURWbHpLWTV5dlo0Q0tmOV9Db1h5N1U?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-11-25T00:51:00+00:00",
-      "discovered_at": "2026-12-05T00:23:41.965079+00:00",
-      "industries": [
-        "無人載具及機器人"
-      ],
-      "tags": [],
-      "priority": "international",
-      "region": "亞洲",
-      "language_hint": "ja",
-      "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": ""
-    },
-    {
       "id": "8e9ed887b8829e3784db",
       "title": "Universal Robots and Inbolt Make AI-Powered 3D Vision Guidance Easier to Deploy and Scale With Native Gen 7 Robot Integration - Morningstar",
       "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPOWpQa3RXM0lDaDVzc0EzTDhXd2tfNHdvMGtJVGxZdnY4clVQdXVOaWNZTXo2ZmhiVnBMbWVCNm5NZ3RUNVBFa2xIbVpLamxQdUtkZDlxYkEwM0pZZWl5T1JudXh0WFlieGwyOVZQUldHZXN2SkNVYWNZTEk3UnVCd1huOWQxbE5BTzgwdEo4c0tyUWIycGl0WTZpeEgwUE9FV2dWaHowbjNkYW5PT2ZwRGpOaXNMUlNlMVNxX1NXNGtSQTdpdFRpNTdQYXNBYzFWaW1mMlFsMjhGbEFxUnlmZzZkcDlIYWk4eE9UX2JmR21WbnJrY05LV0k4SHM5Wk5hS183M2pvMFZXRzNsRmFOQ09QQWQydw?oc=5",
@@ -3015,7 +3123,7 @@
       "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOSU1EVW95QzNsRXZKdW9FeVVacmc4djliQkV4STRudUg0aVhhQ2ZBckxLN1hLTlptSEF6YnpHbHljV3FVZ2NBUWVycUd4bVhTYTA3dXQyeG5iUlFLVkRlVV90SXJEc0pXTDZwSW81d2tHSXlyTERZTGFWdGg2b1ktOHg4N0x5MXpTLWRPRGRDUjdrbjB2Q3lOY1RJa0hKNDVjQjFVZmZVRjU5Y0s2UUFoYXVlYXdmOWhfV3FiVTJBcmtnN09qNHNnUnpmajFIdWpNcEpnUW1mOC01bU5CMS1CQVdQZ0JHa19QcnE1UW9fM3lNNVNmUXdjWTk4VFM2UmVseEU3bkZOR0Z4NXNNbGd3?oc=5",
       "source": "Business Wire",
       "published_at": "2026-11-24T14:00:00+00:00",
-      "discovered_at": "2026-12-07T00:14:33.200293+00:00",
+      "discovered_at": "2026-12-08T00:19:32.343702+00:00",
       "industries": [
         "無人載具及機器人"
       ],
@@ -3026,6 +3134,24 @@
       "topic": "產業動態",
       "access_status": "not_verified",
       "excerpt": "Universal Robots and Inbolt Make AI-Powered 3D Vision Guidance Easier to Deploy and Scale With Native Gen 7 Robot Integration Business Wire"
+    },
+    {
+      "id": "c0fe5fc4f0272dbb472f",
+      "title": "訂正-焦点：自動車からドローンへ、日本の部品メーカーに地殻変動 防衛需要を取り込み | ロイター - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUkViVW13VzViWDc4U0dtV2NTdVhYT055U1FYdHBHR0hic0xfQm1wcGU3VXBJTHJoNWFzMDdjbGNkTFdTZGQ3V3E0Wmhna0YwN0QyRFNsajVrSFBEaWFwQk9FNHdmUlBYLUY5dVBlNGZMOURWbHpLWTV5dlo0Q0tmOV9Db1h5N1U?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-11-24T08:00:00+00:00",
+      "discovered_at": "2026-12-08T00:19:32.343702+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "亞洲",
+      "language_hint": "ja",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": ""
     },
     {
       "id": "1bc2df380d628e4aa02f",
