@@ -1,9 +1,198 @@
 {
-  "updated_at": "2026-12-08T00:19:32.343702+00:00",
+  "updated_at": "2026-12-09T00:27:14.593095+00:00",
   "status": "ok",
   "sources_checked": 24,
   "sources_successful": 24,
   "items": [
+    {
+      "id": "04818af932982f1cb5af",
+      "title": "Pudu Robotics unveils upgraded D9 humanoid and multi-robot Smart Mall at GITEX",
+      "url": "https://roboticsandautomationnews.com/2026/12/09/pudu-robotics-unveils-upgraded-d9-humanoid-and-multi-robot-smart-mall-at-gitex/108342/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/09/pudu-robotics-unveils-upgraded-d9-humanoid-and-multi-robot-smart-mall-at-gitex/108342/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-09T00:22:43+00:00",
+      "discovered_at": "2026-12-09T00:26:19.270983+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "Pudu Robotics has unveiled an upgraded version of its full-size bipedal humanoid robot, the PUDU D9, at GITEX Global 2026 in Dubai, alongside a demonstration of how different types of robots can work together in commercial environments. The international debut of the upgraded D9 forms part of the company’s “Smart Mall” showcase, which brings together […]",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "c3a459b48bc853e6913b",
+      "title": "Interview with OLO Robotics COO: ‘We’re still seeing far more demos than deployments’",
+      "url": "https://roboticsandautomationnews.com/2026/12/09/interview-with-olo-robotics-coo-were-still-seeing-far-more-demos-than-deployments/108336/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/09/interview-with-olo-robotics-coo-were-still-seeing-far-more-demos-than-deployments/108336/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-09T00:06:20+00:00",
+      "discovered_at": "2026-12-09T00:26:19.270983+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "As investment in physical AI accelerates, one of the most important challenges facing the robotics industry is translating performance in simulated environments into reliable operations in the real world. For Eleanor Tang-Smith, COO and co-founder of OLO Robotics, the difference between a successful demonstration and a commercially viable robotic application often comes down to context. […]",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "624a6acc0cda1c62b84b",
+      "title": "Humanoid robot prices up to 78 percent higher in UK than US, survey finds",
+      "url": "https://roboticsandautomationnews.com/2026/12/08/humanoid-robot-prices-up-to-78-percent-higher-in-uk-than-us-survey-finds/108328/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/08/humanoid-robot-prices-up-to-78-percent-higher-in-uk-than-us-survey-finds/108328/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-08T22:58:22+00:00",
+      "discovered_at": "2026-12-09T00:26:19.270983+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "UK buyers of two humanoid robot models face substantially higher advertised prices than their US counterparts, according to a comparison by Jaemi Robot Guide. The guide compared retail prices for 24 robots sold in the UK and US in December 2026, removing UK VAT and converting prices using the European Central Bank exchange rate. According […]",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "879c1fc6c07ac5419da3",
+      "title": "COSYS explores humanoid robots for internal parcel distribution",
+      "url": "https://roboticsandautomationnews.com/2026/12/08/cosys-explores-humanoid-robots-for-internal-parcel-distribution/108325/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/08/cosys-explores-humanoid-robots-for-internal-parcel-distribution/108325/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-08T22:54:16+00:00",
+      "discovered_at": "2026-12-09T00:26:19.270983+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "Intralogistics software provider COSYS says digital parcel management could help businesses prepare for the use of humanoid robots in internal mail distribution. The company identifies deliveries between central mailrooms, administrative buildings and individual departments as a potential application for humanoid robots, which could eventually undertake routine transport tasks while employees handle coordination and exceptions. However, […]",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "84971387be3f400d73d9",
+      "title": "市場交投清淡抑制買盤　國際油價微幅收高",
+      "url": "https://www.cna.com.tw/news/afe/202612090010.aspx",
+      "source_url": "https://www.cna.com.tw/news/afe/202612090010.aspx",
+      "source": "中央社 CNA",
+      "published_at": "2026-12-08T21:33:54+00:00",
+      "discovered_at": "2026-12-09T00:26:19.270983+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "國際情勢與能源",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "",
+      "publisher_excerpt_source": ""
+    },
+    {
+      "id": "67e994a91c1a8576bdde",
+      "title": "Beyond the humanoid hype: Five ways physical AI will reshape the factory floor in 2027",
+      "url": "https://roboticsandautomationnews.com/2026/12/08/beyond-the-humanoid-hype-five-ways-physical-ai-will-reshape-the-factory-floor-in-2027/108312/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/08/beyond-the-humanoid-hype-five-ways-physical-ai-will-reshape-the-factory-floor-in-2027/108312/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-08T20:56:55+00:00",
+      "discovered_at": "2026-12-09T00:26:19.270983+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "By Will Healy III, director of product and industry marketing, Teradyne Robotics Manufacturers enter 2027 with demanding production goals but also more advanced technology choices than ever before. The practical question for these leaders is where and how these technologies can deliver real value here and now. Physical AI, increased sensing capabilities, and new ways […]",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "afb72a70e95efc28fa61",
+      "title": "Hai Robotics doubles contracted HaiClimber robots to more than 20,000",
+      "url": "https://roboticsandautomationnews.com/2026/12/08/hai-robotics-doubles-contracted-haiclimber-robots-to-more-than-20000/108290/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/08/hai-robotics-doubles-contracted-haiclimber-robots-to-more-than-20000/108290/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-08T17:31:54+00:00",
+      "discovered_at": "2026-12-09T00:26:19.270983+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "Hai Robotics has secured contracts for more than 20,000 HaiClimber warehouse robots worldwide, doubling its August 2026 milestone in just months.",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "986a47f645a5369a0813",
+      "title": "美國對亞洲貿易逆差創新高　川普關稅未能扭轉趨勢",
+      "url": "https://www.cna.com.tw/news/aopl/202612080339.aspx",
+      "source_url": "https://www.cna.com.tw/news/aopl/202612080339.aspx",
+      "source": "中央社 CNA",
+      "published_at": "2026-12-08T15:51:24+00:00",
+      "discovered_at": "2026-12-09T00:26:19.270983+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "政策與貿易措施",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "（中央社紐約8日綜合外電報導）儘管美國總統川普祭出關稅措施，美國10月對亞太地區13個主要經濟體的商品貿易逆差仍較前一個月擴大15%，達1213億美元，全年對此地區的貿易逆差恐將進一步擴大。",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "184fabfe3bd6396e5e9c",
+      "title": "Litens Aftermarket Expands Belt Drive Product Portfolio",
+      "url": "https://www.aftermarketnews.com/litens-aftermarket-expands-belt-drive-portfolio/",
+      "source_url": "https://www.aftermarketnews.com/litens-aftermarket-expands-belt-drive-portfolio/",
+      "source": "AftermarketNews",
+      "published_at": "2026-12-08T00:00:00+00:00",
+      "discovered_at": "2026-12-09T00:26:24.098498+00:00",
+      "industries": [
+        "汽配"
+      ],
+      "region": "北美",
+      "priority": "international",
+      "topic": "產業動態",
+      "tags": [],
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "",
+      "publisher_excerpt_source": "",
+      "source_content_policy": ""
+    },
     {
       "id": "a11dc2315bf5834ac518",
       "title": "Wing and DoorDash to expand drone delivery to 50 sites across 10 US cities",
@@ -130,7 +319,8 @@
       "published_at": "2026-12-07T17:07:06+00:00",
       "discovered_at": "2026-12-08T00:18:33.941993+00:00",
       "industries": [
-        "機械與金屬加工"
+        "機械與金屬加工",
+        "總體情勢"
       ],
       "tags": [],
       "priority": "international",
@@ -145,6 +335,27 @@
       "summary_zh": "財政部昨（7）日公告，針對南韓、中國大陸產製的特定冷軋扁軋鋼品展開反傾銷調查。此案是由中鋼所提出，中鋼主張的傾銷差率為中國大陸 37.39%、韓國3.15%與32.55%。若此案順利成立，將有助中鋼收復國內市占率、改善產品利差及提高產能利用率，為2027年營運增添結構性利基。\n\n財政部公布，反傾銷調查涵蓋41項稅則號別，涉案產品厚度介於0.13至3.70毫米，包括非合金鋼及其他合金鋼，主要應用於汽車、家電、電子產品、建築裝潢及一般工業用途，涉及南韓浦項、現代鋼鐵等四家，以及大陸寶武、首鋼、鞍鋼、河鋼等21家鋼廠，調查範圍相當廣泛。\n\n據中鋼提出的申請資料，2022年至2026年上半年，南韓及大陸涉案鋼品輸台數量顯著增加，市占率持續提高，且以低於國產品的價格銷售，導致國內鋼廠被迫降價競爭，仍難以阻止內銷量及市占率下滑，虧損情況持續擴大。\n\n上市鋼廠主管表示，若以進口冷軋鋼品來看，中國大陸傾銷差率37.39%；韓國 3.15%及32.55%（依 2025 年第3季至2026年第2季資料估算，目前尚處立案調查階段，非最終稅率），低價進口鋼材的競爭優勢將大幅削弱。\n\n值得注意的是，中鋼此次同步申請臨時及回溯課徵反傾銷稅，即使調查結果尚未出爐，也可能使進口商基於潛在稅負風險，降低長交期訂單及進口庫存，部分訂單有機會提前回流國內鋼廠。\n\n中鋼專家指出，全案啟動將改善長期受到低價進口鋼材壓制的價",
       "summary_status": "source_excerpt_translated",
       "ai_summary_status": "generated_unreviewed"
+    },
+    {
+      "id": "f5aa2322b8f633c29153",
+      "title": "中鋼低空飛行仍月月獲利 黃建智：鋼鐵業也能搶食 AI 紅利",
+      "url": "https://money.udn.com/money/story/10871/9925892",
+      "source_url": "https://money.udn.com/money/story/10871/9925892",
+      "source": "經濟日報",
+      "published_at": "2026-12-07T17:04:39+00:00",
+      "discovered_at": "2026-12-09T00:26:19.270983+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "供應鏈與原物料",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "全球經濟呈現強烈的K型發展格局，AI及半導體產業蓬勃發展，傳統產業卻面臨需求疲弱及低價競爭壓力。中鋼董事長黃建智表示，今年中鋼營運雖屬低空飛行，近期每個月都有獲利，12月也未出現明顯淡季效應，下游單軋廠接單表現不錯，展望2027年，AI已成為不可逆轉的產業發展趨勢，鋼鐵業仍有相當大的商機可以掌握。",
+      "publisher_excerpt_source": "official_rss"
     },
     {
       "id": "b6bd29417a0d50df108a",
