@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-08T00:48:25.874660+00:00",
+  "generated_at": "2026-12-09T00:54:31.348635+00:00",
   "method": "rule_based_source_backed_grouping_no_generative_ai",
-  "articles_total": 191,
-  "readable_total": 162,
+  "articles_total": 201,
+  "readable_total": 172,
   "sectors": [
     {
       "name": "總體情勢",
-      "articles": 71,
-      "readable": 46
+      "articles": 73,
+      "readable": 48
     },
     {
       "name": "機械與金屬加工",
-      "articles": 71,
-      "readable": 70
+      "articles": 79,
+      "readable": 78
     },
     {
       "name": "自行車",
@@ -21,8 +21,8 @@
     },
     {
       "name": "汽配",
-      "articles": 16,
-      "readable": 16
+      "articles": 17,
+      "readable": 17
     },
     {
       "name": "手工具",
@@ -31,11 +31,45 @@
     },
     {
       "name": "無人載具及機器人",
-      "articles": 76,
-      "readable": 70
+      "articles": 82,
+      "readable": 76
     }
   ],
   "events": [
+    {
+      "id": "article-84971387be3f400d73d9",
+      "title": "市場交投清淡抑制買盤　國際油價微幅收高",
+      "sector": "總體情勢",
+      "sectors": [
+        "總體情勢"
+      ],
+      "preview": "（中央社紐約8日綜合外電報導）儘管近期波斯灣多艘油輪遇襲引發擔憂，但在市場交投清淡抑制買盤的情況下，國際油價今天微幅收漲。 倫敦北海布倫特原油2027年2月交割價上漲86美分或0.96%，收在每桶90.75美元。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "84971387be3f400d73d9"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-08T21:33:54+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-986a47f645a5369a0813",
+      "title": "美國對亞洲貿易逆差創新高　川普關稅未能扭轉趨勢",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工"
+      ],
+      "preview": "（中央社紐約8日綜合外電報導）儘管美國總統川普祭出關稅措施，美國10月對亞太地區13個主要經濟體的商品貿易逆差仍較前一個月擴大15%，達1213億美元，全年對此地區的貿易逆差恐將進一步擴大。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "986a47f645a5369a0813"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-08T15:51:24+00:00",
+      "taiwan_focus": true
+    },
     {
       "id": "article-16e4ce30d6aba46618ea",
       "title": "經濟部密切關注沙拉油價格 加強稽查維護市場秩序",
@@ -56,8 +90,9 @@
     {
       "id": "article-3bcf78fabf7556408216",
       "title": "鋼品反傾銷 劍指南韓、大陸 中鋼推進改善長期受低價進口品壓制的價格結構",
-      "sector": "機械與金屬加工",
+      "sector": "總體情勢",
       "sectors": [
+        "總體情勢",
         "機械與金屬加工"
       ],
       "preview": "財政部昨（7）日公告，針對南韓、中國大陸產製的特定冷軋扁軋鋼品展開反傾銷調查。此案是由中鋼所提出，中鋼主張的傾銷差率為中國大陸 37.39%、韓國3.15%與32.55%。若此案順利成立，將有助中鋼收復國內市占率、改善產品利差及提高產能利用率，為2027年營運增添結構性利基。",
@@ -68,6 +103,23 @@
       "readable_sources": 1,
       "source_count": 1,
       "latest_at": "2026-12-07T17:07:06+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-f5aa2322b8f633c29153",
+      "title": "中鋼低空飛行仍月月獲利 黃建智：鋼鐵業也能搶食 AI 紅利",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工"
+      ],
+      "preview": "全球經濟呈現強烈的K型發展格局，AI及半導體產業蓬勃發展，傳統產業卻面臨需求疲弱及低價競爭壓力。中鋼（2002）董事長黃建智表示，今年中鋼營運雖屬低空飛行，近期每個月都有獲利，12月也未出現明顯淡季效應，下游單軋廠接單表現不錯，展望2027年，AI已成為不可逆轉的產業發展趨勢，鋼鐵業仍有相當大的商機可以掌握。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "f5aa2322b8f633c29153"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-07T17:04:39+00:00",
       "taiwan_focus": true
     },
     {
@@ -1669,6 +1721,131 @@
       "source_count": 1,
       "latest_at": "2026-11-05T16:00:00+00:00",
       "taiwan_focus": true
+    },
+    {
+      "id": "article-04818af932982f1cb5af",
+      "title": "Pudu機器人在GITEX推出升級的D9人造和多機器人智慧商場",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "普渡機器人公司在迪拜的GITEX Global 2026上公佈了其全尺寸雙人機器人的升級版,即PUDU D9,同時展示了不同型別機器人如何在商業環境中合作。 升級的D9的國際首播是公司 \" Smart Mall \" 展示的一部分,將人造、半人造、四面體和專用機器人聚集在一起,用於貨物處理、設施檢查和清潔等各種用途。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "04818af932982f1cb5af"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-09T00:22:43+00:00",
+      "taiwan_focus": false
+    },
+    {
+      "id": "article-c3a459b48bc853e6913b",
+      "title": "OLO Robotics COO的採訪:“我們仍看到比部署更多的演示”",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "隨著對物理AI的投資加快,機器人工業面臨的最重要的挑戰之一是將模擬環境中的效能轉化為現實世界的可靠操作. 對於Eleanor Tang-Smith,COO和OLO機器人學的聯合創始人來說,成功的演示與商業上可行的機器人應用之間的區別往往歸根結底. 例如,在一個包裹處理專案中,該公司利用Nvidia Isaac Sim來生成合成包裹並測試真空鉗。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "c3a459b48bc853e6913b"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-09T00:06:20+00:00",
+      "taiwan_focus": false
+    },
+    {
+      "id": "article-624a6acc0cda1c62b84b",
+      "title": "人體機器人價格在英國比美國高78%,",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "根據Jaemi Robot Guide的比較,兩個人造機器人模型的英國買家的廣告價格大大高於美國的買家。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "624a6acc0cda1c62b84b"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-08T22:58:22+00:00",
+      "taiwan_focus": false
+    },
+    {
+      "id": "article-879c1fc6c07ac5419da3",
+      "title": "COSYS為內部包裹分配探索人造機器人.",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "Intralogics軟體供應商COSYS表示,數字包裹管理可以幫助企業做好在內部郵件分發中使用人造機器人的準備. 公司將中央收發室,行政大樓和個別部門之間的交付物確定為人造機器人的一種潛在應用,最終可以在員工處理協調和例外時承擔日常運輸任",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "879c1fc6c07ac5419da3"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-08T22:54:16+00:00",
+      "taiwan_focus": false
+    },
+    {
+      "id": "article-67e994a91c1a8576bdde",
+      "title": "超越人氣雜音:五種方式的物理AI將在2027年重塑工廠地板.",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "由威爾·希利三世執導,產品和行業營銷總監,泰拉迪恩機器人 製造商進入2027年,其生產目標要求很高,但也比以往更先進的技術選擇。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "67e994a91c1a8576bdde"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-08T20:56:55+00:00",
+      "taiwan_focus": false
+    },
+    {
+      "id": "article-afb72a70e95efc28fa61",
+      "title": "海機器人雙雙將海靈伯機器人承包到兩萬多個",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "倉庫自動化專家Hai Robotics稱,截至2026年11月底,它已獲得全球超過2萬個HaiClimber機器人的合同,是8月公佈的數字的兩倍. 公司在全球推出HaiPick Climp系統後不到兩年,公司表示有6個客戶專案,每個專案涉及",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "afb72a70e95efc28fa61"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-08T17:31:54+00:00",
+      "taiwan_focus": false
+    },
+    {
+      "id": "article-184fabfe3bd6396e5e9c",
+      "title": "Litens 後市場擴充套件帶驅動產品組合",
+      "sector": "汽配",
+      "sectors": [
+        "汽配"
+      ],
+      "preview": "Litens Aftermarket北美公司宣佈在其後市投資組合中新增11個SKU. 最新增加的內容包括6個張力器,其中3個是Easy按鈕張力器. 擴建工程還包括三臺牽引車和兩臺超支的交流式脫鉤機(OAD). 3臺新式易控按鈕架將Liten",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "184fabfe3bd6396e5e9c"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-08T00:00:00+00:00",
+      "taiwan_focus": false
     },
     {
       "id": "article-a11dc2315bf5834ac518",

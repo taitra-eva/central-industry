@@ -13,17 +13,27 @@
       "published_at": "2026-12-09T00:22:43+00:00",
       "discovered_at": "2026-12-09T00:26:19.270983+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "歐洲",
       "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "Pudu Robotics has unveiled an upgraded version of its full-size bipedal humanoid robot, the PUDU D9, at GITEX Global 2026 in Dubai, alongside a demonstration of how different types of robots can work together in commercial environments.\nThe international debut of the upgraded D9 forms part of the company’s “Smart",
       "publisher_excerpt": "Pudu Robotics has unveiled an upgraded version of its full-size bipedal humanoid robot, the PUDU D9, at GITEX Global 2026 in Dubai, alongside a demonstration of how different types of robots can work together in commercial environments. The international debut of the upgraded D9 forms part of the company’s “Smart Mall” showcase, which brings together […]",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-09T00:51:26.872023+00:00",
+      "body_length": 2832,
+      "title_zh": "Pudu機器人在GITEX推出升級的D9人造和多機器人智慧商場",
+      "translation_method": "argos_offline_machine_translation",
+      "excerpt_translation_zh": "普渡機器人公司在迪拜的GITEX Global 2026上公佈了其全尺寸雙人機器人的升級版,即PUDU D9,同時展示了不同型別機器人如何在商業環境中合作。\n升級的D9的國際首發式是該公司 \" Smart \" 的一部分。",
+      "excerpt_translation_status": "machine_translation_of_source_excerpt",
+      "summary_zh": "普渡機器人公司在迪拜的GITEX Global 2026上公佈了其全尺寸雙人機器人的升級版,即PUDU D9,同時展示了不同型別機器人如何在商業環境中合作。\n\n升級的D9的國際首播是公司 \" Smart Mall \" 展示的一部分,將人造、半人造、四面體和專用機器人聚集在一起,用於貨物處理、設施檢查和清潔等各種用途。\n\nD9的特點是輕量級,高強度結構以及內部開發的技術架構,支援全地形感知和運動,生物模具操縱和人與機器人的相互作用.\n\n機器人的動力來自公司內含的基建模型PuduFM和其內含的AI代理平臺PuduAgent.\n\n普陀機器人學創始人兼CEO張菲利克斯說:“機器人的真正價值在於解決現實世界的挑戰,提供實用價值。\n\n“透過我們的智慧商場展示和`一個大腦,多重嵌入 ' 策略,我們正在展示不同的機器人形式如何可以合作,將體現的AI帶入日常操作。”\n\nSmart Mall演示包括PUDU D7半人造機器人,將自主機動與雙臂操縱相結合,以及PUDU T300工業投遞機器人,其最大有效載荷為300公斤.\n\nD7型機車在T300型機車將貨箱自動運至目的地之前起動,顯示了在零售貨物裝卸、倉庫補充和商業物流方面的潛在應用。",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "c3a459b48bc853e6913b",
@@ -34,17 +44,27 @@
       "published_at": "2026-12-09T00:06:20+00:00",
       "discovered_at": "2026-12-09T00:26:19.270983+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "歐洲",
       "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "As investment in physical AI accelerates, one of the most important challenges facing the robotics industry is translating performance in simulated environments into reliable operations in the real world.\nFor Eleanor Tang-Smith, COO and co-founder of OLO Robotics, the difference between a successful demonstration and",
       "publisher_excerpt": "As investment in physical AI accelerates, one of the most important challenges facing the robotics industry is translating performance in simulated environments into reliable operations in the real world. For Eleanor Tang-Smith, COO and co-founder of OLO Robotics, the difference between a successful demonstration and a commercially viable robotic application often comes down to context. […]",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-09T00:51:27.503036+00:00",
+      "body_length": 8493,
+      "title_zh": "OLO Robotics COO的採訪:“我們仍看到比部署更多的演示”",
+      "translation_method": "argos_offline_machine_translation",
+      "excerpt_translation_zh": "隨著對物理AI的投資加快,機器人工業面臨的最重要的挑戰之一是將模擬環境中的效能轉化為現實世界的可靠操作.\n對於Eleanor Tang-Smith,COO和OLO機器人學聯合創始人來說,成功演示與成功演示的區別在於",
+      "excerpt_translation_status": "machine_translation_of_source_excerpt",
+      "summary_zh": "隨著對物理AI的投資加快,機器人工業面臨的最重要的挑戰之一是將模擬環境中的效能轉化為現實世界的可靠操作.\n\n對於Eleanor Tang-Smith,COO和OLO機器人學的聯合創始人來說,成功的演示與商業上可行的機器人應用之間的區別往往歸根結底.\n\n例如,在一個包裹處理專案中,該公司利用Nvidia Isaac Sim來生成合成包裹並測試真空鉗。 雖然抓手在模擬中成功地拾到了每個包裹,但真實生產線上的一些袋子卻以模擬沒有模擬的方式變形.\n\n經驗表明,收集真實世界的資料與模擬和人工智慧的進展同時進行的重要性。\n\nOLO Robotics開發了一個基於瀏覽器的軟體環境,將模擬,對映,導航和資料捕捉結合起來,目的是使沒有專業工程資源的企業更容易獲得機器人.\n\n唐史密認為,在增加收養方面,組織變革和識別具體工業問題的能力與技術進步同樣重要.\n\n她期望物流,建築和安全在2027年為機器人提供重要機會,特別是在勞動力短缺和運營成本上升給企業帶來壓力的情況下.\n\n然而,她認為,公司還必須調整其安全程式,並發展所需的技能,以便從初始試驗轉向工作機器人車隊。",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "624a6acc0cda1c62b84b",
@@ -55,17 +75,27 @@
       "published_at": "2026-12-08T22:58:22+00:00",
       "discovered_at": "2026-12-09T00:26:19.270983+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "歐洲",
       "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "UK buyers of two humanoid robot models face substantially higher advertised prices than their US counterparts, according to a comparison by Jaemi Robot Guide.\nThe guide compared retail prices for 24 robots sold in the UK and US in December 2026, removing UK VAT and converting prices using the European Central Bank",
       "publisher_excerpt": "UK buyers of two humanoid robot models face substantially higher advertised prices than their US counterparts, according to a comparison by Jaemi Robot Guide. The guide compared retail prices for 24 robots sold in the UK and US in December 2026, removing UK VAT and converting prices using the European Central Bank exchange rate. According […]",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-09T00:51:28.131473+00:00",
+      "body_length": 1522,
+      "title_zh": "人體機器人價格在英國比美國高78%,",
+      "translation_method": "argos_offline_machine_translation",
+      "excerpt_translation_zh": "根據Jaemi Robot Guide的比較,兩個人造機器人模型的英國買家的廣告價格大大高於美國的買家。\n該指南比較了2026年12月在英國和美國銷售的24臺機器人的零售價格,取消了英國增值稅,並使用歐洲央行進行價格轉換.",
+      "excerpt_translation_status": "machine_translation_of_source_excerpt",
+      "summary_zh": "根據Jaemi Robot Guide的比較,兩個人造機器人模型的英國買家的廣告價格大大高於美國的買家。\n\n該指南比較了2026年12月在英國和美國銷售的24臺機器人的零售價格,取消了英國增值稅,並使用歐洲中央銀行匯率折算價格.\n\n根據該指南,Unitree的R1人造機器人的英國價格比美國價格高出78%,不包括增值稅.\n\n在英國零售商Scan的季節性折扣之後,Unitree的G1價格差縮小了。 該指南報告說,零售商將其廣告價格從20,999.99英鎊降低到17,599.99英鎊,使得英國的溢價比報告的美國價格13,500美元從69%降低到增值稅前的41%.\n\n比較表明,機器人類別之間的價格差異很大. 樣本中的機器人吸塵器在增值稅之前在英國是中位數17%的便宜,而教育編碼機器人則中位數20%的昂貴。\n\n調查結果依據的是選定的廣告零售價格,而不是交易資料或對機器人市場的全面調查。 促銷折扣,產品配置,分配安排和匯率變動會影響比較.\n\n指南的數字不能確定價格差異的原因,也不能確定同一模式是否適用於更廣泛的人造機器人市場。\n\nJaemi Robot Guide已經在網上公佈了其機器人價格指數和方法.",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "879c1fc6c07ac5419da3",
@@ -76,17 +106,27 @@
       "published_at": "2026-12-08T22:54:16+00:00",
       "discovered_at": "2026-12-09T00:26:19.270983+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "歐洲",
       "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "Intralogistics software provider COSYS says digital parcel management could help businesses prepare for the use of humanoid robots in internal mail distribution.\nThe company identifies deliveries between central mailrooms, administrative buildings and individual departments as a potential application for humanoid",
       "publisher_excerpt": "Intralogistics software provider COSYS says digital parcel management could help businesses prepare for the use of humanoid robots in internal mail distribution. The company identifies deliveries between central mailrooms, administrative buildings and individual departments as a potential application for humanoid robots, which could eventually undertake routine transport tasks while employees handle coordination and exceptions. However, […]",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-09T00:51:28.746612+00:00",
+      "body_length": 2271,
+      "title_zh": "COSYS為內部包裹分配探索人造機器人.",
+      "translation_method": "argos_offline_machine_translation",
+      "excerpt_translation_zh": "Intralogics軟體供應商COSYS表示,數字包裹管理可以幫助企業做好在內部郵件分發中使用人造機器人的準備.\n公司將中央收發室、行政大樓和個別部門之間的交付物確定為人造物的潛在應用",
+      "excerpt_translation_status": "machine_translation_of_source_excerpt",
+      "summary_zh": "Intralogics軟體供應商COSYS表示,數字包裹管理可以幫助企業做好在內部郵件分發中使用人造機器人的準備.\n\n公司將中央收發室,行政大樓和個別部門之間的交付物確定為人造機器人的一種潛在應用,最終可以在員工處理協調和例外時承擔日常運輸任務.\n\n然而,COSYS表示,企業首先需要建立結構化的數字工作流程,允許包裹註冊,分配給接受者,並在整個交付過程中跟蹤.\n\n使用COSYS Parcel Management Software,員工可以透過使用智慧手機或移動計算機掃描條碼進行進貨登記,並將包裹分配給指定的收藏區.\n\n與公司內部運輸管理軟體的適當介面最終可以使交付訂單直接轉移到機器人系統.\n\n人造機器人有可能從現有貨架上收集包裹並將其送到接收點,而不需要對裝卸基礎設施進行大範圍的改變。\n\n然而,COSYS指出,專業運輸系統對於較高包裹量而言可能仍然更具成本效益。\n\n該公司的跟蹤跟蹤軟體和基於瀏覽器的WebDesk介面允許員工監控貨運狀態. 未來的機器人整合也可以報告交付不完整,使工作人員能夠在必要時進行干預。",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "84971387be3f400d73d9",
@@ -102,12 +142,16 @@
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "國際情勢與能源",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "市場交投清淡抑制買盤 國際油價微幅收高\n（中央社紐約8日綜合外電報導）儘管近期波斯灣多艘油輪遇襲引發擔憂，但在市場交投清淡抑制買盤的情況下，國際油價今天微幅收漲。\n紐約商品交易所西德州中級原油2027年1月交割價上漲70美分或0.86%，收報每桶82.29美元。\n倫敦北海布倫特原油2027年2月交割價上漲86美分或0.96%，收在每桶90.75美元。（編譯：劉淑琴）1151209\n本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意上述規範。\n Your browser does not appear to support Traditional Chinese.",
       "publisher_excerpt": "",
-      "publisher_excerpt_source": ""
+      "publisher_excerpt_source": "",
+      "read_checked_at": "2026-12-09T00:51:20.131046+00:00",
+      "body_length": 420,
+      "summary_zh": "（中央社紐約8日綜合外電報導）儘管近期波斯灣多艘油輪遇襲引發擔憂，但在市場交投清淡抑制買盤的情況下，國際油價今天微幅收漲。\n\n倫敦北海布倫特原油2027年2月交割價上漲86美分或0.96%，收在每桶90.75美元。（編譯：劉淑琴）1151209\n\n本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意上述規範。\n\nYour browser does not appear to support Traditional Chinese. Would you like to go to CNA’s English website, “Focus Taiwan”?",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "67e994a91c1a8576bdde",
@@ -118,17 +162,27 @@
       "published_at": "2026-12-08T20:56:55+00:00",
       "discovered_at": "2026-12-09T00:26:19.270983+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "歐洲",
       "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "By Will Healy III, director of product and industry marketing, Teradyne Robotics\nManufacturers enter 2027 with demanding production goals but also more advanced technology choices than ever before. The practical question for these leaders is where and how these technologies can deliver real value here and",
       "publisher_excerpt": "By Will Healy III, director of product and industry marketing, Teradyne Robotics Manufacturers enter 2027 with demanding production goals but also more advanced technology choices than ever before. The practical question for these leaders is where and how these technologies can deliver real value here and now. Physical AI, increased sensing capabilities, and new ways […]",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-09T00:51:29.379946+00:00",
+      "body_length": 8012,
+      "title_zh": "超越人氣雜音:五種方式的物理AI將在2027年重塑工廠地板.",
+      "translation_method": "argos_offline_machine_translation",
+      "excerpt_translation_zh": "由威爾·希利三世執導,產品和行業營銷總監,泰拉迪恩機器人\n製造商進入2027年,其生產目標要求很高,但也比以往更先進的技術選擇。 對這些領導人來說,實際問題在於這些技術在哪裡以及如何產生真正的價值。",
+      "excerpt_translation_status": "machine_translation_of_source_excerpt",
+      "summary_zh": "由威爾·希利三世執導,產品和行業營銷總監,泰拉迪恩機器人\n\n製造商進入2027年,其生產目標要求很高,但也比以往更先進的技術選擇。 對於這些領導人來說,實際的問題是,這些技術現在和現在在哪裡能夠產生真正的價值?\n\n物理AI,增強的感知能力,以及程式設計和部署機器人的新方法,正在擴充套件可以自動化的東西. 2027年工廠地板將形成五大發展:\n\n製造商已變得擅長使單個工作細胞自動化. 下一個機會就是將兩者之間的工作自動化. 材料往往仍然透過手動,推車,或叉車在機器之間移動,每次延遲都會讓資本裝置閒置.\n\n移動操縱器(mobile manguagement),有時也被稱為移動機器人(mobile cobot),可以解決這一缺口. 他們用一個自主的移動機器人(AMR)將一個或多個合作型工業機器人手臂配對,因此一個系統可以前往一臺機器,進行調節,繼續前進.\n\n雖然人造物吸引了頭條新聞,但移動操縱器提供了類似製造商今天已經實現的好處,特別是在電子、半導體泡沫和汽車線路方面。 它們符合現有的工廠工作流程,並以幾十年來在生產樓層證明的技術為基礎。\n\n互動分析合作機器人報告(2026年5月版)預測,移動雙子體將從2025年全球雙子體貨運量的7%左右增長到2030年的近19%,並確定半導體是其最大的應用.",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "afb72a70e95efc28fa61",
@@ -139,17 +193,27 @@
       "published_at": "2026-12-08T17:31:54+00:00",
       "discovered_at": "2026-12-09T00:26:19.270983+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "歐洲",
       "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "Warehouse automation specialist Hai Robotics says it has secured contracts for more than 20,000 HaiClimber robots worldwide as of the end of November 2026, double the figure announced in August.\nLess than two years after the global introduction of its HaiPick Climb system, the company says six customer projects each",
       "publisher_excerpt": "Hai Robotics has secured contracts for more than 20,000 HaiClimber warehouse robots worldwide, doubling its August 2026 milestone in just months.",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-09T00:51:30.017523+00:00",
+      "body_length": 1979,
+      "title_zh": "海機器人雙雙將海靈伯機器人承包到兩萬多個",
+      "translation_method": "argos_offline_machine_translation",
+      "excerpt_translation_zh": "倉庫自動化專家Hai Robotics稱,截至2026年11月底,它已獲得全球超過2萬個HaiClimber機器人的合同,是8月公佈的數字的兩倍.\n在海派克攀登系統全球推出不到兩年後,該公司說每個公司有6個客戶專案",
+      "excerpt_translation_status": "machine_translation_of_source_excerpt",
+      "summary_zh": "倉庫自動化專家Hai Robotics稱,截至2026年11月底,它已獲得全球超過2萬個HaiClimber機器人的合同,是8月公佈的數字的兩倍.\n\n公司在全球推出HaiPick Climp系統後不到兩年,公司表示有6個客戶專案,每個專案涉及1000多個簽約機器人.\n\nHai Robotics的創始人兼執行長Richie Chen說:“在短短幾個月的時間裡,\n\n“一些客戶從一開始就在計劃更大的系統。 其他人在看到該系統在實際運作中的運作情況後正在擴大。 兩者都表明從評價新解決辦法轉變為使其成為長期自動化戰略的一部分。”\n\n公司稱其在倉庫自動化方面的經驗為\"海派克攀登\"的發展提供了資訊,包括大型專案所需的工程,系統整合和業務支援.\n\n現有客戶也在擴大其設施。 Anta體育服公司最初在一個倉庫安裝了125臺HaiClimber機器人,服務於零售商店和電子商務客戶。\n\n在第一階段投入使用幾個月後,安塔又增加了166架機器人,使艦隊達到了291架.\n\n據\"海機器人\"稱,從現場實施開始到第二階段投入使用僅用了6個多星期時間,沒有干擾現有業務.",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "986a47f645a5369a0813",
@@ -160,17 +224,21 @@
       "published_at": "2026-12-08T15:51:24+00:00",
       "discovered_at": "2026-12-09T00:26:19.270983+00:00",
       "industries": [
-        "總體情勢"
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "政策與貿易措施",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "美國對亞洲貿易逆差創新高 川普關稅未能扭轉趨勢\n（中央社紐約8日綜合外電報導）儘管美國總統川普祭出關稅措施，美國10月對亞太地區13個主要經濟體的商品貿易逆差仍較前一個月擴大15%，達1213億美元，全年對此地區的貿易逆差恐將進一步擴大。\n「日經亞洲」（Nikkei Asia）報導，根據今天公布的美國貿易數據，這項單月逆差較去年同期的654億美元增加近一倍，部分原因是建置人工智慧（AI）基礎設施所需設備與零組件的需求大增。\n美國10月對中國的貿易逆差達206億美元，回升至川普（Donald",
       "publisher_excerpt": "（中央社紐約8日綜合外電報導）儘管美國總統川普祭出關稅措施，美國10月對亞太地區13個主要經濟體的商品貿易逆差仍較前一個月擴大15%，達1213億美元，全年對此地區的貿易逆差恐將進一步擴大。",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-09T00:51:21.244157+00:00",
+      "body_length": 722,
+      "summary_zh": "（中央社紐約8日綜合外電報導）儘管美國總統川普祭出關稅措施，美國10月對亞太地區13個主要經濟體的商品貿易逆差仍較前一個月擴大15%，達1213億美元，全年對此地區的貿易逆差恐將進一步擴大。\n\n「日經亞洲」（Nikkei Asia）報導，根據今天公布的美國貿易數據，這項單月逆差較去年同期的654億美元增加近一倍，部分原因是建置人工智慧（AI）基礎設施所需設備與零組件的需求大增。\n\n美國10月對中國的貿易逆差達206億美元，回升至川普（Donald Trump）2025年1月就任後大舉祭出關稅前的水準。川普政府先前主張，提高關稅將能縮小貿易逆差，並帶動製造業回流美國。\n\n與此同時，越南對美國出口的終端消費品持續增加，促使美國對越南的單月貿易逆差自3月以來屢創新高。10月雙邊貿易逆差則達346億美元，創單月紀錄新高。\n\n法國外貿銀行（Natixis）亞太區首席經濟學家艾雷洛（Alicia Garcia-Herrero）預期，今年美國對這個地區的貿易逆差將超過去年全年總額。\n\n她說：「AI仍然是亞洲出口的關鍵所在，台灣和韓國尤為重要。該領域目前依然火熱，而且應該會持續到2027年，除非大型科技公司突然停止支出。」\n\n不過，經濟學人資訊社（EIU）全球貿易首席分析師馬志昂（Nick Marro）表示，即使AI相關商品需求放緩，美國對亞洲仍可能持續出現貿易逆差。（編譯：楊昭彥）1151208",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "184fabfe3bd6396e5e9c",
@@ -187,11 +255,20 @@
       "priority": "international",
       "topic": "產業動態",
       "tags": [],
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "Litens Aftermarket North America announced the addition of 11 new SKUs to its aftermarket portfolio. The latest additions include six tensioners, three of which are Easy Button tensioners. The expansion also includes three pulleys and two overrunning alternator decouplers (OADs).\nThe three new Easy Button tensioners",
       "publisher_excerpt": "",
       "publisher_excerpt_source": "",
-      "source_content_policy": ""
+      "source_content_policy": "",
+      "read_checked_at": "2026-12-09T00:51:30.514181+00:00",
+      "body_length": 1632,
+      "title_zh": "Litens 後市場擴充套件帶驅動產品組合",
+      "translation_method": "argos_offline_machine_translation",
+      "excerpt_translation_zh": "Litens Aftermarket北美公司宣佈在其後市投資組合中新增11個SKU. 最新增加的內容包括6個張力器,其中3個是Easy按鈕張力器. 擴建工程還包括三臺牽引車和兩臺超支的交流式脫鉤機(OAD).\n三個新的輕鬆按鈕緊張器",
+      "excerpt_translation_status": "machine_translation_of_source_excerpt",
+      "summary_zh": "Litens Aftermarket北美公司宣佈在其後市投資組合中新增11個SKU. 最新增加的內容包括6個張力器,其中3個是Easy按鈕張力器. 擴建工程還包括三臺牽引車和兩臺超支的交流式脫鉤機(OAD).\n\n3臺新式易控按鈕架將Litens的車輛覆蓋範圍擴大到5,312,367輛正在執行的車輛(VIO). 增加部分使整個緊張排的VIO總數增加到9,434,918個。 這11個新的部件包括16 246 261個綜合VIO,新增的拉桿包括9 290 791個。\n\n“技術人員想要合適的部件, 我們的Easy按鈕被設計出來, 以提供整合的功能, 簡化皮帶驅動服務, 切斷海灣的臺階, 減少安裝時間, “擴大覆蓋面同樣重要的是使技術員的工作更加容易。 我們希望他們手頭有合適的零件、更平滑的裝置和信心,以便每次都能做好修復工作。”\n\nEasy Button擴充套件基於Litens最初的裝置(OE)張力器設計. 該技術允許一名技術員將拉力器固定在完全收回的位置上. 這簡化了安裝中最具挑戰性的一步: 引導帶.\n\n單人過程有助於縮短勞動時間,簡化技術人員的安裝.\n\n利滕斯在AAPEX 2026上首次展示了新的緊張情緒. 該公司現在透過其分銷網路提供這些產品。",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "a11dc2315bf5834ac518",
@@ -345,17 +422,21 @@
       "published_at": "2026-12-07T17:04:39+00:00",
       "discovered_at": "2026-12-09T00:26:19.270983+00:00",
       "industries": [
-        "總體情勢"
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "供應鏈與原物料",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "本文共491字\n全球經濟呈現強烈的K型發展格局，AI及半導體產業蓬勃發展，傳統產業卻面臨需求疲弱及低價競爭壓力。中鋼（2002）董事長黃建智表示，今年中鋼營運雖屬低空飛行，近期每個月都有獲利，12月也未出現明顯淡季效應，下游單軋廠接單表現不錯，展望2027年，AI已成為不可逆轉的產業發展趨勢，鋼鐵業仍有相當大的商機可以掌握。\n黃建智指出，明年經濟大環境恐怕相當分歧，主要是經濟、人口、政治及教育四大領域分歧現象日益明顯。尤其AI及半導體產業大幅成長，傳統產業卻疲弱不振，產業發展及所得分配差距持續擴大；少子化、高齡化、國際地緣政治陣營化，以及人才培育偏重理工科系等問題，都將深刻影響未來經濟發展。\n但傳統產業並非無法分享AI成長紅利，從A",
       "publisher_excerpt": "全球經濟呈現強烈的K型發展格局，AI及半導體產業蓬勃發展，傳統產業卻面臨需求疲弱及低價競爭壓力。中鋼董事長黃建智表示，今年中鋼營運雖屬低空飛行，近期每個月都有獲利，12月也未出現明顯淡季效應，下游單軋廠接單表現不錯，展望2027年，AI已成為不可逆轉的產業發展趨勢，鋼鐵業仍有相當大的商機可以掌握。",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-09T00:51:22.040966+00:00",
+      "body_length": 542,
+      "summary_zh": "全球經濟呈現強烈的K型發展格局，AI及半導體產業蓬勃發展，傳統產業卻面臨需求疲弱及低價競爭壓力。中鋼（2002）董事長黃建智表示，今年中鋼營運雖屬低空飛行，近期每個月都有獲利，12月也未出現明顯淡季效應，下游單軋廠接單表現不錯，展望2027年，AI已成為不可逆轉的產業發展趨勢，鋼鐵業仍有相當大的商機可以掌握。\n\n黃建智指出，明年經濟大環境恐怕相當分歧，主要是經濟、人口、政治及教育四大領域分歧現象日益明顯。尤其AI及半導體產業大幅成長，傳統產業卻疲弱不振，產業發展及所得分配差距持續擴大；少子化、高齡化、國際地緣政治陣營化，以及人才培育偏重理工科系等問題，都將深刻影響未來經濟發展。\n\n但傳統產業並非無法分享AI成長紅利，從AI伺服器、機櫃、滑軌到螺絲扣件，都需要鋼鐵材料，不銹鋼產業也有相關商機。AI帶來的產業變革，有可能如同當年由馬車跨入汽車時代，AI風潮正翻天覆地改變全球產業樣貌。\n\n回到基本面，黃建智說，中下游單軋廠海外接單情況都不錯，中鋼近期月月有獲利；外界傳出年底市況轉弱，但中鋼接單12月也不差，雖然也不是很強勁，屬於低空飛行狀態，正能量能否能延續到新年度，抱持審慎樂觀態度。",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "b6bd29417a0d50df108a",
@@ -1147,7 +1228,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-08T00:46:00.348270+00:00",
+      "read_checked_at": "2026-12-09T00:51:22.469067+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -1170,7 +1251,7 @@
       "excerpt": "",
       "publisher_excerpt": "華新麗華（1605）說航太領域供不應求，規劃在英國擴產，原因是什麼，大家都很好奇。據悉，其中一個關鍵是，下游航太客戶需求強，現有產線做不夠。後續華新在各創新領域的利基，才是投資人最關注的地方，有哪些看點？",
       "publisher_excerpt_source": "official_rss",
-      "read_checked_at": "2026-12-08T00:46:00.885931+00:00",
+      "read_checked_at": "2026-12-09T00:51:23.100628+00:00",
       "read_reason": "Page retrieved but substantial article body not extracted",
       "ai_summary_status": "generated_unreviewed"
     },
@@ -1846,7 +1927,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-08T00:46:01.311646+00:00",
+      "read_checked_at": "2026-12-09T00:51:23.527193+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -1865,7 +1946,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-08T00:46:01.778467+00:00",
+      "read_checked_at": "2026-12-09T00:51:23.944195+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -1884,7 +1965,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-08T00:46:02.297451+00:00",
+      "read_checked_at": "2026-12-09T00:51:24.382297+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -1903,7 +1984,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-08T00:46:02.828339+00:00",
+      "read_checked_at": "2026-12-09T00:51:24.808515+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2319,7 +2400,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-08T00:46:03.336969+00:00",
+      "read_checked_at": "2026-12-09T00:51:25.185162+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2338,7 +2419,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-08T00:46:03.814781+00:00",
+      "read_checked_at": "2026-12-09T00:51:25.604512+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2677,7 +2758,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-08T00:46:04.332107+00:00",
+      "read_checked_at": "2026-12-09T00:51:26.069458+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
