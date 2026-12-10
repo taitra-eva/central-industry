@@ -1,9 +1,127 @@
 {
-  "updated_at": "2026-12-09T00:27:14.593095+00:00",
-  "status": "ok",
+  "updated_at": "2026-12-10T00:34:29.589533+00:00",
+  "status": "partial",
   "sources_checked": 24,
-  "sources_successful": 24,
+  "sources_successful": 23,
   "items": [
+    {
+      "id": "c10c3f0fc3621fe87fca",
+      "title": "美石油庫存增緩解供應疑慮　國際油價持穩",
+      "url": "https://www.cna.com.tw/news/afe/202612100015.aspx",
+      "source_url": "https://www.cna.com.tw/news/afe/202612100015.aspx",
+      "source": "中央社 CNA",
+      "published_at": "2026-12-09T21:39:00+00:00",
+      "discovered_at": "2026-12-10T00:33:48.673203+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "國際情勢與能源",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "",
+      "publisher_excerpt_source": ""
+    },
+    {
+      "id": "afb97b3cf41751b72d85",
+      "title": "馬斯克：人類邁入AI奇點時代　機器人助解少子化與國債",
+      "url": "https://www.cna.com.tw/news/aopl/202612100013.aspx",
+      "source_url": "https://www.cna.com.tw/news/aopl/202612100013.aspx",
+      "source": "中央社 CNA",
+      "published_at": "2026-12-09T21:13:55+00:00",
+      "discovered_at": "2026-12-10T00:33:48.673203+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "（中央社台北10日綜合外電報導）科技界紛紛警告AI恐帶來風險之際，特斯拉（Tesla）與太空探索科技公司（SpaceX）執行長馬斯克認為，人類可能已邁入AI超越人類的「奇點」時代，且AI與機器人將有助解決人口老化與國債難題。",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "c4e43476696745ecdd67",
+      "title": "馬斯克預告15年內出現數十億台機器人 法人看好盟立、亞光等台廠跟著旺",
+      "url": "https://udn.com/news/story/7240/9930765",
+      "source": "聯合新聞網",
+      "published_at": "2026-12-09T16:00:00+00:00",
+      "date_precision": "itis_index_date_not_original_pubdate",
+      "discovered_at": "2026-12-10T00:34:05.171761+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "region": "台灣",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "discovery_source": "ITIS 每日重點新聞",
+      "tags": []
+    },
+    {
+      "id": "ae15b1de11fbecc5172b",
+      "title": "達明機器人報捷 打入法國國防巨頭供應鏈",
+      "url": "https://udn.com/news/story/7252/9930396",
+      "source": "聯合新聞網",
+      "published_at": "2026-12-09T16:00:00+00:00",
+      "date_precision": "itis_index_date_not_original_pubdate",
+      "discovered_at": "2026-12-10T00:34:05.171761+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "region": "台灣",
+      "topic": "供應鏈與原物料",
+      "access_status": "not_verified",
+      "discovery_source": "ITIS 每日重點新聞",
+      "tags": []
+    },
+    {
+      "id": "57b18214fe953e7f9a86",
+      "title": "ABB Robotics and Meltio bring on-demand metal parts production to US factories",
+      "url": "https://roboticsandautomationnews.com/2026/12/09/abb-robotics-and-meltio-bring-on-demand-metal-parts-production-to-us-factories/108352/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/09/abb-robotics-and-meltio-bring-on-demand-metal-parts-production-to-us-factories/108352/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-09T11:30:48+00:00",
+      "discovered_at": "2026-12-10T00:33:48.673203+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "ABB Robotics and Meltio are expanding their partnership to help US manufacturers produce and repair metal parts on-site, using a US-assembled robot cell that combines industrial robotics with metal 3D printing. The companies say the Meltio Robot Cell can cut production time for many parts from three days to as little as three hours, reducing […]",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "77fcae1e6c5e83cc45c6",
+      "title": "Logic wins $1 million defense logistics contract for warehouse robotics",
+      "url": "https://roboticsandautomationnews.com/2026/12/09/logic-wins-1-million-defense-logistics-contract-for-warehouse-robotics/108353/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/09/logic-wins-1-million-defense-logistics-contract-for-warehouse-robotics/108353/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-09T11:20:35+00:00",
+      "discovered_at": "2026-12-10T00:33:48.673203+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "物流與航運",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "Logic has been awarded an approximately $1 million contract by the US Defense Logistics Agency to develop and test its autonomous warehouse and inventory management technology. The 12-month Phase II Small Business Innovation Research effort builds on capabilities demonstrated during an earlier Phase I program. The company says work is already under way. The contract […]",
+      "publisher_excerpt_source": "official_rss"
+    },
     {
       "id": "04818af932982f1cb5af",
       "title": "Pudu Robotics unveils upgraded D9 humanoid and multi-robot Smart Mall at GITEX",
@@ -65,6 +183,27 @@
       "summary_zh": "隨著對物理AI的投資加快,機器人工業面臨的最重要的挑戰之一是將模擬環境中的效能轉化為現實世界的可靠操作.\n\n對於Eleanor Tang-Smith,COO和OLO機器人學的聯合創始人來說,成功的演示與商業上可行的機器人應用之間的區別往往歸根結底.\n\n例如,在一個包裹處理專案中,該公司利用Nvidia Isaac Sim來生成合成包裹並測試真空鉗。 雖然抓手在模擬中成功地拾到了每個包裹,但真實生產線上的一些袋子卻以模擬沒有模擬的方式變形.\n\n經驗表明,收集真實世界的資料與模擬和人工智慧的進展同時進行的重要性。\n\nOLO Robotics開發了一個基於瀏覽器的軟體環境,將模擬,對映,導航和資料捕捉結合起來,目的是使沒有專業工程資源的企業更容易獲得機器人.\n\n唐史密認為,在增加收養方面,組織變革和識別具體工業問題的能力與技術進步同樣重要.\n\n她期望物流,建築和安全在2027年為機器人提供重要機會,特別是在勞動力短缺和運營成本上升給企業帶來壓力的情況下.\n\n然而,她認為,公司還必須調整其安全程式,並發展所需的技能,以便從初始試驗轉向工作機器人車隊。",
       "summary_status": "source_excerpt_translated",
       "ai_summary_status": "generated_unreviewed"
+    },
+    {
+      "id": "2f9ad2307adcc457e9b3",
+      "title": "日本擴大關鍵技術出口管理 五軸工具機與半導體設備受關注",
+      "url": "https://www.ctimes.com.tw/2612091435UP.shtml",
+      "source_url": "https://www.ctimes.com.tw/2612091435UP.shtml",
+      "source": "CTIMES",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "discovered_at": "2026-12-10T00:33:53.777174+00:00",
+      "industries": [
+        "機械與金屬加工"
+      ],
+      "region": "台灣",
+      "priority": "taiwan",
+      "topic": "進出口與訂單趨勢",
+      "tags": [],
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "",
+      "publisher_excerpt_source": "",
+      "source_content_policy": ""
     },
     {
       "id": "624a6acc0cda1c62b84b",
@@ -257,8 +396,8 @@
       "tags": [],
       "access_status": "readable",
       "excerpt": "Litens Aftermarket North America announced the addition of 11 new SKUs to its aftermarket portfolio. The latest additions include six tensioners, three of which are Easy Button tensioners. The expansion also includes three pulleys and two overrunning alternator decouplers (OADs).\nThe three new Easy Button tensioners",
-      "publisher_excerpt": "",
-      "publisher_excerpt_source": "",
+      "publisher_excerpt": "New tensioners, pulleys and overrunning alternator decouplers expand Litens’ coverage to more than 16 million vehicles. December 8, 2026",
+      "publisher_excerpt_source": "publisher_news_listing",
       "source_content_policy": "",
       "read_checked_at": "2026-12-09T00:51:30.514181+00:00",
       "body_length": 1632,
@@ -422,7 +561,8 @@
       "published_at": "2026-12-07T17:04:39+00:00",
       "discovered_at": "2026-12-09T00:26:19.270983+00:00",
       "industries": [
-        "機械與金屬加工"
+        "機械與金屬加工",
+        "總體情勢"
       ],
       "tags": [],
       "priority": "international",
