@@ -18,12 +18,16 @@
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "國際情勢與能源",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "美石油庫存增緩解供應疑慮 國際油價持穩\n（中央社紐約9日綜合外電報導）美國政府公布的數據顯示石油庫存增加，緩解部分供應疑慮；儘管油輪遇襲事件升高，威脅中東石油出口，國際油價今天仍在清淡交投中持穩。\n紐約商品交易所西德州中級原油2027年1月交割價下跌0.3%，收報每桶82.01美元。\n倫敦北海布倫特原油2027年2月交割價下跌1.2%，收在每桶89.70美元。（編譯：陳正健）1151210\n本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意上述規範。\n Your browser does not appear to support Traditional Chinese.",
       "publisher_excerpt": "",
-      "publisher_excerpt_source": ""
+      "publisher_excerpt_source": "",
+      "read_checked_at": "2026-12-10T01:02:54.584162+00:00",
+      "body_length": 425,
+      "summary_zh": "（中央社紐約9日綜合外電報導）美國政府公布的數據顯示石油庫存增加，緩解部分供應疑慮；儘管油輪遇襲事件升高，威脅中東石油出口，國際油價今天仍在清淡交投中持穩。\n\n本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意上述規範。\n\nYour browser does not appear to support Traditional Chinese. Would you like to go to CNA’s English website, “Focus Taiwan”?",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "afb97b3cf41751b72d85",
@@ -34,17 +38,22 @@
       "published_at": "2026-12-09T21:13:55+00:00",
       "discovered_at": "2026-12-10T00:33:48.673203+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "總體情勢"
       ],
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "馬斯克：人類邁入AI奇點時代 機器人助解少子化與國債\n（中央社台北10日綜合外電報導）科技界紛紛警告AI恐帶來風險之際，特斯拉（Tesla）與太空探索科技公司（SpaceX）執行長馬斯克認為，人類可能已邁入AI超越人類的「奇點」時代，且AI與機器人將有助解決人口老化與國債難題。\n「印度時報」（The Times of India）引述路透社報導，馬斯克（Elon",
       "publisher_excerpt": "（中央社台北10日綜合外電報導）科技界紛紛警告AI恐帶來風險之際，特斯拉（Tesla）與太空探索科技公司（SpaceX）執行長馬斯克認為，人類可能已邁入AI超越人類的「奇點」時代，且AI與機器人將有助解決人口老化與國債難題。",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-10T01:02:55.486689+00:00",
+      "body_length": 955,
+      "summary_zh": "（中央社台北10日綜合外電報導）科技界紛紛警告AI恐帶來風險之際，特斯拉（Tesla）與太空探索科技公司（SpaceX）執行長馬斯克認為，人類可能已邁入AI超越人類的「奇點」時代，且AI與機器人將有助解決人口老化與國債難題。\n\n「印度時報」（The Times of India）引述路透社報導，馬斯克（Elon Musk）預測，未來10至15年內，全球將出現數十億個機器人，且超級智慧（superintelligence）的聰明程度將比全人類加總起來還高出好幾個數量級。\n\n馬斯克受訪時指出，科技發展似乎正以指數級速度推進，人類可能已經進入部分人士所謂的「奇點」（singularity）時代，也就是人工智慧（AI）系統開始在關鍵層面超越人類智慧的轉折點。\n\n他說：「10到15年後會是什麼樣子？屆時很可能會出現數十億個機器人，而超級智慧的智商將比所有人類加起來還要高出許多。」\n\n儘管多名AI研究人員與科技界高層近來對日益強大的AI模型提出潛在風險警告，馬斯克卻把焦點放在這項技術的潛在經濟效益上。\n\n馬斯克認為，許多已開發經濟體的出生率下滑，對經濟永續性構成長期威脅。他主張，即便減少政府浪費與詐欺行為，仍不足以解決人口老化帶來的深層結構性問題。\n\n他說：「說到底，現實情況是，就算消除了所有詐欺和浪費，美國或歐洲未來能擁有健全的經濟嗎？答案是否定的，因為出生率實在太低了。」\n\n馬斯克這番言論",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "c4e43476696745ecdd67",
@@ -59,9 +68,16 @@
       ],
       "region": "台灣",
       "topic": "產業動態",
-      "access_status": "not_verified",
+      "access_status": "readable",
       "discovery_source": "ITIS 每日重點新聞",
-      "tags": []
+      "tags": [],
+      "read_checked_at": "2026-12-10T01:02:56.312299+00:00",
+      "source_url": "https://udn.com/news/story/7240/9930765",
+      "body_length": 821,
+      "excerpt": "馬斯克預告15年內出現數十億台機器人",
+      "summary_zh": "SpaceX暨特斯拉執行長馬斯克預告，未來十至15年全球可能出現數十億台機器人，預期後續AI帶來的需求將如超音速般襲來的海嘯，看好AI與機器人將是美國解決國債問題的解方。\n\n其中，盟立集團主攻人形機器人關鍵的諧波減速機與關節模組，在客戶端「非紅供應鏈」要求下，盟立已協同科達利及盟英科技合資成立「科盟（泰國）」新公司，加速於今年下半年量產出貨機器人關鍵元件，滿足人形機器人的量產需求。\n\n亞光積極布局人形機器人視覺感測市場，打造「機器人之眼」。亞光認為，「一台人形機器人至少需七至八顆鏡頭，而感知與觸覺都是必備元件」，人形機器人應用主要聚焦臉部高難度的鏡頭，該公司機器人主要客戶包括日本、歐洲、美國及中國等地廠商，隨機器人一代一代精進改良中，亞光產品已進入少量送樣階段。\n\n馬斯克認為，人類已經進入AI關鍵點，未來AI算力帶來的智慧將會超越全人類總和，目前AI不僅能解決多種複雜數學問題，更開始進入自我改進階段，讓AI技術發展迭代周期不斷縮短。\n\nAI高速發展之際，馬斯克預期，未來十至15年內，全球將出現至少數十億台機器人，象徵AI不會侷限在軟體能力提升，將透過實體模式延伸到現實社會當中，AI和機器人不僅會改變生產方式，還可能徹底重塑全球經濟體系。\n\n馬斯克看好，AI、機器人將可望成為解決美國及其他已開發國家財政壓力的重要路徑，主要原因在於AI、機器人的高度生產力可望因應高齡化人口所需資源，減",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "ae15b1de11fbecc5172b",
@@ -72,13 +88,21 @@
       "date_precision": "itis_index_date_not_original_pubdate",
       "discovered_at": "2026-12-10T00:34:05.171761+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "region": "台灣",
       "topic": "供應鏈與原物料",
-      "access_status": "not_verified",
+      "access_status": "readable",
       "discovery_source": "ITIS 每日重點新聞",
-      "tags": []
+      "tags": [],
+      "read_checked_at": "2026-12-10T01:02:56.992254+00:00",
+      "source_url": "https://udn.com/news/story/7252/9930396",
+      "body_length": 926,
+      "excerpt": "聽新聞\n                \n                  \n                  \n                  \n                \n                \n                  \n                  \n                  \n                \n                \n                  0:00 /\n                  0:00\n                \n              \n              \n達明機器人報捷",
+      "summary_zh": "達明（4585）機器人昨（9）日宣布，正式獲列法國航太與國防科技集團Thales（泰雷茲）全球供應商名單，並簽署全球策略合作協議。\n\n達明機器人憑藉內建視覺與AI技術的協作機器人解決方案，已成功導入Thales多個海外製造據點，協助提升精密製造的自動化效率。\n\nThales是一家總部位於法國的跨國科技與國防工業巨頭，穩居全球前15大國防承包商、歐洲前三大國防電子與防空系統大廠，其核心業務橫跨國防與安全、航太與太空、網路與數位安全三大領域，也是全球資料加密、銀行卡晶片與關鍵基礎設施資安的領導廠商。\n\n達明表示，隨著全球高階製造業加速推動智慧自動化，具備視覺辨識、AI判斷與彈性作業能力的機器人，正逐步成為精密生產線的重要技術。達明機器人透過原生整合視覺系統與AI技術的協作機器人，協助Thales提升生產彈性與自動化能力，將Physical AI技術落實於實際製造環境。\n\n雙方合作已逐步延伸至Thales全球不同製造據點。在巴西，達明機器人已導入多套AI協作機器人解決方案，應用於精密零組件檢測與組裝作業，提升生產效率；在新加坡，達明AI協作機器人則透過內建視覺技術，支援智慧產線的彈性作業與自動化升級。\n\n此外，雙方正推動全球據點的精密製造與高科技組裝產線智慧化升級，並持續洽談美國及其他重要市場的大型自動化專案，擴大AI機器人在全球製造據點的應用機會。達明今年11月營收2.01億元，月增2",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "57b18214fe953e7f9a86",
@@ -89,17 +113,27 @@
       "published_at": "2026-12-09T11:30:48+00:00",
       "discovered_at": "2026-12-10T00:33:48.673203+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "歐洲",
       "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "ABB Robotics and Meltio are expanding their partnership to help US manufacturers produce and repair metal parts on-site, using a US-assembled robot cell that combines industrial robotics with metal 3D printing.\nThe companies say the Meltio Robot Cell can cut production time for many parts from three days to as little",
       "publisher_excerpt": "ABB Robotics and Meltio are expanding their partnership to help US manufacturers produce and repair metal parts on-site, using a US-assembled robot cell that combines industrial robotics with metal 3D printing. The companies say the Meltio Robot Cell can cut production time for many parts from three days to as little as three hours, reducing […]",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-10T01:03:03.210865+00:00",
+      "body_length": 2343,
+      "title_zh": "ABB機器人公司和Meltio公司向美國工廠提供按需生產金屬零件",
+      "translation_method": "argos_offline_machine_translation",
+      "excerpt_translation_zh": "ABB機器人公司和Meltio公司正在擴大其夥伴關係,幫助美國製造商現場生產和修理金屬零件,使用一個美國組裝的機器人電池,將工業機器人與金屬3D列印相結合。\n公司說,Meltio機器人細胞 可以縮短生產時間 從三天到很少",
+      "excerpt_translation_status": "machine_translation_of_source_excerpt",
+      "summary_zh": "ABB機器人公司和Meltio公司正在擴大其夥伴關係,幫助美國製造商現場生產和修理金屬零件,使用一個美國組裝的機器人電池,將工業機器人與金屬3D列印相結合。\n\n公司表示,Meltio Robot Cell可以將許多部件的製作時間從三天縮短到短至三小時,從而減少對替換部件的等待和對海外供應商的依賴.\n\n美國整合夥伴FORCE自動化組裝該電池,該電池使用Meltio引擎藍印頭,ABB IRB4600機器人,ABB雙軸定位器和Meltio Space軟體.\n\n該工藝使用鐳射熔化金屬絲,建築材料層逐層. 機器人、印刷裝置、控制軟體和保護性鐳射安全裝置被整合成一個單一單元,供工廠地板使用。\n\nABB Robotics的美國國家領導人約翰·布布尼克維奇(John Bubnikovich)說 : “ 當製造商能夠製造他們需要的零件,在他們需要的地方,他們獲得的不僅僅是速度 — — 他們獲得了控制,”\n\n他補充說,“透過將ABB Robotics的工業級機器人與Meltio的金屬立體印刷技術結合起來,我們正在將生產和修理關鍵部件的能力直接帶到工廠的地板上。 我們幫助美國製造商減少對遠方供應鏈的依賴, 保持裝置執行,\n\n該系統支援不鏽鋼和工具鋼,鈦和鎳合金. 目標應用包括汽車,航空航天,國防,採礦,能源,以及石油和天然氣.\n\n除了產生新的部件外,細胞還可以恢復已磨損的表面或者在現有部件中新增材料. 公司說,這可以幫助製造商在更換部件稀缺或不再可用時維護舊裝置.",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "77fcae1e6c5e83cc45c6",
@@ -110,17 +144,27 @@
       "published_at": "2026-12-09T11:20:35+00:00",
       "discovered_at": "2026-12-10T00:33:48.673203+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "歐洲",
       "language_hint": "en",
       "topic": "物流與航運",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "Logic has been awarded an approximately $1 million contract by the US Defense Logistics Agency to develop and test its autonomous warehouse and inventory management technology.\nThe 12-month Phase II Small Business Innovation Research effort builds on capabilities demonstrated during an earlier Phase I program. The",
       "publisher_excerpt": "Logic has been awarded an approximately $1 million contract by the US Defense Logistics Agency to develop and test its autonomous warehouse and inventory management technology. The 12-month Phase II Small Business Innovation Research effort builds on capabilities demonstrated during an earlier Phase I program. The company says work is already under way. The contract […]",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-10T01:03:03.819429+00:00",
+      "body_length": 2257,
+      "title_zh": "邏輯勝100萬美元的倉庫機器人防禦後勤合同",
+      "translation_method": "argos_offline_machine_translation",
+      "excerpt_translation_zh": "邏輯公司被美國國防後勤局授予約100萬美元的合同,以開發和測試其自主倉庫和庫存管理技術.\n為期12個月的第二階段小型商業創新研究工作建立在較早的第一階段方案所顯示的能力之上。 這個",
+      "excerpt_translation_status": "machine_translation_of_source_excerpt",
+      "summary_zh": "邏輯公司被美國國防後勤局授予約100萬美元的合同,以開發和測試其自主倉庫和庫存管理技術.\n\n為期12個月的第二階段小型商業創新研究工作建立在較早的第一階段方案所顯示的能力之上。 公司表示工作已經開始.\n\n該合同在2026年7月的公司公告中作了描述,並於12月重新向媒體釋出.\n\nLogic的平臺結合了自主移動機器人,稱為Logic Palets,與其集中的Logic介面網路軟體,即LINK.\n\n該軟體協調機器人移動,庫存資訊和倉庫工作流程. 第二階段方案包括機器人生產,LINK的擴充套件,數字雙人模型,無線基礎設施和網路安全規劃.\n\n培訓和維護資源也包括在內,因為公司為更復雜的操作環境準備技術。\n\nLogic公司執行長Michael Santora說:“第二階段獎是Logic在國防部門從技術示範向實際部署過渡的重要一步。”\n\n他補充說:“我們的團隊目前正在生產第一批裝置,擴大我們的軟體平臺的能力,併為日益複雜的現實世界環境準備技術。 我們相信這項工作將有助於為自主倉庫和供應鏈業務制定新的標準。”",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "04818af932982f1cb5af",
@@ -199,11 +243,16 @@
       "priority": "taiwan",
       "topic": "進出口與訂單趨勢",
       "tags": [],
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "全球科技產業競爭由先進晶片延伸至精密製造設備、關鍵材料及核心控制技術，日本政府進一步強化技術出口管理。日本將依據《外匯及外國貿易法》擴大海外技術移轉事前申報範圍，預計2027年1月30日起實施，涉及工具機、半導體設備及能源材料等重要製造領域。\n| 日本強化精密製造技術移轉規範，新增管理範圍涵蓋六類、八項技術，致使台灣設備供應鏈面臨新挑戰。 |",
       "publisher_excerpt": "",
       "publisher_excerpt_source": "",
-      "source_content_policy": ""
+      "source_content_policy": "",
+      "read_checked_at": "2026-12-10T01:02:58.208401+00:00",
+      "body_length": 813,
+      "summary_zh": "全球科技產業競爭由先進晶片延伸至精密製造設備、關鍵材料及核心控制技術，日本政府進一步強化技術出口管理。日本將依據《外匯及外國貿易法》擴大海外技術移轉事前申報範圍，預計2027年1月30日起實施，涉及工具機、半導體設備及能源材料等重要製造領域。\n\n根據日本經濟產業省11月30日公布的第153號公告相關解析，此次新增管理範圍涵蓋六類、八項技術，包括曝光設備光源、半導體設備用陶瓷夾盤、光學玻璃與晶體、曝光設備用光學透鏡、磷酸錳鐵鋰（LMFP）正極材料、混合型超級電容，以及五軸以上工具機伺服機構與相關構成元件的設計及製造技術。\n\n其中，工具機類別首度納入此項管理機制，涉及數值控制裝置、伺服放大器、伺服馬達及編碼器等核心零組件。五軸工具機透過多軸同步控制與精密定位，可滿足複雜曲面及高精度零組件加工需求，廣泛應用於半導體設備、航太、精密模具及高階機械製造。\n\n在半導體設備方面，精密光學元件、曝光光源及陶瓷夾盤涉及光學材料純度、尺寸穩定性、熱變形控制及精密加工能力，具有高度技術門檻。能源材料方面，LMFP正極材料則兼具磷酸鹽系電池安全特性與提升能量密度的潛力，為次世代電動車電池的重要研發方向之一。\n\n日本自2024年底推動相關技術管理機制，美國、韓國等27個國家不適用此次事前申報規定，台灣則不在豁免範圍內。新規主要針對指定技術的跨國移轉，並非全面禁止相關設備及零組件出口。\n\n未來涉及日本技術授權",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "624a6acc0cda1c62b84b",
@@ -1368,7 +1417,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-09T00:51:22.469067+00:00",
+      "read_checked_at": "2026-12-10T01:02:58.687278+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -1391,7 +1440,7 @@
       "excerpt": "",
       "publisher_excerpt": "華新麗華（1605）說航太領域供不應求，規劃在英國擴產，原因是什麼，大家都很好奇。據悉，其中一個關鍵是，下游航太客戶需求強，現有產線做不夠。後續華新在各創新領域的利基，才是投資人最關注的地方，有哪些看點？",
       "publisher_excerpt_source": "official_rss",
-      "read_checked_at": "2026-12-09T00:51:23.100628+00:00",
+      "read_checked_at": "2026-12-10T01:02:59.328713+00:00",
       "read_reason": "Page retrieved but substantial article body not extracted",
       "ai_summary_status": "generated_unreviewed"
     },
@@ -2067,7 +2116,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-09T00:51:23.527193+00:00",
+      "read_checked_at": "2026-12-10T01:02:59.805291+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2086,7 +2135,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-09T00:51:23.944195+00:00",
+      "read_checked_at": "2026-12-10T01:03:00.221942+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2105,7 +2154,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-09T00:51:24.382297+00:00",
+      "read_checked_at": "2026-12-10T01:03:00.620811+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2124,7 +2173,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-09T00:51:24.808515+00:00",
+      "read_checked_at": "2026-12-10T01:03:01.065524+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2540,7 +2589,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-09T00:51:25.185162+00:00",
+      "read_checked_at": "2026-12-10T01:03:01.453353+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2559,7 +2608,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-09T00:51:25.604512+00:00",
+      "read_checked_at": "2026-12-10T01:03:01.887899+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2898,7 +2947,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-09T00:51:26.069458+00:00",
+      "read_checked_at": "2026-12-10T01:03:02.323698+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {

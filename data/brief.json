@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-09T00:54:31.348635+00:00",
+  "generated_at": "2026-12-10T01:05:12.033366+00:00",
   "method": "rule_based_source_backed_grouping_no_generative_ai",
-  "articles_total": 201,
-  "readable_total": 172,
+  "articles_total": 208,
+  "readable_total": 179,
   "sectors": [
     {
       "name": "總體情勢",
-      "articles": 73,
-      "readable": 48
+      "articles": 76,
+      "readable": 51
     },
     {
       "name": "機械與金屬加工",
-      "articles": 79,
-      "readable": 78
+      "articles": 83,
+      "readable": 82
     },
     {
       "name": "自行車",
@@ -31,11 +31,98 @@
     },
     {
       "name": "無人載具及機器人",
-      "articles": 82,
-      "readable": 76
+      "articles": 87,
+      "readable": 81
     }
   ],
   "events": [
+    {
+      "id": "article-c10c3f0fc3621fe87fca",
+      "title": "美石油庫存增緩解供應疑慮　國際油價持穩",
+      "sector": "總體情勢",
+      "sectors": [
+        "總體情勢"
+      ],
+      "preview": "（中央社紐約9日綜合外電報導）美國政府公布的數據顯示石油庫存增加，緩解部分供應疑慮；儘管油輪遇襲事件升高，威脅中東石油出口，國際油價今天仍在清淡交投中持穩。 本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "c10c3f0fc3621fe87fca"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-09T21:39:00+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-afb97b3cf41751b72d85",
+      "title": "馬斯克：人類邁入AI奇點時代　機器人助解少子化與國債",
+      "sector": "總體情勢",
+      "sectors": [
+        "總體情勢",
+        "無人載具及機器人"
+      ],
+      "preview": "（中央社台北10日綜合外電報導）科技界紛紛警告AI恐帶來風險之際，特斯拉（Tesla）與太空探索科技公司（SpaceX）執行長馬斯克認為，人類可能已邁入AI超越人類的「奇點」時代，且AI與機器人將有助解決人口老化與國債難題。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "afb97b3cf41751b72d85"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-09T21:13:55+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-c4e43476696745ecdd67",
+      "title": "馬斯克預告15年內出現數十億台機器人 法人看好盟立、亞光等台廠跟著旺",
+      "sector": "無人載具及機器人",
+      "sectors": [
+        "無人載具及機器人"
+      ],
+      "preview": "SpaceX暨特斯拉執行長馬斯克預告，未來十至15年全球可能出現數十億台機器人，預期後續AI帶來的需求將如超音速般襲來的海嘯，看好AI與機器人將是美國解決國債問題的解方。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "c4e43476696745ecdd67"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-09T16:00:00+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-ae15b1de11fbecc5172b",
+      "title": "達明機器人報捷 打入法國國防巨頭供應鏈",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "達明（4585）機器人昨（9）日宣布，正式獲列法國航太與國防科技集團Thales（泰雷茲）全球供應商名單，並簽署全球策略合作協議。 達明機器人憑藉內建視覺與AI技術的協作機器人解決方案，已成功導入Thales多個海外製造據點，協助提升精密製造的自動化效率。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "ae15b1de11fbecc5172b"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-09T16:00:00+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-2f9ad2307adcc457e9b3",
+      "title": "日本擴大關鍵技術出口管理 五軸工具機與半導體設備受關注",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工"
+      ],
+      "preview": "全球科技產業競爭由先進晶片延伸至精密製造設備、關鍵材料及核心控制技術，日本政府進一步強化技術出口管理。日本將依據《外匯及外國貿易法》擴大海外技術移轉事前申報範圍，預計2027年1月30日起實施，涉及工具機、半導體設備及能源材料等重要製造領域。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "2f9ad2307adcc457e9b3"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-09T00:00:00+00:00",
+      "taiwan_focus": true
+    },
     {
       "id": "article-84971387be3f400d73d9",
       "title": "市場交投清淡抑制買盤　國際油價微幅收高",
@@ -108,8 +195,9 @@
     {
       "id": "article-f5aa2322b8f633c29153",
       "title": "中鋼低空飛行仍月月獲利 黃建智：鋼鐵業也能搶食 AI 紅利",
-      "sector": "機械與金屬加工",
+      "sector": "總體情勢",
       "sectors": [
+        "總體情勢",
         "機械與金屬加工"
       ],
       "preview": "全球經濟呈現強烈的K型發展格局，AI及半導體產業蓬勃發展，傳統產業卻面臨需求疲弱及低價競爭壓力。中鋼（2002）董事長黃建智表示，今年中鋼營運雖屬低空飛行，近期每個月都有獲利，12月也未出現明顯淡季效應，下游單軋廠接單表現不錯，展望2027年，AI已成為不可逆轉的產業發展趨勢，鋼鐵業仍有相當大的商機可以掌握。",
@@ -1721,6 +1809,42 @@
       "source_count": 1,
       "latest_at": "2026-11-05T16:00:00+00:00",
       "taiwan_focus": true
+    },
+    {
+      "id": "article-57b18214fe953e7f9a86",
+      "title": "ABB機器人公司和Meltio公司向美國工廠提供按需生產金屬零件",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "ABB機器人公司和Meltio公司正在擴大其夥伴關係,幫助美國製造商現場生產和修理金屬零件,使用一個美國組裝的機器人電池,將工業機器人與金屬3D列印相結合。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "57b18214fe953e7f9a86"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-09T11:30:48+00:00",
+      "taiwan_focus": false
+    },
+    {
+      "id": "article-77fcae1e6c5e83cc45c6",
+      "title": "邏輯勝100萬美元的倉庫機器人防禦後勤合同",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "邏輯公司被美國國防後勤局授予約100萬美元的合同,以開發和測試其自主倉庫和庫存管理技術. 為期12個月的第二階段小型商業創新研究工作建立在較早的第一階段方案所顯示的能力之上。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "77fcae1e6c5e83cc45c6"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-09T11:20:35+00:00",
+      "taiwan_focus": false
     },
     {
       "id": "article-04818af932982f1cb5af",
