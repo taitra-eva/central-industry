@@ -5,27 +5,6 @@
   "sources_successful": 22,
   "items": [
     {
-      "id": "bbd3fcb5f94d83d78b37",
-      "title": "輝達出口管制風波 台灣客戶疑涉入 經濟部打算出重手？",
-      "url": "https://www.ctee.com.tw/news/20261211700082-430104",
-      "source_url": "https://www.ctee.com.tw/news/20261211700082-430104",
-      "source": "工商時報",
-      "published_at": "2026-12-11T03:00:00+00:00",
-      "discovered_at": "2026-12-11T00:34:01.230413+00:00",
-      "industries": [
-        "總體情勢"
-      ],
-      "tags": [],
-      "priority": "international",
-      "region": "台灣",
-      "language_hint": "en",
-      "topic": "政策與貿易措施",
-      "access_status": "not_verified",
-      "excerpt": "",
-      "publisher_excerpt": "輝達9日壓線向美國證交會（SEC）提交延遲申報的2027財年第三季（8至10月）10-Q季報，揭露正檢視涉及台灣單一客戶的高階晶片交貨是否符合美國出口管制規定，若發現違規將主動通報，潛在罰款恐對公司造成重大影響。經濟部10日隨即提出四點說明，並透露將研議擴大先進晶片及伺服器出口管制。 輝達在季報中警告，美國新出口管制措施可能限制銷售，未來須對客戶進行額外盡職調查與稽核，可能導致部分銷售暫停或",
-      "publisher_excerpt_source": "official_rss"
-    },
-    {
       "id": "e7a4bd9389791fd6be8f",
       "title": "機械、工具機 前11月出口旺",
       "url": "https://www.ctee.com.tw/news/20261211700191-430102",
@@ -39,12 +18,41 @@
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "進出口與訂單趨勢",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "AI及半導體產業需求旺，帶動電子設備出口強勁，台灣11月機械出口值締造連續第22個月正成長，前11月機械出口首度突破354億美元，飆新高。前11月工具機出口值也轉正成長。\n台灣機械工業公會指出，受惠AI、半導體需求續旺，台灣電子設備11月單月出口值8.50億美元，年增41.0％；控制器出口年增79.7％，躍居出口第四大產品。推升11月機械出口值38.53億美元，年增30.5％；前11月機械出口值354.29億美元，超越2022年347億美元，提前創年度出口值歷史新高，年成長22.7％。\n機械公會預估，整體機械外銷訂單強勁，12月出口持續成長動能，2026全年出口值可望寫歷史新高。\n工具機及零件業者近期內外銷接單明顯回升，11月工具機",
       "publisher_excerpt": "AI及半導體產業需求旺，帶動電子設備出口強勁，台灣11月機械出口值締造連續第22個月正成長，前11月機械出口首度突破354億美元，飆新高。前11月工具機出口值也轉正成長。 台灣機械工業公會指出，受惠AI、半導體需求續旺，台灣電子設備11月單月出口值8.50億美元，年增41.0％；控制器出口年增79.7％，躍居出口第四大產品。推升11月機械出口值38.53億美元，年增30.5％；前11月機械出口",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-11T00:56:17.542530+00:00",
+      "body_length": 767,
+      "summary_zh": "AI及半導體產業需求旺，帶動電子設備出口強勁，台灣11月機械出口值締造連續第22個月正成長，前11月機械出口首度突破354億美元，飆新高。前11月工具機出口值也轉正成長。\n\n台灣機械工業公會指出，受惠AI、半導體需求續旺，台灣電子設備11月單月出口值8.50億美元，年增41.0％；控制器出口年增79.7％，躍居出口第四大產品。推升11月機械出口值38.53億美元，年增30.5％；前11月機械出口值354.29億美元，超越2022年347億美元，提前創年度出口值歷史新高，年成長22.7％。\n\n工具機及零件業者近期內外銷接單明顯回升，11月工具機出口值1.92億美元，年增16.6％，連二個月雙位數成長。機械公會認為，前11月出口值18.51億美元，從前十月年減0.2％轉為年增1.3％，出口仍受匯率因素影響。2021年起至2026年12月初匯率變化，新台幣匯率貶值16.16％，日圓貶值達56.29％，兩者相差40.13％，韓元貶幅21.31％，匯率差仍持續影響台灣工具機出口競爭力。\n\n台灣工具機暨零組件公會指出，台灣工具機產業呈現整機出口小幅成長，關鍵零組件出口持續成長的趨勢，11月整機及零組件出口均呈月增、進口需求同步成長，反映國內外設備與零組件市場需求回溫。\n\n機械公會指出，國際政經情勢仍充滿不確定性，中東戰事未歇，荷姆茲海峽航運威脅擴大，油價11月回落後再度反彈，能源成本高檔震盪；",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
+    },
+    {
+      "id": "bbd3fcb5f94d83d78b37",
+      "title": "輝達出口管制風波 台灣客戶疑涉入 經濟部打算出重手？",
+      "url": "https://www.ctee.com.tw/news/20261211700082-430104",
+      "source_url": "https://www.ctee.com.tw/news/20261211700082-430104",
+      "source": "工商時報",
+      "published_at": "2026-12-11T03:00:00+00:00",
+      "discovered_at": "2026-12-11T00:34:01.230413+00:00",
+      "industries": [
+        "機械與金屬加工"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "topic": "政策與貿易措施",
+      "access_status": "readable",
+      "excerpt": "輝達9日壓線向美國證交會（SEC）提交延遲申報的2027財年第三季（8至10月）10-Q季報，揭露正檢視涉及台灣單一客戶的高階晶片交貨是否符合美國出口管制規定，若發現違規將主動通報，潛在罰款恐對公司造成重大影響。經濟部10日隨即提出四點說明，並透露將研議擴大先進晶片及伺服器出口管制。\n輝達在季報中警告，美國新出口管制措施可能限制銷售，未來須對客戶進行額外盡職調查與稽核，可能導致部分銷售暫停或取消。\n經濟部10日提出四點說明，除了強調已強化防堵違規轉運、加強產業宣導外，亦表示將研議擴大對先進晶片，以及伺服器出口管制，輝達一案則應由公司對外說明。\n經濟部強調，台美雙方已建立出口管制合作及資料分享機制，以落實出口管制目標。近期經濟部亦積極",
+      "publisher_excerpt": "輝達9日壓線向美國證交會（SEC）提交延遲申報的2027財年第三季（8至10月）10-Q季報，揭露正檢視涉及台灣單一客戶的高階晶片交貨是否符合美國出口管制規定，若發現違規將主動通報，潛在罰款恐對公司造成重大影響。經濟部10日隨即提出四點說明，並透露將研議擴大先進晶片及伺服器出口管制。 輝達在季報中警告，美國新出口管制措施可能限制銷售，未來須對客戶進行額外盡職調查與稽核，可能導致部分銷售暫停或",
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-11T00:56:16.143469+00:00",
+      "body_length": 949,
+      "summary_zh": "輝達9日壓線向美國證交會（SEC）提交延遲申報的2027財年第三季（8至10月）10-Q季報，揭露正檢視涉及台灣單一客戶的高階晶片交貨是否符合美國出口管制規定，若發現違規將主動通報，潛在罰款恐對公司造成重大影響。經濟部10日隨即提出四點說明，並透露將研議擴大先進晶片及伺服器出口管制。\n\n輝達在季報中警告，美國新出口管制措施可能限制銷售，未來須對客戶進行額外盡職調查與稽核，可能導致部分銷售暫停或取消。\n\n經濟部10日提出四點說明，除了強調已強化防堵違規轉運、加強產業宣導外，亦表示將研議擴大對先進晶片，以及伺服器出口管制，輝達一案則應由公司對外說明。\n\n經濟部強調，台美雙方已建立出口管制合作及資料分享機制，以落實出口管制目標。近期經濟部亦積極協助檢調查辦該類案件，協同打擊不法行為，目前已有數起案件進入司法調查程序。\n\n依10-Q季報，輝達正接受SEC、司法部及商務部調查，涵蓋客戶關係、出口管制合規及黃仁勳私人關係與行為。SEC及多州主管機關正在調查，公司也面臨至少8起股東訴訟；司法部與商務部則調查「與Megaspeed相關事項」及董事會決策等問題。\n\n輝達大幅增加風險揭露，承認與高階管理層私人關係有關的重大內控缺失，雖未導致過去財報錯誤，但投資人已不能再依賴年報中審計機構的相關結論。輝達表示：「我們已開始實施旨在改善重大缺失的措施。」\n\n此外，輝達在文件中表示：「投資人對AI基礎設施支",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "0e99902699ce741da55b",
@@ -55,17 +63,27 @@
       "published_at": "2026-12-10T23:46:42+00:00",
       "discovered_at": "2026-12-11T00:34:01.230413+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "歐洲",
       "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "Australian autonomous systems specialist Advanced Navigation has opened a new engineering center in Newcastle upon Tyne, UK, and announced plans to acquire European companies specializing in robotics, machine vision, artificial intelligence, photonics and quantum sensing.\nThe positioning, navigation and timing (PNT)",
       "publisher_excerpt": "Australian autonomous systems specialist Advanced Navigation has opened a new engineering center in Newcastle upon Tyne, UK, and announced plans to acquire European companies specializing in robotics, machine vision, artificial intelligence, photonics and quantum sensing. The positioning, navigation and timing (PNT) center will support engineering, integration and technology partnerships across Europe and the Middle East. […]",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-11T00:56:28.704155+00:00",
+      "body_length": 1531,
+      "title_zh": "高階導航瞄準歐洲機器人和感知公司 開啟英國技術中心",
+      "translation_method": "argos_offline_machine_translation",
+      "excerpt_translation_zh": "澳大利亞自主系統專家Advanced Navigation在英國Tyne上的紐卡斯爾開設了一個新的工程中心,並宣佈計劃收購專門從事機器人,機器視覺,人工智慧,光學和量子感知的歐洲公司.\n定位、導航和定時(PNT)",
+      "excerpt_translation_status": "machine_translation_of_source_excerpt",
+      "summary_zh": "澳大利亞自主系統專家Advanced Navigation在英國Tyne上的紐卡斯爾開設了一個新的工程中心,並宣佈計劃收購專門從事機器人,機器視覺,人工智慧,光學和量子感知的歐洲公司.\n\n定位、導航和定時中心將支援整個歐洲和中東的工程、一體化和技術夥伴關係。\n\n投資由公司8300萬英鎊系列C融資回合出資. 根據公司的公關代表,執行長克里斯·肖將500項潛在收購目標的初步名單縮小到20項.\n\n其擴大是因為人們日益關注衛星導航,特別是在受全球定位系統干擾影響的環境中。\n\n高階導航EMEA的總裁大衛·萊涅夫斯基(David Leniewski)說 : “ GPS不能再在歐洲自己的門階上被假定。 ”\n\n該公司向國防製造商提供導航系統,並具有工業應用,包括芬蘭的地下采礦.\n\n先進導航說,它尋求的是既有的歐洲感知和導航技術,而不是早期的概念.\n\n紐卡斯爾中心將提供區域工程支援,同時該公司的澳大利亞製造設施將繼續處理生產,校準和驗證.",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "1205f44cb6072a1749ee",
@@ -76,17 +94,27 @@
       "published_at": "2026-12-10T22:31:51+00:00",
       "discovered_at": "2026-12-11T00:34:01.230413+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "歐洲",
       "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "As investment in physical AI accelerates, much of the discussion about the future of robotics centers on foundation models and the ability of machines to learn new tasks. But the hardware that translates those decisions into physical movement remains a fundamental engineering challenge.\nSantosh Yadav, hardware",
       "publisher_excerpt": "As investment in physical AI accelerates, much of the discussion about the future of robotics centers on foundation models and the ability of machines to learn new tasks. But the hardware that translates those decisions into physical movement remains a fundamental engineering challenge. Santosh Yadav, hardware development engineer at Amazon Robotics and an IEEE Senior […]",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-11T00:56:30.942565+00:00",
+      "body_length": 10157,
+      "title_zh": "專訪亞馬遜機器人工程師:‘機器人是物理系統第一'.",
+      "translation_method": "argos_offline_machine_translation",
+      "excerpt_translation_zh": "隨著對物理AI的投資加快,許多關於機器人未來的討論集中在基礎模型和機器學習新任務的能力上. 但將這些決定轉化為物理運動的硬體仍然是一項根本性的工程挑戰.\n桑託什·亞達夫,硬體",
+      "excerpt_translation_status": "machine_translation_of_source_excerpt",
+      "summary_zh": "隨著對物理AI的投資加快,許多關於機器人未來的討論集中在基礎模型和機器學習新任務的能力上. 但將這些決定轉化為物理運動的硬體仍然是一項根本性的工程挑戰.\n\n亞馬遜機器人公司硬體開發工程師兼IEEE高階成員桑託什·亞達夫(Santoh Yadav)認為,人工智慧的進步必須與機械和電氣工程的進步相匹配.\n\n他的經驗跨越半導體制造,紡織自動化和物流三個行業,要求非常不同,但有許多共同的工程原理. 在SoftWear Automation中,他關於織物運動與縫紉裝置同步的工作導致了兩項專利.\n\n挑戰從控制慣性、機械合規到管理熱、磨損和電噪聲不等。 在工業環境中,這些考慮變得特別重要,因為機器必須在反覆週期和不同操作條件下可靠執行。\n\n在接受Robotics & Automation News採訪時,雅達夫討論了軟體的侷限性,同時設計硬體和控制系統的重要性,以及使通用機器人在工業運營中實用所需的技術進步.\n\nR&AN:你爭論說,體能AI攤位在工廠的地板上,在驅動器,而不是模型。 請解釋一下為什麼機械工程 仍然是智慧機器人進步的一大障礙?\n\nSY:一個模型可以決定機器人應該做什麼. 開元者須使之,千乘一變,在現實世界. 這是大多數系統掙扎的地方。 在地板上,機器人透過真正的齒輪,皮帶,和耦合來移動真正的質量. 它們都有慣性、堅韌性、摩擦性和反彈性。",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "9e181955e2fcfe1f3d64",
@@ -97,17 +125,27 @@
       "published_at": "2026-12-10T21:23:18+00:00",
       "discovered_at": "2026-12-11T00:34:01.230413+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "歐洲",
       "language_hint": "en",
       "topic": "進出口與訂單趨勢",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "Noble Machines has unveiled the next generation of its Moby general-purpose industrial robot, opening early-access pre-orders ahead of planned customer shipments in the second quarter of 2027.\nThe California-based robotics company has also secured additional investment to expand production and bring its first",
       "publisher_excerpt": "Noble Machines has unveiled the next generation of its Moby general-purpose industrial robot, opening early-access pre-orders ahead of planned customer shipments in the second quarter of 2027. The California-based robotics company has also secured additional investment to expand production and bring its first commercially available robot to customers in the US and internationally. Moby is […]",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-11T00:56:32.874549+00:00",
+      "body_length": 2380,
+      "title_zh": "Noble Machines為Moby工業人造機器人開啟預訂單",
+      "translation_method": "argos_offline_machine_translation",
+      "excerpt_translation_zh": "Noble Machines為下一代的Moby通用工業機器人揭幕,2027年第二季度在計劃的客戶貨運之前開啟了早期准入預訂購.\n位於加利福尼亞州的機器人公司也獲得了額外的投資,以擴大生產,並帶來第一個",
+      "excerpt_translation_status": "machine_translation_of_source_excerpt",
+      "summary_zh": "Noble Machines為下一代的Moby通用工業機器人揭幕,2027年第二季度在計劃的客戶貨運之前開啟了早期准入預訂購.\n\n總部設在加利福尼亞的機器人公司也獲得了更多的投資,以擴大生產,並將其第一臺商業上可用的機器人帶給美國和國際上的客戶.\n\nMoby是針對建築、物流和製造業中體力要求很高的工作設計的,包括在條件經常變化的環境中進行材料處理和其他任務。\n\n公司稱機器人可以透過室內和室外操作,並透過演示而非常規程式設計學習新任務.\n\n諾貝爾商業戰略的一個核心要素是開放平臺,讓客戶能夠獲取其機器人獲得的資料和技能.\n\n該平臺為全身控制,學習技能和任務指揮提供介面,使工業客戶能夠根據自己的工作流程調整機器人操作.\n\n諾貝爾機器公司聯合創始人兼CEO魏鼎說:\"工業公司不應該把自己的未來交給一個封閉的平臺. 他們一代又一代的特長是他們的優勢,體能AI應該擴大它而不是使它過時\".\n\n“這就是為什麼我們建造了Noble來做全堆,並且在不同層次上開放,這樣我們的顧客就可以把自己的專業知識轉化為他們自己的物理AI。 ”",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "2fad531e59130fce05ac",
@@ -118,17 +156,27 @@
       "published_at": "2026-12-10T21:20:24+00:00",
       "discovered_at": "2026-12-11T00:34:01.230413+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "歐洲",
       "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "Canadian technology companies InDro Robotics and ENVO Drive Systems are developing a modular autonomous ground vehicle for applications ranging from emergency response and agriculture to industrial logistics.\nThe companies will unveil their first robotic version of ENVO’s UPT electric vehicle platform at CES 2027 in",
       "publisher_excerpt": "Canadian technology companies InDro Robotics and ENVO Drive Systems are developing a modular autonomous ground vehicle for applications ranging from emergency response and agriculture to industrial logistics. The companies will unveil their first robotic version of ENVO’s UPT electric vehicle platform at CES 2027 in Las Vegas, January 6-9. The collaboration combines ENVO’s four-wheel-drive electric […]",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-11T00:56:34.549392+00:00",
+      "body_length": 2205,
+      "title_zh": "InDro Robotics和ENVO在CES 2027為模組機器人通用車揭幕",
+      "translation_method": "argos_offline_machine_translation",
+      "excerpt_translation_zh": "加拿大技術公司InDro Robotics和ENVO Drive Systems正在開發一種模組化自主地面飛行器,用於從應急和農業到工業物流的應用.\n公司將在CES 2027在EnVO的首個UPT電動車平臺機器人版本揭幕.",
+      "excerpt_translation_status": "machine_translation_of_source_excerpt",
+      "summary_zh": "加拿大技術公司InDro Robotics和ENVO Drive Systems正在開發一種模組化自主地面飛行器,用於從應急和農業到工業物流的應用.\n\n公司將於1月6-9日在拉斯維加斯的CES 2027上揭幕,\n\n合作將ENVO的四輪驅動電動車平臺與InDro的機器人硬體和軟體相結合.\n\n在不列顛哥倫比亞伯納比建造和組裝的基本UPT平臺正在投入生產。 其自主能力仍在發展之中.\n\n公司不是為每項應用開發單獨的車輛,而是打算使用通用底盤、電動驅動列車和控制系統,並配有適合具體任務的可互換模組。\n\nENVO說,基礎平臺可配置為超過18種應用,包括最後一英里的交付、景觀美化、農業工作和工業場地作業,並可運送重達500公斤的貨物。\n\nInDro的Cortex機載計算機和Controller軟體的目的在於在5G網路、預定路線和自主操作上進行遠端操作。 這兩家公司只舉出200公里的範圍。\n\nENVO的創始人兼執行長阿里·卡齊姆哈尼(Ali Kazemkhani)說 : “ 我們的雄心是使它成為世界上最多功能的流動機器人之一,能夠適應各種行業和服務。 ”",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "c0d84fa8ad935992f3f3",
@@ -144,29 +192,16 @@
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "國際情勢與能源",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "中東油輪遇襲抵銷供應過剩疑慮 布倫特油價小漲\n（中央社休士頓10日綜合外電報導）國際基準布倫特原油價格今天小幅收高，主因市場對中東油輪遇襲的疑慮，大致抵銷了供應增加帶來的擔憂。\n路透社報導，布倫特原油期貨昨天剛創下兩週多來的新低，今天每桶上漲48美分或0.5%，收在90.18美元。\n美國西德州中級原油期貨繼昨天收低後，今天每桶再跌10美分或0.12%，收在81.91美元。（編譯：楊昭彥）1151211\n本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意上述規範。\n Your browser does not appear to support Traditional",
       "publisher_excerpt": "",
-      "publisher_excerpt_source": ""
-    },
-    {
-      "id": "cf297c12ac60fe3aff10",
-      "title": "IMF：伊朗經濟受戰爭重創 海運石油出口歸零",
-      "url": "https://money.udn.com/money/story/5599/9933415",
-      "source": "經濟日報",
-      "published_at": "2026-12-10T16:00:00+00:00",
-      "date_precision": "itis_index_date_not_original_pubdate",
-      "discovered_at": "2026-12-11T00:34:22.011924+00:00",
-      "industries": [
-        "總體情勢"
-      ],
-      "region": "台灣",
-      "topic": "物流與航運",
-      "access_status": "not_verified",
-      "discovery_source": "ITIS 每日重點新聞",
-      "tags": []
+      "publisher_excerpt_source": "",
+      "read_checked_at": "2026-12-11T00:56:18.783225+00:00",
+      "body_length": 432,
+      "summary_zh": "（中央社休士頓10日綜合外電報導）國際基準布倫特原油價格今天小幅收高，主因市場對中東油輪遇襲的疑慮，大致抵銷了供應增加帶來的擔憂。\n\n美國西德州中級原油期貨繼昨天收低後，今天每桶再跌10美分或0.12%，收在81.91美元。（編譯：楊昭彥）1151211\n\n本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意上述規範。\n\nYour browser does not appear to support Traditional Chinese. Would you like to go to CNA’s English website, “Focus Taiwan”?",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "619d7d8580a8a63c80ea",
@@ -177,19 +212,51 @@
       "date_precision": "itis_index_date_not_original_pubdate",
       "discovered_at": "2026-12-11T00:34:22.011924+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "region": "台灣",
       "topic": "產業動態",
-      "access_status": "not_verified",
+      "access_status": "readable",
       "discovery_source": "ITIS 每日重點新聞",
-      "tags": []
+      "tags": [],
+      "read_checked_at": "2026-12-11T00:56:19.992849+00:00",
+      "source_url": "https://udn.com/news/story/7252/9932974",
+      "body_length": 793,
+      "excerpt": "聽新聞\n                \n                  \n                  \n                  \n                \n                \n                  \n                  \n                  \n                \n                \n                  0:00 /\n                  0:00\n                \n              \n              \n直得11月營收年增39%",
+      "summary_zh": "微型線性滑軌領導大廠直得科技（1597）布局人形機器人有重大進展！昨（10）日宣布與國內半導體一線大廠合作開發的半導體無塵室人形機器人，預計12月底正式出貨，未來訂單量上看三位數以上，將為營運挹注新成長動能。\n\n據了解，直得這款半導體無塵室人形機器人，主要結合NVIDIA Isaac Sim模擬平台與AI訓練工具開發，專攻高門檻、高單價的無塵室搬運與作業痛點，後續市場需求商機龐大。\n\n另外，直得智慧機器人相關產品，也已取得國家中山科學研究院國防相關應用採購訂單，預計明年開始放量，有望藉此搶攻後續國防訂單採購商機。\n\n直得昨日公布11月合併營收1.53億元，月增3.4%、年增39.7%；累計前11月合併營收14.84億元、年增45.7%。主要受惠於半導體先進封裝、高速光通訊（CPO）及智慧機器人等高階設備需求放量。總經理特助許心璞指出，全球機器人產業正迎來重要的供應鏈重組。中國自2026年12月29日起，針對特定高性能腿足式機器人、符合規格的整合式關節模組及相關軟體技術實施出口管制，讓國際客戶更加重視非中國供應鏈、核心技術自主掌握及穩定交付能力。",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
+    },
+    {
+      "id": "cf297c12ac60fe3aff10",
+      "title": "IMF：伊朗經濟受戰爭重創 海運石油出口歸零",
+      "url": "https://money.udn.com/money/story/5599/9933415",
+      "source": "經濟日報",
+      "published_at": "2026-12-10T16:00:00+00:00",
+      "date_precision": "itis_index_date_not_original_pubdate",
+      "discovered_at": "2026-12-11T00:34:22.011924+00:00",
+      "industries": [
+        "機械與金屬加工"
+      ],
+      "region": "台灣",
+      "topic": "物流與航運",
+      "access_status": "readable",
+      "discovery_source": "ITIS 每日重點新聞",
+      "tags": [],
+      "read_checked_at": "2026-12-11T00:56:19.240272+00:00",
+      "source_url": "https://money.udn.com/money/story/5599/9933415",
+      "body_length": 655,
+      "excerpt": "本文共597字\n國際貨幣基金（IMF）今天表示，美國與以色列對伊朗發動的戰爭，已對伊朗經濟造成「沉重打擊」。在美國海軍封鎖下，伊朗目前已無石油經海運出口。\n法新社報導，IMF首席發言人科薩克（JulieKozack）談到伊朗海運石油出口時表示：「據我們評估，已經歸零，實際上已經停止。」她並指出，之前出口量已從戰前每日約180萬桶，降至5至8月間的每日約30萬桶。\n科薩克表示，過去7個月，伊朗民眾面臨超過80%的「極高」通膨率，伊朗貨幣兌美元也在過去一年貶值60%。\n今年2月，美國聯手以色列對伊朗開戰，使中東陷入戰火，伊朗承受的經濟壓力也日益加重。\n伊朗的報復行動鎖定美國在中東的盟友，並實質封鎖能源貿易要道荷莫茲海峽（Strait",
+      "summary_zh": "國際貨幣基金（IMF）今天表示，美國與以色列對伊朗發動的戰爭，已對伊朗經濟造成「沉重打擊」。在美國海軍封鎖下，伊朗目前已無石油經海運出口。\n\n法新社報導，IMF首席發言人科薩克（JulieKozack）談到伊朗海運石油出口時表示：「據我們評估，已經歸零，實際上已經停止。」她並指出，之前出口量已從戰前每日約180萬桶，降至5至8月間的每日約30萬桶。\n\n美國海軍經常使試圖進出伊朗港口的油輪失去航行能力，伊朗則持續向行經未獲其核准航線的船舶開火。不過，美國海軍仍成功護送部分船舶通過海峽。\n\n美國8月啟動計畫，擬運用制裁及其他措施，讓伊朗「經濟窒息」。這些制裁旨在壓縮伊朗的經濟命脈，包括關鍵的能源出口產業。\n\n經濟困境已開始重創伊朗民眾的生活。伊朗國營電視台今天報導，為節約能源，全國半數地區的中小學及大學將停課一週以上。",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "fed5910748f241925ff6",
       "title": "大型五軸工具機深化自主研發 亞太菁英啟用先進製造科技中心",
       "url": "https://www.ctimes.com.tw/五軸工具機/先進製造/亞太菁英/2612101418RM.shtml",
-      "source_url": "https://www.ctimes.com.tw/五軸工具機/先進製造/亞太菁英/2612101418RM.shtml",
+      "source_url": "https://www.ctimes.com.tw/%E4%BA%94%E8%BB%B8%E5%B7%A5%E5%85%B7%E6%A9%9F/%E5%85%88%E9%80%B2%E8%A3%BD%E9%80%A0/%E4%BA%9E%E5%A4%AA%E8%8F%81%E8%8B%B1/2612101418RM.shtml",
       "source": "CTIMES",
       "published_at": "2026-12-10T00:00:00+00:00",
       "discovered_at": "2026-12-11T00:34:07.500336+00:00",
@@ -200,11 +267,16 @@
       "priority": "taiwan",
       "topic": "技術發展與產業轉型",
       "tags": [],
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "全球航太、半導體設備及高階精密製造產業持續朝大型化、複合加工與高精度方向發展，帶動五軸工具機及精密傳動系統技術升級。工具機業者亞太菁英（TTAPEC）於近日舉辦2026先進製造技術交流日（Technology Day），展示大型五軸工具機實機加工技術，並宣布先進製造科技中心正式啟用，深化國際航太高階製造市場布局。\n| 亞太菁英以實機展示大型雙橫樑五軸加工技術，並宣布先進製造科技中心正式啟用，為國際航太高階製造市場布局。（示意圖） |",
       "publisher_excerpt": "",
       "publisher_excerpt_source": "",
-      "source_content_policy": ""
+      "source_content_policy": "",
+      "read_checked_at": "2026-12-11T00:56:21.267967+00:00",
+      "body_length": 853,
+      "summary_zh": "全球航太、半導體設備及高階精密製造產業持續朝大型化、複合加工與高精度方向發展，帶動五軸工具機及精密傳動系統技術升級。工具機業者亞太菁英（TTAPEC）於近日舉辦2026先進製造技術交流日（Technology Day），展示大型五軸工具機實機加工技術，並宣布先進製造科技中心正式啟用，深化國際航太高階製造市場布局。\n\n| 亞太菁英以實機展示大型雙橫樑五軸加工技術，並宣布先進製造科技中心正式啟用，為國際航太高階製造市場布局。（示意圖） |\n\n此次技術展示的重點為專為大型航太零組件加工開發的SK30230-Twin雙橫樑五軸龍門加工中心機，採用雙橫樑、雙主軸及兩組雙軸加工頭架構，突破傳統單一加工系統配置，提升大型工件加工的彈性與生產效率。\n\n相較於一般三軸工具機，五軸加工設備可透過線性軸與旋轉軸協同運動，完成複雜曲面及多角度加工，減少工件重新裝夾次數，有助於降低累積定位誤差。雙橫樑與雙主軸架構則可進一步拓展加工工序配置，因應大型航太結構件的製造需求。\n\n大型五軸工具機的技術門檻不僅在於加工行程，更涉及機械結構剛性、多軸同步控制、主軸振動抑制、熱變形補償及刀具路徑最佳化。尤其航太產業大量使用鈦合金、高強度鋁合金及耐熱合金，對切削穩定性、加工精度及刀具壽命具有較高要求。\n\n亞太菁英長期投入大型五軸加工設備研發，並透過自主技術開發及與國際客戶共同設計專用設備，累積大型精密加工與客製化工程整合能",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "ee771a3f7184b794670e",
@@ -215,17 +287,27 @@
       "published_at": "2026-12-10T00:00:00+00:00",
       "discovered_at": "2026-12-11T00:34:07.500336+00:00",
       "industries": [
-        "汽配"
+        "汽配",
+        "機械與金屬加工"
       ],
       "region": "北美",
       "priority": "international",
       "topic": "產業動態",
       "tags": [],
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "HELLA Aftermarket, FORVIA HELLA’s independent aftermarket and workshop business, is expanding its portfolio with the new Antares FF product family. The first product in the range is the Antares FF 9-inch LED auxiliary driving lamp. HELLA developed the lamp for truck, off-road and other commercial vehicle applications.",
       "publisher_excerpt": "",
       "publisher_excerpt_source": "",
-      "source_content_policy": ""
+      "source_content_policy": "",
+      "read_checked_at": "2026-12-11T00:56:34.990054+00:00",
+      "body_length": 3020,
+      "title_zh": "HelloA 後市擴充套件輔助照明組合",
+      "translation_method": "argos_offline_machine_translation",
+      "excerpt_translation_zh": "哈羅 Aftermarket, FORVIA HELLA的獨立後銷和車間業務,正與新的Antares FF產品家族擴大投資組合。 射程中的第一個產品是Antares FF 9英寸LED輔助驅動燈. HelloA開發了用於卡車、越野車和其他商用車輛應用的燈。",
+      "excerpt_translation_status": "machine_translation_of_source_excerpt",
+      "summary_zh": "哈羅 Aftermarket, FORVIA HELLA的獨立後銷和車間業務,正與新的Antares FF產品家族擴大投資組合。 射程中的第一個產品是Antares FF 9英寸LED輔助驅動燈. HelloA開發了用於卡車、越野車和其他商用車輛應用的燈。 該燈融合了長距離,甚至照明,多種照明功能和耐久設計. 它現在可在全世界使用。\n\n“Antares FF是我們投資組合的重要補充,它使我們能夠向客戶提供現代化的高效能輔助駕駛燈具,這些燈具在路外、長途旅行和要求應用方面都具有真正的作用。 Antares FF家族特別多才多藝,為不同的車輛型別開闢了廣泛的應用,“Andreas Beier說,他在FORVIA HELLA從事全球產品管理,普及照明。\n\n自由形式反射技術(FF)使用精確的形狀反射面來均衡地分配光線,並照亮長途道路. 科技消除了光線和黑暗之間的嚴酷過渡,\n\n作為高梁頭燈,Antares FF 9英寸機車交付2700個路門,並攜帶ECE R149批准. 對於越野應用,高助推模式提供最多10,200個路門的額外輸出. 當司機將燈具用成對時,它們提供高達1100米的照明範圍.\n\nAntares FF將多個功能合併在一個頭板中,節省空間並減少安裝努力. 白色位置燈(ECE R148)和綜合白天執行燈有助於提高車輛的能見度。 HelloA亦提供黃色位置燈供越野使用. 這盞燈的特點是歡迎和告別燈。",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "c10c3f0fc3621fe87fca",
@@ -1641,7 +1723,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-10T01:02:58.687278+00:00",
+      "read_checked_at": "2026-12-11T00:56:21.926550+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -1664,7 +1746,7 @@
       "excerpt": "",
       "publisher_excerpt": "華新麗華（1605）說航太領域供不應求，規劃在英國擴產，原因是什麼，大家都很好奇。據悉，其中一個關鍵是，下游航太客戶需求強，現有產線做不夠。後續華新在各創新領域的利基，才是投資人最關注的地方，有哪些看點？",
       "publisher_excerpt_source": "official_rss",
-      "read_checked_at": "2026-12-10T01:02:59.328713+00:00",
+      "read_checked_at": "2026-12-11T00:56:22.535814+00:00",
       "read_reason": "Page retrieved but substantial article body not extracted",
       "ai_summary_status": "generated_unreviewed"
     },
@@ -2340,7 +2422,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-10T01:02:59.805291+00:00",
+      "read_checked_at": "2026-12-11T00:56:23.073543+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2359,7 +2441,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-10T01:03:00.221942+00:00",
+      "read_checked_at": "2026-12-11T00:56:23.596579+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2378,7 +2460,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-10T01:03:00.620811+00:00",
+      "read_checked_at": "2026-12-11T00:56:24.191388+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2397,7 +2479,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-10T01:03:01.065524+00:00",
+      "read_checked_at": "2026-12-11T00:56:24.708804+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2813,7 +2895,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-10T01:03:01.453353+00:00",
+      "read_checked_at": "2026-12-11T00:56:25.218228+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2832,7 +2914,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-10T01:03:01.887899+00:00",
+      "read_checked_at": "2026-12-11T00:56:25.762438+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -3171,7 +3253,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-10T01:03:02.323698+00:00",
+      "read_checked_at": "2026-12-11T00:56:26.274492+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {

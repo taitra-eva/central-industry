@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-10T01:05:12.033366+00:00",
+  "generated_at": "2026-12-11T00:59:55.749147+00:00",
   "method": "rule_based_source_backed_grouping_no_generative_ai",
-  "articles_total": 208,
-  "readable_total": 179,
+  "articles_total": 219,
+  "readable_total": 190,
   "sectors": [
     {
       "name": "總體情勢",
-      "articles": 76,
-      "readable": 51
+      "articles": 78,
+      "readable": 53
     },
     {
       "name": "機械與金屬加工",
-      "articles": 83,
-      "readable": 82
+      "articles": 93,
+      "readable": 92
     },
     {
       "name": "自行車",
@@ -21,8 +21,8 @@
     },
     {
       "name": "汽配",
-      "articles": 17,
-      "readable": 17
+      "articles": 18,
+      "readable": 18
     },
     {
       "name": "手工具",
@@ -31,11 +31,114 @@
     },
     {
       "name": "無人載具及機器人",
-      "articles": 87,
-      "readable": 81
+      "articles": 92,
+      "readable": 86
     }
   ],
   "events": [
+    {
+      "id": "article-e7a4bd9389791fd6be8f",
+      "title": "機械、工具機 前11月出口旺",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工"
+      ],
+      "preview": "AI及半導體產業需求旺，帶動電子設備出口強勁，台灣11月機械出口值締造連續第22個月正成長，前11月機械出口首度突破354億美元，飆新高。前11月工具機出口值也轉正成長。 台灣機械工業公會指出，受惠AI、半導體需求續旺，台灣電子設備11月單月出口值8.50億美元，年增41.0％；控制器出口年增79.7％，躍居出口第四大產品。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "e7a4bd9389791fd6be8f"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-11T03:00:00+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-bbd3fcb5f94d83d78b37",
+      "title": "輝達出口管制風波 台灣客戶疑涉入 經濟部打算出重手？",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工"
+      ],
+      "preview": "輝達9日壓線向美國證交會（SEC）提交延遲申報的2027財年第三季（8至10月）10-Q季報，揭露正檢視涉及台灣單一客戶的高階晶片交貨是否符合美國出口管制規定，若發現違規將主動通報，潛在罰款恐對公司造成重大影響。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "bbd3fcb5f94d83d78b37"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-11T03:00:00+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-c0d84fa8ad935992f3f3",
+      "title": "中東油輪遇襲抵銷供應過剩疑慮　布倫特油價小漲",
+      "sector": "總體情勢",
+      "sectors": [
+        "總體情勢"
+      ],
+      "preview": "（中央社休士頓10日綜合外電報導）國際基準布倫特原油價格今天小幅收高，主因市場對中東油輪遇襲的疑慮，大致抵銷了供應增加帶來的擔憂。 美國西德州中級原油期貨繼昨天收低後，今天每桶再跌10美分或0.12%，收在81.91美元。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "c0d84fa8ad935992f3f3"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-10T21:09:15+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-619d7d8580a8a63c80ea",
+      "title": "直得11月營收年增39% 機器人報捷",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "微型線性滑軌領導大廠直得科技（1597）布局人形機器人有重大進展！昨（10）日宣布與國內半導體一線大廠合作開發的半導體無塵室人形機器人，預計12月底正式出貨，未來訂單量上看三位數以上，將為營運挹注新成長動能。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "619d7d8580a8a63c80ea"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-10T16:00:00+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-cf297c12ac60fe3aff10",
+      "title": "IMF：伊朗經濟受戰爭重創 海運石油出口歸零",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工"
+      ],
+      "preview": "國際貨幣基金（IMF）今天表示，美國與以色列對伊朗發動的戰爭，已對伊朗經濟造成「沉重打擊」。在美國海軍封鎖下，伊朗目前已無石油經海運出口。 法新社報導，IMF首席發言人科薩克（JulieKozack）談到伊朗海運石油出口時表示：「據我們評估，已經歸零，實際上已經停止。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "cf297c12ac60fe3aff10"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-10T16:00:00+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-fed5910748f241925ff6",
+      "title": "大型五軸工具機深化自主研發 亞太菁英啟用先進製造科技中心",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工"
+      ],
+      "preview": "全球航太、半導體設備及高階精密製造產業持續朝大型化、複合加工與高精度方向發展，帶動五軸工具機及精密傳動系統技術升級。工具機業者亞太菁英（TTAPEC）於近日舉辦2026先進製造技術交流日（Technology Day），展示大型五軸工具機實機加工技術，並宣布先進製造科技中心正式啟用，深化國際航太高階製造市場布局。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "fed5910748f241925ff6"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-10T00:00:00+00:00",
+      "taiwan_focus": true
+    },
     {
       "id": "article-c10c3f0fc3621fe87fca",
       "title": "美石油庫存增緩解供應疑慮　國際油價持穩",
@@ -91,8 +194,9 @@
     {
       "id": "article-ae15b1de11fbecc5172b",
       "title": "達明機器人報捷 打入法國國防巨頭供應鏈",
-      "sector": "機械與金屬加工",
+      "sector": "總體情勢",
       "sectors": [
+        "總體情勢",
         "機械與金屬加工",
         "無人載具及機器人"
       ],
@@ -1809,6 +1913,96 @@
       "source_count": 1,
       "latest_at": "2026-11-05T16:00:00+00:00",
       "taiwan_focus": true
+    },
+    {
+      "id": "article-0e99902699ce741da55b",
+      "title": "高階導航瞄準歐洲機器人和感知公司 開啟英國技術中心",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "澳大利亞自主系統專家Advanced Navigation在英國Tyne上的紐卡斯爾開設了一個新的工程中心,並宣佈計劃收購專門從事機器人,機器視覺,人工智慧,光學和量子感知的歐洲公司. 定位、導航和定時中心將支援整個歐洲和中東的工程、一體化和技術夥伴關係。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "0e99902699ce741da55b"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-10T23:46:42+00:00",
+      "taiwan_focus": false
+    },
+    {
+      "id": "article-1205f44cb6072a1749ee",
+      "title": "專訪亞馬遜機器人工程師:‘機器人是物理系統第一'.",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "隨著對物理AI的投資加快,許多關於機器人未來的討論集中在基礎模型和機器學習新任務的能力上. 但將這些決定轉化為物理運動的硬體仍然是一項根本性的工程挑戰. 亞馬遜機器人公司硬體開發工程師兼IEEE高階成員桑託什·亞達夫(Santoh Yada",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "1205f44cb6072a1749ee"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-10T22:31:51+00:00",
+      "taiwan_focus": false
+    },
+    {
+      "id": "article-9e181955e2fcfe1f3d64",
+      "title": "Noble Machines為Moby工業人造機器人開啟預訂單",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "Noble Machines為下一代的Moby通用工業機器人揭幕,2027年第二季度在計劃的客戶貨運之前開啟了早期准入預訂購. 總部設在加利福尼亞的機器人公司也獲得了更多的投資,以擴大生產,並將其第一臺商業上可用的機器人帶給美國和國際上的客",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "9e181955e2fcfe1f3d64"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-10T21:23:18+00:00",
+      "taiwan_focus": false
+    },
+    {
+      "id": "article-2fad531e59130fce05ac",
+      "title": "InDro Robotics和ENVO在CES 2027為模組機器人通用車揭幕",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "加拿大技術公司InDro Robotics和ENVO Drive Systems正在開發一種模組化自主地面飛行器,用於從應急和農業到工業物流的應用. 公司將於1月6-9日在拉斯維加斯的CES 2027上揭幕, 合作將ENVO的四輪驅動電動車平臺與InDro的機器人硬體和軟體相結合. 在不列顛哥倫比亞伯納比建造和組裝的基本UPT平臺正在投入生產。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "2fad531e59130fce05ac"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-10T21:20:24+00:00",
+      "taiwan_focus": false
+    },
+    {
+      "id": "article-ee771a3f7184b794670e",
+      "title": "HelloA 後市擴充套件輔助照明組合",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "汽配"
+      ],
+      "preview": "哈羅 Aftermarket, FORVIA HELLA的獨立後銷和車間業務,正與新的Antares FF產品家族擴大投資組合。 射程中的第一個產品是Antares FF 9英寸LED輔助驅動燈. HelloA開發了用於卡車、越野車和其他商用車輛應用的燈。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "ee771a3f7184b794670e"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-10T00:00:00+00:00",
+      "taiwan_focus": false
     },
     {
       "id": "article-57b18214fe953e7f9a86",
