@@ -1,9 +1,232 @@
 {
-  "updated_at": "2026-12-10T00:34:29.589533+00:00",
+  "updated_at": "2026-12-11T00:34:53.824754+00:00",
   "status": "partial",
   "sources_checked": 24,
-  "sources_successful": 23,
+  "sources_successful": 22,
   "items": [
+    {
+      "id": "bbd3fcb5f94d83d78b37",
+      "title": "輝達出口管制風波 台灣客戶疑涉入 經濟部打算出重手？",
+      "url": "https://www.ctee.com.tw/news/20261211700082-430104",
+      "source_url": "https://www.ctee.com.tw/news/20261211700082-430104",
+      "source": "工商時報",
+      "published_at": "2026-12-11T03:00:00+00:00",
+      "discovered_at": "2026-12-11T00:34:01.230413+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "政策與貿易措施",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "輝達9日壓線向美國證交會（SEC）提交延遲申報的2027財年第三季（8至10月）10-Q季報，揭露正檢視涉及台灣單一客戶的高階晶片交貨是否符合美國出口管制規定，若發現違規將主動通報，潛在罰款恐對公司造成重大影響。經濟部10日隨即提出四點說明，並透露將研議擴大先進晶片及伺服器出口管制。 輝達在季報中警告，美國新出口管制措施可能限制銷售，未來須對客戶進行額外盡職調查與稽核，可能導致部分銷售暫停或",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "e7a4bd9389791fd6be8f",
+      "title": "機械、工具機 前11月出口旺",
+      "url": "https://www.ctee.com.tw/news/20261211700191-430102",
+      "source_url": "https://www.ctee.com.tw/news/20261211700191-430102",
+      "source": "工商時報",
+      "published_at": "2026-12-11T03:00:00+00:00",
+      "discovered_at": "2026-12-11T00:34:01.230413+00:00",
+      "industries": [
+        "機械與金屬加工"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "進出口與訂單趨勢",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "AI及半導體產業需求旺，帶動電子設備出口強勁，台灣11月機械出口值締造連續第22個月正成長，前11月機械出口首度突破354億美元，飆新高。前11月工具機出口值也轉正成長。 台灣機械工業公會指出，受惠AI、半導體需求續旺，台灣電子設備11月單月出口值8.50億美元，年增41.0％；控制器出口年增79.7％，躍居出口第四大產品。推升11月機械出口值38.53億美元，年增30.5％；前11月機械出口",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "0e99902699ce741da55b",
+      "title": "Advanced Navigation targets European robotics and sensing companies as it opens UK technology center",
+      "url": "https://roboticsandautomationnews.com/2026/12/10/advanced-navigation-targets-european-robotics-and-sensing-companies-as-it-opens-uk-technology-center/108467/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/10/advanced-navigation-targets-european-robotics-and-sensing-companies-as-it-opens-uk-technology-center/108467/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-10T23:46:42+00:00",
+      "discovered_at": "2026-12-11T00:34:01.230413+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "Australian autonomous systems specialist Advanced Navigation has opened a new engineering center in Newcastle upon Tyne, UK, and announced plans to acquire European companies specializing in robotics, machine vision, artificial intelligence, photonics and quantum sensing. The positioning, navigation and timing (PNT) center will support engineering, integration and technology partnerships across Europe and the Middle East. […]",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "1205f44cb6072a1749ee",
+      "title": "Interview with Amazon Robotics engineer: ‘A robot is a physical system first’",
+      "url": "https://roboticsandautomationnews.com/2026/12/10/interview-with-amazon-robotics-engineer-a-robot-is-a-physical-system-first/108453/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/10/interview-with-amazon-robotics-engineer-a-robot-is-a-physical-system-first/108453/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-10T22:31:51+00:00",
+      "discovered_at": "2026-12-11T00:34:01.230413+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "As investment in physical AI accelerates, much of the discussion about the future of robotics centers on foundation models and the ability of machines to learn new tasks. But the hardware that translates those decisions into physical movement remains a fundamental engineering challenge. Santosh Yadav, hardware development engineer at Amazon Robotics and an IEEE Senior […]",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "9e181955e2fcfe1f3d64",
+      "title": "Noble Machines opens pre-orders for Moby industrial humanoid robot",
+      "url": "https://roboticsandautomationnews.com/2026/12/10/noble-machines-opens-pre-orders-for-moby-industrial-humanoid-robot/108438/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/10/noble-machines-opens-pre-orders-for-moby-industrial-humanoid-robot/108438/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-10T21:23:18+00:00",
+      "discovered_at": "2026-12-11T00:34:01.230413+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "進出口與訂單趨勢",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "Noble Machines has unveiled the next generation of its Moby general-purpose industrial robot, opening early-access pre-orders ahead of planned customer shipments in the second quarter of 2027. The California-based robotics company has also secured additional investment to expand production and bring its first commercially available robot to customers in the US and internationally. Moby is […]",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "2fad531e59130fce05ac",
+      "title": "InDro Robotics and ENVO to unveil modular robotic utility vehicle at CES 2027",
+      "url": "https://roboticsandautomationnews.com/2026/12/10/indro-robotics-and-envo-to-unveil-modular-robotic-utility-vehicle-at-ces-2027/108437/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/10/indro-robotics-and-envo-to-unveil-modular-robotic-utility-vehicle-at-ces-2027/108437/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-10T21:20:24+00:00",
+      "discovered_at": "2026-12-11T00:34:01.230413+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "Canadian technology companies InDro Robotics and ENVO Drive Systems are developing a modular autonomous ground vehicle for applications ranging from emergency response and agriculture to industrial logistics. The companies will unveil their first robotic version of ENVO’s UPT electric vehicle platform at CES 2027 in Las Vegas, January 6-9. The collaboration combines ENVO’s four-wheel-drive electric […]",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "c0d84fa8ad935992f3f3",
+      "title": "中東油輪遇襲抵銷供應過剩疑慮　布倫特油價小漲",
+      "url": "https://www.cna.com.tw/news/afe/202612110013.aspx",
+      "source_url": "https://www.cna.com.tw/news/afe/202612110013.aspx",
+      "source": "中央社 CNA",
+      "published_at": "2026-12-10T21:09:15+00:00",
+      "discovered_at": "2026-12-11T00:34:01.230413+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "國際情勢與能源",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "",
+      "publisher_excerpt_source": ""
+    },
+    {
+      "id": "cf297c12ac60fe3aff10",
+      "title": "IMF：伊朗經濟受戰爭重創 海運石油出口歸零",
+      "url": "https://money.udn.com/money/story/5599/9933415",
+      "source": "經濟日報",
+      "published_at": "2026-12-10T16:00:00+00:00",
+      "date_precision": "itis_index_date_not_original_pubdate",
+      "discovered_at": "2026-12-11T00:34:22.011924+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "region": "台灣",
+      "topic": "物流與航運",
+      "access_status": "not_verified",
+      "discovery_source": "ITIS 每日重點新聞",
+      "tags": []
+    },
+    {
+      "id": "619d7d8580a8a63c80ea",
+      "title": "直得11月營收年增39% 機器人報捷",
+      "url": "https://udn.com/news/story/7252/9932974",
+      "source": "聯合新聞網",
+      "published_at": "2026-12-10T16:00:00+00:00",
+      "date_precision": "itis_index_date_not_original_pubdate",
+      "discovered_at": "2026-12-11T00:34:22.011924+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "region": "台灣",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "discovery_source": "ITIS 每日重點新聞",
+      "tags": []
+    },
+    {
+      "id": "fed5910748f241925ff6",
+      "title": "大型五軸工具機深化自主研發 亞太菁英啟用先進製造科技中心",
+      "url": "https://www.ctimes.com.tw/五軸工具機/先進製造/亞太菁英/2612101418RM.shtml",
+      "source_url": "https://www.ctimes.com.tw/五軸工具機/先進製造/亞太菁英/2612101418RM.shtml",
+      "source": "CTIMES",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "discovered_at": "2026-12-11T00:34:07.500336+00:00",
+      "industries": [
+        "機械與金屬加工"
+      ],
+      "region": "台灣",
+      "priority": "taiwan",
+      "topic": "技術發展與產業轉型",
+      "tags": [],
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "",
+      "publisher_excerpt_source": "",
+      "source_content_policy": ""
+    },
+    {
+      "id": "ee771a3f7184b794670e",
+      "title": "HELLA Aftermarket Expands Auxiliary Lighting Portfolio",
+      "url": "https://www.aftermarketnews.com/hella-aftermarket-expands-auxiliary-lighting-portfolio/",
+      "source_url": "https://www.aftermarketnews.com/hella-aftermarket-expands-auxiliary-lighting-portfolio/",
+      "source": "AftermarketNews",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "discovered_at": "2026-12-11T00:34:07.500336+00:00",
+      "industries": [
+        "汽配"
+      ],
+      "region": "北美",
+      "priority": "international",
+      "topic": "產業動態",
+      "tags": [],
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "",
+      "publisher_excerpt_source": "",
+      "source_content_policy": ""
+    },
     {
       "id": "c10c3f0fc3621fe87fca",
       "title": "美石油庫存增緩解供應疑慮　國際油價持穩",
@@ -89,7 +312,8 @@
       "discovered_at": "2026-12-10T00:34:05.171761+00:00",
       "industries": [
         "無人載具及機器人",
-        "機械與金屬加工"
+        "機械與金屬加工",
+        "總體情勢"
       ],
       "region": "台灣",
       "topic": "供應鏈與原物料",
