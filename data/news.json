@@ -1,9 +1,135 @@
 {
-  "updated_at": "2026-12-11T00:34:53.824754+00:00",
-  "status": "partial",
+  "updated_at": "2026-12-12T00:26:41.349644+00:00",
+  "status": "ok",
   "sources_checked": 24,
-  "sources_successful": 22,
+  "sources_successful": 24,
   "items": [
+    {
+      "id": "bb5c7446e887fd252f7d",
+      "title": "Interview with AMC Robotics CEO: ‘We’d rather be measured on deployments than demos’",
+      "url": "https://roboticsandautomationnews.com/2026/12/11/interview-with-amc-robotics-ceo-wed-rather-be-measured-on-deployments-than-demos/108590/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/11/interview-with-amc-robotics-ceo-wed-rather-be-measured-on-deployments-than-demos/108590/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-11T22:37:47+00:00",
+      "discovered_at": "2026-12-12T00:25:54.956955+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "AMC Robotics is preparing to demonstrate its autonomous quadruped robot and AI-powered robotic arm at CES 2027 in Las Vegas as the company works to expand its commercial robotics operations. The company’s Kyro robot combines wheels and legs to address the different terrain encountered during industrial inspection and security patrols. Its NovaArm system (main picture), […]",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "2279501bfc936882b3bb",
+      "title": "市場交易清淡　油價跌至8月初以來最低",
+      "url": "https://www.cna.com.tw/news/afe/202612120009.aspx",
+      "source_url": "https://www.cna.com.tw/news/afe/202612120009.aspx",
+      "source": "中央社 CNA",
+      "published_at": "2026-12-11T22:11:06+00:00",
+      "discovered_at": "2026-12-12T00:25:54.956955+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "國際情勢與能源",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "",
+      "publisher_excerpt_source": ""
+    },
+    {
+      "id": "966cf98904ada4670465",
+      "title": "Wing and Walmart launch drone delivery across Greater Tampa",
+      "url": "https://roboticsandautomationnews.com/2026/12/11/wing-and-walmart-launch-drone-delivery-across-greater-tampa/108573/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/11/wing-and-walmart-launch-drone-delivery-across-greater-tampa/108573/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-11T20:23:50+00:00",
+      "discovered_at": "2026-12-12T00:25:54.956955+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "Wing and Walmart have started drone delivery services across Greater Tampa, Florida, offering deliveries from multiple Walmart Supercenters in as little as 30 minutes. The service began on December 9 and extends the companies’ existing Florida delivery network to tens of thousands of local households, businesses and vacation rentals, according to Wing. Customers can order […]",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "37533a5a9458bf0db8d3",
+      "title": "Humanoid CEO outlines predictions for humanoid robotics in 2027",
+      "url": "https://roboticsandautomationnews.com/2026/12/11/humanoid-ceo-outlines-five-predictions-for-humanoid-robotics-in-2027/108571/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/11/humanoid-ceo-outlines-five-predictions-for-humanoid-robotics-in-2027/108571/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-11T20:18:58+00:00",
+      "discovered_at": "2026-12-12T00:25:54.956955+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "Artem Sokolov, founder and CEO of London-based robotics company Humanoid, expects wheeled humanoids to lead early industrial adoption in 2027. Sokolov identifies five trends that he believes will shape the industry over the coming year, with commercial requirements increasingly influencing robot design and development. He expects companies developing their own hardware, AI and software to […]",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "28244f72025e808de390",
+      "title": "Reflection Robotics launches foundation model for precision manufacturing",
+      "url": "https://roboticsandautomationnews.com/2026/12/11/reflection-robotics-launches-foundation-model-for-precision-manufacturing/108560/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/11/reflection-robotics-launches-foundation-model-for-precision-manufacturing/108560/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-11T19:55:47+00:00",
+      "discovered_at": "2026-12-12T00:25:54.956955+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "Reflection Robotics has introduced RM-1, a robot foundation model designed to automate high-precision manufacturing tasks, alongside $12 million in seed funding. The Seattle startup says its software enables industrial robots to learn complex assembly tasks from a single demonstration and less than 30 minutes of automated data collection. The company claims the model can achieve […]",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "fe348da4c8d7aa2715b7",
+      "title": "今年無人機飛航核准破6,000件 已超越去年全年",
+      "url": "https://www.ctee.com.tw/news/20261211701697-430104",
+      "source_url": "https://www.ctee.com.tw/news/20261211701697-430104",
+      "source": "工商時報",
+      "published_at": "2026-12-11T18:54:29+00:00",
+      "discovered_at": "2026-12-12T00:25:54.956955+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "交通部民航局11日召開無人機管理業務會議指出，今年截至11月底，無人機飛航活動核准件數已突破6,000件，高於去年全年的約5,000件，其中空拍及攝影占75％。民航局表示，業者可循簡化流程申請使用18處中小型測試場域，大型無人機則可提報試飛計畫，經核准後在嘉義水上機場或屏東恆春機場測試。 民航局說明，我國無人機發展迅速，截至10月底，總註冊架數達4萬2,582架，專業操作證2萬5,746張，",
+      "publisher_excerpt_source": "official_rss"
+    },
     {
       "id": "e7a4bd9389791fd6be8f",
       "title": "機械、工具機 前11月出口旺",
@@ -53,6 +179,27 @@
       "summary_zh": "輝達9日壓線向美國證交會（SEC）提交延遲申報的2027財年第三季（8至10月）10-Q季報，揭露正檢視涉及台灣單一客戶的高階晶片交貨是否符合美國出口管制規定，若發現違規將主動通報，潛在罰款恐對公司造成重大影響。經濟部10日隨即提出四點說明，並透露將研議擴大先進晶片及伺服器出口管制。\n\n輝達在季報中警告，美國新出口管制措施可能限制銷售，未來須對客戶進行額外盡職調查與稽核，可能導致部分銷售暫停或取消。\n\n經濟部10日提出四點說明，除了強調已強化防堵違規轉運、加強產業宣導外，亦表示將研議擴大對先進晶片，以及伺服器出口管制，輝達一案則應由公司對外說明。\n\n經濟部強調，台美雙方已建立出口管制合作及資料分享機制，以落實出口管制目標。近期經濟部亦積極協助檢調查辦該類案件，協同打擊不法行為，目前已有數起案件進入司法調查程序。\n\n依10-Q季報，輝達正接受SEC、司法部及商務部調查，涵蓋客戶關係、出口管制合規及黃仁勳私人關係與行為。SEC及多州主管機關正在調查，公司也面臨至少8起股東訴訟；司法部與商務部則調查「與Megaspeed相關事項」及董事會決策等問題。\n\n輝達大幅增加風險揭露，承認與高階管理層私人關係有關的重大內控缺失，雖未導致過去財報錯誤，但投資人已不能再依賴年報中審計機構的相關結論。輝達表示：「我們已開始實施旨在改善重大缺失的措施。」\n\n此外，輝達在文件中表示：「投資人對AI基礎設施支",
       "summary_status": "source_excerpt_translated",
       "ai_summary_status": "generated_unreviewed"
+    },
+    {
+      "id": "4836f5509e695ed269f6",
+      "title": "Dana Expands Aftermarket Portfolio With 730 New Part Numbers",
+      "url": "https://www.aftermarketnews.com/dana-expands-aftermarket-portfolio-2026/",
+      "source_url": "https://www.aftermarketnews.com/dana-expands-aftermarket-portfolio-2026/",
+      "source": "AftermarketNews",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "discovered_at": "2026-12-12T00:26:00.141470+00:00",
+      "industries": [
+        "汽配"
+      ],
+      "region": "北美",
+      "priority": "international",
+      "topic": "產業動態",
+      "tags": [],
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "New Victor Reinz gasket and Spicer drivetrain part numbers expand vehicle coverage for sealing and powertrain repairs. December 11, 2026",
+      "publisher_excerpt_source": "publisher_news_listing",
+      "source_content_policy": ""
     },
     {
       "id": "0e99902699ce741da55b",
@@ -204,6 +351,31 @@
       "ai_summary_status": "generated_unreviewed"
     },
     {
+      "id": "cf297c12ac60fe3aff10",
+      "title": "IMF：伊朗經濟受戰爭重創 海運石油出口歸零",
+      "url": "https://money.udn.com/money/story/5599/9933415",
+      "source": "經濟日報",
+      "published_at": "2026-12-10T16:00:00+00:00",
+      "date_precision": "itis_index_date_not_original_pubdate",
+      "discovered_at": "2026-12-11T00:34:22.011924+00:00",
+      "industries": [
+        "機械與金屬加工",
+        "總體情勢"
+      ],
+      "region": "台灣",
+      "topic": "物流與航運",
+      "access_status": "readable",
+      "discovery_source": "ITIS 每日重點新聞",
+      "tags": [],
+      "read_checked_at": "2026-12-11T00:56:19.240272+00:00",
+      "source_url": "https://money.udn.com/money/story/5599/9933415",
+      "body_length": 655,
+      "excerpt": "本文共597字\n國際貨幣基金（IMF）今天表示，美國與以色列對伊朗發動的戰爭，已對伊朗經濟造成「沉重打擊」。在美國海軍封鎖下，伊朗目前已無石油經海運出口。\n法新社報導，IMF首席發言人科薩克（JulieKozack）談到伊朗海運石油出口時表示：「據我們評估，已經歸零，實際上已經停止。」她並指出，之前出口量已從戰前每日約180萬桶，降至5至8月間的每日約30萬桶。\n科薩克表示，過去7個月，伊朗民眾面臨超過80%的「極高」通膨率，伊朗貨幣兌美元也在過去一年貶值60%。\n今年2月，美國聯手以色列對伊朗開戰，使中東陷入戰火，伊朗承受的經濟壓力也日益加重。\n伊朗的報復行動鎖定美國在中東的盟友，並實質封鎖能源貿易要道荷莫茲海峽（Strait",
+      "summary_zh": "國際貨幣基金（IMF）今天表示，美國與以色列對伊朗發動的戰爭，已對伊朗經濟造成「沉重打擊」。在美國海軍封鎖下，伊朗目前已無石油經海運出口。\n\n法新社報導，IMF首席發言人科薩克（JulieKozack）談到伊朗海運石油出口時表示：「據我們評估，已經歸零，實際上已經停止。」她並指出，之前出口量已從戰前每日約180萬桶，降至5至8月間的每日約30萬桶。\n\n美國海軍經常使試圖進出伊朗港口的油輪失去航行能力，伊朗則持續向行經未獲其核准航線的船舶開火。不過，美國海軍仍成功護送部分船舶通過海峽。\n\n美國8月啟動計畫，擬運用制裁及其他措施，讓伊朗「經濟窒息」。這些制裁旨在壓縮伊朗的經濟命脈，包括關鍵的能源出口產業。\n\n經濟困境已開始重創伊朗民眾的生活。伊朗國營電視台今天報導，為節約能源，全國半數地區的中小學及大學將停課一週以上。",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
+    },
+    {
       "id": "619d7d8580a8a63c80ea",
       "title": "直得11月營收年增39% 機器人報捷",
       "url": "https://udn.com/news/story/7252/9932974",
@@ -225,30 +397,6 @@
       "body_length": 793,
       "excerpt": "聽新聞\n                \n                  \n                  \n                  \n                \n                \n                  \n                  \n                  \n                \n                \n                  0:00 /\n                  0:00\n                \n              \n              \n直得11月營收年增39%",
       "summary_zh": "微型線性滑軌領導大廠直得科技（1597）布局人形機器人有重大進展！昨（10）日宣布與國內半導體一線大廠合作開發的半導體無塵室人形機器人，預計12月底正式出貨，未來訂單量上看三位數以上，將為營運挹注新成長動能。\n\n據了解，直得這款半導體無塵室人形機器人，主要結合NVIDIA Isaac Sim模擬平台與AI訓練工具開發，專攻高門檻、高單價的無塵室搬運與作業痛點，後續市場需求商機龐大。\n\n另外，直得智慧機器人相關產品，也已取得國家中山科學研究院國防相關應用採購訂單，預計明年開始放量，有望藉此搶攻後續國防訂單採購商機。\n\n直得昨日公布11月合併營收1.53億元，月增3.4%、年增39.7%；累計前11月合併營收14.84億元、年增45.7%。主要受惠於半導體先進封裝、高速光通訊（CPO）及智慧機器人等高階設備需求放量。總經理特助許心璞指出，全球機器人產業正迎來重要的供應鏈重組。中國自2026年12月29日起，針對特定高性能腿足式機器人、符合規格的整合式關節模組及相關軟體技術實施出口管制，讓國際客戶更加重視非中國供應鏈、核心技術自主掌握及穩定交付能力。",
-      "summary_status": "source_excerpt_translated",
-      "ai_summary_status": "generated_unreviewed"
-    },
-    {
-      "id": "cf297c12ac60fe3aff10",
-      "title": "IMF：伊朗經濟受戰爭重創 海運石油出口歸零",
-      "url": "https://money.udn.com/money/story/5599/9933415",
-      "source": "經濟日報",
-      "published_at": "2026-12-10T16:00:00+00:00",
-      "date_precision": "itis_index_date_not_original_pubdate",
-      "discovered_at": "2026-12-11T00:34:22.011924+00:00",
-      "industries": [
-        "機械與金屬加工"
-      ],
-      "region": "台灣",
-      "topic": "物流與航運",
-      "access_status": "readable",
-      "discovery_source": "ITIS 每日重點新聞",
-      "tags": [],
-      "read_checked_at": "2026-12-11T00:56:19.240272+00:00",
-      "source_url": "https://money.udn.com/money/story/5599/9933415",
-      "body_length": 655,
-      "excerpt": "本文共597字\n國際貨幣基金（IMF）今天表示，美國與以色列對伊朗發動的戰爭，已對伊朗經濟造成「沉重打擊」。在美國海軍封鎖下，伊朗目前已無石油經海運出口。\n法新社報導，IMF首席發言人科薩克（JulieKozack）談到伊朗海運石油出口時表示：「據我們評估，已經歸零，實際上已經停止。」她並指出，之前出口量已從戰前每日約180萬桶，降至5至8月間的每日約30萬桶。\n科薩克表示，過去7個月，伊朗民眾面臨超過80%的「極高」通膨率，伊朗貨幣兌美元也在過去一年貶值60%。\n今年2月，美國聯手以色列對伊朗開戰，使中東陷入戰火，伊朗承受的經濟壓力也日益加重。\n伊朗的報復行動鎖定美國在中東的盟友，並實質封鎖能源貿易要道荷莫茲海峽（Strait",
-      "summary_zh": "國際貨幣基金（IMF）今天表示，美國與以色列對伊朗發動的戰爭，已對伊朗經濟造成「沉重打擊」。在美國海軍封鎖下，伊朗目前已無石油經海運出口。\n\n法新社報導，IMF首席發言人科薩克（JulieKozack）談到伊朗海運石油出口時表示：「據我們評估，已經歸零，實際上已經停止。」她並指出，之前出口量已從戰前每日約180萬桶，降至5至8月間的每日約30萬桶。\n\n美國海軍經常使試圖進出伊朗港口的油輪失去航行能力，伊朗則持續向行經未獲其核准航線的船舶開火。不過，美國海軍仍成功護送部分船舶通過海峽。\n\n美國8月啟動計畫，擬運用制裁及其他措施，讓伊朗「經濟窒息」。這些制裁旨在壓縮伊朗的經濟命脈，包括關鍵的能源出口產業。\n\n經濟困境已開始重創伊朗民眾的生活。伊朗國營電視台今天報導，為節約能源，全國半數地區的中小學及大學將停課一週以上。",
       "summary_status": "source_excerpt_translated",
       "ai_summary_status": "generated_unreviewed"
     },
@@ -296,8 +444,8 @@
       "tags": [],
       "access_status": "readable",
       "excerpt": "HELLA Aftermarket, FORVIA HELLA’s independent aftermarket and workshop business, is expanding its portfolio with the new Antares FF product family. The first product in the range is the Antares FF 9-inch LED auxiliary driving lamp. HELLA developed the lamp for truck, off-road and other commercial vehicle applications.",
-      "publisher_excerpt": "",
-      "publisher_excerpt_source": "",
+      "publisher_excerpt": "The Antares FF 9-inch LED driving lamp combines multiple lighting functions with 12- and 24-volt vehicle compatibility. December 10, 2026",
+      "publisher_excerpt_source": "publisher_news_listing",
       "source_content_policy": "",
       "read_checked_at": "2026-12-11T00:56:34.990054+00:00",
       "body_length": 3020,
