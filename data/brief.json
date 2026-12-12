@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-11T00:59:55.749147+00:00",
+  "generated_at": "2026-12-12T01:00:04.854905+00:00",
   "method": "rule_based_source_backed_grouping_no_generative_ai",
-  "articles_total": 219,
-  "readable_total": 190,
+  "articles_total": 225,
+  "readable_total": 196,
   "sectors": [
     {
       "name": "總體情勢",
-      "articles": 78,
-      "readable": 53
+      "articles": 80,
+      "readable": 55
     },
     {
       "name": "機械與金屬加工",
-      "articles": 93,
-      "readable": 92
+      "articles": 96,
+      "readable": 95
     },
     {
       "name": "自行車",
@@ -31,11 +31,45 @@
     },
     {
       "name": "無人載具及機器人",
-      "articles": 92,
-      "readable": 86
+      "articles": 97,
+      "readable": 91
     }
   ],
   "events": [
+    {
+      "id": "article-2279501bfc936882b3bb",
+      "title": "市場交易清淡　油價跌至8月初以來最低",
+      "sector": "總體情勢",
+      "sectors": [
+        "總體情勢"
+      ],
+      "preview": "（中央社紐約11日綜合外電報導）波斯灣原油出口強勁，投資者紛紛撤離原油市場，油價今天大幅走弱，西德州中級原油期貨價格創8月初以來最低。 本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "2279501bfc936882b3bb"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-11T22:11:06+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-fe348da4c8d7aa2715b7",
+      "title": "今年無人機飛航核准破6,000件 已超越去年全年",
+      "sector": "無人載具及機器人",
+      "sectors": [
+        "無人載具及機器人"
+      ],
+      "preview": "交通部民航局11日召開無人機管理業務會議指出，今年截至11月底，無人機飛航活動核准件數已突破6,000件，高於去年全年的約5,000件，其中空拍及攝影占75％。民航局表示，業者可循簡化流程申請使用18處中小型測試場域，大型無人機則可提報試飛計畫，經核准後在嘉義水上機場或屏東恆春機場測試。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "fe348da4c8d7aa2715b7"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-11T18:54:29+00:00",
+      "taiwan_focus": true
+    },
     {
       "id": "article-e7a4bd9389791fd6be8f",
       "title": "機械、工具機 前11月出口旺",
@@ -88,6 +122,24 @@
       "taiwan_focus": true
     },
     {
+      "id": "article-cf297c12ac60fe3aff10",
+      "title": "IMF：伊朗經濟受戰爭重創 海運石油出口歸零",
+      "sector": "總體情勢",
+      "sectors": [
+        "總體情勢",
+        "機械與金屬加工"
+      ],
+      "preview": "國際貨幣基金（IMF）今天表示，美國與以色列對伊朗發動的戰爭，已對伊朗經濟造成「沉重打擊」。在美國海軍封鎖下，伊朗目前已無石油經海運出口。 法新社報導，IMF首席發言人科薩克（JulieKozack）談到伊朗海運石油出口時表示：「據我們評估，已經歸零，實際上已經停止。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "cf297c12ac60fe3aff10"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-10T16:00:00+00:00",
+      "taiwan_focus": true
+    },
+    {
       "id": "article-619d7d8580a8a63c80ea",
       "title": "直得11月營收年增39% 機器人報捷",
       "sector": "機械與金屬加工",
@@ -99,23 +151,6 @@
       "body_status": "publisher_excerpt_not_ai_summary",
       "article_ids": [
         "619d7d8580a8a63c80ea"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-12-10T16:00:00+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-cf297c12ac60fe3aff10",
-      "title": "IMF：伊朗經濟受戰爭重創 海運石油出口歸零",
-      "sector": "機械與金屬加工",
-      "sectors": [
-        "機械與金屬加工"
-      ],
-      "preview": "國際貨幣基金（IMF）今天表示，美國與以色列對伊朗發動的戰爭，已對伊朗經濟造成「沉重打擊」。在美國海軍封鎖下，伊朗目前已無石油經海運出口。 法新社報導，IMF首席發言人科薩克（JulieKozack）談到伊朗海運石油出口時表示：「據我們評估，已經歸零，實際上已經停止。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "cf297c12ac60fe3aff10"
       ],
       "readable_sources": 1,
       "source_count": 1,
@@ -1913,6 +1948,77 @@
       "source_count": 1,
       "latest_at": "2026-11-05T16:00:00+00:00",
       "taiwan_focus": true
+    },
+    {
+      "id": "article-bb5c7446e887fd252f7d",
+      "title": "對AMC機器人執行長的採訪: \" 我們寧可按部署衡量,也不要按演示衡量 \"",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "AMC機器人公司正準備在拉斯維加斯的CES 2027展示其自主的四角形機器人和AI動力機器人臂,因為公司正努力擴大其商業機器人業務. 該公司的Kyro機器人結合了車輪和腿,以應對工業檢查和安全巡邏過程中遇到的不同地形. 其NovaArm系統",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "bb5c7446e887fd252f7d"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-11T22:37:47+00:00",
+      "taiwan_focus": false
+    },
+    {
+      "id": "article-966cf98904ada4670465",
+      "title": "Wing and Walmart在大坦帕發射無人機",
+      "sector": "無人載具及機器人",
+      "sectors": [
+        "無人載具及機器人"
+      ],
+      "preview": "Wing和Walmart在佛羅里達州Greater Tampa開始提供無人機運送服務,在不到30分鐘內提供多個Walmart Supercenters的運送. 根據Wing的說法,這項服務於12月9日開始,並將公司現有的佛羅里達州送貨網路擴充套件到數萬戶當地家庭、企業和度假租房。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "966cf98904ada4670465"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-11T20:23:50+00:00",
+      "taiwan_focus": false
+    },
+    {
+      "id": "article-37533a5a9458bf0db8d3",
+      "title": "2027年人造機器人的預測",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "位於倫敦的機器人公司Humanoid的創始人兼CEOArtem Sokolov期望輪式人造物在2027年領導早期工業收養. 索科洛夫確定了他認為在未來一年中將形成產業的五個趨勢,商業要求日益影響機器人的設計和發展. 他期望公司開發自己的硬體",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "37533a5a9458bf0db8d3"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-11T20:18:58+00:00",
+      "taiwan_focus": false
+    },
+    {
+      "id": "article-28244f72025e808de390",
+      "title": "精確製造機器人發射基礎模型",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "反射機器人已經引入了RM-1,一種機器人基礎模型,旨在將高精度製造任務自動化,此外還有1200萬美元的種子資金. 西雅圖啟動稱其軟體使工業機器人能夠從一次演示中學習複雜的組裝任務,不到30分鐘的自動化資料收集. 公司聲稱該模型可以實現亞毫米的耐受性,在自己的測試中任務成功率超過99%. 這些履約索賠沒有得到獨立的核實。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "28244f72025e808de390"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-11T19:55:47+00:00",
+      "taiwan_focus": false
     },
     {
       "id": "article-0e99902699ce741da55b",

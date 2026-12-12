@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T00:27:15.200857+00:00",
+  "updated_at": "2026-12-12T01:00:04.793876+00:00",
   "retention_days": 30,
   "items": [
     {
@@ -588,28 +588,6 @@
       "read_checked_at": "2026-11-30T00:38:53.822510+00:00",
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article",
       "title_zh": "波士頓動態公司 阿特拉斯人造陸生第一次非自體試驗——機器人報告",
-      "translation_method": "argos_offline_machine_translation"
-    },
-    {
-      "id": "09b6a53fbefdaf61def5",
-      "title": "ESTUN Robotics integrates RoboDK simulation software to accelerate European expansion - Robotics & Automation News",
-      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQUTQzQ3VXUGV3ajRfU1VQcW16RGJ1M3RiQjk0ZS1TLUN3TEJvWGdfTnBLVHVYQURoYjI2M2drR2Y4aUptcEJhUG5HWHdwdnQ3a0dmblRHal9lcnpxUUtwVF9POG9TLUJDV2dLaHZVSjVBMTZjankzT3VoVklVUFE5ZmNDRE1XdF8yRk1rZ1NMd1RIQUdncG5CcWl5eDlSNzBOcGc3S0tPYnJVSHpibjVONXBmMjk5amVzZDNrM1ZmTmdLQ2tGUHJZUnJxRl9pM3hwZVU3OF9TN1ppVkhGRjdIYmNFLXdjZ1hhaHJ3ODRFbjVGdW5uZFQ5ZlVHelR2QnI4Mlo0RkVJd2tUcEMtQ3h0VXBoR3VZUHM0Y295eGFKNzlOTU1hbjlTVnZXRHdheHM?oc=5",
-      "source": "Robotics & Automation News",
-      "published_at": "2026-11-12T00:40:29+00:00",
-      "discovered_at": "2026-11-19T13:26:21.597104+00:00",
-      "industries": [
-        "無人載具及機器人"
-      ],
-      "tags": [],
-      "priority": "international",
-      "region": "歐洲",
-      "language_hint": null,
-      "topic": "國際情勢與能源",
-      "access_status": "unresolved",
-      "excerpt": "",
-      "read_checked_at": "2026-11-22T00:30:21.444040+00:00",
-      "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article",
-      "title_zh": "ESTUN 機器人整合RoboDK模擬軟體以加速歐洲擴張 - 機器人與自動化新聞",
       "translation_method": "argos_offline_machine_translation"
     },
     {

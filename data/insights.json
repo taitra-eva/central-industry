@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T00:59:55.201698+00:00",
+  "updated_at": "2026-12-12T01:00:04.270626+00:00",
   "method": "editorial_summary_based_on_extracted_publisher_content_not_automated_ai",
   "items": [
     {
@@ -3015,6 +3015,111 @@
       "generated_at": "2026-12-11T00:59:40.201571+00:00",
       "source_url": "https://www.aftermarketnews.com/hella-aftermarket-expands-auxiliary-lighting-portfolio/",
       "confidence": "中"
+    },
+    {
+      "article_ids": [
+        "2279501bfc936882b3bb"
+      ],
+      "title": "市場交易清淡　油價跌至8月初以來最低",
+      "summary": "市場交易清淡，油價跌至8月初以來最低。波斯灣原油出口強勁，投資者紛紛撤離原油市場，油價今天大幅走弱。西德州中級原油期貨1月合約跌5.8%，收於每桶77.20美元；倫敦市場北海布倫特原油2月合約跌6%，收於每桶84.77美元。",
+      "observation": "油價下跌顯示國際原油供應過剩與需求疲軟，可能影響台灣石油進口成本與能源相關產業。需追蹤波斯灣出口量、全球需求指標及台灣進口量變化。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-12T00:58:15.408370+00:00",
+      "source_url": "https://www.cna.com.tw/news/afe/202612120009.aspx",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "fe348da4c8d7aa2715b7"
+      ],
+      "title": "今年無人機飛航核准破6,000件 已超越去年全年",
+      "summary": "交通部民航局於11日召開無人機管理業務會議，指出今年截至11月底無人機飛航活動核准件數已突破6,000件，高於去年全年的約5,000件，其中空拍及攝影占75％。截至10月底，總註冊架數達4萬2,582架，專業操作證2萬5,746張，已獲合格法人943家。民航局提供18處中小型測試場域簡化申請流程，並可於嘉義水上機場或屏東恆春機場進行大型無人機試飛。會中亦討論警政單位協助違規取締及中央地方合作，並呼籲民眾下載「DRONE MAP」APP以查詢空域管制。",
+      "observation": "本報顯示無人機產業持續成長，飛航核准件數突破6,000件，空拍攝影仍為主力。觀察重點應追蹤：1) 18處測試場域使用率及申請簡化流程成效；2) 大型無人機試飛在嘉義、屏東機場的實際運用與安全事件；3) 警政與地方政府對非法農噴及違規飛航的執法進展。證據不足於說明未來營收或訂單趨勢，僅可觀察申請與核准數據。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-12T00:58:31.340536+00:00",
+      "source_url": "https://www.ctee.com.tw/news/20261211701697-430104",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "bb5c7446e887fd252f7d"
+      ],
+      "title": "對AMC機器人執行長的採訪: \" 我們寧可按部署衡量,也不要按演示衡量 \"",
+      "summary": "AMC Robotics 正式宣布將於 2027 年 CES 展示其自主四足機器人 Kyro 與 AI 端個牌手 NovaArm。Kyro 採用輪子與腿的混合式移動，能在平坦與斜坡環境中巡邏，並具備自主巡邏、障礙物避讓與異常報警功能；NovaArm 以 AI 視覺感知即時判斷物件形狀、材質，並自動選擇抓取策略，無需傳統逐件編程。公司已於 Sunward Logistics 進行 NovaArm 首次實地部署，並於 2027 年第一季開始 Kyro 商業銷售，前提為監管批准。",
+      "observation": "根據公開新聞，AMC Robotics 已完成 NovaArm 在 Sunward Logistics 的實地測試，證實其在實際作業中的吞吐量與準確度。Kyro 已進入量產階段，預計 2027 年第一季開始商業銷售，但需等待監管審核。兩項產品均依賴公司在視覺 AI、邊緣運算與成本控制上的技術優勢。未來觀察重點應包括：1) 監管批准進度與可能延遲；2) Kyro 在不同工業環境（如倉庫、資料中心）中的可靠性與維護成本；3) NovaArm 在多樣化包裝物件處理中的持續學習效果與實際效能提升。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-12T00:58:47.077316+00:00",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/11/interview-with-amc-robotics-ceo-wed-rather-be-measured-on-deployments-than-demos/108590/",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "966cf98904ada4670465"
+      ],
+      "title": "Wing and Walmart在大坦帕發射無人機",
+      "summary": "Wing 與 Walmart 於 2026 年 12 月 9 日在佛羅里達州大坦帕區啟動無人機配送服務，從多家 Walmart 超級中心提供 30 分鐘內的配送。服務覆蓋數萬戶家庭、企業及度假租屋，客戶可訂購符合條件的雜貨、禮品及非處方藥品。此舉延伸兩家公司在佛羅里達的配送網絡，並計畫於一年內擴至 270 家以上商店，最終覆蓋美國 10% 以上人口。",
+      "observation": "此新聞顯示無人機配送已進入實際運營階段，可能對傳統道路運輸產生替代效應。觀察重點應包括：1) 服務覆蓋範圍與客戶接受度；2) 物流成本與效率比較；3) 相關法規與安全監管變化。由於新聞僅提及啟動與未來擴張計畫，尚缺乏實際營運數據與成本效益分析，故需進一步追蹤實際配送量、客戶滿意度及成本結構。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-12T00:59:02.528980+00:00",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/11/wing-and-walmart-launch-drone-delivery-across-greater-tampa/108573/",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "37533a5a9458bf0db8d3"
+      ],
+      "title": "2027年人造機器人的預測",
+      "summary": "Artem Sokolov, CEO of London‑based Humanoid, predicts that wheeled humanoid robots will dominate early industrial adoption in 2027 due to stability and energy efficiency. He outlines five industry trends: commercial requirements shaping design, full‑stack robotics giving competitive edge, intelligent fleets coordinating multiple robots, data‑driven development through high‑quality data and AI training, and safety certification becoming critical for large‑scale installations. Humanoid has completed 11 proofs of concept, raised $152 million in Series A at a $1.35 billion valuation, and announced an agreement with Schaeffler for thousands of humanoid robots.",
+      "observation": "Sokolov’s forecast highlights a shift from bipedal to wheeled humanoids in industrial settings, suggesting that companies should monitor developments in fleet coordination, AI‑driven skill validation, and safety certification standards. The partnership with Schaeffler indicates potential market penetration, but the impact on Taiwan’s manufacturing sector remains uncertain; further data on local adoption or supply chain involvement is needed. Tracking regulatory changes and certification timelines will be essential for assessing commercial viability.",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-12T00:59:17.997778+00:00",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/11/humanoid-ceo-outlines-five-predictions-for-humanoid-robotics-in-2027/108571/",
+      "confidence": "中"
+    },
+    {
+      "article_ids": [
+        "28244f72025e808de390"
+      ],
+      "title": "精確製造機器人發射基礎模型",
+      "summary": "Reflection Robotics於2026年12月11日推出RM-1機器人基礎模型，主打高精度製造任務，並獲得1200萬美元種子輪資金。該模型可在單次示範與不到30分鐘自動資料收集下，讓工業機器人學習複雜裝配工作，宣稱可達到亞毫米公差與99%以上任務成功率，雖未經獨立驗證。RM-1設計可在無網路環境下於多種機器平台與末端工具上執行，目標為取代傳統需大量客製化工程與程式設計的重複精密裝配作業。",
+      "observation": "此新聞僅提供產品概念與資金來源，未提及實際客戶、量產進度或市場佔有率。觀察重點應追蹤RM-1在實際工廠環境中的驗證結果、與現有機器人平台的整合難度，以及種子輪投資者的後續投資計畫。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-12T00:59:33.478658+00:00",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/11/reflection-robotics-launches-foundation-model-for-precision-manufacturing/108560/",
+      "confidence": "中"
+    },
+    {
+      "article_ids": [
+        "4836f5509e695ed269f6"
+      ],
+      "title": "Dana 擴充套件後市場投資組合, 包含 730 個新部分數",
+      "summary": "Dana Incorporated於2026年擴充北美售後市場組合，新增676個Victor Reinz墊片零件編號與54個Spicer售後零件編號。10月更新更添203個Victor Reinz墊片編號，涵蓋輕型車與商用車應用。此擴充基於3月與7月的473套件更新，為倉儲經銷商、零件櫃與維修設施提供更廣泛的車輛覆蓋，尤其在複雜密封作業與驅動系統維修上。Dana強調此舉為其2030長期售後策略的一部分，結合數位目錄、技術支援與技術人員教育，以應對北美車輛平均年齡上升所帶來的維修需求。",
+      "observation": "此新聞顯示Dana正積極擴大售後零件庫存，尤其在密封與驅動系統領域，可能提升其在北美市場的競爭力。觀察重點應追蹤：1) 這些新增零件在實際市場的採用率與銷售表現；2) 供應鏈是否能滿足需求；3) 競爭對手是否同步擴充相似產品線。證據不足以判斷此擴充是否已帶來實際訂單或營收增長。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-12T00:59:49.270512+00:00",
+      "source_url": "https://www.aftermarketnews.com/dana-expands-aftermarket-portfolio-2026/",
+      "confidence": "高"
     }
   ]
 }

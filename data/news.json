@@ -13,17 +13,27 @@
       "published_at": "2026-12-11T22:37:47+00:00",
       "discovered_at": "2026-12-12T00:25:54.956955+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "歐洲",
       "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "AMC Robotics is preparing to demonstrate its autonomous quadruped robot and AI-powered robotic arm at CES 2027 in Las Vegas as the company works to expand its commercial robotics operations.\nThe company’s Kyro robot combines wheels and legs to address the different terrain encountered during industrial inspection and",
       "publisher_excerpt": "AMC Robotics is preparing to demonstrate its autonomous quadruped robot and AI-powered robotic arm at CES 2027 in Las Vegas as the company works to expand its commercial robotics operations. The company’s Kyro robot combines wheels and legs to address the different terrain encountered during industrial inspection and security patrols. Its NovaArm system (main picture), […]",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-12T00:57:52.905358+00:00",
+      "body_length": 9084,
+      "title_zh": "對AMC機器人執行長的採訪: \" 我們寧可按部署衡量,也不要按演示衡量 \"",
+      "translation_method": "argos_offline_machine_translation",
+      "excerpt_translation_zh": "AMC機器人公司正準備在拉斯維加斯的CES 2027展示其自主的四角形機器人和AI動力機器人臂,因為公司正努力擴大其商業機器人業務.\n該公司的Kyro機器人結合了輪子和腿,以應對工業檢查和",
+      "excerpt_translation_status": "machine_translation_of_source_excerpt",
+      "summary_zh": "AMC機器人公司正準備在拉斯維加斯的CES 2027展示其自主的四角形機器人和AI動力機器人臂,因為公司正努力擴大其商業機器人業務.\n\n該公司的Kyro機器人結合了車輪和腿,以應對工業檢查和安全巡邏過程中遇到的不同地形.\n\n其NovaArm系統(主圖)同時使用AI動力感知處理不同形狀和材料的包裹而無需常規物件逐一程式設計.\n\n這兩個產品都借鑑了公司在視覺AI,智慧安全和邊際計算中的背景,在裝置上進行處理,而不是完全依賴雲基礎設施.\n\nAMC Robotics說,它與Sunward物流公司的第一個NovaArm安裝使得它能夠評價現場操作中的效能. 該公司也開始生產凱羅,預計商業銷售將在2027年第一季度開始,但需經過監管批准.\n\n在最近的一次採訪中,AMC機器人CTO Ang Li討論了讓機器人脫穎而出所涉及的技術挑戰.\n\n在對機器人與自動化新聞的這次單獨採訪中,CEO肖恩·達討論了公司的商業重點,移動機器人與機器人操縱的關係,以及展示真實操作環境中可靠性的重要性.\n\nAMC機器人將在CES的53418展臺展出,展臺從2027年1月6日至9日.",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "2279501bfc936882b3bb",
@@ -39,12 +49,16 @@
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "國際情勢與能源",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "市場交易清淡 油價跌至8月初以來最低\n（中央社紐約11日綜合外電報導）波斯灣原油出口強勁，投資者紛紛撤離原油市場，油價今天大幅走弱，西德州中級原油期貨價格創8月初以來最低。\n紐約市場西德州中級原油的1月期貨價格重挫5.8%，收在每桶77.20美元。\n倫敦市場北海布倫特原油的2月期貨價格大跌6%，收在每桶84.77美元。（編譯：徐睿承）1151212\n本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意上述規範。\n Your browser does not appear to support Traditional Chinese. Would you like to go",
       "publisher_excerpt": "",
-      "publisher_excerpt_source": ""
+      "publisher_excerpt_source": "",
+      "read_checked_at": "2026-12-12T00:57:46.327393+00:00",
+      "body_length": 405,
+      "summary_zh": "（中央社紐約11日綜合外電報導）波斯灣原油出口強勁，投資者紛紛撤離原油市場，油價今天大幅走弱，西德州中級原油期貨價格創8月初以來最低。\n\n本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意上述規範。\n\nYour browser does not appear to support Traditional Chinese. Would you like to go to CNA’s English website, “Focus Taiwan”?",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "966cf98904ada4670465",
@@ -62,10 +76,19 @@
       "region": "歐洲",
       "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "Wing and Walmart have started drone delivery services across Greater Tampa, Florida, offering deliveries from multiple Walmart Supercenters in as little as 30 minutes.\nThe service began on December 9 and extends the companies’ existing Florida delivery network to tens of thousands of local households, businesses and",
       "publisher_excerpt": "Wing and Walmart have started drone delivery services across Greater Tampa, Florida, offering deliveries from multiple Walmart Supercenters in as little as 30 minutes. The service began on December 9 and extends the companies’ existing Florida delivery network to tens of thousands of local households, businesses and vacation rentals, according to Wing. Customers can order […]",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-12T00:57:53.467239+00:00",
+      "body_length": 894,
+      "title_zh": "Wing and Walmart在大坦帕發射無人機",
+      "translation_method": "argos_offline_machine_translation",
+      "excerpt_translation_zh": "Wing和Walmart在佛羅里達州Greater Tampa開始提供無人機運送服務,在不到30分鐘內提供多個Walmart Supercenters的運送.\n服務始於12月9日,並將公司現有的佛羅里達交付網路擴充套件到數萬個當地家庭、企業和",
+      "excerpt_translation_status": "machine_translation_of_source_excerpt",
+      "summary_zh": "Wing和Walmart在佛羅里達州Greater Tampa開始提供無人機運送服務,在不到30分鐘內提供多個Walmart Supercenters的運送.\n\n根據Wing的說法,這項服務於12月9日開始,並將公司現有的佛羅里達州送貨網路擴充套件到數萬戶當地家庭、企業和度假租房。\n\n客戶可以訂購合格的雜貨,禮品和場外藥品,由無人機運送.\n\n此次發射遵循了各公司先前宣佈的計劃,\n\nWing表示合作伙伴計劃明年將交貨擴充套件到270多家商店,最終達到美國人口的10%以上.\n\nTampa發射是走向全國網路的又一個步驟,無人駕駛飛機的交付為小型訂單提供了道路運輸的替代方案。",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "37533a5a9458bf0db8d3",
@@ -76,17 +99,27 @@
       "published_at": "2026-12-11T20:18:58+00:00",
       "discovered_at": "2026-12-12T00:25:54.956955+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "歐洲",
       "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "Artem Sokolov, founder and CEO of London-based robotics company Humanoid, expects wheeled humanoids to lead early industrial adoption in 2027.\nSokolov identifies five trends that he believes will shape the industry over the coming year, with commercial requirements increasingly influencing robot design and",
       "publisher_excerpt": "Artem Sokolov, founder and CEO of London-based robotics company Humanoid, expects wheeled humanoids to lead early industrial adoption in 2027. Sokolov identifies five trends that he believes will shape the industry over the coming year, with commercial requirements increasingly influencing robot design and development. He expects companies developing their own hardware, AI and software to […]",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-12T00:57:54.028369+00:00",
+      "body_length": 1419,
+      "title_zh": "2027年人造機器人的預測",
+      "translation_method": "argos_offline_machine_translation",
+      "excerpt_translation_zh": "位於倫敦的機器人公司Humanoid的創始人兼CEOArtem Sokolov期望輪式人造物在2027年領導早期工業收養.\n索科洛夫確定了他認為在未來一年中將形成該行業的五個趨勢,商業要求日益影響機器人的設計,",
+      "excerpt_translation_status": "machine_translation_of_source_excerpt",
+      "summary_zh": "位於倫敦的機器人公司Humanoid的創始人兼CEOArtem Sokolov期望輪式人造物在2027年領導早期工業收養.\n\n索科洛夫確定了他認為在未來一年中將形成產業的五個趨勢,商業要求日益影響機器人的設計和發展.\n\n他期望公司開發自己的硬體,AI和軟體,透過全裝機器人獲得競爭優勢.\n\n雖然雙面人造物吸引了相當的注意,但索科洛夫期望輪式系統能因其穩定性和能效而更快地找到工業應用.\n\n這一挑戰將越來越多地涉及協調多個機器人和跨艦隊分配任務,而不是孤立地改進單個機器.\n\n收集高質量資料、培訓人工智慧模型和驗證新技能,對創新步伐將變得日益重要。\n\n索科洛夫期望工業安全要求和認證成為保障大型商業設施安全的關鍵.\n\nHumanoid說,它已經完成了11項概念證明,並正在進行另一項。 公司以13.5億美元后錢估值的方式籌集了A系列1.52億美元的資金,並宣佈與Schaeffler達成涉及數千人造機器人的協議.",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "28244f72025e808de390",
@@ -97,17 +130,27 @@
       "published_at": "2026-12-11T19:55:47+00:00",
       "discovered_at": "2026-12-12T00:25:54.956955+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "歐洲",
       "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "Reflection Robotics has introduced RM-1, a robot foundation model designed to automate high-precision manufacturing tasks, alongside $12 million in seed funding.\nThe Seattle startup says its software enables industrial robots to learn complex assembly tasks from a single demonstration and less than 30 minutes of",
       "publisher_excerpt": "Reflection Robotics has introduced RM-1, a robot foundation model designed to automate high-precision manufacturing tasks, alongside $12 million in seed funding. The Seattle startup says its software enables industrial robots to learn complex assembly tasks from a single demonstration and less than 30 minutes of automated data collection. The company claims the model can achieve […]",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-12T00:57:54.579989+00:00",
+      "body_length": 1454,
+      "title_zh": "精確製造機器人發射基礎模型",
+      "translation_method": "argos_offline_machine_translation",
+      "excerpt_translation_zh": "反射機器人已經引入了RM-1,一種機器人基礎模型,旨在將高精度製造任務自動化,此外還有1200萬美元的種子資金.\n西雅圖啟動公司說,它的軟體使得工業機器人能夠從單一的演示中學習複雜的組裝任務,不到30分鐘的時間.",
+      "excerpt_translation_status": "machine_translation_of_source_excerpt",
+      "summary_zh": "反射機器人已經引入了RM-1,一種機器人基礎模型,旨在將高精度製造任務自動化,此外還有1200萬美元的種子資金.\n\n西雅圖啟動稱其軟體使工業機器人能夠從一次演示中學習複雜的組裝任務,不到30分鐘的自動化資料收集.\n\n公司聲稱該模型可以實現亞毫米的耐受性,在自己的測試中任務成功率超過99%. 這些履約索賠沒有得到獨立的核實。\n\nRM-1旨在無網際網路連線的工業裝置上在當地執行,並支援不同的機器人平臺和終端工具.\n\nArsalan Mousavian, 反射機器人的執行長兼聯合創始人 : “ 工業不需要另一個只在原始環境中運作良好的機器人AI模型,它需要可靠的自動化,可以反覆地在條條條條條的裝配線上保持亞毫米的耐受性。 ”\n\n創始團隊包括穆薩維安,CTO Clemens Eppner和克里斯托弗·謝,其背景包括Nvidia,Google Brain和Meta的機器人和計算機視覺研究.\n\n種子回合由Cota Capital和Fusion Fund共同領導,來自飛魚企業、汽車企業、數字停車場和BridgeX公司。\n\n該公司的目標是重複的精密組裝業務,這些業務傳統上需要大量的定製工程和程式設計。",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "fe348da4c8d7aa2715b7",
@@ -123,12 +166,16 @@
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "交通部民航局11日召開無人機管理業務會議指出，今年截至11月底，無人機飛航活動核准件數已突破6,000件，高於去年全年的約5,000件，其中空拍及攝影占75％。民航局表示，業者可循簡化流程申請使用18處中小型測試場域，大型無人機則可提報試飛計畫，經核准後在嘉義水上機場或屏東恆春機場測試。\n民航局說明，我國無人機發展迅速，截至10月底，總註冊架數達4萬2,582架，專業操作證2萬5,746張，並已有943家具活動申請資格之合格法人，且仍持續成長中；今年截至11月底申請核准的飛航活動已超過6,000件，顯示越來越多從業者投入無人機應用領域；依活動目的分類，仍是「空拍／攝影」占75％最為大宗，農噴應用、資料監測等均有持續成長。\n民航局強調",
       "publisher_excerpt": "交通部民航局11日召開無人機管理業務會議指出，今年截至11月底，無人機飛航活動核准件數已突破6,000件，高於去年全年的約5,000件，其中空拍及攝影占75％。民航局表示，業者可循簡化流程申請使用18處中小型測試場域，大型無人機則可提報試飛計畫，經核准後在嘉義水上機場或屏東恆春機場測試。 民航局說明，我國無人機發展迅速，截至10月底，總註冊架數達4萬2,582架，專業操作證2萬5,746張，",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-12T00:57:47.530661+00:00",
+      "body_length": 1074,
+      "summary_zh": "交通部民航局11日召開無人機管理業務會議指出，今年截至11月底，無人機飛航活動核准件數已突破6,000件，高於去年全年的約5,000件，其中空拍及攝影占75％。民航局表示，業者可循簡化流程申請使用18處中小型測試場域，大型無人機則可提報試飛計畫，經核准後在嘉義水上機場或屏東恆春機場測試。\n\n民航局說明，我國無人機發展迅速，截至10月底，總註冊架數達4萬2,582架，專業操作證2萬5,746張，並已有943家具活動申請資格之合格法人，且仍持續成長中；今年截至11月底申請核准的飛航活動已超過6,000件，顯示越來越多從業者投入無人機應用領域；依活動目的分類，仍是「空拍／攝影」占75％最為大宗，農噴應用、資料監測等均有持續成長。\n\n民航局強調，無人機測試方式多元，不以測試場域為限，例如廠房室內、戶外綠區均可執行次系統或低風險飛行測試，合格法人也可透過資訊系統申請「試驗飛行」，今年已有申請217件且全數核准同意。\n\n民航局也於「遙控無人機管理資訊系統」提供18處中小型測試場域的簡化申請流程，有興趣的業者可先向民航局提出使用意向，經民航局設定後即可以便捷快速管道申請同意。至於在大型無人機測試需求方面，民航局提供嘉義水上機場與屏東恆春機場作為使用，國內業者可先向民航局提出試飛計畫，經核准後原則即可從事遠距離、長航時、高高度等測試飛航活動。\n\n會中部分縣市政府代表感謝第一線警政單位協助執行無人機",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "e7a4bd9389791fd6be8f",
@@ -179,27 +226,6 @@
       "summary_zh": "輝達9日壓線向美國證交會（SEC）提交延遲申報的2027財年第三季（8至10月）10-Q季報，揭露正檢視涉及台灣單一客戶的高階晶片交貨是否符合美國出口管制規定，若發現違規將主動通報，潛在罰款恐對公司造成重大影響。經濟部10日隨即提出四點說明，並透露將研議擴大先進晶片及伺服器出口管制。\n\n輝達在季報中警告，美國新出口管制措施可能限制銷售，未來須對客戶進行額外盡職調查與稽核，可能導致部分銷售暫停或取消。\n\n經濟部10日提出四點說明，除了強調已強化防堵違規轉運、加強產業宣導外，亦表示將研議擴大對先進晶片，以及伺服器出口管制，輝達一案則應由公司對外說明。\n\n經濟部強調，台美雙方已建立出口管制合作及資料分享機制，以落實出口管制目標。近期經濟部亦積極協助檢調查辦該類案件，協同打擊不法行為，目前已有數起案件進入司法調查程序。\n\n依10-Q季報，輝達正接受SEC、司法部及商務部調查，涵蓋客戶關係、出口管制合規及黃仁勳私人關係與行為。SEC及多州主管機關正在調查，公司也面臨至少8起股東訴訟；司法部與商務部則調查「與Megaspeed相關事項」及董事會決策等問題。\n\n輝達大幅增加風險揭露，承認與高階管理層私人關係有關的重大內控缺失，雖未導致過去財報錯誤，但投資人已不能再依賴年報中審計機構的相關結論。輝達表示：「我們已開始實施旨在改善重大缺失的措施。」\n\n此外，輝達在文件中表示：「投資人對AI基礎設施支",
       "summary_status": "source_excerpt_translated",
       "ai_summary_status": "generated_unreviewed"
-    },
-    {
-      "id": "4836f5509e695ed269f6",
-      "title": "Dana Expands Aftermarket Portfolio With 730 New Part Numbers",
-      "url": "https://www.aftermarketnews.com/dana-expands-aftermarket-portfolio-2026/",
-      "source_url": "https://www.aftermarketnews.com/dana-expands-aftermarket-portfolio-2026/",
-      "source": "AftermarketNews",
-      "published_at": "2026-12-11T00:00:00+00:00",
-      "discovered_at": "2026-12-12T00:26:00.141470+00:00",
-      "industries": [
-        "汽配"
-      ],
-      "region": "北美",
-      "priority": "international",
-      "topic": "產業動態",
-      "tags": [],
-      "access_status": "not_verified",
-      "excerpt": "",
-      "publisher_excerpt": "New Victor Reinz gasket and Spicer drivetrain part numbers expand vehicle coverage for sealing and powertrain repairs. December 11, 2026",
-      "publisher_excerpt_source": "publisher_news_listing",
-      "source_content_policy": ""
     },
     {
       "id": "0e99902699ce741da55b",
@@ -1871,7 +1897,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-11T00:56:21.926550+00:00",
+      "read_checked_at": "2026-12-12T00:57:48.033574+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -1894,7 +1920,7 @@
       "excerpt": "",
       "publisher_excerpt": "華新麗華（1605）說航太領域供不應求，規劃在英國擴產，原因是什麼，大家都很好奇。據悉，其中一個關鍵是，下游航太客戶需求強，現有產線做不夠。後續華新在各創新領域的利基，才是投資人最關注的地方，有哪些看點？",
       "publisher_excerpt_source": "official_rss",
-      "read_checked_at": "2026-12-11T00:56:22.535814+00:00",
+      "read_checked_at": "2026-12-12T00:57:48.718995+00:00",
       "read_reason": "Page retrieved but substantial article body not extracted",
       "ai_summary_status": "generated_unreviewed"
     },
@@ -2570,7 +2596,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-11T00:56:23.073543+00:00",
+      "read_checked_at": "2026-12-12T00:57:49.219934+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2589,7 +2615,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-11T00:56:23.596579+00:00",
+      "read_checked_at": "2026-12-12T00:57:49.671850+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2608,7 +2634,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-11T00:56:24.191388+00:00",
+      "read_checked_at": "2026-12-12T00:57:50.144953+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2627,7 +2653,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-11T00:56:24.708804+00:00",
+      "read_checked_at": "2026-12-12T00:57:50.658726+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -3043,7 +3069,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-11T00:56:25.218228+00:00",
+      "read_checked_at": "2026-12-12T00:57:51.129602+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -3062,7 +3088,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-11T00:56:25.762438+00:00",
+      "read_checked_at": "2026-12-12T00:57:51.606301+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -3401,7 +3427,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-11T00:56:26.274492+00:00",
+      "read_checked_at": "2026-12-12T00:57:52.224259+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
