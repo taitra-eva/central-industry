@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T01:00:04.270626+00:00",
+  "updated_at": "2026-12-13T01:08:34.748972+00:00",
   "method": "editorial_summary_based_on_extracted_publisher_content_not_automated_ai",
   "items": [
     {
@@ -3119,6 +3119,66 @@
       "model": "openai/gpt-oss-20b",
       "generated_at": "2026-12-12T00:59:49.270512+00:00",
       "source_url": "https://www.aftermarketnews.com/dana-expands-aftermarket-portfolio-2026/",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "7908133aba83815256d4"
+      ],
+      "title": "今年來31度凍漲、6度緩漲！中油：下周汽、柴油價格不調整",
+      "summary": "中油宣布，為平穩物價、照顧民生，將於2月14日凌晨零時起至12月20日晚上12時止，汽、柴油價格維持不調整。自2月28日至12月13日已執行專案平穩各項措施，汽、柴油合計吸收約378.3億元。迄今國內油價已31度凍漲、6度緩漲。中油參考零售價維持92無鉛汽油每公升31.2元、95無鉛汽油每公升32.7元、98無鉛汽油每公升34.7元、超級柴油每公升29.9元。為照顧民生與平穩物價，政府擴大貨物稅減徵，汽、柴油分別吸收3.7元及2.1元，並於12月14日至12月20日再加碼吸收1.7元及3元，合計汽、柴油各共吸收5.4元及5.1元。",
+      "observation": "此公告顯示中油將在未來一週內維持汽、柴油價格不調整，並已透過稅減徵與吸收機制共吸收約10.5元/公升。觀察重點應追蹤：1) 這些吸收措施是否足以抵消國際油價波動對消費者的影響；2) 未來油價是否會因美伊戰爭或中東能源設施受襲而再次調整；3) 政府貨物稅減徵的持續性與對整體油價的長期影響。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-13T01:07:33.241532+00:00",
+      "source_url": "https://www.ctee.com.tw/news/20261212700617-430104",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "cec07dd4ceaf98700fae"
+      ],
+      "title": "塞爾維亞俄資石油公司獲美延長制裁豁免　可續進口原油",
+      "summary": "塞爾維亞石油公司NIS因多數股權由俄羅斯持有，曾被美國制裁。美國財政部外國資產管制辦公室（OFAC）於12日再次核發制裁豁免許可證，允許NIS繼續進口原油並營運塞爾維亞唯一的煉油廠。原許可證原定於昨日午夜到期，現已延長至明年1月15日。NIS在官網聲明中指出，新許可證允許維持涉及NIS或其營運子公司的業務運作、合約及其他協議，包括煉油加工與原油進口。此為今年10月大選以來第二次獲得豁免。俄羅斯持有的NIS 56%股權出售給匈牙利能源集團MOL的談判已拖延數月，交易仍須獲得美國監管機構批准。",
+      "observation": "此事件顯示美國對俄資企業的制裁政策仍在調整，NIS能持續營運可能對塞爾維亞能源供應穩定產生正面影響。需追蹤MOL與俄羅斯賣方的股權出售進度及美國監管機構的最終批准情況，並觀察此舉對塞爾維亞國內能源市場及相關產業鏈的短期與長期影響。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-13T01:07:48.777034+00:00",
+      "source_url": "https://www.cna.com.tw/news/aopl/202612120147.aspx",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "7065709fee0f35ccd43f"
+      ],
+      "title": "國際油價震盪　中油：14日起汽柴油價格不調整",
+      "summary": "台灣中油公司宣布，從12月14日起至12月20日，汽油與柴油價格將不再調整，保持92無鉛汽油31.2元、95無鉛汽油32.7元、98無鉛汽油34.7元、超級柴油29.9元。公司表示已於2月28日至12月13日累計吸收約378.3億元，以維持國內油價穩定。",
+      "observation": "中油的價格維持不調整主要是為了照顧民生與穩定物價，並吸收政府擴大貨物稅減徵及美伊戰爭專案的成本。觀察點包括：1) 國際油價持續震盪，需持續追蹤中東地區能源設施安全與海峽航運風險；2) 中油已吸收約378.3億元，未來是否會再加碼吸收仍需觀察；3) 內部成本與政府政策變動對油價的長期影響。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-13T01:08:04.158253+00:00",
+      "source_url": "https://www.cna.com.tw/news/ahel/202612120127.aspx",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "6628247eff658ce64142"
+      ],
+      "title": "FMC3 機器人雙取機器人Syn挑戰階段",
+      "summary": "FMC³ Robotics 在 NeurIPS 2026 Competition Track 之 RoboSynChallenge 中，於模擬評估與實體機器人最終階段皆獲得第一名。團隊以每項任務 60 次實際示範為起點，將模擬器與實體設置對齊，並產生約 16,000 條合成軌跡；訓練流程由合成資料預訓練、混合實體與模擬資料、再到任務特定微調。競賽包含 10 個精度任務（如物件交接、抽屜開啟與裝配），FMC³ 在模擬階段完成 808/1,000 次試驗，實體階段完成 156/200 次試驗。公司公開兩階段程式碼與模型權重，並指出製造商仍需驗證學習行為以符合產線精度與週期需求。",
+      "observation": "此新聞顯示 FMC³ Robotics 在兩臂操作學習領域取得競賽頂尖成績，證明其合成資料與實體示範結合的訓練策略有效。觀察重點應追蹤：1) 其公開的程式碼與模型是否能被台灣製造業採用；2) 產線驗證流程與成本；3) 競賽中使用的 10 個任務是否與台灣工廠常見作業相符。證據僅來自競賽結果，未提及實際商業化案例，故需進一步資料以評估市場影響。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-13T01:08:19.748832+00:00",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/12/fmc%C2%B3-robotics-wins-both-robosynchallenge-stages/108603/",
       "confidence": "高"
     }
   ]

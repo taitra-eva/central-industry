@@ -13,38 +13,52 @@
       "published_at": "2026-12-12T17:42:40+00:00",
       "discovered_at": "2026-12-13T00:31:51.884979+00:00",
       "industries": [
-        "總體情勢"
+        "汽配"
       ],
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "國際情勢與能源",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "中油宣布，為平穩物價，照顧民生，14日凌晨零時起至12月20日晚上12時止，汽、柴油價格維持不調整。2月28日至12月13日執行專案平穩各項措施，汽、柴油合計擴大吸收約378.3億元；迄今國內油價已31度凍漲、6度緩漲。\n中油參考零售價維持92無鉛汽油每公升31.2元、95無鉛汽油每公升32.7元、98無鉛汽油每公升34.7元、超級柴油每公升29.9元。\n中油表示，美國商業原油庫存較預期增加，惟市場仍憂心中東地區能源設施遇襲及荷姆茲海峽航運之風險，國際油價持續震盪。\n為照顧國內民生與平穩物價，經整體評估，政府擴大貨物稅減徵，汽、柴油分別吸收3.7元及2.1元，且為維持亞鄰最低價並持續執行美伊戰爭專案平穩機制，12月14日至12月20",
       "publisher_excerpt": "中油宣布，為平穩物價，照顧民生，14日凌晨零時起至12月20日晚上12時止，汽、柴油價格維持不調整。2月28日至12月13日執行專案平穩各項措施，汽、柴油合計擴大吸收約378.3億元；迄今國內油價已31度凍漲、6度緩漲。 中油參考零售價維持92無鉛汽油每公升31.2元、95無鉛汽油每公升32.7元、98無鉛汽油每公升34.7元、超級柴油每公升29.9元。 中油表示，美國商業原油庫存較預",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-13T01:07:08.024722+00:00",
+      "body_length": 390,
+      "summary_zh": "中油宣布，為平穩物價，照顧民生，14日凌晨零時起至12月20日晚上12時止，汽、柴油價格維持不調整。2月28日至12月13日執行專案平穩各項措施，汽、柴油合計擴大吸收約378.3億元；迄今國內油價已31度凍漲、6度緩漲。\n\n中油參考零售價維持92無鉛汽油每公升31.2元、95無鉛汽油每公升32.7元、98無鉛汽油每公升34.7元、超級柴油每公升29.9元。\n\n中油表示，美國商業原油庫存較預期增加，惟市場仍憂心中東地區能源設施遇襲及荷姆茲海峽航運之風險，國際油價持續震盪。\n\n為照顧國內民生與平穩物價，經整體評估，政府擴大貨物稅減徵，汽、柴油分別吸收3.7元及2.1元，且為維持亞鄰最低價並持續執行美伊戰爭專案平穩機制，12月14日至12月20日中油各再加碼吸收1.7元及3元，合計汽、柴油各共吸收5.4元及5.1元 ，國內汽、柴油價格維持不調整。",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "6628247eff658ce64142",
       "title": "FMC³ Robotics wins both RoboSynChallenge stages",
       "url": "https://roboticsandautomationnews.com/2026/12/12/fmc%c2%b3-robotics-wins-both-robosynchallenge-stages/108603/",
-      "source_url": "https://roboticsandautomationnews.com/2026/12/12/fmc%c2%b3-robotics-wins-both-robosynchallenge-stages/108603/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/12/fmc%C2%B3-robotics-wins-both-robosynchallenge-stages/108603/",
       "source": "Robotics & Automation News",
       "published_at": "2026-12-12T11:02:32+00:00",
       "discovered_at": "2026-12-13T00:31:51.884979+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "歐洲",
       "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "FMC³ Robotics ranked first in both the simulation evaluation and real-robot final of RoboSynChallenge, a NeurIPS 2026 Competition Track event that tested how robots could learn two-arm manipulation tasks from limited demonstrations and simulated training data.\nThe team said it began with 60 real demonstrations per",
       "publisher_excerpt": "FMC³ Robotics ranked first in both the simulation evaluation and real-robot final of RoboSynChallenge, a NeurIPS 2026 Competition Track event that tested how robots could learn two-arm manipulation tasks from limited demonstrations and simulated training data. The team said it began with 60 real demonstrations per task, aligned its simulator with the physical setup and […]",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-13T01:07:16.376931+00:00",
+      "body_length": 1914,
+      "title_zh": "FMC3 機器人雙取機器人Syn挑戰階段",
+      "translation_method": "argos_offline_machine_translation",
+      "excerpt_translation_zh": "FMC3機器人在RoboSynChallenge的模擬評價與真機器人決賽中排名第一,這是NeurIPS 2026競賽賽道活動,測試機器人如何從有限的演示和模擬訓練資料中學習雙臂操控任務.\n調查組說,從60個真正的示威開始",
+      "excerpt_translation_status": "machine_translation_of_source_excerpt",
+      "summary_zh": "FMC3機器人在RoboSynChallenge的模擬評價與真機器人決賽中排名第一,這是NeurIPS 2026競賽賽道活動,測試機器人如何從有限的演示和模擬訓練資料中學習雙臂操控任務.\n\n團隊表示從每任務60個真正的演示開始,將模擬器與物理設定相配合,併產生了約16000個用於真機器人階段的合成軌跡. 培訓從合成資料預訓轉向混合真實和模擬資料,然後對具體任務進行微調。\n\n其結果為公司早先關於工業機器人學習系統的工作增加了物理-機器人評價. 在比賽中,團隊專注於利用失敗的嘗試來識別缺失的經驗並建立模擬中有針對性的培訓例項.\n\n對於選定的精準任務,FMC3稱它產生了一個機器人先從目標上移出後再改正位置的出軌. 在訓練期間,故意錯誤的行動被排除在損失之外,使模型能夠從改正中學習. 該公司將這一過程描述為一種迭接迴圈,用於識別故障,修訂培訓或模型,並在相匹配的條件下比較版本.\n\n在正式評價中,團隊完成了1000個模擬試驗中的808個,以及真機器人決賽中200個試驗中的156個. 這10項任務包括移交物品、開啟並裝入抽屜以及裝入物品。\n\n結果顯示了在競爭測試條件下的表現。 FMC3表示,製造商仍需要根據每個生產過程的準確性,週期時間和操作要求來驗證所學到的行為. 團隊已經公開了兩個階段的程式碼和模型權重.\n\nFMC3機器人技術公司總部位於德國巴伐利亞,為工業應用開發了體現式智慧系統.",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "cec07dd4ceaf98700fae",
@@ -55,17 +69,21 @@
       "published_at": "2026-12-12T10:14:16+00:00",
       "discovered_at": "2026-12-13T00:31:51.884979+00:00",
       "industries": [
-        "總體情勢"
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "政策與貿易措施",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "塞爾維亞俄資石油公司獲美延長制裁豁免 可續進口原油\n（中央社貝爾格勒12日綜合外電報導）塞爾維亞石油公司NIS表示，美國再次核發制裁豁免許可證，允許該公司繼續營運。\n法新社報導，儘管NIS因多數股權由俄羅斯持有而遭美國制裁，但美國延長制裁豁免，允許該公司繼續進口原油，並營運塞爾維亞唯一的煉油廠。\n美國財政部外國資產管制辦公室（OFAC）核發的許可證原定昨天午夜到期，現已延長至明年1月15日。\nNIS在官網聲明中指出：「新許可證允許維持涉及NIS或其營運子公司的業務運作、合約及其他協議，包括煉油加工與原油進口。」\n這是今年10月大選以來第2次獲得豁免。當時，學生主導的運動擊敗長期執政的右翼政黨「塞爾維亞進步黨」（Serbian",
       "publisher_excerpt": "",
-      "publisher_excerpt_source": ""
+      "publisher_excerpt_source": "",
+      "read_checked_at": "2026-12-13T01:07:09.474721+00:00",
+      "body_length": 734,
+      "summary_zh": "（中央社貝爾格勒12日綜合外電報導）塞爾維亞石油公司NIS表示，美國再次核發制裁豁免許可證，允許該公司繼續營運。\n\n法新社報導，儘管NIS因多數股權由俄羅斯持有而遭美國制裁，但美國延長制裁豁免，允許該公司繼續進口原油，並營運塞爾維亞唯一的煉油廠。\n\nNIS在官網聲明中指出：「新許可證允許維持涉及NIS或其營運子公司的業務運作、合約及其他協議，包括煉油加工與原油進口。」\n\n這是今年10月大選以來第2次獲得豁免。當時，學生主導的運動擊敗長期執政的右翼政黨「塞爾維亞進步黨」（Serbian Progressive Party），並在國會取得明顯多數。\n\nMOL集團策略長巴克薩（Gyorgy Bacsa）本週稍早向中歐媒體「維西格勒洞見」（Visegrad Insight）表示，該集團與塞爾維亞及俄羅斯賣方的談判已經結束，但這項交易仍須獲得美國監管機構批准。\n\n塞爾維亞於2008年以4億歐元（約4億5400萬美元）將NIS多數股權出售給俄羅斯天然氣工業公司（Gazprom），目前仍保留約30%股權。（編譯：劉淑琴）1151212",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "7065709fee0f35ccd43f",
@@ -76,17 +94,21 @@
       "published_at": "2026-12-12T09:21:33+00:00",
       "discovered_at": "2026-12-13T00:31:51.884979+00:00",
       "industries": [
-        "總體情勢"
+        "汽配"
       ],
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "國際情勢與能源",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "中油：14日起汽柴油價格不調整",
       "publisher_excerpt": "（中央社記者潘姿羽台北12日電）台灣中油公司今天宣布，自下週一（14日）凌晨零時起至12月20日晚上12時止，汽、柴油價格維持不調整，分別為92無鉛汽油每公升新台幣31.2元、95無鉛汽油每公升32.7元、98無鉛汽油每公升34.7元、超級柴油每公升29.9元。",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-13T01:07:10.814758+00:00",
+      "body_length": 604,
+      "summary_zh": "（中央社記者潘姿羽台北12日電）台灣中油公司今天宣布，自下週一（14日）凌晨零時起至12月20日晚上12時止，汽、柴油價格維持不調整，分別為92無鉛汽油每公升新台幣31.2元、95無鉛汽油每公升32.7元、98無鉛汽油每公升34.7元、超級柴油每公升29.9元。\n\n中油表示，美國商業原油庫存較預期增加，不過市場仍憂心中東地區能源設施遇襲及荷莫茲海峽航運等風險，國際油價持續震盪。\n\n中油指出，為了照顧國內民生與平穩物價，經整體評估，政府擴大貨物稅減徵，汽、柴油分別吸收3.7元及2.1元，且為維持亞鄰最低價並持續執行美伊戰爭專案平穩機制，12月14日至12月20日台灣中油公司各再加碼吸收1.7元及3.0元，合計汽、柴油各共吸收5.4元及5.1元，國內汽、柴油價格維持不調整。\n\n台灣中油公司2月28日至12月13日執行專案平穩各項措施，汽、柴油合計擴大吸收約378.3億元；至今國內油價已31度凍漲、6度緩漲。後續將持續掌握國際政經情勢及油品市場供需變化，同時配合政府穩定物價政策滾動檢討。（編輯：楊蘭軒）1151212",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "bb5c7446e887fd252f7d",
@@ -326,11 +348,19 @@
       "priority": "international",
       "topic": "產業動態",
       "tags": [],
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "Dana Incorporated announced an expansion of its North American aftermarket portfolio. The company has introduced 676 new Victor Reinz gasket part numbers and 54 Spicer aftermarket part numbers in 2026. The latest portfolio update in October introduced 203 new Victor Reinz gasket part numbers. These additions cover a",
       "publisher_excerpt": "New Victor Reinz gasket and Spicer drivetrain part numbers expand vehicle coverage for sealing and powertrain repairs. December 11, 2026",
       "publisher_excerpt_source": "publisher_news_listing",
-      "source_content_policy": ""
+      "source_content_policy": "",
+      "read_checked_at": "2026-12-13T01:07:16.963096+00:00",
+      "body_length": 2227,
+      "title_zh": "Dana 擴充套件後市場組合, 包含 730 個新部分數",
+      "translation_method": "argos_offline_machine_translation",
+      "excerpt_translation_zh": "Dana Incord公司宣佈擴大其北美后市投資組合。 公司在2026年引入了676個新的維克多·賴因茨分公司分公司編號和54個斯派克後銷分公司編號. 10月的最新投資組合更新引入了203個新的維克多·賴因茨墊片分號. 這些增加包括:",
+      "excerpt_translation_status": "machine_translation_of_source_excerpt",
+      "summary_zh": "Dana Incord公司宣佈擴大其北美后市投資組合。 公司在2026年引入了676個新的維克多·賴因茨分公司分公司編號和54個斯派克後銷分公司編號. 10月的最新投資組合更新引入了203個新的維克多·賴因茨墊片分號. 這些增補涉及各種輕型車輛和商用車輛的應用。\n\n10月的擴充套件基於3月和7月的更新,其中包括473個工具包的更新。 這些增加部分為倉庫經銷商、零件櫃檯和修理設施提供了更廣泛的車輛覆蓋範圍,用於複雜的密封工作。\n\n54個新的斯派克部分數字橫跨斯派克選擇產品,原始裝置包,專用硬體和\"超級任務\"定位. 這些新增擴充套件了行車列車的維修選擇,支援了達納為新車站平臺引入先上市後解決方案的努力.\n\n“我們正在繼續為Victor Reinz和Spicer品牌提供大量資源,為客戶提供最大限度的營業時間所需的應用覆蓋技術員,”達納公司美洲地區市場高階主管Bill Nunnery說。 “我們透過擴大密封和電動列車應用的覆蓋範圍,給技術人員更多的選擇,在他們的海灣中找到合適的車輛部件,並滿懷信心地完成修理。 隨著車輛使用時間延長,這是我們致力於幫助技術人員使車輛執行可靠的一個重要部分。”\n\n其擴張反映了Dana繼續執行其2030年市場後期戰略。 該戰略將產品覆蓋面的增長與對數字目錄、外地技術支助和技術員教育的投資結合起來。",
+      "summary_status": "source_excerpt_translated"
     },
     {
       "id": "0e99902699ce741da55b",
@@ -2002,7 +2032,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-12T00:57:48.033574+00:00",
+      "read_checked_at": "2026-12-13T01:07:11.506585+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2025,7 +2055,7 @@
       "excerpt": "",
       "publisher_excerpt": "華新麗華（1605）說航太領域供不應求，規劃在英國擴產，原因是什麼，大家都很好奇。據悉，其中一個關鍵是，下游航太客戶需求強，現有產線做不夠。後續華新在各創新領域的利基，才是投資人最關注的地方，有哪些看點？",
       "publisher_excerpt_source": "official_rss",
-      "read_checked_at": "2026-12-12T00:57:48.718995+00:00",
+      "read_checked_at": "2026-12-13T01:07:12.219051+00:00",
       "read_reason": "Page retrieved but substantial article body not extracted",
       "ai_summary_status": "generated_unreviewed"
     },
@@ -2701,7 +2731,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-12T00:57:49.219934+00:00",
+      "read_checked_at": "2026-12-13T01:07:12.752527+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2720,7 +2750,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-12T00:57:49.671850+00:00",
+      "read_checked_at": "2026-12-13T01:07:13.256675+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2739,7 +2769,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-12T00:57:50.144953+00:00",
+      "read_checked_at": "2026-12-13T01:07:13.742280+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2758,7 +2788,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-12T00:57:50.658726+00:00",
+      "read_checked_at": "2026-12-13T01:07:14.288347+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -3174,7 +3204,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-12T00:57:51.129602+00:00",
+      "read_checked_at": "2026-12-13T01:07:14.745270+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -3193,7 +3223,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-12T00:57:51.606301+00:00",
+      "read_checked_at": "2026-12-13T01:07:15.231813+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -3532,7 +3562,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-12T00:57:52.224259+00:00",
+      "read_checked_at": "2026-12-13T01:07:15.770804+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {

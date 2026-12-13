@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-12T01:00:04.854905+00:00",
+  "generated_at": "2026-12-13T01:08:35.520655+00:00",
   "method": "rule_based_source_backed_grouping_no_generative_ai",
-  "articles_total": 225,
-  "readable_total": 196,
+  "articles_total": 230,
+  "readable_total": 201,
   "sectors": [
     {
       "name": "總體情勢",
@@ -11,8 +11,8 @@
     },
     {
       "name": "機械與金屬加工",
-      "articles": 96,
-      "readable": 95
+      "articles": 98,
+      "readable": 97
     },
     {
       "name": "自行車",
@@ -21,8 +21,8 @@
     },
     {
       "name": "汽配",
-      "articles": 18,
-      "readable": 18
+      "articles": 21,
+      "readable": 21
     },
     {
       "name": "手工具",
@@ -31,11 +31,62 @@
     },
     {
       "name": "無人載具及機器人",
-      "articles": 97,
-      "readable": 91
+      "articles": 98,
+      "readable": 92
     }
   ],
   "events": [
+    {
+      "id": "article-7908133aba83815256d4",
+      "title": "今年來31度凍漲、6度緩漲！中油：下周汽、柴油價格不調整",
+      "sector": "汽配",
+      "sectors": [
+        "汽配"
+      ],
+      "preview": "中油宣布，為平穩物價，照顧民生，14日凌晨零時起至12月20日晚上12時止，汽、柴油價格維持不調整。2月28日至12月13日執行專案平穩各項措施，汽、柴油合計擴大吸收約378.3億元；迄今國內油價已31度凍漲、6度緩漲。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "7908133aba83815256d4"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-12T17:42:40+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-cec07dd4ceaf98700fae",
+      "title": "塞爾維亞俄資石油公司獲美延長制裁豁免　可續進口原油",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工"
+      ],
+      "preview": "（中央社貝爾格勒12日綜合外電報導）塞爾維亞石油公司NIS表示，美國再次核發制裁豁免許可證，允許該公司繼續營運。 法新社報導，儘管NIS因多數股權由俄羅斯持有而遭美國制裁，但美國延長制裁豁免，允許該公司繼續進口原油，並營運塞爾維亞唯一的煉油廠。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "cec07dd4ceaf98700fae"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-12T10:14:16+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-7065709fee0f35ccd43f",
+      "title": "國際油價震盪　中油：14日起汽柴油價格不調整",
+      "sector": "汽配",
+      "sectors": [
+        "汽配"
+      ],
+      "preview": "（中央社記者潘姿羽台北12日電）台灣中油公司今天宣布，自下週一（14日）凌晨零時起至12月20日晚上12時止，汽、柴油價格維持不調整，分別為92無鉛汽油每公升新台幣31.2元、95無鉛汽油每公升32.7元、98無鉛汽油每公升34.7元、超級柴油每公升29.9元。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "7065709fee0f35ccd43f"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-12T09:21:33+00:00",
+      "taiwan_focus": true
+    },
     {
       "id": "article-2279501bfc936882b3bb",
       "title": "市場交易清淡　油價跌至8月初以來最低",
@@ -1950,6 +2001,24 @@
       "taiwan_focus": true
     },
     {
+      "id": "article-6628247eff658ce64142",
+      "title": "FMC3 機器人雙取機器人Syn挑戰階段",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "FMC3機器人在RoboSynChallenge的模擬評價與真機器人決賽中排名第一,這是NeurIPS 2026競賽賽道活動,測試機器人如何從有限的演示和模擬訓練資料中學習雙臂操控任務. 團隊表示從每任務60個真正的演示開始,將模擬器與物理",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "6628247eff658ce64142"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-12T11:02:32+00:00",
+      "taiwan_focus": false
+    },
+    {
       "id": "article-bb5c7446e887fd252f7d",
       "title": "對AMC機器人執行長的採訪: \" 我們寧可按部署衡量,也不要按演示衡量 \"",
       "sector": "機械與金屬加工",
@@ -2018,6 +2087,23 @@
       "readable_sources": 1,
       "source_count": 1,
       "latest_at": "2026-12-11T19:55:47+00:00",
+      "taiwan_focus": false
+    },
+    {
+      "id": "article-4836f5509e695ed269f6",
+      "title": "Dana 擴充套件後市場組合, 包含 730 個新部分數",
+      "sector": "汽配",
+      "sectors": [
+        "汽配"
+      ],
+      "preview": "Dana Incord公司宣佈擴大其北美后市投資組合。 公司在2026年引入了676個新的維克多·賴因茨分公司分公司編號和54個斯派克後銷分公司編號. 10月的最新投資組合更新引入了203個新的維克多·賴因茨墊片分號. 這些增補涉及各種輕型車輛和商用車輛的應用。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "4836f5509e695ed269f6"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-11T00:00:00+00:00",
       "taiwan_focus": false
     },
     {
