@@ -1,9 +1,93 @@
 {
-  "updated_at": "2026-12-12T00:26:41.349644+00:00",
+  "updated_at": "2026-12-13T00:32:46.885187+00:00",
   "status": "ok",
   "sources_checked": 24,
   "sources_successful": 24,
   "items": [
+    {
+      "id": "7908133aba83815256d4",
+      "title": "今年來31度凍漲、6度緩漲！中油：下周汽、柴油價格不調整",
+      "url": "https://www.ctee.com.tw/news/20261212700617-430104",
+      "source_url": "https://www.ctee.com.tw/news/20261212700617-430104",
+      "source": "工商時報",
+      "published_at": "2026-12-12T17:42:40+00:00",
+      "discovered_at": "2026-12-13T00:31:51.884979+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "國際情勢與能源",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "中油宣布，為平穩物價，照顧民生，14日凌晨零時起至12月20日晚上12時止，汽、柴油價格維持不調整。2月28日至12月13日執行專案平穩各項措施，汽、柴油合計擴大吸收約378.3億元；迄今國內油價已31度凍漲、6度緩漲。 中油參考零售價維持92無鉛汽油每公升31.2元、95無鉛汽油每公升32.7元、98無鉛汽油每公升34.7元、超級柴油每公升29.9元。 中油表示，美國商業原油庫存較預",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "6628247eff658ce64142",
+      "title": "FMC³ Robotics wins both RoboSynChallenge stages",
+      "url": "https://roboticsandautomationnews.com/2026/12/12/fmc%c2%b3-robotics-wins-both-robosynchallenge-stages/108603/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/12/fmc%c2%b3-robotics-wins-both-robosynchallenge-stages/108603/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-12T11:02:32+00:00",
+      "discovered_at": "2026-12-13T00:31:51.884979+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "FMC³ Robotics ranked first in both the simulation evaluation and real-robot final of RoboSynChallenge, a NeurIPS 2026 Competition Track event that tested how robots could learn two-arm manipulation tasks from limited demonstrations and simulated training data. The team said it began with 60 real demonstrations per task, aligned its simulator with the physical setup and […]",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "cec07dd4ceaf98700fae",
+      "title": "塞爾維亞俄資石油公司獲美延長制裁豁免　可續進口原油",
+      "url": "https://www.cna.com.tw/news/aopl/202612120147.aspx",
+      "source_url": "https://www.cna.com.tw/news/aopl/202612120147.aspx",
+      "source": "中央社 CNA",
+      "published_at": "2026-12-12T10:14:16+00:00",
+      "discovered_at": "2026-12-13T00:31:51.884979+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "政策與貿易措施",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "",
+      "publisher_excerpt_source": ""
+    },
+    {
+      "id": "7065709fee0f35ccd43f",
+      "title": "國際油價震盪　中油：14日起汽柴油價格不調整",
+      "url": "https://www.cna.com.tw/news/ahel/202612120127.aspx",
+      "source_url": "https://www.cna.com.tw/news/ahel/202612120127.aspx",
+      "source": "中央社 CNA",
+      "published_at": "2026-12-12T09:21:33+00:00",
+      "discovered_at": "2026-12-13T00:31:51.884979+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "國際情勢與能源",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "（中央社記者潘姿羽台北12日電）台灣中油公司今天宣布，自下週一（14日）凌晨零時起至12月20日晚上12時止，汽、柴油價格維持不調整，分別為92無鉛汽油每公升新台幣31.2元、95無鉛汽油每公升32.7元、98無鉛汽油每公升34.7元、超級柴油每公升29.9元。",
+      "publisher_excerpt_source": "official_rss"
+    },
     {
       "id": "bb5c7446e887fd252f7d",
       "title": "Interview with AMC Robotics CEO: ‘We’d rather be measured on deployments than demos’",
@@ -226,6 +310,27 @@
       "summary_zh": "輝達9日壓線向美國證交會（SEC）提交延遲申報的2027財年第三季（8至10月）10-Q季報，揭露正檢視涉及台灣單一客戶的高階晶片交貨是否符合美國出口管制規定，若發現違規將主動通報，潛在罰款恐對公司造成重大影響。經濟部10日隨即提出四點說明，並透露將研議擴大先進晶片及伺服器出口管制。\n\n輝達在季報中警告，美國新出口管制措施可能限制銷售，未來須對客戶進行額外盡職調查與稽核，可能導致部分銷售暫停或取消。\n\n經濟部10日提出四點說明，除了強調已強化防堵違規轉運、加強產業宣導外，亦表示將研議擴大對先進晶片，以及伺服器出口管制，輝達一案則應由公司對外說明。\n\n經濟部強調，台美雙方已建立出口管制合作及資料分享機制，以落實出口管制目標。近期經濟部亦積極協助檢調查辦該類案件，協同打擊不法行為，目前已有數起案件進入司法調查程序。\n\n依10-Q季報，輝達正接受SEC、司法部及商務部調查，涵蓋客戶關係、出口管制合規及黃仁勳私人關係與行為。SEC及多州主管機關正在調查，公司也面臨至少8起股東訴訟；司法部與商務部則調查「與Megaspeed相關事項」及董事會決策等問題。\n\n輝達大幅增加風險揭露，承認與高階管理層私人關係有關的重大內控缺失，雖未導致過去財報錯誤，但投資人已不能再依賴年報中審計機構的相關結論。輝達表示：「我們已開始實施旨在改善重大缺失的措施。」\n\n此外，輝達在文件中表示：「投資人對AI基礎設施支",
       "summary_status": "source_excerpt_translated",
       "ai_summary_status": "generated_unreviewed"
+    },
+    {
+      "id": "4836f5509e695ed269f6",
+      "title": "Dana Expands Aftermarket Portfolio With 730 New Part Numbers",
+      "url": "https://www.aftermarketnews.com/dana-expands-aftermarket-portfolio-2026/",
+      "source_url": "https://www.aftermarketnews.com/dana-expands-aftermarket-portfolio-2026/",
+      "source": "AftermarketNews",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "discovered_at": "2026-12-13T00:31:57.207025+00:00",
+      "industries": [
+        "汽配"
+      ],
+      "region": "北美",
+      "priority": "international",
+      "topic": "產業動態",
+      "tags": [],
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "New Victor Reinz gasket and Spicer drivetrain part numbers expand vehicle coverage for sealing and powertrain repairs. December 11, 2026",
+      "publisher_excerpt_source": "publisher_news_listing",
+      "source_content_policy": ""
     },
     {
       "id": "0e99902699ce741da55b",
