@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-13T01:08:35.520655+00:00",
+  "generated_at": "2026-12-14T00:59:20.927669+00:00",
   "method": "rule_based_source_backed_grouping_no_generative_ai",
-  "articles_total": 230,
-  "readable_total": 201,
+  "articles_total": 233,
+  "readable_total": 204,
   "sectors": [
     {
       "name": "總體情勢",
-      "articles": 80,
-      "readable": 55
+      "articles": 83,
+      "readable": 58
     },
     {
       "name": "機械與金屬加工",
-      "articles": 98,
-      "readable": 97
+      "articles": 100,
+      "readable": 99
     },
     {
       "name": "自行車",
@@ -37,6 +37,57 @@
   ],
   "events": [
     {
+      "id": "article-364741ac76febcd49411",
+      "title": "白宮：越南將取消多項美農工產品關稅　預計G20場邊簽協議",
+      "sector": "總體情勢",
+      "sectors": [
+        "總體情勢"
+      ],
+      "preview": "（中央社華盛頓13日綜合外電報導）美國貿易代表葛里爾今天宣布，根據一項美國與越南預計在20國集團（G20）峰會場邊簽署的協議，越南將取消對美國多項工業與農產品的關稅。 葛里爾（Jamieson Greer）告訴福斯新聞（Fox News）：「越南對美國工業產品課徵的關稅將全部降至零，對農產品也將幾乎全部降為零關稅。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "364741ac76febcd49411"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-13T20:48:49+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-8007aa88b31ebe2055ee",
+      "title": "加拿大、印度貿易協議達陣 取消95%關稅",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工"
+      ],
+      "preview": "加拿大總理卡尼（Mark Carney）與印度總理莫迪（Narendra Modi）12日宣布，已達成範圍廣泛的貿易協議，將調降或取消超過95%貿易項目的關稅，這也是加拿大推動降低對美國經濟依賴的一環。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "8007aa88b31ebe2055ee"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-13T16:00:00+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-91a5f3b69db1f36daa12",
+      "title": "台美關稅談判 提升台灣供應鏈地位 鄭麗君：2025到2028年美對台採購投資逾15兆",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工"
+      ],
+      "preview": "行政院副院長鄭麗君接受本報專訪強調，台美關稅談判翻轉美國關稅危機，提升台灣在全球供應鏈地位，美國近年對台採購與投資約4600億美元。（記者羅沛德攝） 〔記者鍾麗華／台北報導〕美國上月底公布三〇一調查，台灣稅率為最高十五％不疊加。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "91a5f3b69db1f36daa12"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-13T16:00:00+00:00",
+      "taiwan_focus": true
+    },
+    {
       "id": "article-7908133aba83815256d4",
       "title": "今年來31度凍漲、6度緩漲！中油：下周汽、柴油價格不調整",
       "sector": "汽配",
@@ -56,8 +107,9 @@
     {
       "id": "article-cec07dd4ceaf98700fae",
       "title": "塞爾維亞俄資石油公司獲美延長制裁豁免　可續進口原油",
-      "sector": "機械與金屬加工",
+      "sector": "總體情勢",
       "sectors": [
+        "總體情勢",
         "機械與金屬加工"
       ],
       "preview": "（中央社貝爾格勒12日綜合外電報導）塞爾維亞石油公司NIS表示，美國再次核發制裁豁免許可證，允許該公司繼續營運。 法新社報導，儘管NIS因多數股權由俄羅斯持有而遭美國制裁，但美國延長制裁豁免，允許該公司繼續進口原油，並營運塞爾維亞唯一的煉油廠。",
@@ -73,8 +125,9 @@
     {
       "id": "article-7065709fee0f35ccd43f",
       "title": "國際油價震盪　中油：14日起汽柴油價格不調整",
-      "sector": "汽配",
+      "sector": "總體情勢",
       "sectors": [
+        "總體情勢",
         "汽配"
       ],
       "preview": "（中央社記者潘姿羽台北12日電）台灣中油公司今天宣布，自下週一（14日）凌晨零時起至12月20日晚上12時止，汽、柴油價格維持不調整，分別為92無鉛汽油每公升新台幣31.2元、95無鉛汽油每公升32.7元、98無鉛汽油每公升34.7元、超級柴油每公升29.9元。",

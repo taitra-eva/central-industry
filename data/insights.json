@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T01:08:34.748972+00:00",
+  "updated_at": "2026-12-14T00:59:20.165704+00:00",
   "method": "editorial_summary_based_on_extracted_publisher_content_not_automated_ai",
   "items": [
     {
@@ -3180,6 +3180,51 @@
       "generated_at": "2026-12-13T01:08:19.748832+00:00",
       "source_url": "https://roboticsandautomationnews.com/2026/12/12/fmc%C2%B3-robotics-wins-both-robosynchallenge-stages/108603/",
       "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "364741ac76febcd49411"
+      ],
+      "title": "白宮：越南將取消多項美農工產品關稅　預計G20場邊簽協議",
+      "summary": "白宮表示，越南將在即將召開的G20峰會場邊協議中，取消對美國多項工業與農產品的關稅，將工業產品關稅降至零，農產品關稅亦將幾乎降為零。美國貿易代表葛里爾在福斯新聞報導中指出，此舉將為美國創造一個龐大的新市場，但未說明美國將作何讓步。",
+      "observation": "此消息顯示越南將大幅降低對美國產品的進口關稅，可能提升美國農業與工業產品在越南市場的競爭力。需追蹤G20峰會後正式協議文本，以確認具體關稅項目、適用時間及美國可能的回報措施。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-14T00:58:33.962478+00:00",
+      "source_url": "https://www.cna.com.tw/news/aopl/202612140005.aspx",
+      "confidence": "中"
+    },
+    {
+      "article_ids": [
+        "8007aa88b31ebe2055ee"
+      ],
+      "title": "加拿大、印度貿易協議達陣 取消95%關稅",
+      "summary": "加拿大總理卡尼與印度總理莫迪於12日宣布已達成範圍廣泛的貿易協議，將調降或取消超過95%貿易項目的關稅。協議將使加拿大的鉀肥與農業設備零關稅進入印度市場。雙方尚未公布細節，目標於明年簽署。去年雙邊貿易額為303億加幣，雙方承諾至2030年提升至700億加幣。",
+      "observation": "此協議若實施，將對台灣農業設備及鉀肥供應鏈產生間接影響，因印度市場可能吸引更多加拿大產品，進而改變全球供應鏈格局。需追蹤協議細節公布、關稅調整範圍及實施時間，以評估對台灣相關產業的競爭壓力。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-14T00:58:49.403780+00:00",
+      "source_url": "https://money.udn.com/money/story/5599/9937889",
+      "confidence": "中"
+    },
+    {
+      "article_ids": [
+        "91a5f3b69db1f36daa12"
+      ],
+      "title": "台美關稅談判 提升台灣供應鏈地位 鄭麗君：2025到2028年美對台採購投資逾15兆",
+      "summary": "行政院副院長鄭麗君在接受本報專訪時指出，台美關稅談判將翻轉美國關稅危機，提升台灣在全球供應鏈的地位。她提到，美國近年對台採購與投資約4600億美元（約15.1兆台幣），並預估2025至2028年間美商對台採購約4000億美元，投資額約600億美元，涵蓋半導體、金融、電商、軟體與雲端服務等產業。鄭麗君亦強調，台積電在台設廠數仍高於海外總和，顯示台灣對半導體產業的吸引力持續強勁。",
+      "observation": "此報導主要說明台美關稅談判對台灣供應鏈的正面影響，並提供美國對台採購與投資的數字。觀察重點應追蹤：1) 2025-2028年間美商對台採購與投資的實際執行情況；2) 台積電在台與海外設廠數量變化及其對台灣產業的影響；3) 相關產業（半導體、金融、電商等）是否因美商投資而加速發展。證據不足之處：報導未提供具體的訂單數量、產能或成本變化，僅以總額說明，故無法評估個別企業的具體業績。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-14T00:59:05.165567+00:00",
+      "source_url": "https://ec.ltn.com.tw/article/paper/1782164",
+      "confidence": "中"
     }
   ]
 }

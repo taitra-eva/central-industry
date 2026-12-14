@@ -18,12 +18,16 @@
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "政策與貿易措施",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "白宮：越南將取消多項美農工產品關稅 預計G20場邊簽協議\n（中央社華盛頓13日綜合外電報導）美國貿易代表葛里爾今天宣布，根據一項美國與越南預計在20國集團（G20）峰會場邊簽署的協議，越南將取消對美國多項工業與農產品的關稅。\n葛里爾（Jamieson Greer）告訴福斯新聞（Fox News）：「越南對美國工業產品課徵的關稅將全部降至零，對農產品也將幾乎全部降為零關稅。」\n他表示，這項協議將為美國創造「一個龐大的新市場」，但並未具體說明華府將做出哪些讓步作為回報。\n美國總統川普（Donald",
       "publisher_excerpt": "（中央社華盛頓13日綜合外電報導）美國貿易代表葛里爾今天宣布，根據一項美國與越南預計在20國集團（G20）峰會場邊簽署的協議，越南將取消對美國多項工業與農產品的關稅。",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-14T00:58:23.916144+00:00",
+      "body_length": 327,
+      "summary_zh": "（中央社華盛頓13日綜合外電報導）美國貿易代表葛里爾今天宣布，根據一項美國與越南預計在20國集團（G20）峰會場邊簽署的協議，越南將取消對美國多項工業與農產品的關稅。\n\n葛里爾（Jamieson Greer）告訴福斯新聞（Fox News）：「越南對美國工業產品課徵的關稅將全部降至零，對農產品也將幾乎全部降為零關稅。」\n\n美國總統川普（Donald Trump）預計明天在佛羅里達州多羅（Doral）主持G20峰會期間簽署這項協議。越南並非G20成員國，但受邀出席本次峰會。（編譯：洪培英）1151214",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "8007aa88b31ebe2055ee",
@@ -34,13 +38,20 @@
       "date_precision": "itis_index_date_not_original_pubdate",
       "discovered_at": "2026-12-14T00:24:24.737535+00:00",
       "industries": [
-        "總體情勢"
+        "機械與金屬加工"
       ],
       "region": "台灣",
       "topic": "政策與貿易措施",
-      "access_status": "not_verified",
+      "access_status": "readable",
       "discovery_source": "ITIS 每日重點新聞",
-      "tags": []
+      "tags": [],
+      "read_checked_at": "2026-12-14T00:58:24.686117+00:00",
+      "source_url": "https://money.udn.com/money/story/5599/9937889",
+      "body_length": 559,
+      "excerpt": "本文共437字\n                            經濟日報 國際中心／綜合外電\n                        \n加拿大總理卡尼（Mark Carney）與印度總理莫迪（Narendra",
+      "summary_zh": "加拿大總理卡尼（Mark Carney）與印度總理莫迪（Narendra Modi）12日宣布，已達成範圍廣泛的貿易協議，將調降或取消超過95%貿易項目的關稅，這也是加拿大推動降低對美國經濟依賴的一環。\n\n卡尼12日接待來訪的莫迪時表示，這項「經濟夥伴協議」將「調降或取消」超過95%貿易項目的關稅，加國的鉀肥和農業設備將零關稅進入印度市場。\n\n加拿大與印度去年的商品與服務雙邊貿易額達到303億加幣，兩國已承諾努力在2030年前提高雙邊貿易額至700億加幣，較目前規模增加一倍以上。\n\n這場氣氛融洽的會晤，發生在兩國外交關係破裂之後。2023年，錫克教分離主義人士尼賈爾（Hardeep Singh Nijjar）在溫哥華附近遭殺害，加拿大指控莫迪政府與這起命案有關。",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "91a5f3b69db1f36daa12",
@@ -51,13 +62,20 @@
       "date_precision": "itis_index_date_not_original_pubdate",
       "discovered_at": "2026-12-14T00:24:24.737535+00:00",
       "industries": [
-        "總體情勢"
+        "機械與金屬加工"
       ],
       "region": "台灣",
       "topic": "政策與貿易措施",
-      "access_status": "not_verified",
+      "access_status": "readable",
       "discovery_source": "ITIS 每日重點新聞",
-      "tags": []
+      "tags": [],
+      "read_checked_at": "2026-12-14T00:58:25.103831+00:00",
+      "source_url": "https://ec.ltn.com.tw/article/paper/1782164",
+      "body_length": 779,
+      "excerpt": "行政院副院長鄭麗君接受本報專訪強調，台美關稅談判翻轉美國關稅危機，提升台灣在全球供應鏈地位，美國近年對台採購與投資約4600億美元。（記者羅沛德攝）\n〔記者鍾麗華／台北報導〕美國上月底公布三〇一調查，台灣稅率為最高十五％不疊加。行政院副院長鄭麗君接受本報專訪強調，台美關稅談判翻轉美國關稅危機，提升台灣在全球供應鏈地位，不僅台灣持續對美投資與採購，美國近年也對台採購與投資約四六〇〇億美元（約十五．一兆台幣）；而台積電雖赴美投資，但在台設廠數仍高於海外總和。\n美商看好台灣",
+      "summary_zh": "行政院副院長鄭麗君接受本報專訪強調，台美關稅談判翻轉美國關稅危機，提升台灣在全球供應鏈地位，美國近年對台採購與投資約4600億美元。（記者羅沛德攝）\n\n〔記者鍾麗華／台北報導〕美國上月底公布三〇一調查，台灣稅率為最高十五％不疊加。行政院副院長鄭麗君接受本報專訪強調，台美關稅談判翻轉美國關稅危機，提升台灣在全球供應鏈地位，不僅台灣持續對美投資與採購，美國近年也對台採購與投資約四六〇〇億美元（約十五．一兆台幣）；而台積電雖赴美投資，但在台設廠數仍高於海外總和。\n\n鄭麗君表示，台美關稅等同回到今年初雙方簽署的「台美投資合作備忘錄（MOU）」及「台美對等貿易協定（ART）」，反映談判結果。而MOU載明台美促進雙向投資，確立雙方為高科技戰略夥伴，美企於二〇二五到二〇二八年對台採購約四千億美元，近兩、三年也增加投資約六百億美元，涵蓋半導體、金融、電商、軟體、雲端服務等產業，顯示美商看好台灣整體產業發展前景。\n\n至於台積電四日舉行美國亞利桑那州第五座晶圓廠動土典禮，德州廠十日也舉行建廠公聽會，擬再投資二二六億美元；鄭麗君強調，台積電在台設廠數，高於海外總和，擴大全球布局的同時，對台灣的投資並未減少。\n\n台積電十月法說會提出未來幾年規劃在台興建十三座先進製程及先進封裝廠，鄭麗君說，行政院持續協調土地、水電需求，「我們整備可供台積電設廠的廠數，比這個（台積電法說會的數據）還要多」。至於台積電創辦人張",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "7908133aba83815256d4",
@@ -2089,7 +2107,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-13T01:07:11.506585+00:00",
+      "read_checked_at": "2026-12-14T00:58:25.643595+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2112,7 +2130,7 @@
       "excerpt": "",
       "publisher_excerpt": "華新麗華（1605）說航太領域供不應求，規劃在英國擴產，原因是什麼，大家都很好奇。據悉，其中一個關鍵是，下游航太客戶需求強，現有產線做不夠。後續華新在各創新領域的利基，才是投資人最關注的地方，有哪些看點？",
       "publisher_excerpt_source": "official_rss",
-      "read_checked_at": "2026-12-13T01:07:12.219051+00:00",
+      "read_checked_at": "2026-12-14T00:58:26.399553+00:00",
       "read_reason": "Page retrieved but substantial article body not extracted",
       "ai_summary_status": "generated_unreviewed"
     },
@@ -2788,7 +2806,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-13T01:07:12.752527+00:00",
+      "read_checked_at": "2026-12-14T00:58:26.910120+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2807,7 +2825,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-13T01:07:13.256675+00:00",
+      "read_checked_at": "2026-12-14T00:58:27.423208+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2826,7 +2844,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-13T01:07:13.742280+00:00",
+      "read_checked_at": "2026-12-14T00:58:27.918353+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2845,7 +2863,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-13T01:07:14.288347+00:00",
+      "read_checked_at": "2026-12-14T00:58:28.412770+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -3261,7 +3279,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-13T01:07:14.745270+00:00",
+      "read_checked_at": "2026-12-14T00:58:28.866214+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -3280,7 +3298,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-13T01:07:15.231813+00:00",
+      "read_checked_at": "2026-12-14T00:58:29.358531+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -3619,7 +3637,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-13T01:07:15.770804+00:00",
+      "read_checked_at": "2026-12-14T00:58:29.851886+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
