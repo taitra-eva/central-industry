@@ -1,9 +1,64 @@
 {
-  "updated_at": "2026-12-13T00:32:46.885187+00:00",
+  "updated_at": "2026-12-14T00:24:58.499005+00:00",
   "status": "ok",
   "sources_checked": 24,
   "sources_successful": 24,
   "items": [
+    {
+      "id": "364741ac76febcd49411",
+      "title": "白宮：越南將取消多項美農工產品關稅　預計G20場邊簽協議",
+      "url": "https://www.cna.com.tw/news/aopl/202612140005.aspx",
+      "source_url": "https://www.cna.com.tw/news/aopl/202612140005.aspx",
+      "source": "中央社 CNA",
+      "published_at": "2026-12-13T20:48:49+00:00",
+      "discovered_at": "2026-12-14T00:23:56.189062+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "政策與貿易措施",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "（中央社華盛頓13日綜合外電報導）美國貿易代表葛里爾今天宣布，根據一項美國與越南預計在20國集團（G20）峰會場邊簽署的協議，越南將取消對美國多項工業與農產品的關稅。",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "8007aa88b31ebe2055ee",
+      "title": "加拿大、印度貿易協議達陣 取消95%關稅",
+      "url": "https://money.udn.com/money/story/5599/9937889",
+      "source": "經濟日報",
+      "published_at": "2026-12-13T16:00:00+00:00",
+      "date_precision": "itis_index_date_not_original_pubdate",
+      "discovered_at": "2026-12-14T00:24:24.737535+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "region": "台灣",
+      "topic": "政策與貿易措施",
+      "access_status": "not_verified",
+      "discovery_source": "ITIS 每日重點新聞",
+      "tags": []
+    },
+    {
+      "id": "91a5f3b69db1f36daa12",
+      "title": "台美關稅談判 提升台灣供應鏈地位 鄭麗君：2025到2028年美對台採購投資逾15兆",
+      "url": "https://ec.ltn.com.tw/article/paper/1782164",
+      "source": "ec.ltn.com.tw",
+      "published_at": "2026-12-13T16:00:00+00:00",
+      "date_precision": "itis_index_date_not_original_pubdate",
+      "discovered_at": "2026-12-14T00:24:24.737535+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "region": "台灣",
+      "topic": "政策與貿易措施",
+      "access_status": "not_verified",
+      "discovery_source": "ITIS 每日重點新聞",
+      "tags": []
+    },
     {
       "id": "7908133aba83815256d4",
       "title": "今年來31度凍漲、6度緩漲！中油：下周汽、柴油價格不調整",
@@ -69,7 +124,8 @@
       "published_at": "2026-12-12T10:14:16+00:00",
       "discovered_at": "2026-12-13T00:31:51.884979+00:00",
       "industries": [
-        "機械與金屬加工"
+        "機械與金屬加工",
+        "總體情勢"
       ],
       "tags": [],
       "priority": "international",
@@ -94,7 +150,8 @@
       "published_at": "2026-12-12T09:21:33+00:00",
       "discovered_at": "2026-12-13T00:31:51.884979+00:00",
       "industries": [
-        "汽配"
+        "汽配",
+        "總體情勢"
       ],
       "tags": [],
       "priority": "international",
