@@ -18,12 +18,16 @@
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "國際情勢與能源",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "荷莫茲海峽供應風險加劇 國際油價交投清淡小升\n（中央社紐約14日綜合外電報導）荷莫茲海峽（Strait of Hormuz）持續發生船隻遇襲事件，加深市場對預期供應過剩規模的不確定性，但適逢年底前交投清淡，國際油價今天小幅走高。\n紐約商品交易所西德州中級原油2027年1月交割價小漲32美分或0.41%，來到每桶77.52美元。\n倫敦北海布倫特原油2027年2月交割價小升1美分或0.01%，來到每桶84.78美元。（編譯：陳彥鈞）1151215\n本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意上述規範。\n Your browser does not appear to",
       "publisher_excerpt": "（中央社紐約14日綜合外電報導）荷莫茲海峽（Strait of Hormuz）持續發生船隻遇襲事件，加深市場對預期供應過剩規模的不確定性，但適逢年底前交投清淡，國際油價今天小幅走高。",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-15T01:01:30.321007+00:00",
+      "body_length": 452,
+      "summary_zh": "（中央社紐約14日綜合外電報導）荷莫茲海峽（Strait of Hormuz）持續發生船隻遇襲事件，加深市場對預期供應過剩規模的不確定性，但適逢年底前交投清淡，國際油價今天小幅走高。\n\n倫敦北海布倫特原油2027年2月交割價小升1美分或0.01%，來到每桶84.78美元。（編譯：陳彥鈞）1151215\n\n本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意上述規範。\n\nYour browser does not appear to support Traditional Chinese. Would you like to go to CNA’s English website, “Focus Taiwan”?",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "1b655161ca2a4cdea2a0",
@@ -34,17 +38,27 @@
       "published_at": "2026-12-14T20:21:23+00:00",
       "discovered_at": "2026-12-15T00:38:47.986522+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "歐洲",
       "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "By Frank Tanner, VP of robotics and computer vision at Innodata\nMy colleague Skyler dons a reflective suit and wields a PVC pipe like a lightsaber. Vicon cameras track every twist of his wrist and bend of his fingers. Near-instantaneously, the software turns him into a digital twin moving in perfect synchronization",
       "publisher_excerpt": "By Frank Tanner, VP of robotics and computer vision at Innodata My colleague Skyler dons a reflective suit and wields a PVC pipe like a lightsaber. Vicon cameras track every twist of his wrist and bend of his fingers. Near-instantaneously, the software turns him into a digital twin moving in perfect synchronization across my screen. […]",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-15T01:01:42.156731+00:00",
+      "body_length": 6353,
+      "title_zh": "人類的手為何不需要像人類的手?",
+      "translation_method": "argos_offline_machine_translation",
+      "excerpt_translation_zh": "由弗蘭克·坦納(Frank Tanner)編劇,在Innodata的機器人和計算機視覺VP\n我的同事斯凱勒穿反光西裝 像燈塔一樣操控PVC管子 維肯攝像頭追蹤他手腕的每個曲折和手指的彎曲. 幾乎一瞬間,軟體就把他變成一個 完全同步的數碼雙胞胎",
+      "excerpt_translation_status": "machine_translation_of_source_excerpt",
+      "summary_zh": "由弗蘭克·坦納(Frank Tanner)編劇,在Innodata的機器人和計算機視覺VP\n\n我的同事斯凱勒穿反光西裝 像燈塔一樣操控PVC管子 維肯攝像頭追蹤他手腕的每個曲折和手指的彎曲. 幾乎一瞬間,軟體就把他變成了一個數字雙胞胎, 在我的螢幕上完全同步。\n\n我們捕捉到這些高效能的3D運動, 當我們的團隊將這些資料轉移到一個物理機器人上, 我們的目標是在程式上重新將(AKA remap) 人類運動定位到機器人擁有的任何形式因素上。 製造商們越來越一致地開發我們的機械二重身:雙人形,有5個手指和27度的自由度(DoF),它描述了一隻手可以移動的獨立方式的數量.\n\n但從訓練的角度看,人造人操縱者(AKA的手)完全沒有理由要像Skyler那樣。 事實上,透過不受人性限制的機器人設計, 我相信我們能夠建造更持久、更經濟的人體。\n\n人類層面的節奏迫使機器人消耗的培訓資料比大多數家務需要的要多\n\n風險資本基金已經投入數十億 假設機器人應該複製人體。 特別是家用人造物的設計 是為了讓我們熟悉 我們自己創造的\n\n我對家用機器人是否真的需要 與我們的解剖學相匹配有不同的看法 在過去幾個月裡,我重新繪製了 3D 運動, 跨越了廣泛的浮雕。 人造物需要吃大量令人難以置信的高質量資料來學習如何摺疊洗衣. 它攝入的所有資料都必須被創造出來(理想的,在現實世界中),進行清理,並裝入模擬環境,可以重新瞄準不同的形態因子.",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "e69870d5892c3c68fb17",
@@ -62,10 +76,19 @@
       "region": "歐洲",
       "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "Given a hypothetical choice between moving into a care home and remaining at home with a humanoid robot, 19 of 27 older adults participating in a session at the University of Valencia chose the robot-assisted option.\nThe findings come from a citizen science project led by essayist Hugo Alder, which explores how people",
       "publisher_excerpt": "Given a hypothetical choice between moving into a care home and remaining at home with a humanoid robot, 19 of 27 older adults participating in a session at the University of Valencia chose the robot-assisted option. The findings come from a citizen science project led by essayist Hugo Alder, which explores how people might respond […]",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-15T01:01:42.720679+00:00",
+      "body_length": 3364,
+      "title_zh": "老年人會歡迎人造機器人來他們家嗎?",
+      "translation_method": "argos_offline_machine_translation",
+      "excerpt_translation_zh": "考慮到搬進護理院和留在家中與人造機器人在一起的假設選擇,參加巴倫西亞大學課程的27名老年人中有19人選擇了機器人輔助選項。\n這些發現來自一個公民科學專案, 由散文家雨果·奧爾德領導,",
+      "excerpt_translation_status": "machine_translation_of_source_excerpt",
+      "summary_zh": "考慮到搬進護理院和留在家中與人造機器人在一起的假設選擇,參加巴倫西亞大學課程的27名老年人中有19人選擇了機器人輔助選項。\n\n研究結果來自散文家雨果·奧爾德(Hugo Alder)領導的公民科學專案,該專案探討了人們如何在日常生活中應對人造機器人.\n\n培訓班於2026年11月25日舉行,有來自瑙格蘭成人教育方案的27名老年學生和12名精神病學碩士生參加。 12名碩士生中有6名也選擇與機器人留在家中.\n\nAlder說,會議是在BestAGING研究小組的Gener-Acciones專案範圍內舉行的,社會心理學講師Sacramento Pinazo-Hernandis博士是該大學心理學和語音治療學院的講師。\n\n假想的機器人被描述為保持房屋清潔,提供陪伴,提醒居民服用藥物和測量血壓. 3名年長的參與者選擇了護理之家,5名未被確定.\n\n被問及他們是否理解他們的孩子給機器人分配了越來越多的任務,比如購物和陪他們去醫療預約,27個老年人中有18人答應了,而12個碩士生中有4人同意了。\n\n15位年長的與會者表示,他們將與人造機器人分享孫子的照顧,而16位與會者則表示,如果得到良好的照顧,他們會在夜間接受在護理之家的機器人協助.\n\n接受實際援助不一定包括感情關係。 被問及人造機器人能否取代生活中重要人物,6位老參與者表示是,12位表示否,9位未確定. 在碩士生中,有3人說有,9人說有.",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "cf35af7925421927bfe5",
@@ -76,17 +99,27 @@
       "published_at": "2026-12-14T20:10:32+00:00",
       "discovered_at": "2026-12-15T00:38:47.986522+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "歐洲",
       "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "SanDisk predicts that automakers could become more prominent in robotics by the end of 2027, as artificial intelligence reshapes vehicle software and computing needs, according to Russell Ruben, the company’s director of technical segment marketing.\nRuben’s outlook links three developments: vehicles that use AI to",
       "publisher_excerpt": "SanDisk predicts that automakers could become more prominent in robotics by the end of 2027, as artificial intelligence reshapes vehicle software and computing needs, according to Russell Ruben, the company’s director of technical segment marketing. Ruben’s outlook links three developments: vehicles that use AI to respond to unfamiliar situations, more demanding edge computing architectures, and […]",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-15T01:01:43.289844+00:00",
+      "body_length": 3700,
+      "title_zh": "SanDisk認為汽車製造器會隨著AI改變車輛計算而擴充套件成機器人",
+      "translation_method": "argos_offline_machine_translation",
+      "excerpt_translation_zh": "SanDisk預測到2027年底,隨著人工智慧重塑車輛軟體和計算需要,汽車製造商可以在機器人領域更加突出,據該公司技術部門營銷總監Russell Ruben稱.\nRuben的展望將三種發展聯絡起來:使用AI的車輛",
+      "excerpt_translation_status": "machine_translation_of_source_excerpt",
+      "summary_zh": "SanDisk預測到2027年底,隨著人工智慧重塑車輛軟體和計算需要,汽車製造商可以在機器人領域更加突出,據該公司技術部門營銷總監Russell Ruben稱.\n\n魯本的展望將三種發展聯絡起來:使用AI應對不熟悉情況、要求更高的邊緣計算架構以及汽車公司將其感知和決策能力引入機器人。\n\n在所謂的AI定義的車輛上,魯本表示技術可以超越所寫的軟體的限度來處理一套固定的情景:\n\n\" 就汽車技術取得的所有進展而言,今天的軟體界定車輛仍然面臨一個根本的挑戰:它們只能對各種情況作出反應,其軟體已被程式設計處理。 當出乎意料的事情發生時,這種限制會造成嚴重的問題。 AI定義的車輛可以開始改寫這些規則.\n\n車輛不完全依賴預先確定的指示,而是可以越來越多地利用大赦國際解釋不熟悉的情況,評估可能的反應,並實時作出決定。 對於一個往往習慣於冗長的開發週期和精心控制的軟體更新的行業來說,這可能是一個重大的突破。”\n\nRuben還預計裝置中的AI會增長,以提出系統如何儲存,訪問和處理資料的問題. 他說:\n\n“將AI帶入日常裝置的競賽正在形成一個新的工程挑戰。 將情報新增到一個裝置上是一回事,但確保它能夠儲存、獲取和處理實時作出決定所需的資料則是另一回事。”",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "97593dbcadd613aba104",
@@ -101,9 +134,16 @@
       ],
       "region": "台灣",
       "topic": "政策與貿易措施",
-      "access_status": "not_verified",
+      "access_status": "readable",
       "discovery_source": "ITIS 每日重點新聞",
-      "tags": []
+      "tags": [],
+      "read_checked_at": "2026-12-15T01:01:31.338256+00:00",
+      "source_url": "https://money.udn.com/money/story/5599/9940266",
+      "body_length": 1009,
+      "excerpt": "本文共950字\n美國總統川普今天在20國集團（G20）峰會力讚自己的關稅政策，隨後發言的中國國家主席習近平則強調，保護主義保護不出新產業、新就業，處理貿易失衡的正確做法不是限制貿易往來，而是擴大合作。\n美國今年擔任G20輪值主席國，川普（DonaldTrump）今、明兩天在佛羅里達州多羅（Doral）主持G20峰會。他在開場致詞表示，會中將討論貿易、戰爭及和平等多項議題，還將美國經濟實力歸功於「關稅和其它事項」。\n川普重返白宮以來關稅措施不斷，盼藉以改善美國貿易逆差問題並促使製造業回流。\n他今天表示，「關稅正在嘉惠企業，因為只要在美國設廠，就不會被課徵關稅」，還提到自己近期出席台積電在亞利桑那州擴廠動土典禮，並形容台積電董事長暨總裁",
+      "summary_zh": "美國總統川普今天在20國集團（G20）峰會力讚自己的關稅政策，隨後發言的中國國家主席習近平則強調，保護主義保護不出新產業、新就業，處理貿易失衡的正確做法不是限制貿易往來，而是擴大合作。\n\n美國今年擔任G20輪值主席國，川普（DonaldTrump）今、明兩天在佛羅里達州多羅（Doral）主持G20峰會。他在開場致詞表示，會中將討論貿易、戰爭及和平等多項議題，還將美國經濟實力歸功於「關稅和其它事項」。\n\n他今天表示，「關稅正在嘉惠企業，因為只要在美國設廠，就不會被課徵關稅」，還提到自己近期出席台積電在亞利桑那州擴廠動土典禮，並形容台積電董事長暨總裁魏哲家是「了不起的人物」，台積電在當地的投資將是美國有史以來規模最大的製造業投資。\n\n川普致詞結束後，各國與會領袖接續發言。根據會議直播的英文口譯，坐在川普右手邊的習近平表示，當前世界經濟面臨諸多挑戰，G20成員是國際及區域的重要力量，應該為世界經濟謀成長，改善各國人民福祉。\n\n習近平提出3大重點。第一，建立穩健強韌的全球成長基礎：在相互尊重經濟政策主權的基礎上，持續加強財政、貨幣、監管現代化等政策協調，必須防範、分散金融和新興技術領域的風險，讓科技創新賦能貿易與眾多產業，也需要共同維護全球產業及供應鏈「穩定暢通」。\n\n第二，營造開放包容的全球成長環境至關重要。習近平表示，保護主義保護不出新產業、新就業，也保護不出競爭力；自由無阻的貿易對健",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "a4d3fbc201d1ca365444",
@@ -118,9 +158,16 @@
       ],
       "region": "台灣",
       "topic": "產業動態",
-      "access_status": "not_verified",
+      "access_status": "readable",
       "discovery_source": "ITIS 每日重點新聞",
-      "tags": []
+      "tags": [],
+      "read_checked_at": "2026-12-15T01:01:32.026201+00:00",
+      "source_url": "https://udn.com/news/story/7252/9939792",
+      "body_length": 809,
+      "excerpt": "正達衝刺無人機 明年逐步交貨 營收挑戰百億元\n正達（3149）昨（14）日舉辦法說會，董事長許庭禎表示，受惠非紅供應鏈趨勢，旗下首批無人機整機已於本季交貨並貢獻營收。正達目前年營收約20多億元，隨明年高單價機種放量，法人估，正達2027年營收有望躍升數倍，挑戰百億元大關。\n針對市場關注的無人機布局，正達100%持股子公司正達戰術科技表示，苗栗銅鑼廠已建置五站單向一條龍產線，導入美國防管制認證的HP軍工級3D列印機台，首批整機於11月至12月交貨，並結合3D玻璃成形與衛星通訊技術，開發機身一體化玻璃適型天線，解決通訊干擾痛點。\n法人分析，正達主攻的Group 2與Group",
+      "summary_zh": "正達（3149）昨（14）日舉辦法說會，董事長許庭禎表示，受惠非紅供應鏈趨勢，旗下首批無人機整機已於本季交貨並貢獻營收。正達目前年營收約20多億元，隨明年高單價機種放量，法人估，正達2027年營收有望躍升數倍，挑戰百億元大關。\n\n針對市場關注的無人機布局，正達100%持股子公司正達戰術科技表示，苗栗銅鑼廠已建置五站單向一條龍產線，導入美國防管制認證的HP軍工級3D列印機台，首批整機於11月至12月交貨，並結合3D玻璃成形與衛星通訊技術，開發機身一體化玻璃適型天線，解決通訊干擾痛點。\n\n法人分析，正達主攻的Group 2與Group 3中大型軍用無人機，單價動輒新台幣數百萬元至上千萬元，即便出貨僅數百台，對營收貢獻已相當可觀，隨明年高單價機種逐步交貨，將成為營運躍升主要動能。\n\n正達指出，攜手美系軍工夥伴Aerkomm合資設立Lachesis Systems，近期再簽署中東十年期合作框架並自明年啟動，首階段涵蓋約旦、阿聯與阿曼，後續有望擴及沙烏地阿拉伯，台灣廠將生產半成品出口至美國及德國新廠組裝。\n\n除無人機外，正達表示，HBM與3D封裝擴產帶動鍵合與解鍵合設備需求，該製程精密度約100微米，正契合正達玻璃貼合與自製設備經驗。目前12吋晶圓級與面板級設備正與國內大廠驗證，雖尚待完成認證，但看好未來三至五年成長動能。\n\n至於先進光學玻璃業務，正達指出，MacBook觸控板玻璃隨客戶從高",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "1d54e8e98e67ce48a351",
@@ -135,9 +182,11 @@
       ],
       "region": "台灣",
       "topic": "產業動態",
-      "access_status": "not_verified",
+      "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
-      "tags": []
+      "tags": [],
+      "read_checked_at": "2026-12-15T01:01:32.658776+00:00",
+      "read_reason": "Article body is behind subscription/login"
     },
     {
       "id": "4a3d1564b562a48b1406",
@@ -152,9 +201,11 @@
       ],
       "region": "台灣",
       "topic": "產業動態",
-      "access_status": "not_verified",
+      "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
-      "tags": []
+      "tags": [],
+      "read_checked_at": "2026-12-15T01:01:33.169938+00:00",
+      "read_reason": "Article body is behind subscription/login"
     },
     {
       "id": "b4c643b7fe8049553ba5",
@@ -169,9 +220,11 @@
       ],
       "region": "台灣",
       "topic": "政策與貿易措施",
-      "access_status": "not_verified",
+      "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
-      "tags": []
+      "tags": [],
+      "read_checked_at": "2026-12-15T01:01:33.665532+00:00",
+      "read_reason": "Article body is behind subscription/login"
     },
     {
       "id": "d22c8929cf5996812a1b",
@@ -187,12 +240,16 @@
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "國防部再度釋出無人機採購大單，今（14）日公開招標文件，由軍備局洽辦的「沉浸式無人機等5項」採購案，擬斥資321億9,381萬元，籌購沉浸式、投彈式、中程自殺式、小型自殺式及濱海監偵型等5型、共2,299套無人機系統，預計2027年1月15日開標。\n這次採購案包括將籌獲202套中程自殺式無人機，預算118億2,306萬元；293套小型自殺式無人機，預算61億905萬元；710套濱海監偵型無人機，預算60億8,470萬元；414套投彈式無人機，預算49億2,660萬元；680套沉浸式無人機，預算為32億5,040萬元。\n根據國防部招標文件，這項採購案採公開招標、最有利標方式辦理，5型無人機採分組報價、分組總價決標，各型無人機可由不同廠",
       "publisher_excerpt": "國防部再度釋出無人機採購大單，今（14）日公開招標文件，由軍備局洽辦的「沉浸式無人機等5項」採購案，擬斥資321億9,381萬元，籌購沉浸式、投彈式、中程自殺式、小型自殺式及濱海監偵型等5型、共2,299套無人機系統，預計2027年1月15日開標。 這次採購案包括將籌獲202套中程自殺式無人機，預算118億2,306萬元；293套小型自殺式無人機，預算61億905萬元；710套濱海監偵型無人機，",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-15T01:01:34.426220+00:00",
+      "body_length": 614,
+      "summary_zh": "國防部再度釋出無人機採購大單，今（14）日公開招標文件，由軍備局洽辦的「沉浸式無人機等5項」採購案，擬斥資321億9,381萬元，籌購沉浸式、投彈式、中程自殺式、小型自殺式及濱海監偵型等5型、共2,299套無人機系統，預計2027年1月15日開標。\n\n這次採購案包括將籌獲202套中程自殺式無人機，預算118億2,306萬元；293套小型自殺式無人機，預算61億905萬元；710套濱海監偵型無人機，預算60億8,470萬元；414套投彈式無人機，預算49億2,660萬元；680套沉浸式無人機，預算為32億5,040萬元。\n\n根據國防部招標文件，這項採購案採公開招標、最有利標方式辦理，5型無人機採分組報價、分組總價決標，各型無人機可由不同廠商得標，不必然由單一廠商拿下全案訂單。\n\n同一時間，海軍「智慧垂直起降型無人機」採購案，國防部規劃籌購280架無人機、140套導控系統與82輛運輸載具，採購預算約359.7億元，採最有利標決標，2027年預計先籌購110架、編列約137.6億元，投標截止日延至12月18日。市場傳出，多家有意投標廠商卡在非紅供應鏈的問題。\n\n國防部明訂，無人機採購涉及國家安全，禁止中國廠商、第三地區含中資成分廠商及在台中資廠商參與，分包廠商也適用相同限制。管制範圍不限於飛控、通訊、衛星定位晶片及模組、飛控軟體與地面控制軟體，全機零組件均不得使用中國製造或中國廠牌產品。",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "78598a18c64f0997d629",
@@ -203,38 +260,54 @@
       "published_at": "2026-12-14T00:00:00+00:00",
       "discovered_at": "2026-12-15T00:38:52.312061+00:00",
       "industries": [
-        "汽配"
+        "汽配",
+        "機械與金屬加工"
       ],
       "region": "北美",
       "priority": "international",
       "topic": "產業動態",
       "tags": [],
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "NEXUS Automotive International announced that the Aftermarket Auto Parts Alliance Inc. will join its organization effective Jan. 1, 2027. The Alliance’s decision to join NEXUS expands the organization’s presence in North America. NEXUS now represents more than 1,000 wholesale distributors across the region.\n“The",
       "publisher_excerpt": "",
       "publisher_excerpt_source": "",
-      "source_content_policy": ""
+      "source_content_policy": "",
+      "read_checked_at": "2026-12-15T01:01:43.653621+00:00",
+      "body_length": 2048,
+      "title_zh": "NEXUS 歡迎市場後汽車零部件聯盟",
+      "translation_method": "argos_offline_machine_translation",
+      "excerpt_translation_zh": "NEXUS Automotive International宣佈,Aftermarket Automotion Parts Alliance Inc.將於2027年1月1日起加入其組織. 該聯盟加入NEXUS的決定擴大了該組織在北美的存在. NEXUS目前代表著全區域1000多家批發商.\n“",
+      "excerpt_translation_status": "machine_translation_of_source_excerpt",
+      "summary_zh": "NEXUS Automotive International宣佈,Aftermarket Automotion Parts Alliance Inc.將於2027年1月1日起加入其組織. 該聯盟加入NEXUS的決定擴大了該組織在北美的存在. NEXUS目前代表著全區域1000多家批發商.\n\n聯盟主席兼執行長約翰·沃什比什(John C. Washbish)說,“我們期待我們今後在美洲繼續努力。 ”\n\n這一夥伴關係將使北美各地的經銷商能夠獲得額外資源和更廣泛的分銷渠道。 這將幫助經銷商更有效地競爭,利用更多的採購量並改善類別管理。\n\n該夥伴關係還將支援發展一個大陸網路,為北美各地的汽車市場後期利益攸關方服務。 NEXUS首次將本區域的獨立分銷網路聚集在一個全球社群內。 這將綜合這些網路的規模、專門知識和創業優勢。\n\n“我們建立全球網路,將各區域的既定分銷小組聚集在一起。 加入NEXUS的聯盟是這一戰略的一大步驟:它加強了我們在北美的存在,推動了我們為獨立的汽車後銷建立一個共同平臺的雄心。",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "305e4c90ba213b80f9bb",
       "title": "照護機器人走向自主協作 長聯整合感測與邊緣運算搶攻高齡商機",
       "url": "https://www.ctimes.com.tw/照護機器人/感測器/邊緣運算/長聯/26121417534H.shtml",
-      "source_url": "https://www.ctimes.com.tw/照護機器人/感測器/邊緣運算/長聯/26121417534H.shtml",
+      "source_url": "https://www.ctimes.com.tw/%E7%85%A7%E8%AD%B7%E6%A9%9F%E5%99%A8%E4%BA%BA/%E6%84%9F%E6%B8%AC%E5%99%A8/%E9%82%8A%E7%B7%A3%E9%81%8B%E7%AE%97/%E9%95%B7%E8%81%AF/26121417534H.shtml",
       "source": "CTIMES",
       "published_at": "2026-12-14T00:00:00+00:00",
       "discovered_at": "2026-12-15T00:38:52.312061+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "region": "台灣",
       "priority": "taiwan",
       "topic": "產業動態",
       "tags": [],
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "面對高齡化、護理人力短缺及在宅醫療需求增加，智慧照護機器人正由醫療院所內的物流與輔助服務，朝向自主協作及居家健康管理領域發展。長聯科技日前於台灣醫療科技展展示三款愛寶智慧照護機器人，涵蓋生成式AI、代理式AI及居家照護應用，其第一代院內機器人已於2026年上市，全台累計導入約80台。\n| 長聯科技的三款愛寶機器人技術涵蓋生成式AI、代理式AI及居家照護應用能夠深化智慧照護，將醫療院所內的輔助服務延伸至居家領域。(示意圖) |",
       "publisher_excerpt": "",
       "publisher_excerpt_source": "",
-      "source_content_policy": ""
+      "source_content_policy": "",
+      "read_checked_at": "2026-12-15T01:01:36.198818+00:00",
+      "body_length": 845,
+      "summary_zh": "面對高齡化、護理人力短缺及在宅醫療需求增加，智慧照護機器人正由醫療院所內的物流與輔助服務，朝向自主協作及居家健康管理領域發展。長聯科技日前於台灣醫療科技展展示三款愛寶智慧照護機器人，涵蓋生成式AI、代理式AI及居家照護應用，其第一代院內機器人已於2026年上市，全台累計導入約80台。\n\n| 長聯科技的三款愛寶機器人技術涵蓋生成式AI、代理式AI及居家照護應用能夠深化智慧照護，將醫療院所內的輔助服務延伸至居家領域。(示意圖) |\n\n長聯科技結合醫療人工智慧、精密機械及資訊安全等跨領域產業資源，採取以醫療AI軟體平台為核心、硬體可彈性配置的產品策略，降低不同照護場域的系統整合門檻。\n\n第一代生成式AI照護機器人愛寶（EirBot），主要支援院內物資配送、病房導引、衛教互動及護理資訊紀錄；新一代代理式AI愛寶則增加自主跟隨、環境互動、生理量測及異常辨識能力，提升臨床場域的自主服務能力。居家型小愛寶著重健康提醒、日常陪伴及生理資訊管理，將照護服務延伸至家庭與銀髮住宅。\n\n根據長聯公布的醫學中心場域實證結果，愛寶可協助分擔30%至50%的非核心日常勞務，文書處理時間減少約30%，每班可增加2至3小時直接照護時間，展現智慧設備改善護理工作流程的潛力。\n\n另外，長聯導入逾2萬筆醫療照護資料進行模型開發，並且結合護理專業經驗優化醫療語意理解能力。院內系統採地端部署架構，兼顧即時資訊處理、醫療資料隱",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "6e2a8c2775928118ac39",
@@ -251,11 +324,20 @@
       "priority": "international",
       "topic": "產業動態",
       "tags": [],
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "Babcox Media and SmarterX partnered to bring the industry a special educational webinar featuring AI expert Paul Roetzer: The State of AI for the Automotive Aftermarket: 5 Things Every Leader Needs to Know.\nMissed the live event? Watch the presentation on demand.\nThe new building will include more than 30,000 square",
       "publisher_excerpt": "Now available On Demand, this special educational webinar features AI expert Paul Roetzer. December 14, 2026",
       "publisher_excerpt_source": "publisher_news_listing",
-      "source_content_policy": ""
+      "source_content_policy": "",
+      "read_checked_at": "2026-12-15T01:01:43.940435+00:00",
+      "body_length": 1872,
+      "title_zh": "汽車後銷會大赦國際",
+      "translation_method": "argos_offline_machine_translation",
+      "excerpt_translation_zh": "Babcox Media and SmarterX合作為業界帶來一個特殊的教育網點,由AI專家Paul Roetzer主演: AI的汽車後銷狀態:每個領袖都需要知道5件事.\n錯過了現場直播? 按要求看節目\n新大樓將包括30 000多平方",
+      "excerpt_translation_status": "machine_translation_of_source_excerpt",
+      "summary_zh": "Babcox Media and SmarterX合作為業界帶來一個特殊的教育網點,由AI專家Paul Roetzer主演: AI的汽車後銷狀態:每個領袖都需要知道5件事.\n\n錯過了現場直播? 按要求看節目\n\n新大樓將包括30 000多平方英尺的成品空間,並將作為RevHD新的公司總部、主要辦公室和培訓地點。\n\n賈夫 懷特是\"反攻者\"的總編輯. 他在TV News擔任製片人長達20年的職業生涯中加入了巴布科克斯. 您可以在[電子郵件保護]與他聯絡\n\nRevHD是重型輪端解決方案的提供商,宣佈在田納西州富蘭克林的新總部破土動工. 公司希望2027年末或2028年初開始使用該設施.\n\n\"鑑於我們最近的空前增長,我們需要一個更大的倉庫和生產設施,\"RevHD的創始人Brian Beathard說. \"我們的公司在威廉森縣有很強的根基,我們希望隨著我們的成長,繼續在該地區投資. 我們在富蘭克林選擇的網站 是我們最好的世界。\"\n\n義大利帕維亞省的新設施加強了Clarios的市場後期供應網路和該區域汽車市場後期客戶的可擴充套件物流能力。\n\n為市場後期專業人員舉辦的活動包括執行主旨演講、擴大學習、跨行業合作、商業解決方案、聯網等等。",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "364741ac76febcd49411",
@@ -2362,7 +2444,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-14T00:58:25.643595+00:00",
+      "read_checked_at": "2026-12-15T01:01:36.728564+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2385,7 +2467,7 @@
       "excerpt": "",
       "publisher_excerpt": "華新麗華（1605）說航太領域供不應求，規劃在英國擴產，原因是什麼，大家都很好奇。據悉，其中一個關鍵是，下游航太客戶需求強，現有產線做不夠。後續華新在各創新領域的利基，才是投資人最關注的地方，有哪些看點？",
       "publisher_excerpt_source": "official_rss",
-      "read_checked_at": "2026-12-14T00:58:26.399553+00:00",
+      "read_checked_at": "2026-12-15T01:01:37.372619+00:00",
       "read_reason": "Page retrieved but substantial article body not extracted",
       "ai_summary_status": "generated_unreviewed"
     },
@@ -3061,7 +3143,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-14T00:58:26.910120+00:00",
+      "read_checked_at": "2026-12-15T01:01:37.917279+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -3080,7 +3162,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-14T00:58:27.423208+00:00",
+      "read_checked_at": "2026-12-15T01:01:38.499840+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -3099,7 +3181,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-14T00:58:27.918353+00:00",
+      "read_checked_at": "2026-12-15T01:01:39.049710+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -3118,7 +3200,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-14T00:58:28.412770+00:00",
+      "read_checked_at": "2026-12-15T01:01:39.544279+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -3534,7 +3616,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-14T00:58:28.866214+00:00",
+      "read_checked_at": "2026-12-15T01:01:40.064193+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -3553,7 +3635,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-14T00:58:29.358531+00:00",
+      "read_checked_at": "2026-12-15T01:01:40.615043+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -3892,7 +3974,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-14T00:58:29.851886+00:00",
+      "read_checked_at": "2026-12-15T01:01:41.150301+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {

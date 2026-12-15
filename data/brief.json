@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-14T00:59:20.927669+00:00",
+  "generated_at": "2026-12-15T01:04:52.990364+00:00",
   "method": "rule_based_source_backed_grouping_no_generative_ai",
-  "articles_total": 233,
-  "readable_total": 204,
+  "articles_total": 246,
+  "readable_total": 214,
   "sectors": [
     {
       "name": "總體情勢",
-      "articles": 83,
-      "readable": 58
+      "articles": 88,
+      "readable": 62
     },
     {
       "name": "機械與金屬加工",
-      "articles": 100,
-      "readable": 99
+      "articles": 104,
+      "readable": 103
     },
     {
       "name": "自行車",
@@ -21,8 +21,8 @@
     },
     {
       "name": "汽配",
-      "articles": 21,
-      "readable": 21
+      "articles": 23,
+      "readable": 23
     },
     {
       "name": "手工具",
@@ -31,11 +31,97 @@
     },
     {
       "name": "無人載具及機器人",
-      "articles": 98,
-      "readable": 92
+      "articles": 106,
+      "readable": 98
     }
   ],
   "events": [
+    {
+      "id": "article-566e638ac28ade2d65ac",
+      "title": "荷莫茲海峽供應風險加劇　國際油價交投清淡小升",
+      "sector": "總體情勢",
+      "sectors": [
+        "總體情勢"
+      ],
+      "preview": "（中央社紐約14日綜合外電報導）荷莫茲海峽（Strait of Hormuz）持續發生船隻遇襲事件，加深市場對預期供應過剩規模的不確定性，但適逢年底前交投清淡，國際油價今天小幅走高。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "566e638ac28ade2d65ac"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-14T22:12:43+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-97593dbcadd613aba104",
+      "title": "川普G20演說力讚關稅政策 習近平稱處理貿易失衡應擴大合作",
+      "sector": "總體情勢",
+      "sectors": [
+        "總體情勢"
+      ],
+      "preview": "美國總統川普今天在20國集團（G20）峰會力讚自己的關稅政策，隨後發言的中國國家主席習近平則強調，保護主義保護不出新產業、新就業，處理貿易失衡的正確做法不是限制貿易往來，而是擴大合作。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "97593dbcadd613aba104"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-14T16:00:00+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-a4d3fbc201d1ca365444",
+      "title": "正達衝刺無人機 明年逐步交貨 營收挑戰百億元",
+      "sector": "無人載具及機器人",
+      "sectors": [
+        "無人載具及機器人"
+      ],
+      "preview": "正達（3149）昨（14）日舉辦法說會，董事長許庭禎表示，受惠非紅供應鏈趨勢，旗下首批無人機整機已於本季交貨並貢獻營收。正達目前年營收約20多億元，隨明年高單價機種放量，法人估，正達2027年營收有望躍升數倍，挑戰百億元大關。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "a4d3fbc201d1ca365444"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-14T16:00:00+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-d22c8929cf5996812a1b",
+      "title": "680億軍工大單招標！無人機業搶標 國防部招標文件明細全曝光",
+      "sector": "無人載具及機器人",
+      "sectors": [
+        "無人載具及機器人"
+      ],
+      "preview": "國防部再度釋出無人機採購大單，今（14）日公開招標文件，由軍備局洽辦的「沉浸式無人機等5項」採購案，擬斥資321億9,381萬元，籌購沉浸式、投彈式、中程自殺式、小型自殺式及濱海監偵型等5型、共2,299套無人機系統，預計2027年1月15日開標。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "d22c8929cf5996812a1b"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-14T13:11:36+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-305e4c90ba213b80f9bb",
+      "title": "照護機器人走向自主協作 長聯整合感測與邊緣運算搶攻高齡商機",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "面對高齡化、護理人力短缺及在宅醫療需求增加，智慧照護機器人正由醫療院所內的物流與輔助服務，朝向自主協作及居家健康管理領域發展。長聯科技日前於台灣醫療科技展展示三款愛寶智慧照護機器人，涵蓋生成式AI、代理式AI及居家照護應用，其第一代院內機器人已於2026年上市，全台累計導入約80台。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "305e4c90ba213b80f9bb"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-14T00:00:00+00:00",
+      "taiwan_focus": true
+    },
     {
       "id": "article-364741ac76febcd49411",
       "title": "白宮：越南將取消多項美農工產品關稅　預計G20場邊簽協議",
@@ -56,8 +142,9 @@
     {
       "id": "article-8007aa88b31ebe2055ee",
       "title": "加拿大、印度貿易協議達陣 取消95%關稅",
-      "sector": "機械與金屬加工",
+      "sector": "總體情勢",
       "sectors": [
+        "總體情勢",
         "機械與金屬加工"
       ],
       "preview": "加拿大總理卡尼（Mark Carney）與印度總理莫迪（Narendra Modi）12日宣布，已達成範圍廣泛的貿易協議，將調降或取消超過95%貿易項目的關稅，這也是加拿大推動降低對美國經濟依賴的一環。",
@@ -73,8 +160,9 @@
     {
       "id": "article-91a5f3b69db1f36daa12",
       "title": "台美關稅談判 提升台灣供應鏈地位 鄭麗君：2025到2028年美對台採購投資逾15兆",
-      "sector": "機械與金屬加工",
+      "sector": "總體情勢",
       "sectors": [
+        "總體情勢",
         "機械與金屬加工"
       ],
       "preview": "行政院副院長鄭麗君接受本報專訪強調，台美關稅談判翻轉美國關稅危機，提升台灣在全球供應鏈地位，美國近年對台採購與投資約4600億美元。（記者羅沛德攝） 〔記者鍾麗華／台北報導〕美國上月底公布三〇一調查，台灣稅率為最高十五％不疊加。",
@@ -2052,6 +2140,94 @@
       "source_count": 1,
       "latest_at": "2026-11-05T16:00:00+00:00",
       "taiwan_focus": true
+    },
+    {
+      "id": "article-1b655161ca2a4cdea2a0",
+      "title": "人類的手為何不需要像人類的手?",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "由弗蘭克·坦納(Frank Tanner)編劇,在Innodata的機器人和計算機視覺VP 我的同事斯凱勒穿反光西裝 像燈塔一樣操控PVC管子 維肯攝像頭追蹤他手腕的每個曲折和手指的彎曲. 幾乎一瞬間,軟體就把他變成了一個數字雙胞胎, 在我的螢幕上完全同步。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "1b655161ca2a4cdea2a0"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-14T20:21:23+00:00",
+      "taiwan_focus": false
+    },
+    {
+      "id": "article-e69870d5892c3c68fb17",
+      "title": "老年人會歡迎人造機器人來他們家嗎?",
+      "sector": "無人載具及機器人",
+      "sectors": [
+        "無人載具及機器人"
+      ],
+      "preview": "考慮到搬進護理院和留在家中與人造機器人在一起的假設選擇,參加巴倫西亞大學課程的27名老年人中有19人選擇了機器人輔助選項。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "e69870d5892c3c68fb17"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-14T20:18:41+00:00",
+      "taiwan_focus": false
+    },
+    {
+      "id": "article-cf35af7925421927bfe5",
+      "title": "SanDisk認為汽車製造器會隨著AI改變車輛計算而擴充套件成機器人",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "SanDisk預測到2027年底,隨著人工智慧重塑車輛軟體和計算需要,汽車製造商可以在機器人領域更加突出,據該公司技術部門營銷總監Russell Ruben稱. 魯本的展望將三種發展聯絡起來:使用AI應對不熟悉情況、要求更高的邊緣計算架構以及汽車公司將其感知和決策能力引入機器人。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "cf35af7925421927bfe5"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-14T20:10:32+00:00",
+      "taiwan_focus": false
+    },
+    {
+      "id": "article-78598a18c64f0997d629",
+      "title": "NEXUS 歡迎市場後汽車零部件聯盟",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "汽配"
+      ],
+      "preview": "NEXUS Automotive International宣佈,Aftermarket Automotion Parts Alliance Inc.將於2027年1月1日起加入其組織. 該聯盟加入NEXUS的決定擴大了該組織在北美的存在.",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "78598a18c64f0997d629"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-14T00:00:00+00:00",
+      "taiwan_focus": false
+    },
+    {
+      "id": "article-6e2a8c2775928118ac39",
+      "title": "汽車後銷會大赦國際",
+      "sector": "汽配",
+      "sectors": [
+        "汽配"
+      ],
+      "preview": "Babcox Media and SmarterX合作為業界帶來一個特殊的教育網點,由AI專家Paul Roetzer主演: AI的汽車後銷狀態:每個領袖都需要知道5件事. 錯過了現場直播? 按要求看節目 新大樓將包括30 000多平方英尺的成品空間,並將作為RevHD新的公司總部、主要辦公室和培訓地點。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "6e2a8c2775928118ac39"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-14T00:00:00+00:00",
+      "taiwan_focus": false
     },
     {
       "id": "article-6628247eff658ce64142",
