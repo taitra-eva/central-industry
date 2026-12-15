@@ -1,9 +1,262 @@
 {
-  "updated_at": "2026-12-14T00:24:58.499005+00:00",
+  "updated_at": "2026-12-15T00:39:47.911221+00:00",
   "status": "ok",
   "sources_checked": 24,
   "sources_successful": 24,
   "items": [
+    {
+      "id": "566e638ac28ade2d65ac",
+      "title": "荷莫茲海峽供應風險加劇　國際油價交投清淡小升",
+      "url": "https://www.cna.com.tw/news/afe/202612150010.aspx",
+      "source_url": "https://www.cna.com.tw/news/afe/202612150010.aspx",
+      "source": "中央社 CNA",
+      "published_at": "2026-12-14T22:12:43+00:00",
+      "discovered_at": "2026-12-15T00:38:47.986522+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "國際情勢與能源",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "（中央社紐約14日綜合外電報導）荷莫茲海峽（Strait of Hormuz）持續發生船隻遇襲事件，加深市場對預期供應過剩規模的不確定性，但適逢年底前交投清淡，國際油價今天小幅走高。",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "1b655161ca2a4cdea2a0",
+      "title": "Why humanoid hands don’t need to look like human hands",
+      "url": "https://roboticsandautomationnews.com/2026/12/14/why-humanoid-hands-dont-need-to-look-like-human-hands/108640/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/14/why-humanoid-hands-dont-need-to-look-like-human-hands/108640/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-14T20:21:23+00:00",
+      "discovered_at": "2026-12-15T00:38:47.986522+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "By Frank Tanner, VP of robotics and computer vision at Innodata My colleague Skyler dons a reflective suit and wields a PVC pipe like a lightsaber. Vicon cameras track every twist of his wrist and bend of his fingers. Near-instantaneously, the software turns him into a digital twin moving in perfect synchronization across my screen. […]",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "e69870d5892c3c68fb17",
+      "title": "Would older people welcome humanoid robots into their homes?",
+      "url": "https://roboticsandautomationnews.com/2026/12/14/would-older-people-welcome-humanoid-robots-into-their-homes/108639/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/14/would-older-people-welcome-humanoid-robots-into-their-homes/108639/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-14T20:18:41+00:00",
+      "discovered_at": "2026-12-15T00:38:47.986522+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "Given a hypothetical choice between moving into a care home and remaining at home with a humanoid robot, 19 of 27 older adults participating in a session at the University of Valencia chose the robot-assisted option. The findings come from a citizen science project led by essayist Hugo Alder, which explores how people might respond […]",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "cf35af7925421927bfe5",
+      "title": "SanDisk sees automakers expanding into robotics as AI changes vehicle computing",
+      "url": "https://roboticsandautomationnews.com/2026/12/14/sandisk-sees-automakers-expanding-into-robotics-as-ai-changes-vehicle-computing/108633/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/14/sandisk-sees-automakers-expanding-into-robotics-as-ai-changes-vehicle-computing/108633/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-14T20:10:32+00:00",
+      "discovered_at": "2026-12-15T00:38:47.986522+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "SanDisk predicts that automakers could become more prominent in robotics by the end of 2027, as artificial intelligence reshapes vehicle software and computing needs, according to Russell Ruben, the company’s director of technical segment marketing. Ruben’s outlook links three developments: vehicles that use AI to respond to unfamiliar situations, more demanding edge computing architectures, and […]",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "97593dbcadd613aba104",
+      "title": "川普G20演說力讚關稅政策 習近平稱處理貿易失衡應擴大合作",
+      "url": "https://money.udn.com/money/story/5599/9940266",
+      "source": "經濟日報",
+      "published_at": "2026-12-14T16:00:00+00:00",
+      "date_precision": "itis_index_date_not_original_pubdate",
+      "discovered_at": "2026-12-15T00:39:13.678736+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "region": "台灣",
+      "topic": "政策與貿易措施",
+      "access_status": "not_verified",
+      "discovery_source": "ITIS 每日重點新聞",
+      "tags": []
+    },
+    {
+      "id": "a4d3fbc201d1ca365444",
+      "title": "正達衝刺無人機 明年逐步交貨 營收挑戰百億元",
+      "url": "https://udn.com/news/story/7252/9939792",
+      "source": "聯合新聞網",
+      "published_at": "2026-12-14T16:00:00+00:00",
+      "date_precision": "itis_index_date_not_original_pubdate",
+      "discovered_at": "2026-12-15T00:39:13.678736+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "region": "台灣",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "discovery_source": "ITIS 每日重點新聞",
+      "tags": []
+    },
+    {
+      "id": "1d54e8e98e67ce48a351",
+      "title": "軍購無人機 三大百億單連發",
+      "url": "https://www.chinatimes.com/newspapers/20261215000218-260202?utm_source=iii_news&utm_medium=rss",
+      "source": "chinatimes.com（原刊別待確認）",
+      "published_at": "2026-12-14T16:00:00+00:00",
+      "date_precision": "itis_index_date_not_original_pubdate",
+      "discovered_at": "2026-12-15T00:39:13.678736+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "region": "台灣",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "discovery_source": "ITIS 每日重點新聞",
+      "tags": []
+    },
+    {
+      "id": "4a3d1564b562a48b1406",
+      "title": "紅色零件難避免 卡住360億無人機大標案",
+      "url": "https://www.chinatimes.com/newspapers/20261215000221-260202?utm_source=iii_news&utm_medium=rss",
+      "source": "chinatimes.com（原刊別待確認）",
+      "published_at": "2026-12-14T16:00:00+00:00",
+      "date_precision": "itis_index_date_not_original_pubdate",
+      "discovered_at": "2026-12-15T00:39:13.678736+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "region": "台灣",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "discovery_source": "ITIS 每日重點新聞",
+      "tags": []
+    },
+    {
+      "id": "b4c643b7fe8049553ba5",
+      "title": "英擬向陸電動車徵45％關稅",
+      "url": "https://www.chinatimes.com/newspapers/20261215000279-260203?utm_source=iii_news&utm_medium=rss",
+      "source": "chinatimes.com（原刊別待確認）",
+      "published_at": "2026-12-14T16:00:00+00:00",
+      "date_precision": "itis_index_date_not_original_pubdate",
+      "discovered_at": "2026-12-15T00:39:13.678736+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "region": "台灣",
+      "topic": "政策與貿易措施",
+      "access_status": "not_verified",
+      "discovery_source": "ITIS 每日重點新聞",
+      "tags": []
+    },
+    {
+      "id": "d22c8929cf5996812a1b",
+      "title": "680億軍工大單招標！無人機業搶標 國防部招標文件明細全曝光",
+      "url": "https://www.ctee.com.tw/news/20261214701133-430104",
+      "source_url": "https://www.ctee.com.tw/news/20261214701133-430104",
+      "source": "工商時報",
+      "published_at": "2026-12-14T13:11:36+00:00",
+      "discovered_at": "2026-12-15T00:38:47.986522+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "國防部再度釋出無人機採購大單，今（14）日公開招標文件，由軍備局洽辦的「沉浸式無人機等5項」採購案，擬斥資321億9,381萬元，籌購沉浸式、投彈式、中程自殺式、小型自殺式及濱海監偵型等5型、共2,299套無人機系統，預計2027年1月15日開標。 這次採購案包括將籌獲202套中程自殺式無人機，預算118億2,306萬元；293套小型自殺式無人機，預算61億905萬元；710套濱海監偵型無人機，",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "78598a18c64f0997d629",
+      "title": "NEXUS Welcomes Aftermarket Auto Parts Alliance",
+      "url": "https://www.aftermarketnews.com/nexus-aftermarket-auto-parts-alliance/",
+      "source_url": "https://www.aftermarketnews.com/nexus-aftermarket-auto-parts-alliance/",
+      "source": "AftermarketNews",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "discovered_at": "2026-12-15T00:38:52.312061+00:00",
+      "industries": [
+        "汽配"
+      ],
+      "region": "北美",
+      "priority": "international",
+      "topic": "產業動態",
+      "tags": [],
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "",
+      "publisher_excerpt_source": "",
+      "source_content_policy": ""
+    },
+    {
+      "id": "305e4c90ba213b80f9bb",
+      "title": "照護機器人走向自主協作 長聯整合感測與邊緣運算搶攻高齡商機",
+      "url": "https://www.ctimes.com.tw/照護機器人/感測器/邊緣運算/長聯/26121417534H.shtml",
+      "source_url": "https://www.ctimes.com.tw/照護機器人/感測器/邊緣運算/長聯/26121417534H.shtml",
+      "source": "CTIMES",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "discovered_at": "2026-12-15T00:38:52.312061+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "region": "台灣",
+      "priority": "taiwan",
+      "topic": "產業動態",
+      "tags": [],
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "",
+      "publisher_excerpt_source": "",
+      "source_content_policy": ""
+    },
+    {
+      "id": "6e2a8c2775928118ac39",
+      "title": "The State of AI for the Automotive Aftermarket",
+      "url": "https://www.aftermarketnews.com/the-state-of-ai-for-the-automotive-aftermarket/",
+      "source_url": "https://www.aftermarketnews.com/the-state-of-ai-for-the-automotive-aftermarket/",
+      "source": "AftermarketNews",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "discovered_at": "2026-12-15T00:38:52.312061+00:00",
+      "industries": [
+        "汽配"
+      ],
+      "region": "北美",
+      "priority": "international",
+      "topic": "產業動態",
+      "tags": [],
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "Now available On Demand, this special educational webinar features AI expert Paul Roetzer. December 14, 2026",
+      "publisher_excerpt_source": "publisher_news_listing",
+      "source_content_policy": ""
+    },
     {
       "id": "364741ac76febcd49411",
       "title": "白宮：越南將取消多項美農工產品關稅　預計G20場邊簽協議",
@@ -38,7 +291,8 @@
       "date_precision": "itis_index_date_not_original_pubdate",
       "discovered_at": "2026-12-14T00:24:24.737535+00:00",
       "industries": [
-        "機械與金屬加工"
+        "機械與金屬加工",
+        "總體情勢"
       ],
       "region": "台灣",
       "topic": "政策與貿易措施",
@@ -62,7 +316,8 @@
       "date_precision": "itis_index_date_not_original_pubdate",
       "discovered_at": "2026-12-14T00:24:24.737535+00:00",
       "industries": [
-        "機械與金屬加工"
+        "機械與金屬加工",
+        "總體情勢"
       ],
       "region": "台灣",
       "topic": "政策與貿易措施",
