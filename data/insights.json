@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T01:04:52.237007+00:00",
+  "updated_at": "2026-12-16T00:52:33.307863+00:00",
   "method": "editorial_summary_based_on_extracted_publisher_content_not_automated_ai",
   "items": [
     {
@@ -3374,6 +3374,156 @@
       "model": "openai/gpt-oss-20b",
       "generated_at": "2026-12-15T01:04:37.236766+00:00",
       "source_url": "https://www.aftermarketnews.com/the-state-of-ai-for-the-automotive-aftermarket/",
+      "confidence": "中"
+    },
+    {
+      "article_ids": [
+        "51d2be59e39f3bf8d55d"
+      ],
+      "title": "財部對陸韓電磁鋼品課反傾銷稅 稅率最高59.35％",
+      "summary": "財政部關務署於2026年6月8日開始對來自韓國及大陸的冷軋扁軋非方向性電磁鋼品課徵反傾銷稅，為期5年，稅率介於26.44%至59.35%。對韓國浦項鋼鐵公司及其出口商課徵49.8%，其他韓國廠商課徵59.35%，大陸廠商課徵26.44%。台灣進口商須提交相關進口證明，否則按較高稅率徵收。",
+      "observation": "此措施將直接影響台灣電磁鋼品進口成本，可能對相關製造業造成壓力。需追蹤台灣本土電磁鋼製造商的市場佔有率變化，以及進口商對稅率調整的應對策略。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-16T00:49:56.664374+00:00",
+      "source_url": "https://www.ctee.com.tw/news/20261215701963-430104",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "76d71f5ac5c14bc3713c"
+      ],
+      "title": "G20 峰會在邁阿密登場 川普吹噓關稅成效 遭習近平打臉",
+      "summary": "G20 峰會於美國邁阿密舉行，川普在開幕演說中大力宣揚減稅、鬆綁監管及關稅政策，並特別提到台積電（2330）在亞利桑那州新廠動工，稱投資金額已超過22兆美元。川普亦與印度、越南簽署貿易協議，放寬對兩國關稅，換取其採購美國商品及軍事裝備。越南同意取消大部分美國進口關稅，並以創紀錄金額購買美國軍事裝備，總額超過190億美元；印度則計畫採購5,000億美元美國商品。習近平在峰會上批評保護主義，呼籲各國共同維護全球產業鏈與供應鏈穩定。美中貿易休戰協議將於明年1月10日到期，雙方預計於15日舉行川習會討論延長協議。",
+      "observation": "此新聞主要說明美國在G20峰會上推廣關稅政策並與印度、越南簽署貿易協議，對台積電在美投資的正面宣傳可能提升其在美投資形象。觀察重點應追蹤：1) 台積電在亞利桑那州新廠的實際投資進度與成本；2) 越南與印度對美國商品的實際採購量與時間表；3) 美中貿易休戰協議到期後的延長可能性及其對台積電供應鏈的影響。證據不足於判斷這些協議是否已轉化為具體訂單或產能擴張。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-16T00:50:12.618394+00:00",
+      "source_url": "https://money.udn.com/money/story/5599/9942334",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "9220e5aa061e16caf4a0"
+      ],
+      "title": "G20首日交鋒 川普宣揚關稅、讚台積",
+      "summary": "在美國佛羅里達州邁阿密舉行的G20首日峰會中，美國總統川普在開幕演說中特別提及台積電在亞利桑那州新建工廠，並以此宣揚關稅政策的成效，稱投資金額已超過22兆美元。川普表示企業若在美國設廠可免關稅，否則需付代價。中國國家主席習近平則批評保護主義，主張擴大互利合作以解決貿易失衡。兩國領袖在會議中互相稱讚，並討論延長美中貿易休戰協議。",
+      "observation": "川普對台積電的讚揚及關稅政策的強調，可能對台積電在美國的投資決策及台灣半導體產業的供應鏈產生正面影響，但目前僅為公開演說，未證實具體投資金額或時間表。習近平的發言則強調自由貿易，可能緩解部分保護主義壓力。觀察重點應追蹤美中貿易協議延長的具體條件、台積電在美投資進度，以及美國關稅政策是否會對台灣其他半導體企業產生連帶影響。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-16T00:50:28.309826+00:00",
+      "source_url": "https://udn.com/news/story/6809/9942354",
+      "confidence": "中"
+    },
+    {
+      "article_ids": [
+        "22c9ecd6d9ae7885baeb"
+      ],
+      "title": "財部：對中韓電磁鋼品課反傾銷稅最高59.35%　為期5年",
+      "summary": "財政部關務署於2026年12月15日公告，對自韓國及中國進口的冷軋扁軋非方向性電磁鋼品課徵反傾銷稅，稅率介於26.44%至59.35%之間，為期5年，回溯至今年6月8日。韓國浦項鋼鐵公司及其出口商課徵49.8%稅率，其他韓國廠商課徵59.35%；中國所有製造商或出口商課徵26.44%。財政部副署長蘇淑貞表示，該措施已確認涉案廠商存在傾銷，並對台灣產業造成實質損害，且對國家整體經濟利益無明顯負面效果。",
+      "observation": "此公告顯示台灣對中韓電磁鋼品實施高額反傾銷稅，可能對台灣相關製造業造成成本上升。需追蹤台灣電磁鋼品製造商的進口成本變化、供應鏈調整，以及是否有替代品或本土化趨勢。證據顯示稅率差異明顯，對韓國與中國廠商影響不同，應觀察兩國廠商在台灣市場的銷售表現。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-16T00:50:44.043396+00:00",
+      "source_url": "https://www.cna.com.tw/news/afe/202612150221.aspx",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "dce22a2e153111197d0c"
+      ],
+      "title": "G20場邊簽臨時貿易協定　印度輸美關稅優於對手、保護農乳業",
+      "summary": "印度總理莫迪與美國總統川普於G20峰會場邊簽署臨時貿易協定，協定規定符合條件的印度商品將以17%關稅進入美國，低於印尼、孟加拉的18%及中國、越南的20%。協議涵蓋超過1850類商品，免除額外關稅，出口額約160億美元。協定亦保護印度農、乳業，並為海鮮、香料、茶葉等商品開闢美國市場機會，預期雙邊貿易將於2030年達5000億美元。",
+      "observation": "此協定提升印度在美國市場的關稅優勢，可能促進農、乳業出口增長，並為相關加工產業帶來機會。需追蹤協定實施後的關稅變動、出口數據及農業補貼政策，以評估對台灣相關產業的間接影響。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-16T00:50:59.677814+00:00",
+      "source_url": "https://www.cna.com.tw/news/aopl/202612150202.aspx",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "d27c5990cbb922c04f57"
+      ],
+      "title": "新台幣貶7.8分　收33.118元",
+      "summary": "新台幣兌美元今日收盤於33.118元，較前一日下跌7.8分，成交金額達21.52億美元。開盤價為33.06元，最高同為33.06元，最低為33.18元。",
+      "observation": "本日匯率下跌顯示外匯市場對台幣的需求減弱，可能受美國利率走高或台灣經濟數據不佳影響。需持續追蹤台灣經濟指標、美元走勢及央行政策動向，以評估匯率長期走勢。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-16T00:51:15.134059+00:00",
+      "source_url": "https://www.cna.com.tw/news/afe/202612150201.aspx",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "d0447e872c4d71614604"
+      ],
+      "title": "明昌國際17日每股42元登錄興櫃　擴無人機AI機櫃商機",
+      "summary": "明昌國際於17日以每股42元登錄興櫃，董事長張庭維表示公司將擴展至商用無人機充電櫃、Rack機櫃及Chassis機殼等領域，進一步進軍AI算力基礎建設、無人化設備及新能源產業。公司已與美沃奇、固安捷、史丹利等國際品牌合作，並於今年完成英國通路商SERENCO UK股權收購，掌握超過400家代理商通路。明昌國際擁有超過170項專利，年開發超過400項新產品，量產品項逾8000項。2024年與2025年合併營收分別為22.74億元及24.99億元，毛利率從24.82%提升至27.77%。公司已與信邦合作商用無人機充電櫃，已出貨400至500個單位，預期至2027年持續提升。",
+      "observation": "明昌國際正將金屬櫃體技術延伸至無人機充電、AI伺服器及能源系統領域，顯示其產品多元化與高技術門檻。觀察重點應追蹤：1) 無人機充電櫃的市場需求與競爭格局；2) Rack機櫃與Chassis機殼在AI算力基礎建設中的採用率；3) 2027年預期出貨量的實際成長與成本控制。證據顯示公司已出貨400-500單位，具體成長數據仍待後續報告。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-16T00:51:30.866934+00:00",
+      "source_url": "https://www.cna.com.tw/news/afe/202612150199.aspx",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "0aaad55e9fdb1ed375c7"
+      ],
+      "title": "明昌國際17日登興櫃 董事長張庭維：全力搶攻 AI 與無人機機櫃商機",
+      "summary": "明昌國際（7978）於17日以每股參考價42元登錄興櫃，董事長張庭維表示公司將全力搶攻AI算力基礎建設、無人機充電櫃、Rack機櫃及Chassis機殼等領域。公司已擁有逾170項專利、每年開發超過400項新產品，並在精密鈑金加工、結構設計及高達95%自製率上具優勢。2024年與2025年合併營收分別為22.74億元及24.99億元，毛利率由24.82%升至27.77%。明昌客戶包括美沃奇、固安捷、史丹利等國際品牌，並已行銷自有品牌BOXO至全球37國。",
+      "observation": "明昌正從傳統專業工具櫃擴張至商用無人機充電櫃、AI伺服器機櫃等高技術領域，顯示其多元化轉型。可能需要追蹤其在AI與無人機市場的實際訂單量、客戶佔比及新產品上市進度；證據不足以評估未來營收增長的具體數字。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-16T00:51:46.673580+00:00",
+      "source_url": "https://money.udn.com/money/story/11074/9941529",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "84dcae6fc698bac4cd5e"
+      ],
+      "title": "網路英雄在深圳展示引擎AI人造機器人遠端操作",
+      "summary": "CyberHero於深圳展示其人造機器人遠端操作技術，與EngineAI及URKL合作推出Parallel Space – Real Dragon Steel平台，能將人類動作轉換為機器人運動。示範中直播主IShowSpeed及混合武術選手操控機器人，類似2011電影《Real Steel》情節。Hero Esports表示此技術可在有限延遲下重現人類動作並支援力感互動，但未公布獨立測試數據。此展示凸顯機器人娛樂應用潛力，並非自主競賽模式。",
+      "observation": "此事件顯示遠端操作平台已進入實際演示階段，值得追蹤其延遲與力感表現的正式測試結果。若未來公布具體延遲數值或力感精度，將能評估其在娛樂或工業應用的可行性。缺乏獨立測試數據，故目前僅能說明技術概念與示範效果，無法推斷商業化或市場影響。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-16T00:52:02.275413+00:00",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/15/cyberhero-showcases-engineai-humanoid-robot-teleoperation-in-shenzhen/108743/",
+      "confidence": "中"
+    },
+    {
+      "article_ids": [
+        "2da93e93bdec003bd3cb"
+      ],
+      "title": "三菱地產在後勤試驗前測試人造機器人",
+      "summary": "三菱地產於東京總部測試兩款人形機器人，準備於物流設施進行試驗。測試於11月開始，將於12月15日報導。機器人包括高174公分、60公斤的雙足AGIBOT A3 Ultra（每臂1公斤載重）與可調高度123–180公分、185公斤的輪式AGIBOT G2（每臂5公斤載重），皆可運作四小時。測試項目涵蓋搬運貨物、推車、辨識並放置物品、在共用辦公空間導航、以及將文件或物件交給員工。第一階段將於2026年11月16日至2027年2月底完成，之後將移至物流設施評估更具挑戰性的環境。三菱地產與INSOL-HIGH及Fuyo Lease合作，目的是評估基本移動與安全性，並在未來決定是否商業化使用。",
+      "observation": "此新聞僅報導測試階段與機器人規格，未提及任何實際訂單或商業部署。觀察重點應追蹤：1) 測試結果是否顯示機器人能在物流環境中安全運作；2) 三菱地產是否在未來正式採用人形機器人於倉儲作業；3) 相關合作夥伴是否公布進一步的商業化計畫。證據不足以推斷商業化或營收影響。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-16T00:52:18.307718+00:00",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/15/mitsubishi-estate-tests-humanoid-robots-ahead-of-logistics-trials/108707/",
       "confidence": "中"
     }
   ]

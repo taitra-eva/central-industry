@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-15T01:04:52.990364+00:00",
+  "generated_at": "2026-12-16T00:52:34.200526+00:00",
   "method": "rule_based_source_backed_grouping_no_generative_ai",
-  "articles_total": 246,
-  "readable_total": 214,
+  "articles_total": 258,
+  "readable_total": 224,
   "sectors": [
     {
       "name": "總體情勢",
-      "articles": 88,
-      "readable": 62
+      "articles": 93,
+      "readable": 65
     },
     {
       "name": "機械與金屬加工",
-      "articles": 104,
-      "readable": 103
+      "articles": 109,
+      "readable": 108
     },
     {
       "name": "自行車",
@@ -31,11 +31,148 @@
     },
     {
       "name": "無人載具及機器人",
-      "articles": 106,
-      "readable": 98
+      "articles": 110,
+      "readable": 102
     }
   ],
   "events": [
+    {
+      "id": "article-51d2be59e39f3bf8d55d",
+      "title": "財部對陸韓電磁鋼品課反傾銷稅 稅率最高59.35％",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工"
+      ],
+      "preview": "財政部關務署表示，對自韓國及大陸產製進口冷軋扁軋非方向性電磁鋼品課徵反傾銷稅調查案，即日起公告課徵反傾銷稅，並回溯自今年6月8日實施，為期5年，課徵稅率介於26.44%至59.35%。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "51d2be59e39f3bf8d55d"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-15T18:43:26+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-76d71f5ac5c14bc3713c",
+      "title": "G20 峰會在邁阿密登場 川普吹噓關稅成效 遭習近平打臉",
+      "sector": "總體情勢",
+      "sectors": [
+        "總體情勢"
+      ],
+      "preview": "G20領袖峰會14日在邁阿密登場，美國總統川普在開幕演說中特別點名台積電赴美投資，藉此宣揚關稅政策成效，緊接著發言的中國大陸國家主席習近平則當面批評關稅政策。 川普在峰會開幕演說中大力宣揚減稅、鬆綁監管及關稅政策帶來的經濟效益，宣稱流向美國的投資金額已遠超過22兆美元。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "76d71f5ac5c14bc3713c"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-15T16:00:00+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-9220e5aa061e16caf4a0",
+      "title": "G20首日交鋒 川普宣揚關稅、讚台積",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工"
+      ],
+      "preview": "廿國集團（Ｇ20）領袖峰會十四日在美國佛州邁阿密登場，美國總統川普在開幕演說中特別點名台積電赴美投資，藉此宣揚關稅政策成效，緊接著發言的中國大陸國家主席習近平則當面批評保護主義，表示處理貿易失衡的正確辦法是擴大互利合作。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "9220e5aa061e16caf4a0"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-15T16:00:00+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-22c9ecd6d9ae7885baeb",
+      "title": "財部：對中韓電磁鋼品課反傾銷稅最高59.35%　為期5年",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工"
+      ],
+      "preview": "（中央社記者呂晏慈台北15日電）財政部關務署今天表示，對自韓國及中國產製進口冷軋扁軋非方向性電磁鋼品課徵反傾銷稅調查案，即日起公告課徵反傾銷稅，並回溯自今年6月8日實施，為期5年，課徵稅率介於26.44%至59.35%間。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "22c9ecd6d9ae7885baeb"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-15T09:02:23+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-dce22a2e153111197d0c",
+      "title": "G20場邊簽臨時貿易協定　印度輸美關稅優於對手、保護農乳業",
+      "sector": "總體情勢",
+      "sectors": [
+        "總體情勢"
+      ],
+      "preview": "（中央社記者李晉緯新德里15日專電）印度總理莫迪（Narendra Modi）與美國總統川普（Donald Trump）今天在20國集團（G20）峰會場邊見證兩國簽署臨時貿易協定，印度商品銷往美國關稅優於競爭對手，且印度最關心的農、乳業仍獲保護。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "dce22a2e153111197d0c"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-15T08:09:42+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-d27c5990cbb922c04f57",
+      "title": "新台幣貶7.8分　收33.118元",
+      "sector": "總體情勢",
+      "sectors": [
+        "總體情勢"
+      ],
+      "preview": "本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意上述規範。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "d27c5990cbb922c04f57"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-15T08:05:40+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-d0447e872c4d71614604",
+      "title": "明昌國際17日每股42元登錄興櫃　擴無人機AI機櫃商機",
+      "sector": "無人載具及機器人",
+      "sectors": [
+        "無人載具及機器人"
+      ],
+      "preview": "（中央社記者鍾榮峰台北15日電）金屬櫃體廠商明昌國際將於17日以每股參考價新台幣42元登錄興櫃，董事長張庭維指出，產品應用切入商用無人機充（換）電櫃、Rack機櫃及Chassis機殼等領域，搶攻AI算力基礎建設、無人化設備及新能源產業商機。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "d0447e872c4d71614604"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-15T08:03:36+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-0aaad55e9fdb1ed375c7",
+      "title": "明昌國際17日登興櫃 董事長張庭維：全力搶攻 AI 與無人機機櫃商機",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "國內專業金屬櫃體領導廠商明昌國際（7978），17日將以每股參考價42元登錄興櫃。明昌除了以專業工具櫃及工作站作為穩定營收與獲利的基礎外，更憑藉精密鈑金加工、結構設計及高達95%的自製率，成功將產品應用延伸至商用無人機充(換)電櫃、Rack機櫃及Chassis機殼等領域，全力搶攻AI算力基礎建設、無人化設備，以及新能源產業成長商機。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "0aaad55e9fdb1ed375c7"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-15T07:33:34+00:00",
+      "taiwan_focus": true
+    },
     {
       "id": "article-566e638ac28ade2d65ac",
       "title": "荷莫茲海峽供應風險加劇　國際油價交投清淡小升",
@@ -2140,6 +2277,41 @@
       "source_count": 1,
       "latest_at": "2026-11-05T16:00:00+00:00",
       "taiwan_focus": true
+    },
+    {
+      "id": "article-84dcae6fc698bac4cd5e",
+      "title": "網路英雄在深圳展示引擎AI人造機器人遠端操作",
+      "sector": "無人載具及機器人",
+      "sectors": [
+        "無人載具及機器人"
+      ],
+      "preview": "機器人運動倡議\"CyberHero\"在中國深圳舉辦的一場活動中展示了由人類參與者控制的人造機器人,以活流器ISshowSpeed為主角. CyberHero是\"英雄體育\"的一部分,與機器人開發商EngenAI及其機器人競賽聯賽URKL合作展",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "84dcae6fc698bac4cd5e"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-15T18:26:36+00:00",
+      "taiwan_focus": false
+    },
+    {
+      "id": "article-2da93e93bdec003bd3cb",
+      "title": "三菱地產在後勤試驗前測試人造機器人",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "三菱莊園公司正在其東京總部測試兩個人造機器人,然後計劃進行後勤設施的試驗,利用辦公室任務來評估機器如何在人和普通工作場所障礙周圍工作。 該舉措由東京馬魯努奇創新平臺協調,於11月開始。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "2da93e93bdec003bd3cb"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-15T10:58:09+00:00",
+      "taiwan_focus": false
     },
     {
       "id": "article-1b655161ca2a4cdea2a0",

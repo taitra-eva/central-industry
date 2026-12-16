@@ -13,17 +13,21 @@
       "published_at": "2026-12-15T18:43:26+00:00",
       "discovered_at": "2026-12-16T00:34:05.888417+00:00",
       "industries": [
-        "總體情勢"
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "政策與貿易措施",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "財政部關務署表示，對自韓國及大陸產製進口冷軋扁軋非方向性電磁鋼品課徵反傾銷稅調查案，即日起公告課徵反傾銷稅，並回溯自今年6月8日實施，為期5年，課徵稅率介於26.44%至59.35%。\n財政部公告，來自韓國的浦項鋼鐵公司（POSCO；製造商）、POSCO International Corporation（出口商）、Donghwa Corporation（出口商）、Hyosung TNC Corporation（出口商）、TOYOTA Tsusho Korea",
       "publisher_excerpt": "財政部關務署表示，對自韓國及大陸產製進口冷軋扁軋非方向性電磁鋼品課徵反傾銷稅調查案，即日起公告課徵反傾銷稅，並回溯自今年6月8日實施，為期5年，課徵稅率介於26.44%至59.35%。 財政部公告，來自韓國的浦項鋼鐵公司（POSCO；製造商）、POSCO International Corporation（出口商）、Donghwa Corporation（出口商）、Hyosung TNC Cor",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-16T00:49:25.884171+00:00",
+      "body_length": 566,
+      "summary_zh": "財政部關務署表示，對自韓國及大陸產製進口冷軋扁軋非方向性電磁鋼品課徵反傾銷稅調查案，即日起公告課徵反傾銷稅，並回溯自今年6月8日實施，為期5年，課徵稅率介於26.44%至59.35%。\n\n財政部公告，來自韓國的浦項鋼鐵公司（POSCO；製造商）、POSCO International Corporation（出口商）、Donghwa Corporation（出口商）、Hyosung TNC Corporation（出口商）、TOYOTA Tsusho Korea Corporation（出口商）等涉案廠商課徵稅率為49.8%。對其他韓國製造商或出口商課徵稅率為59.35%；對大陸的所有製造商或出口商課徵稅率則為26.44%。\n\n財政部表示，本案自今年6月8日起臨時課徵反傾銷稅，經財政部及經濟部最後認定涉案廠商確有傾銷情事，且其傾銷對台灣產業造成實質損害。依經濟部提供諮詢意見，無充分證據顯示採行反傾銷措施對國家整體經濟利益有明顯的負面效果。後續台灣廠商進口涉案貨物時，須提交個別廠商於該國生產製造並直接出口至台灣，或委由其列名的出口商出口至台灣的相關進口證明資料，經海關審核後，方得適用個別廠商稅率，否則將依其他廠商較高稅率課徵。若涉案貨物的輸出國或產製國分屬不同涉案國，其稅率應從高課徵。",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "84dcae6fc698bac4cd5e",
@@ -41,10 +45,19 @@
       "region": "歐洲",
       "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "Robot sports initiative CyberHero has demonstrated humanoid robots controlled by human participants at an event in Shenzhen, China, featuring livestreamer IShowSpeed.\nCyberHero, part of Hero Esports, collaborated with robotics developer EngineAI and its robot competition league URKL to showcase an upgraded",
       "publisher_excerpt": "Robot sports initiative CyberHero has demonstrated humanoid robots controlled by human participants at an event in Shenzhen, China, featuring livestreamer IShowSpeed. CyberHero, part of Hero Esports, collaborated with robotics developer EngineAI and its robot competition league URKL to showcase an upgraded teleoperation platform. The system, called Parallel Space – Real Dragon Steel, translates human movement […]",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-16T00:49:40.360455+00:00",
+      "body_length": 1330,
+      "title_zh": "網路英雄在深圳展示引擎AI人造機器人遠端操作",
+      "translation_method": "argos_offline_machine_translation",
+      "excerpt_translation_zh": "機器人運動倡議\"CyberHero\"在中國深圳舉辦的一場活動中展示了由人類參與者控制的人造機器人,以活流器ISshowSpeed為主角.\nCyberHero是\"英雄體育\"的一部分,與機器人開發商EngineAI及其機器人競賽聯賽URKL合作展示升級了的.",
+      "excerpt_translation_status": "machine_translation_of_source_excerpt",
+      "summary_zh": "機器人運動倡議\"CyberHero\"在中國深圳舉辦的一場活動中展示了由人類參與者控制的人造機器人,以活流器ISshowSpeed為主角.\n\nCyberHero是\"英雄體育\"的一部分,與機器人開發商EngenAI及其機器人競賽聯賽URKL合作展示升級的遠端操作平臺.\n\n該系統被稱作\"平行空間-真龍鋼\"(Affairs Space – Real Dragon Steel),使用EngineAI的BFM 2.0行為基礎模型將人類運動轉化為機器人運動.\n\n展覽期間,ISshowSpeed和一個混合武術運動員控制了人造機器人. 演示回顧了2011年科幻電影\"真鋼\"的前提.\n\n英雄運動(Hero Esports)說,該技術可以以有限的延遲來複制人類運動,並支援力量意識的互動. 公告還描述了與多個機器人模型和遠端操作的相容性.\n\n該公司的公告沒有提供獨立計量的延遲或強制複製結果。\n\n演示突出了人造機器人的潛在娛樂應用. 與自主機器人競賽不同,所展示出的格式取決於人類操作者對機器的指導.\n\nCyberHero此前於2026年9月在利雅得舉辦了機器人體育展覽會,作為其計劃中的國際競賽系列的預覽.",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "76d71f5ac5c14bc3713c",
@@ -59,9 +72,16 @@
       ],
       "region": "台灣",
       "topic": "政策與貿易措施",
-      "access_status": "not_verified",
+      "access_status": "readable",
       "discovery_source": "ITIS 每日重點新聞",
-      "tags": []
+      "tags": [],
+      "read_checked_at": "2026-12-16T00:49:26.462723+00:00",
+      "source_url": "https://money.udn.com/money/story/5599/9942334",
+      "body_length": 1042,
+      "excerpt": "本文共1120字\nG20領袖峰會14日在邁阿密登場，美國總統川普在開幕演說中特別點名台積電赴美投資，藉此宣揚關稅政策成效，緊接著發言的中國大陸國家主席習近平則當面批評關稅政策。\n此外，川普也分別與印度、越南簽署貿易協議，放寬對兩國關稅措施，以換取兩國採購美國商品及其他投資承諾。\n川普在峰會開幕演說中大力宣揚減稅、鬆綁監管及關稅政策帶來的經濟效益，宣稱流向美國的投資金額已遠超過22兆美元。他特別點名台積電（2330）在亞利桑那州動工的新廠，並盛讚台積電董事長暨總裁魏哲家是非常了不起的人物。\n川普重申，企業只要選擇在美國設廠生產，便無須繳納關稅，但若不在美國設廠，就必須付出代價。\n緊鄰川普而坐的習近平隨後發表演說，直言保護主義無法培育新",
+      "summary_zh": "G20領袖峰會14日在邁阿密登場，美國總統川普在開幕演說中特別點名台積電赴美投資，藉此宣揚關稅政策成效，緊接著發言的中國大陸國家主席習近平則當面批評關稅政策。\n\n川普在峰會開幕演說中大力宣揚減稅、鬆綁監管及關稅政策帶來的經濟效益，宣稱流向美國的投資金額已遠超過22兆美元。他特別點名台積電（2330）在亞利桑那州動工的新廠，並盛讚台積電董事長暨總裁魏哲家是非常了不起的人物。\n\n習近平提到，各國應該相互支持、相互成就，把別國發展視為機遇而非挑戰，一個踐行人類命運共同體理念、同世界各國攜手發展的中國，一個奉行互利共贏開放戰略、不斷擴大高水平對外開放的中國，將長期成為各國可靠合作夥伴。\n\n美中現行貿易休戰協議將於明年1月10日到期，川普與習近平預計15日舉行今年第四場川習會，討論延長協議的可能性，但雙方會前已先展現對貿易政策的鮮明分歧。\n\n習近平也說，中國致力於實現中華民族偉大復興，川普致力「讓美國再次偉大」，G20成員也有各自發展藍圖，這些都可以相互對接、並行不悖。\n\n此外，川普與越南國家主席蘇林在峰會場邊達成貿易協議。越南同意取消幾乎所有自美國進口商品關稅，並消除其他非關稅障礙。越南還將以創紀錄金額購買美國軍事裝備。據白宮說法，越南將採購價值10億美元的美國國防裝備。\n\n川普和蘇林還宣布總額超過190億美元的商業協議。越南是川普去年4月祭出對等關稅措施中受衝擊最嚴重的國家之一，當時面臨",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "9220e5aa061e16caf4a0",
@@ -72,13 +92,20 @@
       "date_precision": "itis_index_date_not_original_pubdate",
       "discovered_at": "2026-12-16T00:34:27.839119+00:00",
       "industries": [
-        "總體情勢"
+        "機械與金屬加工"
       ],
       "region": "台灣",
       "topic": "政策與貿易措施",
-      "access_status": "not_verified",
+      "access_status": "readable",
       "discovery_source": "ITIS 每日重點新聞",
-      "tags": []
+      "tags": [],
+      "read_checked_at": "2026-12-16T00:49:26.901940+00:00",
+      "source_url": "https://udn.com/news/story/6809/9942354",
+      "body_length": 1199,
+      "excerpt": "G20首日交鋒",
+      "summary_zh": "廿國集團（Ｇ20）領袖峰會十四日在美國佛州邁阿密登場，美國總統川普在開幕演說中特別點名台積電赴美投資，藉此宣揚關稅政策成效，緊接著發言的中國大陸國家主席習近平則當面批評保護主義，表示處理貿易失衡的正確辦法是擴大互利合作。\n\n紐約時報報導，川普在開幕演說中大力宣揚減稅、鬆綁監管及關稅政策的經濟效益，宣稱這些政策讓流向美國的投資金額遠超過廿二兆美元。他特別點名台積電在亞利桑那州動工新廠，並盛讚台積電董事長暨總裁魏哲家是了不起的人物。\n\n川普發言結束時介紹緊接著發言的習近平，稱習是「了不起的人，是我的朋友」，還說今年兩人多次見面，次數肯定破紀錄，「每次見到他我都很高興」。\n\n緊鄰川普而坐的習近平隨後發表演說，直言保護主義無法培育新產業、創造就業機會，也無助於提升競爭力。他強調，解決貿易失衡的正確方式並非限制貿易往來，而是擴大合作，並呼籲各國共同維護全球產業鏈及供應鏈穩定暢通，支持多邊貿易體制，加強互聯互通，促進貿易和投資自由化便利化。\n\n習近平也提到，各國應避免經濟問題政治化和泛安全化，中國致力於實現中華民族偉大復興，川普總統致力於「讓美國再次偉大」，廿國集團其他成員也有各自的發展藍圖，這些都可以相互對接、並行不悖，在互利共贏中共同成就。\n\n華爾街日報指出，二○○八年全球金融危機期間，廿國集團首次召開峰會，時任美國總統布希在華盛頓敦促各國領袖「拒絕保護主義」。如今換成習近平捍衛自由貿易，",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "78e2c326c124c61ad32f",
@@ -93,9 +120,11 @@
       ],
       "region": "台灣",
       "topic": "政策與貿易措施",
-      "access_status": "not_verified",
+      "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
-      "tags": []
+      "tags": [],
+      "read_checked_at": "2026-12-16T00:49:27.495328+00:00",
+      "read_reason": "Article body is behind subscription/login"
     },
     {
       "id": "341bb4c941079c0bfb5c",
@@ -110,9 +139,11 @@
       ],
       "region": "台灣",
       "topic": "政策與貿易措施",
-      "access_status": "not_verified",
+      "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
-      "tags": []
+      "tags": [],
+      "read_checked_at": "2026-12-16T00:49:28.015617+00:00",
+      "read_reason": "Article body is behind subscription/login"
     },
     {
       "id": "2da93e93bdec003bd3cb",
@@ -123,17 +154,27 @@
       "published_at": "2026-12-15T10:58:09+00:00",
       "discovered_at": "2026-12-16T00:34:05.888417+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "歐洲",
       "language_hint": "en",
       "topic": "物流與航運",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "Mitsubishi Estate is testing two humanoid robots at its Tokyo headquarters before planned trials at logistics facilities, using office tasks to assess how the machines work around people and ordinary workplace obstacles.\nThe initiative, coordinated with the Tokyo Marunouchi Innovation Platform (TMIP), began in",
       "publisher_excerpt": "Mitsubishi Estate is testing two humanoid robots at its Tokyo headquarters before planned trials at logistics facilities, using office tasks to assess how the machines work around people and ordinary workplace obstacles. The initiative, coordinated with the Tokyo Marunouchi Innovation Platform (TMIP), began in November. Mitsubishi Estate is working with INSOL-HIGH, which operates the Japan […]",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-16T00:49:40.962524+00:00",
+      "body_length": 1977,
+      "title_zh": "三菱地產在後勤試驗前測試人造機器人",
+      "translation_method": "argos_offline_machine_translation",
+      "excerpt_translation_zh": "三菱莊園公司正在其東京總部測試兩個人造機器人,然後計劃進行後勤設施的試驗,利用辦公室任務來評估機器如何在人和普通工作場所障礙周圍工作。\n該倡議與東京馬魯努奇創新平臺協調,始於",
+      "excerpt_translation_status": "machine_translation_of_source_excerpt",
+      "summary_zh": "三菱莊園公司正在其東京總部測試兩個人造機器人,然後計劃進行後勤設施的試驗,利用辦公室任務來評估機器如何在人和普通工作場所障礙周圍工作。\n\n該舉措由東京馬魯努奇創新平臺協調,於11月開始。 三菱地產公司正在與經營日本人造機器人培訓與實施方案的破產管理從業人員國際協會-HIGH和Fuyo租賃公司合作。\n\n正在測試機器人的任務包括搬運貨物、推車、識別和放置物品、導航共用辦公空間以及向工作人員移交檔案或物品。 公司說,這項工作旨在評估人們在場環境中的基本行動和安全。\n\n第一個驗證階段計劃從2026年11月16日到2027年2月下旬. 合作伙伴計劃從以辦公室為基地的測試轉向在後勤設施進行試驗,以便更接近倉庫業務來評估任務。\n\n兩個平臺有不同的設計. 二相AGIBOT A3 Ultra高約174釐米,重60公斤;公司列出每隻手臂一公斤有效載荷. 輪式AGIBOT G2可將其高度從123釐米調整到180釐米並重185公斤,列出的有效載荷為每隻手臂5公斤. 兩者都規定最多為4小時的作業時間。\n\n這些審判將檢驗這些能力是否轉移到不太可預測的後勤工作條件。 辦公室走廊和共享空間為評估導航和人與機器人互動提供了初步設定,而倉庫試驗將帶來不同的佈局、負荷和業務需求。",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "22c9ecd6d9ae7885baeb",
@@ -144,17 +185,21 @@
       "published_at": "2026-12-15T09:02:23+00:00",
       "discovered_at": "2026-12-16T00:34:05.888417+00:00",
       "industries": [
-        "總體情勢"
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "政策與貿易措施",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "財部：對中韓電磁鋼品課反傾銷稅最高59.35% 為期5年\n（中央社記者呂晏慈台北15日電）財政部關務署今天表示，對自韓國及中國產製進口冷軋扁軋非方向性電磁鋼品課徵反傾銷稅調查案，即日起公告課徵反傾銷稅，並回溯自今年6月8日實施，為期5年，課徵稅率介於26.44%至59.35%間。\n根據財政部公告，來自韓國的浦項鋼鐵公司（POSCO；製造商）、POSCO International Corporation（出口商）、Donghwa Corporation（出口商）、Hyosung TNC Corporation（出口商）、TOYOTA Tsusho Korea",
       "publisher_excerpt": "（中央社記者呂晏慈台北15日電）財政部關務署今天表示，對自韓國及中國產製進口冷軋扁軋非方向性電磁鋼品課徵反傾銷稅調查案，即日起公告課徵反傾銷稅，並回溯自今年6月8日實施，為期5年，課徵稅率介於26.44%至59.35%間。",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-16T00:49:29.061684+00:00",
+      "body_length": 652,
+      "summary_zh": "（中央社記者呂晏慈台北15日電）財政部關務署今天表示，對自韓國及中國產製進口冷軋扁軋非方向性電磁鋼品課徵反傾銷稅調查案，即日起公告課徵反傾銷稅，並回溯自今年6月8日實施，為期5年，課徵稅率介於26.44%至59.35%間。\n\n根據財政部公告，來自韓國的浦項鋼鐵公司（POSCO；製造商）、POSCO International Corporation（出口商）、Donghwa Corporation（出口商）、Hyosung TNC Corporation（出口商）、TOYOTA Tsusho Korea Corporation（出口商）等涉案廠商課徵稅率為49.8%。\n\n財政部關務署副署長蘇淑貞今天於例行記者會表示，該案自今年6月8日起臨時課徵反傾銷稅，經財政部及經濟部最後認定涉案廠商確有傾銷情事，且其傾銷對台灣產業造成實質損害。\n\n蘇淑貞表示，台灣廠商進口涉案貨物時，須提交個別廠商於該國生產製造並直接出口至台灣，或委由其列名的出口商出口至台灣的相關進口證明資料，經海關審核後，方得適用個別廠商稅率，否則將依其他廠商較高稅率課徵。",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "dce22a2e153111197d0c",
@@ -170,12 +215,16 @@
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "政策與貿易措施",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "G20場邊簽臨時貿易協定 印度輸美關稅優於對手、保護農乳業\n（中央社記者李晉緯新德里15日專電）印度總理莫迪（Narendra Modi）與美國總統川普（Donald Trump）今天在20國集團（G20）峰會場邊見證兩國簽署臨時貿易協定，印度商品銷往美國關稅優於競爭對手，且印度最關心的農、乳業仍獲保護。\n根據印度與美國達成的協議，印度符合條件的商品，未來賣到美國適用17%關稅，稅率優於印度競爭對手印尼、孟加拉的18%，和中國、越南的20%。\n「今日印度」（India",
       "publisher_excerpt": "（中央社記者李晉緯新德里15日專電）印度總理莫迪（Narendra Modi）與美國總統川普（Donald Trump）今天在20國集團（G20）峰會場邊見證兩國簽署臨時貿易協定，印度商品銷往美國關稅優於競爭對手，且印度最關心的農、乳業仍獲保護。",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-16T00:49:30.017595+00:00",
+      "body_length": 985,
+      "summary_zh": "（中央社記者李晉緯新德里15日專電）印度總理莫迪（Narendra Modi）與美國總統川普（Donald Trump）今天在20國集團（G20）峰會場邊見證兩國簽署臨時貿易協定，印度商品銷往美國關稅優於競爭對手，且印度最關心的農、乳業仍獲保護。\n\n根據印度與美國達成的協議，印度符合條件的商品，未來賣到美國適用17%關稅，稅率優於印度競爭對手印尼、孟加拉的18%，和中國、越南的20%。\n\n同時，根據兩國協議，有超過1850類商品可免額外關稅，包括印度對美國出口的鑽石、棉質服裝、玩具、皮革製品、地毯等，這些出口額約160億美元（約新台幣5300億元）的商品，將不需被課徵額外關稅。\n\n據兩國達成的協議，印度能保護包括肉類、家禽、乳製品、小米、玉米、穀物、菸草等農產品、乳製品免受進口商品的競爭，讓這些印度最看重的產業能獲得保護。\n\n印度商業與工業部部長戈雅（Piyush Goyal）說：「即便我們在美國感興趣的領域開放進口，但我們十分謹慎，在各方面都保護到農民的權益，印度所有能自給自足的農、乳製品都受到了保護，農民可以放心，印度的任何貿易談判中，農民的利益始終都是最重要的。」\n\n戈雅也提到，在印度和與美國、歐盟、加拿大、澳洲、紐西蘭等國簽署的協議中，印度沒有在任何一項給予對方乳製品有任何的優惠待遇。\n\n農、乳業一直是印度與其他國家貿易談判時，最敏感的領域之一，因為印度約有40%的就業人口",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "d27c5990cbb922c04f57",
@@ -191,12 +240,16 @@
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "匯率與出口競爭力",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "新台幣貶7.8分 收33.118元\n（中央社台北15日電）台北外匯市場新台幣兌美元今天收盤收33.118元，貶7.8分，成交金額21.52億美元。\n新台幣兌美元今天開盤價為33.06元，最高33.06元、最低33.18元。1151215\n- 2026/12/15 18:13\n- 新台幣貶7.8分 收33.118元2026/12/15 16:05\n- 2026/12/14 12:06\n- 2026/12/14 09:09\n請繼續下滑閱讀\n新台幣午盤貶2.7分　暫收33.123元\n本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意上述規範。\n Your browser",
       "publisher_excerpt": "",
-      "publisher_excerpt_source": ""
+      "publisher_excerpt_source": "",
+      "read_checked_at": "2026-12-16T00:49:31.064926+00:00",
+      "body_length": 470,
+      "summary_zh": "本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意上述規範。\n\nYour browser does not appear to support Traditional Chinese. Would you like to go to CNA’s English website, “Focus Taiwan”?",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "d0447e872c4d71614604",
@@ -212,12 +265,16 @@
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "明昌國際17日每股42元登錄興櫃 擴無人機AI機櫃商機\n（中央社記者鍾榮峰台北15日電）金屬櫃體廠商明昌國際將於17日以每股參考價新台幣42元登錄興櫃，董事長張庭維指出，產品應用切入商用無人機充（換）電櫃、Rack機櫃及Chassis機殼等領域，搶攻AI算力基礎建設、無人化設備及新能源產業商機。\n明昌國際下午舉行興櫃前法人說明會，張庭維表示，明昌國際布局專業工具收納市場，產品應用在汽車維修、工業製造、航空維修及專業工作站等領域，客戶包括美沃奇（Milwaukee",
       "publisher_excerpt": "（中央社記者鍾榮峰台北15日電）金屬櫃體廠商明昌國際將於17日以每股參考價新台幣42元登錄興櫃，董事長張庭維指出，產品應用切入商用無人機充（換）電櫃、Rack機櫃及Chassis機殼等領域，搶攻AI算力基礎建設、無人化設備及新能源產業商機。",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-16T00:49:32.169341+00:00",
+      "body_length": 1248,
+      "summary_zh": "（中央社記者鍾榮峰台北15日電）金屬櫃體廠商明昌國際將於17日以每股參考價新台幣42元登錄興櫃，董事長張庭維指出，產品應用切入商用無人機充（換）電櫃、Rack機櫃及Chassis機殼等領域，搶攻AI算力基礎建設、無人化設備及新能源產業商機。\n\n明昌國際下午舉行興櫃前法人說明會，張庭維表示，明昌國際布局專業工具收納市場，產品應用在汽車維修、工業製造、航空維修及專業工作站等領域，客戶包括美沃奇（Milwaukee tool）、固安捷（Grainger）、史丹利（STANLEY）等國際品牌，自有品牌BOXO行銷全球37國。\n\n明昌國際說明，專業工具櫃具備高承重、高耐用度、模組化及客製化等特性，加上汽車與工業設備維修需求長期穩定，奠定明昌國際穩健獲利，今年完成英國通路商SERENCO UK股權收購，掌握當地超過400家代理商通路，持續深化與國際品牌合作。\n\n在新應用布局，張庭維表示，看好商用無人機營運發展，明昌國際已切入無人機充（換）電櫃領域。他說明，地面充換電及設備保護系統成為支撐無人機持續運作的重要基礎設施，相關櫃體兼顧戶外環境耐候性、結構強度、散熱、安全防護及自動化設備整合等要求，具備較高的客製化與技術門檻。\n\n此外AI伺服器朝高功率、高密度及整櫃式架構發展，Rack機櫃與Chassis機殼角色，從設備容器轉變為攸關系統穩定運作的重要機構件。\n\n張庭維表示，明昌國際已布局伺服器與儲能",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "0aaad55e9fdb1ed375c7",
@@ -228,17 +285,22 @@
       "published_at": "2026-12-15T07:33:34+00:00",
       "discovered_at": "2026-12-16T00:34:05.888417+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "本文共1495字\n國內專業金屬櫃體領導廠商明昌國際（7978），17日將以每股參考價42元登錄興櫃。明昌除了以專業工具櫃及工作站作為穩定營收與獲利的基礎外，更憑藉精密鈑金加工、結構設計及高達95%的自製率，成功將產品應用延伸至商用無人機充(換)電櫃、Rack機櫃及Chassis機殼等領域，全力搶攻AI算力基礎建設、無人化設備，以及新能源產業成長商機。\n明昌15日舉行興櫃前法人說明會，董事長張庭維表示，明昌深耕金屬櫃體產業近50年，長期布局全球專業工具收納市場，產品廣泛應用於汽車維修、工業製造、航空維修及專業工作站等領域。\n目前，明昌客戶包括美沃奇(Milwaukee)、固安捷(Grainger)、史丹利(STANLEY)等國際品牌，",
       "publisher_excerpt": "國內專業金屬櫃體領導廠商明昌國際（7978），17日將以每股參考價42元登錄興櫃。明昌除了以專業工具櫃及工作站作為穩定營收與獲利的基礎外，更憑藉精密鈑金加工、結構設計及高達95%的自製率，成功將產品應用延伸至商用無人機充(換)電櫃、Rack機櫃及Chassis機殼等領域，全力搶攻AI算力基礎建設、無人化設備，以及新能源產業成長商機。",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-16T00:49:32.944921+00:00",
+      "body_length": 1558,
+      "summary_zh": "國內專業金屬櫃體領導廠商明昌國際（7978），17日將以每股參考價42元登錄興櫃。明昌除了以專業工具櫃及工作站作為穩定營收與獲利的基礎外，更憑藉精密鈑金加工、結構設計及高達95%的自製率，成功將產品應用延伸至商用無人機充(換)電櫃、Rack機櫃及Chassis機殼等領域，全力搶攻AI算力基礎建設、無人化設備，以及新能源產業成長商機。\n\n明昌15日舉行興櫃前法人說明會，董事長張庭維表示，明昌深耕金屬櫃體產業近50年，長期布局全球專業工具收納市場，產品廣泛應用於汽車維修、工業製造、航空維修及專業工作站等領域。\n\n目前，明昌客戶包括美沃奇(Milwaukee)、固安捷(Grainger)、史丹利(STANLEY)等國際品牌，自有品牌BOXO更已行銷全球37國。\n\n相較於一般消費性工具箱，專業工具櫃具備高承重、高耐用度、模組化及客製化等特性，加上汽車與工業設備維修需求長期穩定，奠定明昌穩健獲利的基礎。\n\n同時，明昌今年完成英國通路商SERENCO UK股權收購，掌握當地逾400家代理商通路，並持續深化與國際品牌合作，進一步擴大全球市場版圖。\n\n此外，看好商用無人機逐步朝自動化、常態化及規模化營運發展，明昌已切入無人機充(換)電櫃領域。張庭維表示，當無人機從單次飛行任務走向長時間、無人值守的商業應用，地面充換電及設備保護系統，將成為支撐無人機持續運作的重要基礎設施。\n\n相關櫃體須兼顧戶外環境",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "566e638ac28ade2d65ac",
@@ -421,7 +483,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-15T01:01:32.658776+00:00",
+      "read_checked_at": "2026-12-16T00:49:33.456463+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -440,7 +502,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-15T01:01:33.169938+00:00",
+      "read_checked_at": "2026-12-16T00:49:34.067000+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -459,7 +521,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-15T01:01:33.665532+00:00",
+      "read_checked_at": "2026-12-16T00:49:34.598229+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2680,7 +2742,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-15T01:01:36.728564+00:00",
+      "read_checked_at": "2026-12-16T00:49:35.085213+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2703,7 +2765,7 @@
       "excerpt": "",
       "publisher_excerpt": "華新麗華（1605）說航太領域供不應求，規劃在英國擴產，原因是什麼，大家都很好奇。據悉，其中一個關鍵是，下游航太客戶需求強，現有產線做不夠。後續華新在各創新領域的利基，才是投資人最關注的地方，有哪些看點？",
       "publisher_excerpt_source": "official_rss",
-      "read_checked_at": "2026-12-15T01:01:37.372619+00:00",
+      "read_checked_at": "2026-12-16T00:49:35.835521+00:00",
       "read_reason": "Page retrieved but substantial article body not extracted",
       "ai_summary_status": "generated_unreviewed"
     },
@@ -3379,7 +3441,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-15T01:01:37.917279+00:00",
+      "read_checked_at": "2026-12-16T00:49:36.379888+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -3398,7 +3460,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-15T01:01:38.499840+00:00",
+      "read_checked_at": "2026-12-16T00:49:36.916081+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -3417,7 +3479,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-15T01:01:39.049710+00:00",
+      "read_checked_at": "2026-12-16T00:49:37.452323+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -3436,7 +3498,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-15T01:01:39.544279+00:00",
+      "read_checked_at": "2026-12-16T00:49:38.002053+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -3852,7 +3914,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-15T01:01:40.064193+00:00",
+      "read_checked_at": "2026-12-16T00:49:38.509696+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -3871,7 +3933,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-15T01:01:40.615043+00:00",
+      "read_checked_at": "2026-12-16T00:49:39.057960+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -4210,7 +4272,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-15T01:01:41.150301+00:00",
+      "read_checked_at": "2026-12-16T00:49:39.582815+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
