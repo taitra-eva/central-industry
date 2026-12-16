@@ -1,9 +1,245 @@
 {
-  "updated_at": "2026-12-15T00:39:47.911221+00:00",
+  "updated_at": "2026-12-16T00:35:01.048642+00:00",
   "status": "ok",
   "sources_checked": 24,
   "sources_successful": 24,
   "items": [
+    {
+      "id": "51d2be59e39f3bf8d55d",
+      "title": "財部對陸韓電磁鋼品課反傾銷稅 稅率最高59.35％",
+      "url": "https://www.ctee.com.tw/news/20261215701963-430104",
+      "source_url": "https://www.ctee.com.tw/news/20261215701963-430104",
+      "source": "工商時報",
+      "published_at": "2026-12-15T18:43:26+00:00",
+      "discovered_at": "2026-12-16T00:34:05.888417+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "政策與貿易措施",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "財政部關務署表示，對自韓國及大陸產製進口冷軋扁軋非方向性電磁鋼品課徵反傾銷稅調查案，即日起公告課徵反傾銷稅，並回溯自今年6月8日實施，為期5年，課徵稅率介於26.44%至59.35%。 財政部公告，來自韓國的浦項鋼鐵公司（POSCO；製造商）、POSCO International Corporation（出口商）、Donghwa Corporation（出口商）、Hyosung TNC Cor",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "84dcae6fc698bac4cd5e",
+      "title": "CyberHero showcases EngineAI humanoid robot teleoperation in Shenzhen",
+      "url": "https://roboticsandautomationnews.com/2026/12/15/cyberhero-showcases-engineai-humanoid-robot-teleoperation-in-shenzhen/108743/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/15/cyberhero-showcases-engineai-humanoid-robot-teleoperation-in-shenzhen/108743/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-15T18:26:36+00:00",
+      "discovered_at": "2026-12-16T00:34:05.888417+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "Robot sports initiative CyberHero has demonstrated humanoid robots controlled by human participants at an event in Shenzhen, China, featuring livestreamer IShowSpeed. CyberHero, part of Hero Esports, collaborated with robotics developer EngineAI and its robot competition league URKL to showcase an upgraded teleoperation platform. The system, called Parallel Space – Real Dragon Steel, translates human movement […]",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "76d71f5ac5c14bc3713c",
+      "title": "G20 峰會在邁阿密登場 川普吹噓關稅成效 遭習近平打臉",
+      "url": "https://money.udn.com/money/story/5599/9942334",
+      "source": "經濟日報",
+      "published_at": "2026-12-15T16:00:00+00:00",
+      "date_precision": "itis_index_date_not_original_pubdate",
+      "discovered_at": "2026-12-16T00:34:27.839119+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "region": "台灣",
+      "topic": "政策與貿易措施",
+      "access_status": "not_verified",
+      "discovery_source": "ITIS 每日重點新聞",
+      "tags": []
+    },
+    {
+      "id": "9220e5aa061e16caf4a0",
+      "title": "G20首日交鋒 川普宣揚關稅、讚台積",
+      "url": "https://udn.com/news/story/6809/9942354",
+      "source": "聯合新聞網",
+      "published_at": "2026-12-15T16:00:00+00:00",
+      "date_precision": "itis_index_date_not_original_pubdate",
+      "discovered_at": "2026-12-16T00:34:27.839119+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "region": "台灣",
+      "topic": "政策與貿易措施",
+      "access_status": "not_verified",
+      "discovery_source": "ITIS 每日重點新聞",
+      "tags": []
+    },
+    {
+      "id": "78e2c326c124c61ad32f",
+      "title": "川普自豪關稅 習近平不認同保護主義",
+      "url": "https://www.chinatimes.com/newspapers/20261216000476-260120?utm_source=iii_news&utm_medium=rss",
+      "source": "chinatimes.com（原刊別待確認）",
+      "published_at": "2026-12-15T16:00:00+00:00",
+      "date_precision": "itis_index_date_not_original_pubdate",
+      "discovered_at": "2026-12-16T00:34:27.839119+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "region": "台灣",
+      "topic": "政策與貿易措施",
+      "access_status": "not_verified",
+      "discovery_source": "ITIS 每日重點新聞",
+      "tags": []
+    },
+    {
+      "id": "341bb4c941079c0bfb5c",
+      "title": "美印貿易破冰 輸美關稅優於越南",
+      "url": "https://www.chinatimes.com/newspapers/20261216000505-260121?utm_source=iii_news&utm_medium=rss",
+      "source": "chinatimes.com（原刊別待確認）",
+      "published_at": "2026-12-15T16:00:00+00:00",
+      "date_precision": "itis_index_date_not_original_pubdate",
+      "discovered_at": "2026-12-16T00:34:27.839119+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "region": "台灣",
+      "topic": "政策與貿易措施",
+      "access_status": "not_verified",
+      "discovery_source": "ITIS 每日重點新聞",
+      "tags": []
+    },
+    {
+      "id": "2da93e93bdec003bd3cb",
+      "title": "Mitsubishi Estate tests humanoid robots ahead of logistics trials",
+      "url": "https://roboticsandautomationnews.com/2026/12/15/mitsubishi-estate-tests-humanoid-robots-ahead-of-logistics-trials/108707/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/15/mitsubishi-estate-tests-humanoid-robots-ahead-of-logistics-trials/108707/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-15T10:58:09+00:00",
+      "discovered_at": "2026-12-16T00:34:05.888417+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "物流與航運",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "Mitsubishi Estate is testing two humanoid robots at its Tokyo headquarters before planned trials at logistics facilities, using office tasks to assess how the machines work around people and ordinary workplace obstacles. The initiative, coordinated with the Tokyo Marunouchi Innovation Platform (TMIP), began in November. Mitsubishi Estate is working with INSOL-HIGH, which operates the Japan […]",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "22c9ecd6d9ae7885baeb",
+      "title": "財部：對中韓電磁鋼品課反傾銷稅最高59.35%　為期5年",
+      "url": "https://www.cna.com.tw/news/afe/202612150221.aspx",
+      "source_url": "https://www.cna.com.tw/news/afe/202612150221.aspx",
+      "source": "中央社 CNA",
+      "published_at": "2026-12-15T09:02:23+00:00",
+      "discovered_at": "2026-12-16T00:34:05.888417+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "政策與貿易措施",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "（中央社記者呂晏慈台北15日電）財政部關務署今天表示，對自韓國及中國產製進口冷軋扁軋非方向性電磁鋼品課徵反傾銷稅調查案，即日起公告課徵反傾銷稅，並回溯自今年6月8日實施，為期5年，課徵稅率介於26.44%至59.35%間。",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "dce22a2e153111197d0c",
+      "title": "G20場邊簽臨時貿易協定　印度輸美關稅優於對手、保護農乳業",
+      "url": "https://www.cna.com.tw/news/aopl/202612150202.aspx",
+      "source_url": "https://www.cna.com.tw/news/aopl/202612150202.aspx",
+      "source": "中央社 CNA",
+      "published_at": "2026-12-15T08:09:42+00:00",
+      "discovered_at": "2026-12-16T00:34:05.888417+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "政策與貿易措施",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "（中央社記者李晉緯新德里15日專電）印度總理莫迪（Narendra Modi）與美國總統川普（Donald Trump）今天在20國集團（G20）峰會場邊見證兩國簽署臨時貿易協定，印度商品銷往美國關稅優於競爭對手，且印度最關心的農、乳業仍獲保護。",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "d27c5990cbb922c04f57",
+      "title": "新台幣貶7.8分　收33.118元",
+      "url": "https://www.cna.com.tw/news/afe/202612150201.aspx",
+      "source_url": "https://www.cna.com.tw/news/afe/202612150201.aspx",
+      "source": "中央社 CNA",
+      "published_at": "2026-12-15T08:05:40+00:00",
+      "discovered_at": "2026-12-16T00:34:05.888417+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "匯率與出口競爭力",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "",
+      "publisher_excerpt_source": ""
+    },
+    {
+      "id": "d0447e872c4d71614604",
+      "title": "明昌國際17日每股42元登錄興櫃　擴無人機AI機櫃商機",
+      "url": "https://www.cna.com.tw/news/afe/202612150199.aspx",
+      "source_url": "https://www.cna.com.tw/news/afe/202612150199.aspx",
+      "source": "中央社 CNA",
+      "published_at": "2026-12-15T08:03:36+00:00",
+      "discovered_at": "2026-12-16T00:34:05.888417+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "（中央社記者鍾榮峰台北15日電）金屬櫃體廠商明昌國際將於17日以每股參考價新台幣42元登錄興櫃，董事長張庭維指出，產品應用切入商用無人機充（換）電櫃、Rack機櫃及Chassis機殼等領域，搶攻AI算力基礎建設、無人化設備及新能源產業商機。",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "0aaad55e9fdb1ed375c7",
+      "title": "明昌國際17日登興櫃 董事長張庭維：全力搶攻 AI 與無人機機櫃商機",
+      "url": "https://money.udn.com/money/story/11074/9941529",
+      "source_url": "https://money.udn.com/money/story/11074/9941529",
+      "source": "經濟日報",
+      "published_at": "2026-12-15T07:33:34+00:00",
+      "discovered_at": "2026-12-16T00:34:05.888417+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "國內專業金屬櫃體領導廠商明昌國際（7978），17日將以每股參考價42元登錄興櫃。明昌除了以專業工具櫃及工作站作為穩定營收與獲利的基礎外，更憑藉精密鈑金加工、結構設計及高達95%的自製率，成功將產品應用延伸至商用無人機充(換)電櫃、Rack機櫃及Chassis機殼等領域，全力搶攻AI算力基礎建設、無人化設備，以及新能源產業成長商機。",
+      "publisher_excerpt_source": "official_rss"
+    },
     {
       "id": "566e638ac28ade2d65ac",
       "title": "荷莫茲海峽供應風險加劇　國際油價交投清淡小升",
@@ -269,8 +505,8 @@
       "tags": [],
       "access_status": "readable",
       "excerpt": "NEXUS Automotive International announced that the Aftermarket Auto Parts Alliance Inc. will join its organization effective Jan. 1, 2027. The Alliance’s decision to join NEXUS expands the organization’s presence in North America. NEXUS now represents more than 1,000 wholesale distributors across the region.\n“The",
-      "publisher_excerpt": "",
-      "publisher_excerpt_source": "",
+      "publisher_excerpt": "The Alliance’s decision to join NEXUS expands the organization’s presence in North America to more than 1,000 wholesale distributors across the region. December 14, 2026",
+      "publisher_excerpt_source": "publisher_news_listing",
       "source_content_policy": "",
       "read_checked_at": "2026-12-15T01:01:43.653621+00:00",
       "body_length": 2048,
