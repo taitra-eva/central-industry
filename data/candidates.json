@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T00:52:34.125271+00:00",
+  "updated_at": "2026-12-17T00:02:23.611762+00:00",
   "retention_days": 30,
   "items": [
     {
@@ -769,66 +769,6 @@
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article"
     },
     {
-      "id": "900554534392e5c3e5d5",
-      "title": "台股創史上第2大跌點　外資匯出趨緩新台幣小貶4.8分 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xRTFEUFVLU1ozU1RjSVJnY0xfdDZvT1hxdEVCVlJuQzRlRFhwT0hoRWhmQzNrTjVZM1d3SXZ6NzZaYkFka3dyZ0ZmTzY5OWFzemFkUnluczV2OFVuOTJWb3UybUYxZlJlOUdwYmRwR3VhWnhmT1YzV0dqWkwzQdIBX0FVX3lxTFBTbkN2cTlTekxCcDEtb1hBc3ktZUFfWjQ1OF9OSU5oRGJRdFc1QXlPUjdKSzVvTWxHTTRKUjBialZycmxBblJKN0FzRUI4RXQ0LV9kbW1vR1p5QXkydXlz?oc=5",
-      "source": "經濟日報",
-      "published_at": "2026-11-16T10:21:36+00:00",
-      "discovered_at": "2026-11-19T13:26:21.597104+00:00",
-      "industries": [
-        "總體情勢"
-      ],
-      "tags": [],
-      "priority": "taiwan",
-      "region": "台灣",
-      "language_hint": null,
-      "topic": "匯率與出口競爭力",
-      "access_status": "unresolved",
-      "excerpt": "",
-      "read_checked_at": "2026-12-01T00:57:25.586894+00:00",
-      "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article"
-    },
-    {
-      "id": "c36b78fb9fed1e0e3329",
-      "title": "陸軍無人機評鑑貼近真實戰場 納夜間接戰、雙機協同打擊高難度課目 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHc3BVaGdRbWVfNXhBQ3k1blo3cEZRUXkxelE0b01aYklpc1J1X1QtVWVnb0RBaHo0UUNFQTRDRERaYlJhUzA2TnBTbHFiX0NsckhnQ0VIYzdHd9IBX0FVX3lxTE4yYVVycDVhbEcxRmt3b3VGT05tOXZVWXpueEttWW5IRXhjQThqREF5N3Y2QmFrbnhDai1FY19GSlJ0cHM2SEVfQ3dtRnRIZHU1aG5YZVc0YUVJZWtUZ1dV?oc=5",
-      "source": "經濟日報",
-      "published_at": "2026-11-16T08:56:15+00:00",
-      "discovered_at": "2026-11-19T13:26:21.597104+00:00",
-      "industries": [
-        "無人載具及機器人"
-      ],
-      "tags": [],
-      "priority": "taiwan",
-      "region": "台灣",
-      "language_hint": null,
-      "topic": "產業動態",
-      "access_status": "unresolved",
-      "excerpt": "",
-      "read_checked_at": "2026-11-30T00:38:26.944072+00:00",
-      "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article"
-    },
-    {
-      "id": "a964e0ae15268d2c7e48",
-      "title": "俄稱擊落逾1300架烏軍無人機控烏克蘭襲擊克里米亞大橋| 國際 - 中央社 CNA",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BZUpQdU04a0RtX1o0dTFTVXpqYWp5a1huZjJqVERDclVnTGpCVXhVRERVNDhGdVlUSDE0YlVydWFFUXgxeENHMHBoM1RMZUxVVkhJWEtOU2JnVEVmX0Nv?oc=5",
-      "source": "中央社 CNA",
-      "published_at": "2026-11-16T08:37:00+00:00",
-      "discovered_at": "2026-11-19T13:26:21.597104+00:00",
-      "industries": [
-        "無人載具及機器人"
-      ],
-      "tags": [],
-      "priority": "taiwan",
-      "region": "台灣",
-      "language_hint": null,
-      "topic": "產業動態",
-      "access_status": "unresolved",
-      "excerpt": "",
-      "read_checked_at": "2026-11-30T00:38:27.567740+00:00",
-      "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article"
-    },
-    {
       "id": "988c99058059eada5409",
       "title": "自動清潔及無人機 解人力缺 突破物流限制 - LIFE 生活網",
       "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQT3YxdkpMeFpLei1SRTBieXBTYVExbEgwZWZRbWN1TDJ1LUZqeW14WWFfTS1hOWdXUUdXRDdXTGRXd1F2dC1nVE1oRWdYTW9vSHB5WERrR3NfUUk4cmxxQ0hwM2xXWEk3T0NHRkdjaGlsdjBVeE5Ob3dMeHA4bVNZdld5Z1lYSFlTM3poX3pIempTUXp6ZmJ5WHBJU2tpckI1TkwxNkdRWmRFWFhqVXFIU19CY0dielFNajRRNngwUnpUNS1Razh0OEUzbnB4b1gwM0FMQkdacURXbmxKS1FJVVItTXdmczJXS21TNXQ5YzhWZS1CRFNtNnRWQy1DLVZrTERYTHZ4SWVRMTBpN0lCeTVYeEk5cnF5YjZlZUV5ekFVQQ?oc=5",
@@ -917,26 +857,6 @@
       "topic": "產業動態",
       "access_status": "not_verified",
       "excerpt": ""
-    },
-    {
-      "id": "e91f4e4d80f21309ce9e",
-      "title": "OpenAI 解散獨立機器人團隊，轉向「通用模型」加速研發進程 - TechNews 科技新報",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPV1FDSFU5SXBVak5rMXlHYnFlSlpyR2lOV2k0bFlabDZ2d3hnTzZGSUlJTmdTUl9oSEVsNkEyMGxhN1RiUW5ncHRkcmUtSTQ1eUdta21tZVBuUDZXeW5ReGVXSUJrbkVjemhtWW9xeDJtMktNc21mNjFqazZkalVqb0J0dkpYZEhzQlFSMll3bDR1YkFCa3BwNmVtQVhTZ1VoX1Fmem02b1hSdzBTSmhVNmNDanBoN0J2Y2RMdA?oc=5",
-      "source": "TechNews 科技新報",
-      "published_at": "2026-11-16T02:34:35+00:00",
-      "discovered_at": "2026-11-20T00:10:32.476864+00:00",
-      "industries": [
-        "無人載具及機器人"
-      ],
-      "tags": [],
-      "priority": "taiwan",
-      "region": "台灣",
-      "language_hint": null,
-      "topic": "技術發展與產業轉型",
-      "access_status": "unresolved",
-      "excerpt": "",
-      "read_checked_at": "2026-11-25T00:42:38.938394+00:00",
-      "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article"
     },
     {
       "id": "c4fb8e7514f2ef4bafb2",

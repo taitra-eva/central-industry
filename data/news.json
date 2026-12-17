@@ -1,9 +1,110 @@
 {
-  "updated_at": "2026-12-16T00:35:01.048642+00:00",
-  "status": "ok",
+  "updated_at": "2026-12-16T23:59:09.491823+00:00",
+  "status": "partial",
   "sources_checked": 24,
-  "sources_successful": 24,
+  "sources_successful": 0,
   "items": [
+    {
+      "id": "ca244e82615093236591",
+      "title": "Pudu Robotics to debut humanoid robots at CES 2027",
+      "url": "https://roboticsandautomationnews.com/2026/12/16/pudu-robotics-ces-2027-humanoid-d7-tomo-s/108776/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/16/pudu-robotics-ces-2027-humanoid-d7-tomo-s/108776/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-16T22:14:00+00:00",
+      "discovered_at": "2026-12-16T23:58:16.183309+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "Pudu Robotics plans to show its D9 humanoid and D7 semi-humanoid robots in North America for the first time at CES 2027, alongside its first consumer product, the TOMO S home lawn-care robot. The D9 is a full-size bipedal robot with whole-body mobility and interaction capabilities. Pudu says it is exploring uses in reception, cultural […]",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "78574e091fbc1641e91a",
+      "title": "中東情勢未緩外加跌深回彈　油價走揚",
+      "url": "https://www.cna.com.tw/news/afe/202612170015.aspx",
+      "source_url": "https://www.cna.com.tw/news/afe/202612170015.aspx",
+      "source": "中央社 CNA",
+      "published_at": "2026-12-16T22:11:23+00:00",
+      "discovered_at": "2026-12-16T23:58:16.183309+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "國際情勢與能源",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "",
+      "publisher_excerpt_source": ""
+    },
+    {
+      "id": "4b6f0be48cb2855e4b62",
+      "title": "Aktoria Robotics raises $6 million for real-world robot training data",
+      "url": "https://roboticsandautomationnews.com/2026/12/16/aktoria-robotics-6-million-seed-real-world-data/108772/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/16/aktoria-robotics-6-million-seed-real-world-data/108772/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-16T22:04:38+00:00",
+      "discovered_at": "2026-12-16T23:58:16.183309+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "Aktoria Robotics, a San Francisco-based teleoperation data company, has raised a $6 million seed round led by Accel, with participation from Y Combinator, according to the company. The startup collects data from robots performing work in operating facilities, including sessions in which a human operator takes over when a robot cannot complete a task. It […]",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "9453e1a09c1c26f73a6f",
+      "title": "Slip Robotics raises $60 million to expand autonomous freight-handling platform",
+      "url": "https://roboticsandautomationnews.com/2026/12/16/slip-robotics-raises-60-million-to-expand-autonomous-freight-handling-platform/108765/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/16/slip-robotics-raises-60-million-to-expand-autonomous-freight-handling-platform/108765/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-16T21:44:59+00:00",
+      "discovered_at": "2026-12-16T23:58:16.183309+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "物流與航運",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "Slip Robotics has raised $60 million in a Series C round led by Event Horizon Capital, bringing the company’s total funding to $105 million as it expands production, customer support and its freight-handling platform. The Atlanta-based company said the new capital will help it increase production capacity, grow its sales, installation and field-service teams, and […]",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "d195fd2c139bd0e0680a",
+      "title": "和椿攻機器人一條龍 攜手神盾集團打造AI產品作業體系",
+      "url": "https://udn.com/news/story/7252/9944481",
+      "source": "聯合新聞網",
+      "published_at": "2026-12-16T16:00:00+00:00",
+      "date_precision": "itis_index_date_not_original_pubdate",
+      "discovered_at": "2026-12-16T23:58:38.497619+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "region": "台灣",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "discovery_source": "ITIS 每日重點新聞",
+      "tags": []
+    },
     {
       "id": "51d2be59e39f3bf8d55d",
       "title": "財部對陸韓電磁鋼品課反傾銷稅 稅率最高59.35％",
@@ -92,7 +193,8 @@
       "date_precision": "itis_index_date_not_original_pubdate",
       "discovered_at": "2026-12-16T00:34:27.839119+00:00",
       "industries": [
-        "機械與金屬加工"
+        "機械與金屬加工",
+        "總體情勢"
       ],
       "region": "台灣",
       "topic": "政策與貿易措施",
