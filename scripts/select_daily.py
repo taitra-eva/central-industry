@@ -23,6 +23,9 @@ PENDING=ROOT/"data/candidates.json"
 PENDING_DAYS=30
 PENDING_LIMIT=250
 CAP=8
+ROBOT_SECTOR="無人載具及機器人"
+ROBOT_TAIWAN_TARGET=6
+ROBOT_FOREIGN_NORMAL_CAP=2
 SECTORS=("總體情勢","機械與金屬加工","自行車","汽配","手工具","無人載具及機器人")
 SECTOR_TERMS={
  "總體情勢":("匯率","新台幣","關稅","反傾銷","出口管制","油價","石油","鋼價","運價","航運","原物料","貨櫃","war","tariff","exchange rate","oil price"),
@@ -93,6 +96,40 @@ def is_pending(article):
     # Keep link-only or unverified candidates out of the public archive.
     return not original_url(article) or article.get("source_content_policy")=="link_only"
 
+def robotics_taiwan_news(article):
+    """Taiwan publisher coverage or explicit Taiwanese maker involvement.
+
+    Region is the primary metadata; foreign-published articles qualify only
+    with explicit Taiwan evidence in their headline, not guessed ownership.
+    """
+    if article.get("region")=="台灣":
+        return True
+    headline=(article.get("title") or "")+" "+(article.get("title_zh") or "")
+    return bool(re.search(
+        r"台灣|臺灣|台廠|台製|Taiwan(?:ese)?|達明機器人|Techman Robot",
+        headline,re.IGNORECASE))
+
+def robotics_daily_choice(bucket,verified):
+    """Prefer up to 6 Taiwan items, then at most 2 foreign items.
+
+    When fewer than six eligible Taiwan stories exist, foreign items may
+    fill the unused eight-story quota. No low-quality filler is invented.
+    """
+    relevant=[a for a in bucket if relevant_to_sector(a,ROBOT_SECTOR,verified)]
+    local=sorted((a for a in relevant if robotics_taiwan_news(a)),
+                 key=lambda a:score(a,verified),reverse=True)
+    foreign=sorted((a for a in relevant if not robotics_taiwan_news(a)),
+                   key=lambda a:score(a,verified),reverse=True)
+    selected=local[:ROBOT_TAIWAN_TARGET]
+    selected+=foreign[:min(ROBOT_FOREIGN_NORMAL_CAP,CAP-len(selected))]
+    # A missing domestic or foreign allocation is filled by eligible stories,
+    # with domestic content still having priority.
+    if len(selected)<CAP:
+        used={a["id"] for a in selected}
+        remaining=[a for a in local+foreign if a["id"] not in used]
+        selected+=remaining[:CAP-len(selected)]
+    return {a["id"] for a in selected}
+
 def main():
     data=json.loads(DB.read_text(encoding="utf-8"))
     articles=data.get("items",[])
@@ -129,8 +166,13 @@ def main():
     rejected=defaultdict(int)
     for day,bucket in sorted(byday.items()):
         per_sector=defaultdict(int)
+        robotics_allowed=robotics_daily_choice(
+            [a for a in bucket if ROBOT_SECTOR in a.get("industries",[])],verified)
         for article in sorted(bucket,key=lambda x:score(x,verified),reverse=True):
-            sectors=list(dict.fromkeys(x for x in article.get("industries",[]) if x in SECTORS and relevant_to_sector(article,x,verified)))
+            sectors=list(dict.fromkeys(
+                x for x in article.get("industries",[])
+                if x in SECTORS and relevant_to_sector(article,x,verified)
+                and (x!=ROBOT_SECTOR or article["id"] in robotics_allowed)))
             if not sectors:
                 rejected["no_confirmed_sector_subject"]+=1
                 continue
@@ -145,6 +187,8 @@ def main():
             retained.append(article)
             for sector in available:per_sector[sector]+=1
         print("Daily selection",day,json.dumps(dict(per_sector),ensure_ascii=False))
+        robot_rows=[a for a in retained if date_key(a)==day and ROBOT_SECTOR in a.get("industries",[])]
+        print("Robot domestic/foreign",day,sum(robotics_taiwan_news(a) for a in robot_rows),"/",sum(not robotics_taiwan_news(a) for a in robot_rows))
     data["items"]=sorted(retained,key=timestamp,reverse=True)
     active_ids={x["id"] for x in data["items"]}
     pending_items=[]
