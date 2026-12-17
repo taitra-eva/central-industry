@@ -107,6 +107,7 @@ jobs:
           python scripts/test_industry_entities.py
           python scripts/test_sector_scope.py
           python scripts/test_candidate_gate.py
+          python scripts/test_robotics_taiwan_ratio.py
           python scripts/test_collect_html.py
       - name: Collect directly from official and specialist publisher RSS
         run: python scripts/collect_direct.py
@@ -184,6 +185,7 @@ jobs:
           python scripts/test_industry_entities.py
           python scripts/test_sector_scope.py
           python scripts/test_candidate_gate.py
+          python scripts/test_robotics_taiwan_ratio.py
           python scripts/test_collect_html.py
       - name: Collect directly from official and specialist publisher RSS
         run: python scripts/collect_direct.py
