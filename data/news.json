@@ -1,9 +1,89 @@
 {
-  "updated_at": "2026-12-16T23:59:09.491823+00:00",
-  "status": "partial",
+  "updated_at": "2026-12-17T23:57:28.516894+00:00",
+  "status": "ok",
   "sources_checked": 24,
-  "sources_successful": 0,
+  "sources_successful": 24,
   "items": [
+    {
+      "id": "772923527a8e5f317018",
+      "title": "中東油輪遇襲加劇供應疑慮　國際油價續漲",
+      "url": "https://www.cna.com.tw/news/afe/202612180010.aspx",
+      "source_url": "https://www.cna.com.tw/news/afe/202612180010.aspx",
+      "source": "中央社 CNA",
+      "published_at": "2026-12-17T21:01:10+00:00",
+      "discovered_at": "2026-12-17T23:55:59.518905+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "國際情勢與能源",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "",
+      "publisher_excerpt_source": ""
+    },
+    {
+      "id": "cf212ba85c2c0fd3b5b2",
+      "title": "Interview: Humanoid robot hands face a manufacturing test as production scales",
+      "url": "https://roboticsandautomationnews.com/2026/12/17/humanoid-robot-hands-face-a-manufacturing-test-as-production-scales/108841/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/17/humanoid-robot-hands-face-a-manufacturing-test-as-production-scales/108841/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-17T18:14:12+00:00",
+      "discovered_at": "2026-12-17T23:55:59.518905+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "MISUMI Americas executive Todd Taylor discusses the engineering, manufacturing and service challenges behind dexterous humanoid robot hands.",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "0d178f45f7311beca4d9",
+      "title": "談匯率 台幣走貶有兩大關鍵",
+      "url": "https://udn.com/news/story/7239/9947310",
+      "source": "聯合新聞網",
+      "published_at": "2026-12-17T16:00:00+00:00",
+      "date_precision": "itis_index_date_not_original_pubdate",
+      "discovered_at": "2026-12-17T23:56:58.722745+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "region": "台灣",
+      "topic": "匯率與出口競爭力",
+      "access_status": "not_verified",
+      "discovery_source": "ITIS 每日重點新聞",
+      "tags": []
+    },
+    {
+      "id": "b236b5e470d2986d79a0",
+      "title": "東佑達今年EPS拚15元 左擁機器人、右抱光通訊",
+      "url": "https://money.udn.com/money/story/11074/9946970",
+      "source_url": "https://money.udn.com/money/story/11074/9946970",
+      "source": "經濟日報",
+      "published_at": "2026-12-17T14:59:55+00:00",
+      "discovered_at": "2026-12-17T23:55:59.518905+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "具日系血統的精密機械廠東佑達（7942）「左擁機器人、右抱光通訊」，明年將迎來關鍵成長年，共同封裝光學（CPO）設備預計第2季放量出貨，日系大廠代工訂單能見度直達明年底，美系人形機器人商機將於下半年發酵。",
+      "publisher_excerpt_source": "official_rss"
+    },
     {
       "id": "ca244e82615093236591",
       "title": "Pudu Robotics to debut humanoid robots at CES 2027",
