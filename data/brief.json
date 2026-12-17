@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-16T00:52:34.200526+00:00",
+  "generated_at": "2026-12-17T00:27:00.017070+00:00",
   "method": "rule_based_source_backed_grouping_no_generative_ai",
-  "articles_total": 258,
-  "readable_total": 224,
+  "articles_total": 263,
+  "readable_total": 228,
   "sectors": [
     {
       "name": "總體情勢",
-      "articles": 93,
-      "readable": 65
+      "articles": 95,
+      "readable": 66
     },
     {
       "name": "機械與金屬加工",
-      "articles": 109,
-      "readable": 108
+      "articles": 111,
+      "readable": 110
     },
     {
       "name": "自行車",
@@ -31,11 +31,29 @@
     },
     {
       "name": "無人載具及機器人",
-      "articles": 110,
-      "readable": 102
+      "articles": 114,
+      "readable": 106
     }
   ],
   "events": [
+    {
+      "id": "article-d195fd2c139bd0e0680a",
+      "title": "和椿攻機器人一條龍 攜手神盾集團打造AI產品作業體系",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "和椿（6215）昨（16）日宣布攜手神盾集團安格科技，打造AI機器人作業體系，提供檢測、整合、訓練及部署一條龍服務，放眼輝達、特斯拉等科技巨頭衍生商機，搶占實體AI（Physical AI）商業化最後一哩路。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "d195fd2c139bd0e0680a"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-16T16:00:00+00:00",
+      "taiwan_focus": true
+    },
     {
       "id": "article-51d2be59e39f3bf8d55d",
       "title": "財部對陸韓電磁鋼品課反傾銷稅 稅率最高59.35％",
@@ -73,8 +91,9 @@
     {
       "id": "article-9220e5aa061e16caf4a0",
       "title": "G20首日交鋒 川普宣揚關稅、讚台積",
-      "sector": "機械與金屬加工",
+      "sector": "總體情勢",
       "sectors": [
+        "總體情勢",
         "機械與金屬加工"
       ],
       "preview": "廿國集團（Ｇ20）領袖峰會十四日在美國佛州邁阿密登場，美國總統川普在開幕演說中特別點名台積電赴美投資，藉此宣揚關稅政策成效，緊接著發言的中國大陸國家主席習近平則當面批評保護主義，表示處理貿易失衡的正確辦法是擴大互利合作。",
@@ -2277,6 +2296,58 @@
       "source_count": 1,
       "latest_at": "2026-11-05T16:00:00+00:00",
       "taiwan_focus": true
+    },
+    {
+      "id": "article-ca244e82615093236591",
+      "title": "Pudu機器人在CES 2027首發人造機器人",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "普渡機器人公司計劃在CES 2027上首次展示其在北美的D9人形和D7半人形機器人,同時展示其首個消費產品TOMO S家草坪護理機器人. D9是一款全尺寸雙人機器人,具有全身機動性和互動能力. 普渡公司表示正在探索在接待,文化旅遊,娛樂和研",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "ca244e82615093236591"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-16T22:14:00+00:00",
+      "taiwan_focus": false
+    },
+    {
+      "id": "article-4b6f0be48cb2855e4b62",
+      "title": "Aktoria機器人學為現實世界機器人培訓資料籌集了600萬美元",
+      "sector": "無人載具及機器人",
+      "sectors": [
+        "無人載具及機器人"
+      ],
+      "preview": "Aktoria Robotics是一家位於舊金山的遠端運營資料公司,根據該公司的說法,它籌集了由Accel領導的600萬美元的種子回合,由Y Combinator參與. 啟動從在操作設施中工作的機器人那裡收集資料,包括當機器人無法完成任務時",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "4b6f0be48cb2855e4b62"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-16T22:04:38+00:00",
+      "taiwan_focus": false
+    },
+    {
+      "id": "article-9453e1a09c1c26f73a6f",
+      "title": "Slip機器人公司籌集了6 000萬美元,用於擴大自主貨運裝卸平臺",
+      "sector": "無人載具及機器人",
+      "sectors": [
+        "無人載具及機器人"
+      ],
+      "preview": "Slip Robotics在Event Horizon Capital(Event Horizon Capital)牽頭的C系列回合中籌集了6000萬美元,隨著公司擴大生產,客戶支援和貨運平臺,總資金達到1.05億美元. 亞特蘭大公司表示,",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "9453e1a09c1c26f73a6f"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-16T21:44:59+00:00",
+      "taiwan_focus": false
     },
     {
       "id": "article-84dcae6fc698bac4cd5e",

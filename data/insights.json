@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T00:52:33.307863+00:00",
+  "updated_at": "2026-12-17T00:26:59.472796+00:00",
   "method": "editorial_summary_based_on_extracted_publisher_content_not_automated_ai",
   "items": [
     {
@@ -3525,6 +3525,66 @@
       "generated_at": "2026-12-16T00:52:18.307718+00:00",
       "source_url": "https://roboticsandautomationnews.com/2026/12/15/mitsubishi-estate-tests-humanoid-robots-ahead-of-logistics-trials/108707/",
       "confidence": "中"
+    },
+    {
+      "article_ids": [
+        "d195fd2c139bd0e0680a"
+      ],
+      "title": "和椿攻機器人一條龍 攜手神盾集團打造AI產品作業體系",
+      "summary": "和椿（6215）於16日宣布與神盾集團安格科技合作，打造AI機器人作業體系，提供檢測、整合、訓練及部署一條龍服務。首波鎖定半導體及電子製造業，預計明年首季展現初步成果，未來將拓展至倉儲、零售及醫療等領域。公司已建置250坪機器人數據採集中心，並結合晶翔機電的動作捕捉技術與安格的IC設計、視覺感測及AI運算資源，形成涵蓋感知、學習、驗證及執行的完整服務體系。和椿今年前11月營收34.4億元，年增55.56%，機器人業務營收占比約10%，董事長張以昇預期明年機器人業績持續雙位數成長。",
+      "observation": "此合作聚焦於實體AI商業化最後一哩路，主要面向半導體及電子製造業的物料搬運、設備上下料、產線補料及精密組裝等應用。觀察重點應追蹤：1) 明年首季初步成果的具體表現與客戶案例；2) 250坪數據採集中心的實際運作效率與成本效益；3) 與晶翔機電及安格技術整合後的機器人性能提升；4) 未來拓展至倉儲、零售及醫療領域的進度與市場接受度。證據不足於評估具體營收貢獻與市場佔有率，需進一步追蹤公司後續公告與實際業績。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-17T00:25:57.397718+00:00",
+      "source_url": "https://udn.com/news/story/7252/9944481",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "ca244e82615093236591"
+      ],
+      "title": "Pudu機器人在CES 2027首發人造機器人",
+      "summary": "Pudu Robotics將於2027年CES首次於北美展示其D9全尺寸雙足人形機器人與D7半人形機器人，並推出首款消費者產品TOMO S住宅草坪護理機器人。D9具備全身移動與互動能力，Pudu探索接待、文化旅遊、娛樂及研究等應用；D7結合自主移動與雙臂操作，適用於工業與商業靈活任務。TOMO S系列提供無線割草與自動刀片維護。Pudu宣稱已全球出貨超15萬台機器人，並於CES 2027於北美展位13306展示。",
+      "observation": "此公告僅說明產品首次北美亮相與產品定位，未公布商業發售時間、具體規格或性能測試。觀察重點應追蹤：1) 產品是否在CES後正式上市；2) 具體商業應用案例與客戶需求；3) 競爭對手在同類人形機器人市場的動態。證據不足以推斷營收或訂單情況。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-17T00:26:13.070830+00:00",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/16/pudu-robotics-ces-2027-humanoid-d7-tomo-s/108776/",
+      "confidence": "中"
+    },
+    {
+      "article_ids": [
+        "4b6f0be48cb2855e4b62"
+      ],
+      "title": "Aktoria機器人學為現實世界機器人培訓資料籌集了600萬美元",
+      "summary": "Aktoria Robotics，位於舊金山的遠程操作資料公司，於2026年12月16日宣布完成600萬美元種子輪融資，主投方為Accel，並獲得Y Combinator參與。公司專注於收集機器人在實際工作環境中的遠程操作資料，包括人類介入的場景、第一人稱視訊及通用操作介面數據，供客戶訓練與優化機器人基礎模型。創辦人Jaskaran Singh Walia（前Microsoft Research）與Shreenabh Agrawal（前Zoox）於2026年創立，融資將用於擴大移動機械手臂與人形機器人的資料收集。公司自稱已實現六位數每週合約營收，但此數據未經獨立驗證。",
+      "observation": "此消息顯示Aktoria Robotics正加速在實際環境資料收集與遠程操作領域的布局，可能對台灣機器人產業的資料訓練需求產生影響。觀察重點包括：1) 資料收集範圍是否涵蓋台灣本土工廠環境；2) 其低延遲控制軟體是否可本地化；3) 競爭對手是否已開發類似服務。由於未披露客戶名單與商業條款，需進一步追蹤其客戶結構與市場佔有率。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-17T00:26:28.812519+00:00",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/16/aktoria-robotics-6-million-seed-real-world-data/108772/",
+      "confidence": "中"
+    },
+    {
+      "article_ids": [
+        "9453e1a09c1c26f73a6f"
+      ],
+      "title": "Slip機器人公司籌集了6 000萬美元,用於擴大自主貨運裝卸平臺",
+      "summary": "Slip Robotics於2026年12月16日宣布完成6000萬美元的C輪融資，總資金達1.05億美元。此次融資將用於擴大生產、客戶支援及其自主貨運裝卸平台。公司自2023年以來已搬運超過1.7億磅貨物，機器人與載具已在美國及墨西哥運營。主要客戶包括John Deere、GE Appliances、Nissan與Valeo，系統可在不改造碼頭或整合倉儲管理系統的情況下搬運重載。Slip主張其服務可將裝載時間從45分鐘縮短至5分鐘，並計畫進一步進入重型、笨重或時間敏感的物料處理領域。",
+      "observation": "此新聞顯示Slip Robotics正加速擴張其自主貨運裝卸解決方案，並已獲得多家大型企業客戶。觀察重點應追蹤：1) 融資後實際產能提升與客戶增長情況；2) 服務型商業模式對於客戶採購決策的影響；3) 競爭對手在同類技術領域的進展。證據不足於評估其實際效能與市場佔有率，需進一步觀察客戶案例與第三方驗證。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-17T00:26:44.472636+00:00",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/16/slip-robotics-raises-60-million-to-expand-autonomous-freight-handling-platform/108765/",
+      "confidence": "高"
     }
   ]
 }

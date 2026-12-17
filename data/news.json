@@ -13,17 +13,27 @@
       "published_at": "2026-12-16T22:14:00+00:00",
       "discovered_at": "2026-12-16T23:58:16.183309+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "歐洲",
       "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "Pudu Robotics plans to show its D9 humanoid and D7 semi-humanoid robots in North America for the first time at CES 2027, alongside its first consumer product, the TOMO S home lawn-care robot.\nThe D9 is a full-size bipedal robot with whole-body mobility and interaction capabilities. Pudu says it is exploring uses in",
       "publisher_excerpt": "Pudu Robotics plans to show its D9 humanoid and D7 semi-humanoid robots in North America for the first time at CES 2027, alongside its first consumer product, the TOMO S home lawn-care robot. The D9 is a full-size bipedal robot with whole-body mobility and interaction capabilities. Pudu says it is exploring uses in reception, cultural […]",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-17T00:25:38.859270+00:00",
+      "body_length": 1806,
+      "title_zh": "Pudu機器人在CES 2027首發人造機器人",
+      "translation_method": "argos_offline_machine_translation",
+      "excerpt_translation_zh": "普渡機器人公司計劃在CES 2027上首次展示其在北美的D9人形和D7半人形機器人,同時展示其首個消費產品TOMO S家草坪護理機器人.\nD9是一款全尺寸雙人機器人,具有全身機動性和互動能力. 普度說,它正在探索在",
+      "excerpt_translation_status": "machine_translation_of_source_excerpt",
+      "summary_zh": "普渡機器人公司計劃在CES 2027上首次展示其在北美的D9人形和D7半人形機器人,同時展示其首個消費產品TOMO S家草坪護理機器人.\n\nD9是一款全尺寸雙人機器人,具有全身機動性和互動能力. 普渡公司表示正在探索在接待,文化旅遊,娛樂和研究中的用途;該公司尚未在釋出中宣佈商業釋出或詳細操作規範.\n\nD7將自主機動與雙臂操縱相結合,用於工業和商業環境下的靈活任務. TOMO S系列將普渡的組合擴充套件至住宅草坪護理,並設有無線割草和自動葉片維修.\n\n公告將新機器作為服務提供、商業清潔、工業生產、人工智慧、商業割草和家庭草坪護理等六行組合的一部分。 更廣泛的CES顯示也會包括BellaBot Pro,CC1 Pro,MT1 Max,ET1,T600,D5和GT5等機器人.\n\n普度將其\"一個大腦,多重嵌入\"架構描述為不同機器人形式共享的軟體基礎,包括它的普度FM包含的基礎模型和普度Agent OS平臺. 這些是公司規定的能力;發行時沒有提供獨立的效能測試或新系統普遍可用的時間表.\n\n公司稱已在全球運送超過15萬臺機器人. CES 2027執行於1月6日–9日,普度在拉斯維加斯會議中心北大廳13306號展臺列出其展品.\n\n普渡之前於12月在GITEX引入了D9和多機器人智慧商場概念. 這個CES的公告是一個單獨的事件更新,專注於北美的首發和更廣泛的組合.",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "78574e091fbc1641e91a",
@@ -39,12 +49,13 @@
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "國際情勢與能源",
-      "access_status": "not_verified",
+      "access_status": "insufficient_text",
       "excerpt": "",
       "publisher_excerpt": "",
-      "publisher_excerpt_source": ""
+      "publisher_excerpt_source": "",
+      "read_checked_at": "2026-12-17T00:25:30.770713+00:00",
+      "read_reason": "Page retrieved but substantial article body not extracted"
     },
     {
       "id": "4b6f0be48cb2855e4b62",
@@ -62,10 +73,19 @@
       "region": "歐洲",
       "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "Aktoria Robotics, a San Francisco-based teleoperation data company, has raised a $6 million seed round led by Accel, with participation from Y Combinator, according to the company.\nThe startup collects data from robots performing work in operating facilities, including sessions in which a human operator takes over",
       "publisher_excerpt": "Aktoria Robotics, a San Francisco-based teleoperation data company, has raised a $6 million seed round led by Accel, with participation from Y Combinator, according to the company. The startup collects data from robots performing work in operating facilities, including sessions in which a human operator takes over when a robot cannot complete a task. It […]",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-17T00:25:39.458116+00:00",
+      "body_length": 1570,
+      "title_zh": "Aktoria機器人學為現實世界機器人培訓資料籌集了600萬美元",
+      "translation_method": "argos_offline_machine_translation",
+      "excerpt_translation_zh": "Aktoria Robotics是一家位於舊金山的遠端運營資料公司,根據該公司的說法,它籌集了由Accel領導的600萬美元的種子回合,由Y Combinator參與.\n啟動機構從在運營設施中工作的機器人收集資料,包括由人類操作員接管的會議",
+      "excerpt_translation_status": "machine_translation_of_source_excerpt",
+      "summary_zh": "Aktoria Robotics是一家位於舊金山的遠端運營資料公司,根據該公司的說法,它籌集了由Accel領導的600萬美元的種子回合,由Y Combinator參與.\n\n啟動從在操作設施中工作的機器人那裡收集資料,包括當機器人無法完成任務時,由人類操作員接管的會話. 它稱其客戶可以利用這些記錄來訓練和完善機器人基礎模型.\n\nAktoria的服務結合了遠端機器人操作和資料收集. 其運營商與固定武器,移動操縱器和人機合作,而公司則記錄遠端操作會話,人類干預,以自我為中心的影片和通用操縱介面資料.\n\n公司表示,這種方法旨在捕捉成功的任務演示和從簡短的,指令碼化的實驗室例項中可能缺失的恢復行為. 它開始作為遠端操作服務,並在擴充套件為資料提供之前開發了自己的低緯度控制軟體.\n\nAktoria成立於2026年,由執行長Jaskaran Singh Walia建立,前身是微軟研究公司,技術長Shreenabh Agrawal,前身是Zoox公司. 該版稱,資金將支援更廣泛的移動操縱器和人文類資料收集,儘管它不點名客戶或披露商業條件.\n\n公司還自稱盈利,並稱其每週有6位數字的合同收入. 這些財務索賠來自Aktoria的公告,未經獨立核實。",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "9453e1a09c1c26f73a6f",
@@ -83,10 +103,19 @@
       "region": "歐洲",
       "language_hint": "en",
       "topic": "物流與航運",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "Slip Robotics has raised $60 million in a Series C round led by Event Horizon Capital, bringing the company’s total funding to $105 million as it expands production, customer support and its freight-handling platform.\nThe Atlanta-based company said the new capital will help it increase production capacity, grow its",
       "publisher_excerpt": "Slip Robotics has raised $60 million in a Series C round led by Event Horizon Capital, bringing the company’s total funding to $105 million as it expands production, customer support and its freight-handling platform. The Atlanta-based company said the new capital will help it increase production capacity, grow its sales, installation and field-service teams, and […]",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-17T00:25:40.065007+00:00",
+      "body_length": 2425,
+      "title_zh": "Slip機器人公司籌集了6 000萬美元,用於擴大自主貨運裝卸平臺",
+      "translation_method": "argos_offline_machine_translation",
+      "excerpt_translation_zh": "Slip Robotics在Event Horizon Capital(Event Horizon Capital)牽頭的C系列回合中籌集了6000萬美元,隨著公司擴大生產,客戶支援和貨運平臺,總資金達到1.05億美元.\n亞特蘭大公司表示,新資本將幫助它提高生產能力,增加生產能力。",
+      "excerpt_translation_status": "machine_translation_of_source_excerpt",
+      "summary_zh": "Slip Robotics在Event Horizon Capital(Event Horizon Capital)牽頭的C系列回合中籌集了6000萬美元,隨著公司擴大生產,客戶支援和貨運平臺,總資金達到1.05億美元.\n\n亞特蘭大公司表示,新資本將幫助其提高生產能力,增加銷售,安裝和外地服務團隊,並使其系統適應更重和更復雜的負荷. 斯利普說,自2023年以來,它已經轉移了超過17億磅的生產貨運,其數百臺機器人和航空母艦在美國和墨西哥各地執行.\n\nSlip的系統將移動機器人與為負載配置的載體相結合. 機器人負責移動,提升,定位和佈置,而載體則隨貨物出行,機器人返回承擔另一項任務. 公司表示,該方法可以不修改碼頭或拖車或與倉庫管理系統整合而進行貨運.\n\n斯利普命名的客戶包括約翰·迪爾,GE Appliances,尼桑和瓦萊奧. 公司稱其系統用於24小時運營,以及包裹處理和飛機維護. 對於建築材料的運輸,Slip說,在一次作業中,航母可以將不超過20,000磅的平板載荷移到拖車上。\n\nSlip將其報價描述為服務而不是資本購買. 上面說,運營商可以在一小時內接受培訓,一些客戶已經在幾天內開始運營. 公司還表示,一輛預告車之前需要45分鐘的叉車工作才能使用它的系統進行裝卸. 這些數字是公司報告的例子,而不是獨立審計的結果。",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "d195fd2c139bd0e0680a",
@@ -97,13 +126,21 @@
       "date_precision": "itis_index_date_not_original_pubdate",
       "discovered_at": "2026-12-16T23:58:38.497619+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "region": "台灣",
       "topic": "產業動態",
-      "access_status": "not_verified",
+      "access_status": "readable",
       "discovery_source": "ITIS 每日重點新聞",
-      "tags": []
+      "tags": [],
+      "read_checked_at": "2026-12-17T00:25:31.451406+00:00",
+      "source_url": "https://udn.com/news/story/7252/9944481",
+      "body_length": 858,
+      "excerpt": "和椿攻機器人一條龍 攜手神盾集團打造AI產品作業體系\n和椿（6215）昨（16）日宣布攜手神盾集團安格科技，打造AI機器人作業體系，提供檢測、整合、訓練及部署一條龍服務，放眼輝達、特斯拉等科技巨頭衍生商機，搶占實體AI（Physical",
+      "summary_zh": "和椿（6215）昨（16）日宣布攜手神盾集團安格科技，打造AI機器人作業體系，提供檢測、整合、訓練及部署一條龍服務，放眼輝達、特斯拉等科技巨頭衍生商機，搶占實體AI（Physical AI）商業化最後一哩路。\n\n和椿首波鎖定半導體及電子製造業，從物料搬運、設備上下料、產線補料到精密組裝等應用切入，預計下季（明年首季）展現初步成果，未來將逐步拓展至倉儲、零售及醫療等領域。\n\n特斯拉執行長馬斯克曾預言，2040年全球人形機器人數量將達100億台，超越全球人口。當全球科技巨頭競相打造機器人，如何讓機器人真正走入物理世界、進入工廠創造產值，將成為下一階段產業競爭核心，也是和椿此次結盟瞄準的龐大商機。\n\n和椿此次完成建置250坪機器人數據採集中心，相當於打造一座機器人「訓練工廠」，透過一比一還原客戶產線作業環境，讓機器人在正式進廠前，先完成訓練、檢測及驗收，具備實際作業能力後再上工，降低企業導入成本及干擾既有產線運作的風險。\n\n和椿董事長張以昇表示，和椿在機器人產業的機會，不在於與原廠競爭硬體，而是讓機器人進入工廠後真正能夠上工。近年許多機器人在展場表現亮眼，但進入實際產線後，光線、工件及材質的變化，都可能導致辨識失準、動作失效。\n\n此次結盟，晶翔機電負責動作捕捉及動作重定向技術，讓機器人學會人類的動作；安格結合神盾集團的IC設計、視覺感測及AI運算資源，讓機器人看懂物理世界；和椿則憑藉逾4",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "51d2be59e39f3bf8d55d",
@@ -225,7 +262,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-16T00:49:27.495328+00:00",
+      "read_checked_at": "2026-12-17T00:25:31.939637+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -244,7 +281,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-16T00:49:28.015617+00:00",
+      "read_checked_at": "2026-12-17T00:25:32.407884+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -585,7 +622,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-16T00:49:33.456463+00:00",
+      "read_checked_at": "2026-12-17T00:25:32.894442+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -604,7 +641,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-16T00:49:34.067000+00:00",
+      "read_checked_at": "2026-12-17T00:25:33.376249+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -623,7 +660,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-16T00:49:34.598229+00:00",
+      "read_checked_at": "2026-12-17T00:25:33.863797+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2844,7 +2881,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-16T00:49:35.085213+00:00",
+      "read_checked_at": "2026-12-17T00:25:34.320648+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2867,7 +2904,7 @@
       "excerpt": "",
       "publisher_excerpt": "華新麗華（1605）說航太領域供不應求，規劃在英國擴產，原因是什麼，大家都很好奇。據悉，其中一個關鍵是，下游航太客戶需求強，現有產線做不夠。後續華新在各創新領域的利基，才是投資人最關注的地方，有哪些看點？",
       "publisher_excerpt_source": "official_rss",
-      "read_checked_at": "2026-12-16T00:49:35.835521+00:00",
+      "read_checked_at": "2026-12-17T00:25:34.951647+00:00",
       "read_reason": "Page retrieved but substantial article body not extracted",
       "ai_summary_status": "generated_unreviewed"
     },
@@ -3543,7 +3580,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-16T00:49:36.379888+00:00",
+      "read_checked_at": "2026-12-17T00:25:35.362842+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -3562,7 +3599,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-16T00:49:36.916081+00:00",
+      "read_checked_at": "2026-12-17T00:25:35.809774+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -3581,7 +3618,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-16T00:49:37.452323+00:00",
+      "read_checked_at": "2026-12-17T00:25:36.311160+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -3600,7 +3637,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-16T00:49:38.002053+00:00",
+      "read_checked_at": "2026-12-17T00:25:36.764558+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -4016,7 +4053,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-16T00:49:38.509696+00:00",
+      "read_checked_at": "2026-12-17T00:25:37.175162+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -4035,7 +4072,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-16T00:49:39.057960+00:00",
+      "read_checked_at": "2026-12-17T00:25:37.635462+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -4374,7 +4411,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-16T00:49:39.582815+00:00",
+      "read_checked_at": "2026-12-17T00:25:38.113422+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
