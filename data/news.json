@@ -1,9 +1,198 @@
 {
-  "updated_at": "2026-12-17T23:57:28.516894+00:00",
+  "updated_at": "2026-12-18T23:57:02.202371+00:00",
   "status": "ok",
   "sources_checked": 24,
   "sources_successful": 24,
   "items": [
+    {
+      "id": "53e514d4cb16d1c29dc6",
+      "title": "Amazon partners with Zipline to launch drone delivery services in 2027",
+      "url": "https://roboticsandautomationnews.com/2026/12/18/amazon-partners-with-zipline-to-launch-drone-delivery-services-in-2027/108989/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/18/amazon-partners-with-zipline-to-launch-drone-delivery-services-in-2027/108989/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-18T23:38:13+00:00",
+      "discovered_at": "2026-12-18T23:55:59.669646+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "Amazon has signed an agreement with autonomous drone delivery company Zipline to transport customer orders from selected US delivery sites starting in 2027. The partnership will focus primarily on Amazon Now, the retailer’s quick-commerce service designed to deliver everyday purchases in 30 minutes or less. Some of Amazon’s same-day delivery sites will also offer the […]",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "0d9c54f3c824c9bde9a2",
+      "title": "中東石油運輸持續　油價互有漲跌",
+      "url": "https://www.cna.com.tw/news/afe/202612190010.aspx",
+      "source_url": "https://www.cna.com.tw/news/afe/202612190010.aspx",
+      "source": "中央社 CNA",
+      "published_at": "2026-12-18T22:35:02+00:00",
+      "discovered_at": "2026-12-18T23:55:59.669646+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "國際情勢與能源",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "",
+      "publisher_excerpt_source": ""
+    },
+    {
+      "id": "c5772c8a83bac7e65608",
+      "title": "Hai Robotics marks 10 years in warehouse automation",
+      "url": "https://roboticsandautomationnews.com/2026/12/18/hai-robotics-marks-10-years-in-warehouse-automation/108966/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/18/hai-robotics-marks-10-years-in-warehouse-automation/108966/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-18T21:32:52+00:00",
+      "discovered_at": "2026-12-18T23:55:59.669646+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "國際情勢與能源",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "When the three founders of Hai Robotics began working together a decade ago, they were investigating robots for rehabilitation and elderly care rather than designing warehouse automation systems. A visit to a friend’s warehouse, followed by visits to 30 warehouses in Beijing, persuaded them that logistics offered a more immediate opportunity to apply robotics to […]",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "16a30fd0a2ea95fe4f1e",
+      "title": "Grip Robotics raises $3 million to develop robotic waste sorting systems",
+      "url": "https://roboticsandautomationnews.com/2026/12/18/grip-robotics-raises-3-million-to-develop-robotic-waste-sorting-systems/108965/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/18/grip-robotics-raises-3-million-to-develop-robotic-waste-sorting-systems/108965/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-18T21:31:53+00:00",
+      "discovered_at": "2026-12-18T23:55:59.669646+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "Swiss start-up Grip Robotics has raised $3 million in pre-seed funding to develop robotic systems that remove plastic contamination from organic waste. The round was co-led by VitaminºC and Movens Capital, with participation from Y Combinator, vastpoint, REALR and angel investors. Grip is working with Swiss waste processing businesses Biogas Zürich and La Coulette, and […]",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "1e85f7b28125ec64b3ac",
+      "title": "航港局「海員新星」獲政府服務獎 助偏鄉學子、轉職者投入航運業",
+      "url": "https://www.ctee.com.tw/news/20261218701956-430104",
+      "source_url": "https://www.ctee.com.tw/news/20261218701956-430104",
+      "source": "工商時報",
+      "published_at": "2026-12-18T19:55:10+00:00",
+      "discovered_at": "2026-12-18T23:55:59.669646+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "物流與航運",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "行政院今（18）日舉行第9屆「政府服務獎」頒獎典禮，由行政院長卓榮泰親自頒獎，交通部航港局以「海員新星－翻轉偏原鄉人生，注入航運新活力！」榮獲「社會共融」類獎項。航港局表示，計畫推動至今已累計錄取152名海事校院學生，近3成來自偏原鄉及弱勢家庭，另有320名轉職培訓學員結訓，就業媒合率也由約65％提升至90％，未來將持續擴大產業合作及人才培育管道。 行政院長卓榮泰致詞表示，政府存在的重要意義",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "985f7eede1d2a2af89b3",
+      "title": "巨大：自行車市場已見復甦 前景大有可為",
+      "url": "https://money.udn.com/money/story/10871/9949550",
+      "source_url": "https://money.udn.com/money/story/10871/9949550",
+      "source": "經濟日報",
+      "published_at": "2026-12-18T18:16:38+00:00",
+      "discovered_at": "2026-12-18T23:55:59.669646+00:00",
+      "industries": [
+        "自行車"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "巨大集團董事長劉湧昌昨（18）日表示，自行車產業的市場已見復甦，隨著美國對巨大的暫扣令撤除後，巨大的美國市場將立即調整產線與訂單配置，新年度對美市場可望出現新成長動能，這對巨大公司將是一劑強心劑。劉湧昌認為，未來市場正值蓄勢待發，將出現大有可為的好時機。",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "fce88a4d2b08c6cc5bf0",
+      "title": "台航創立80年布局散裝　走過航運市場起伏",
+      "url": "https://www.cna.com.tw/news/afe/202612180320.aspx",
+      "source_url": "https://www.cna.com.tw/news/afe/202612180320.aspx",
+      "source": "中央社 CNA",
+      "published_at": "2026-12-18T12:46:26+00:00",
+      "discovered_at": "2026-12-18T23:55:59.669646+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "物流與航運",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "（中央社記者江明晏台北18日電）台航創立80週年，歷經航運市場起伏，業務逐步拓展至散裝航運、中油代營油輪等，目前擁有23艘散裝船，2026年第2季已有兩艘4萬載重噸級散裝新船交付，另有兩艘6.4萬載重噸級新船，預計於2028年交付。",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "3a3e8962b116424800f8",
+      "title": "台灣機器人聯盟啟動　胡書賓：逾300家會員打造供應鏈樞紐",
+      "url": "https://www.cna.com.tw/news/afe/202612180302.aspx",
+      "source_url": "https://www.cna.com.tw/news/afe/202612180302.aspx",
+      "source": "中央社 CNA",
+      "published_at": "2026-12-18T11:27:47+00:00",
+      "discovered_at": "2026-12-18T23:55:59.669646+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "供應鏈與原物料",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "（中央社記者江明晏台北18日電）台灣智慧機器人應用聯盟（TIRAA）今天宣告成立，聯盟會長、華碩共同執行長胡書賓在致詞中表示，目前已逾300家會員，期望讓台灣成為全球智慧機器人供應鏈樞紐；針對近期美國收緊晶片出口管制，胡書賓則強調華碩「合規合法」。",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "028c8abb71d57a514e6b",
+      "title": "股匯雙揚　新台幣小升1.5分仍難逃週線連3黑",
+      "url": "https://www.cna.com.tw/news/afe/202612180253.aspx",
+      "source_url": "https://www.cna.com.tw/news/afe/202612180253.aspx",
+      "source": "中央社 CNA",
+      "published_at": "2026-12-18T09:37:02+00:00",
+      "discovered_at": "2026-12-18T23:55:59.669646+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "匯率與出口競爭力",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "（中央社記者潘姿羽台北18日電）國際美元自高檔回落，加上台股延續反彈行情，出口商也積極拋匯，帶動新台幣匯率翻揚，新台幣兌美元今天收盤收33.105元，小升1.5分，台北及元太外匯市場總成交金額放大至27.91億美元。",
+      "publisher_excerpt_source": "official_rss"
+    },
     {
       "id": "772923527a8e5f317018",
       "title": "中東油輪遇襲加劇供應疑慮　國際油價續漲",
@@ -103,6 +292,27 @@
       "summary_zh": "具日系血統的精密機械廠東佑達（7942）「左擁機器人、右抱光通訊」，明年將迎來關鍵成長年，共同封裝光學（CPO）設備預計第2季放量出貨，日系大廠代工訂單能見度直達明年底，美系人形機器人商機將於下半年發酵。\n\n東佑達今年上半年營收14.43億元，年增40.9%，毛利率32.59%，較去年同期提高5.4個百分點，每股純益（EPS）7.49元，已遠超去年全年3.13元；累計前11月營收27.81億元，年增49.6%，全年營收可望首度突破30億元。法人估，東佑達今年獲利動能強，樂觀情境下EPS有望衝15元，明年則可望跨越兩個資本額大關。\n\n東佑達獲日本自動化大廠CKD、山葉發動機（YAMAHA）分別入股約10%、9%，其中，CKD取得美系手機大廠訂單後，已要求東佑達擴產。東佑達產品深入國內逾八成半導體設備商，核心零組件自製率達八成。\n\n光通訊方面，東佑達今年與日本駿河精機結盟，搶攻CPO設備市場。隨AI資料中心傳輸速率邁向1.6T，光纖與光晶片對準精度直接影響耦光效率及良率。東佑達開發的六軸全線性馬達方案，精度可達50奈米以下，旗下光耦合對位平台已取得多家CPO設備大廠訂單。\n\n東佑達今年CPO營收占比不到5%，隨明年放量出貨，目標提高至一成，更將透過子公司東佑達奈米系統，從關鍵模組跨入整機設備市場，藉以放大單一客戶的營收貢獻。東佑達本月董事會已通過對該子公司增資上限1億元。\n\n機器人方面",
       "summary_status": "source_excerpt_translated",
       "ai_summary_status": "generated_unreviewed"
+    },
+    {
+      "id": "5d3f3cd61f96d78a57b4",
+      "title": "Motionnex攜手VicOne、Speed 3D新創奪冠 推動機器人走進高風險場域",
+      "url": "https://www.ctimes.com.tw/261217210708.shtml",
+      "source_url": "https://www.ctimes.com.tw/261217210708.shtml",
+      "source": "CTIMES",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "discovered_at": "2026-12-18T23:56:06.088628+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "region": "台灣",
+      "priority": "taiwan",
+      "topic": "產業動態",
+      "tags": [],
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "",
+      "publisher_excerpt_source": "",
+      "source_content_policy": ""
     },
     {
       "id": "ca244e82615093236591",
