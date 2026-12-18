@@ -18,12 +18,16 @@
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "國際情勢與能源",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "中東油輪遇襲加劇供應疑慮 國際油價續漲\n（中央社休士頓17日綜合外電報導）中東油輪遇襲，再度引發市場對原油供應中斷的疑慮，國際油價今天延續前一交易日漲勢，終場上漲4%。\n路透社報導，布倫特原油期貨上漲3.48美元或4.04%，收在每桶89.66美元。\n美國西德州中級原油期貨上漲3.17美元或4.05%，收在每桶81.51美元。（編譯：楊昭彥）1151218\n本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意上述規範。\n Your browser does not appear to support Traditional Chinese. Would you like",
       "publisher_excerpt": "",
-      "publisher_excerpt_source": ""
+      "publisher_excerpt_source": "",
+      "read_checked_at": "2026-12-18T00:24:08.569351+00:00",
+      "body_length": 408,
+      "summary_zh": "（中央社休士頓17日綜合外電報導）中東油輪遇襲，再度引發市場對原油供應中斷的疑慮，國際油價今天延續前一交易日漲勢，終場上漲4%。\n\n本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意上述規範。\n\nYour browser does not appear to support Traditional Chinese. Would you like to go to CNA’s English website, “Focus Taiwan”?",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "cf212ba85c2c0fd3b5b2",
@@ -34,17 +38,21 @@
       "published_at": "2026-12-17T18:14:12+00:00",
       "discovered_at": "2026-12-17T23:55:59.518905+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "歐洲",
       "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "Humanoid robot hands pack motors, gears, sensors and wiring into a small space, making them one of the hardest parts of the machine to design and manufacture at scale, according to Todd Taylor, senior vice president of engineering and manufacturing solutions at MISUMI Americas.\nIn a written interview with Robotics &",
       "publisher_excerpt": "MISUMI Americas executive Todd Taylor discusses the engineering, manufacturing and service challenges behind dexterous humanoid robot hands.",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-18T00:24:18.603910+00:00",
+      "body_length": 9225,
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "0d178f45f7311beca4d9",
@@ -59,9 +67,16 @@
       ],
       "region": "台灣",
       "topic": "匯率與出口競爭力",
-      "access_status": "not_verified",
+      "access_status": "readable",
       "discovery_source": "ITIS 每日重點新聞",
-      "tags": []
+      "tags": [],
+      "read_checked_at": "2026-12-18T00:24:09.225513+00:00",
+      "source_url": "https://udn.com/news/story/7239/9947310",
+      "body_length": 763,
+      "excerpt": "談匯率",
+      "summary_zh": "今年新台幣匯市不平靜，外資大舉賣超台股、獲利了結並匯出資金，外匯市場成交屢創巨量，新台幣也面臨貶值壓力。中央銀行總裁楊金龍昨（17）日表示，今年新台幣走貶因素相當特殊，主要來自外資匯出及國際美元走強，並非單純反映台美利差變化。\n\n楊金龍強調，台灣外匯存底充足，足以因應目前情勢，出口商持有部分海外資金，也持續提供外匯市場美元供給；AI需求對出口實體經濟的支撐，應與金融市場波動分開看待。\n\n楊金龍指出，今年外資在台股投資獲利豐厚，除了實現資本利得，也將領取的現金股利匯出，是新台幣貶值主要原因。其次，美國經濟表現相對其他國家強勁，通膨仍偏高，市場預期聯準會（Fed）利率政策可能轉趨緊縮，支撐美元走強，因此新台幣走貶不一定是台美利差造成。\n\n央行指出，現代外匯市場早已由金融交易主導。根據國際清算銀行（BIS）及世界貿易組織（WTO）資料，2025年全球每日外匯交易金額約9.5兆美元，其中商品及服務貿易相關金額僅約0.3兆美元，占比3％，其餘97％均屬金融交易，顯示跨境資本移動對匯率影響遠大於實體貿易。\n\n台灣也呈現相同趨勢，今年前11月跨境資金進出規模，相對於商品貿易相關結匯金額達39.2倍，遠高於去年的18.8倍。\n\n其中外資影響力尤其明顯，前11月外資外匯市場日平均交易金額達114.2億美元，占整體匯市日平均成交金額176.8億美元的64.6％，顯示外資資金頻繁且大量進出，是影響新台幣",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "b236b5e470d2986d79a0",
@@ -72,17 +87,22 @@
       "published_at": "2026-12-17T14:59:55+00:00",
       "discovered_at": "2026-12-17T23:55:59.518905+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "本文共780字\n具日系血統的精密機械廠東佑達（7942）「左擁機器人、右抱光通訊」，明年將迎來關鍵成長年，共同封裝光學（CPO）設備預計第2季放量出貨，日系大廠代工訂單能見度直達明年底，美系人形機器人商機將於下半年發酵。\n東佑達今年上半年營收14.43億元，年增40.9%，毛利率32.59%，較去年同期提高5.4個百分點，每股純益（EPS）7.49元，已遠超去年全年3.13元；累計前11月營收27.81億元，年增49.6%，全年營收可望首度突破30億元。法人估，東佑達今年獲利動能強，樂觀情境下EPS有望衝15元，明年則可望跨越兩個資本額大關。\n東佑達獲日本自動化大廠CKD、山葉發動機（YAMAHA）分別入股約10%、9%，其中，CK",
       "publisher_excerpt": "具日系血統的精密機械廠東佑達（7942）「左擁機器人、右抱光通訊」，明年將迎來關鍵成長年，共同封裝光學（CPO）設備預計第2季放量出貨，日系大廠代工訂單能見度直達明年底，美系人形機器人商機將於下半年發酵。",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-18T00:24:09.819617+00:00",
+      "body_length": 834,
+      "summary_zh": "具日系血統的精密機械廠東佑達（7942）「左擁機器人、右抱光通訊」，明年將迎來關鍵成長年，共同封裝光學（CPO）設備預計第2季放量出貨，日系大廠代工訂單能見度直達明年底，美系人形機器人商機將於下半年發酵。\n\n東佑達今年上半年營收14.43億元，年增40.9%，毛利率32.59%，較去年同期提高5.4個百分點，每股純益（EPS）7.49元，已遠超去年全年3.13元；累計前11月營收27.81億元，年增49.6%，全年營收可望首度突破30億元。法人估，東佑達今年獲利動能強，樂觀情境下EPS有望衝15元，明年則可望跨越兩個資本額大關。\n\n東佑達獲日本自動化大廠CKD、山葉發動機（YAMAHA）分別入股約10%、9%，其中，CKD取得美系手機大廠訂單後，已要求東佑達擴產。東佑達產品深入國內逾八成半導體設備商，核心零組件自製率達八成。\n\n光通訊方面，東佑達今年與日本駿河精機結盟，搶攻CPO設備市場。隨AI資料中心傳輸速率邁向1.6T，光纖與光晶片對準精度直接影響耦光效率及良率。東佑達開發的六軸全線性馬達方案，精度可達50奈米以下，旗下光耦合對位平台已取得多家CPO設備大廠訂單。\n\n東佑達今年CPO營收占比不到5%，隨明年放量出貨，目標提高至一成，更將透過子公司東佑達奈米系統，從關鍵模組跨入整機設備市場，藉以放大單一客戶的營收貢獻。東佑達本月董事會已通過對該子公司增資上限1億元。\n\n機器人方面",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "ca244e82615093236591",
@@ -134,7 +154,7 @@
       "excerpt": "",
       "publisher_excerpt": "",
       "publisher_excerpt_source": "",
-      "read_checked_at": "2026-12-17T00:25:30.770713+00:00",
+      "read_checked_at": "2026-12-18T00:24:11.436156+00:00",
       "read_reason": "Page retrieved but substantial article body not extracted"
     },
     {
@@ -342,7 +362,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-17T00:25:31.939637+00:00",
+      "read_checked_at": "2026-12-18T00:24:11.935242+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -361,7 +381,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-17T00:25:32.407884+00:00",
+      "read_checked_at": "2026-12-18T00:24:12.369331+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -702,7 +722,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-17T00:25:32.894442+00:00",
+      "read_checked_at": "2026-12-18T00:24:12.835689+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -721,7 +741,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-17T00:25:33.376249+00:00",
+      "read_checked_at": "2026-12-18T00:24:13.269878+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -740,7 +760,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-17T00:25:33.863797+00:00",
+      "read_checked_at": "2026-12-18T00:24:13.710346+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2961,7 +2981,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-17T00:25:34.320648+00:00",
+      "read_checked_at": "2026-12-18T00:24:14.086161+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2984,7 +3004,7 @@
       "excerpt": "",
       "publisher_excerpt": "華新麗華（1605）說航太領域供不應求，規劃在英國擴產，原因是什麼，大家都很好奇。據悉，其中一個關鍵是，下游航太客戶需求強，現有產線做不夠。後續華新在各創新領域的利基，才是投資人最關注的地方，有哪些看點？",
       "publisher_excerpt_source": "official_rss",
-      "read_checked_at": "2026-12-17T00:25:34.951647+00:00",
+      "read_checked_at": "2026-12-18T00:24:14.656957+00:00",
       "read_reason": "Page retrieved but substantial article body not extracted",
       "ai_summary_status": "generated_unreviewed"
     },
@@ -3660,7 +3680,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-17T00:25:35.362842+00:00",
+      "read_checked_at": "2026-12-18T00:24:15.114623+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -3679,7 +3699,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-17T00:25:35.809774+00:00",
+      "read_checked_at": "2026-12-18T00:24:15.591008+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -3698,7 +3718,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-17T00:25:36.311160+00:00",
+      "read_checked_at": "2026-12-18T00:24:15.995604+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -3717,7 +3737,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-17T00:25:36.764558+00:00",
+      "read_checked_at": "2026-12-18T00:24:16.393898+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -4133,7 +4153,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-17T00:25:37.175162+00:00",
+      "read_checked_at": "2026-12-18T00:24:16.819126+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -4152,7 +4172,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-17T00:25:37.635462+00:00",
+      "read_checked_at": "2026-12-18T00:24:17.271766+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -4491,7 +4511,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-17T00:25:38.113422+00:00",
+      "read_checked_at": "2026-12-18T00:24:17.752371+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {

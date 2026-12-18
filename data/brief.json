@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-17T00:27:00.017070+00:00",
+  "generated_at": "2026-12-18T00:25:28.385775+00:00",
   "method": "rule_based_source_backed_grouping_no_generative_ai",
-  "articles_total": 263,
-  "readable_total": 228,
+  "articles_total": 267,
+  "readable_total": 232,
   "sectors": [
     {
       "name": "總體情勢",
-      "articles": 95,
-      "readable": 66
+      "articles": 97,
+      "readable": 68
     },
     {
       "name": "機械與金屬加工",
-      "articles": 111,
-      "readable": 110
+      "articles": 113,
+      "readable": 111
     },
     {
       "name": "自行車",
@@ -31,11 +31,63 @@
     },
     {
       "name": "無人載具及機器人",
-      "articles": 114,
-      "readable": 106
+      "articles": 116,
+      "readable": 107
     }
   ],
   "events": [
+    {
+      "id": "article-772923527a8e5f317018",
+      "title": "中東油輪遇襲加劇供應疑慮　國際油價續漲",
+      "sector": "總體情勢",
+      "sectors": [
+        "總體情勢"
+      ],
+      "preview": "（中央社休士頓17日綜合外電報導）中東油輪遇襲，再度引發市場對原油供應中斷的疑慮，國際油價今天延續前一交易日漲勢，終場上漲4%。 本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "772923527a8e5f317018"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-17T21:01:10+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-0d178f45f7311beca4d9",
+      "title": "談匯率 台幣走貶有兩大關鍵",
+      "sector": "總體情勢",
+      "sectors": [
+        "總體情勢"
+      ],
+      "preview": "今年新台幣匯市不平靜，外資大舉賣超台股、獲利了結並匯出資金，外匯市場成交屢創巨量，新台幣也面臨貶值壓力。中央銀行總裁楊金龍昨（17）日表示，今年新台幣走貶因素相當特殊，主要來自外資匯出及國際美元走強，並非單純反映台美利差變化。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "0d178f45f7311beca4d9"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-17T16:00:00+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-b236b5e470d2986d79a0",
+      "title": "東佑達今年EPS拚15元 左擁機器人、右抱光通訊",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "具日系血統的精密機械廠東佑達（7942）「左擁機器人、右抱光通訊」，明年將迎來關鍵成長年，共同封裝光學（CPO）設備預計第2季放量出貨，日系大廠代工訂單能見度直達明年底，美系人形機器人商機將於下半年發酵。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "b236b5e470d2986d79a0"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-17T14:59:55+00:00",
+      "taiwan_focus": true
+    },
     {
       "id": "article-d195fd2c139bd0e0680a",
       "title": "和椿攻機器人一條龍 攜手神盾集團打造AI產品作業體系",

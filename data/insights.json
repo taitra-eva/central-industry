@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T00:26:59.472796+00:00",
+  "updated_at": "2026-12-18T00:25:27.450525+00:00",
   "method": "editorial_summary_based_on_extracted_publisher_content_not_automated_ai",
   "items": [
     {
@@ -3585,6 +3585,66 @@
       "generated_at": "2026-12-17T00:26:44.472636+00:00",
       "source_url": "https://roboticsandautomationnews.com/2026/12/16/slip-robotics-raises-60-million-to-expand-autonomous-freight-handling-platform/108765/",
       "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "772923527a8e5f317018"
+      ],
+      "title": "中東油輪遇襲加劇供應疑慮　國際油價續漲",
+      "summary": "中東油輪遭遇襲擊，進一步加劇市場對原油供應中斷的疑慮，導致國際油價持續上漲。布倫特原油期貨收於每桶89.66美元，上漲3.48美元（4.04%）。美國西德州中級原油期貨收於每桶81.51美元，上漲3.17美元（4.05%）。",
+      "observation": "油輪襲擊事件可能短期內影響原油供應鏈，進一步推高油價。需持續追蹤中東地區油輪安全情況、油價波動及相關供應鏈調整。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-18T00:24:25.318245+00:00",
+      "source_url": "https://www.cna.com.tw/news/afe/202612180010.aspx",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "0d178f45f7311beca4d9"
+      ],
+      "title": "談匯率 台幣走貶有兩大關鍵",
+      "summary": "聯合新聞網報導，台灣中央銀行總裁楊金龍指出，今年新台幣走貶主要因外資賣超台股、獲利了結及匯出資金，以及美元走強。外資在台股獲利豐厚，將現金股利匯出，形成大量美元需求；美國經濟強勁、通膨高企，市場預期聯準會可能加息，支撐美元走強。央行強調外資對匯市影響巨大，前11月外資外匯市場日平均交易金額達114.2億美元，占整體匯市日平均成交金額176.8億美元的64.6％，遠高於商品貿易相關金額。外資累計賣超台股1,065.6億美元，獲配現金股利207.6億美元，形成龐大美元需求。",
+      "observation": "根據報導，外資資金流動是新台幣走貶的主要驅動力，尤其是外資賣超台股及匯出股利。外資淨買超月份新台幣多呈升值或持平，淨賣超月份則貶值，顯示金融交易對匯率主導性。可能需要追蹤外資在台股的持股變動、台股獲利情況及美國聯準會政策動向，以評估未來匯率走勢。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-18T00:24:40.912692+00:00",
+      "source_url": "https://udn.com/news/story/7239/9947310",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "b236b5e470d2986d79a0"
+      ],
+      "title": "東佑達今年EPS拚15元 左擁機器人、右抱光通訊",
+      "summary": "東佑達（7942）今年上半年營收14.43億元，年增40.9%，毛利率32.59%，EPS 7.49元，已遠超去年全年3.13元。法人預估全年營收可突破30億元，EPS有望衝15元。公司正擴產CPO光學封裝設備，預計第二季放量出貨，並與日本駿河精機結盟進軍CPO市場。機器人方面，與YAMAHA合資成立TY ROBOTICS，開發人形機器人旋轉關節及肌肉致動器，正在推進美系客戶專案。董事會已通過對子公司東佑達奈米系統增資上限1億元。",
+      "observation": "東佑達正透過CPO設備與機器人兩大新成長動能，預計明年營運成長可期。需追蹤CPO設備第二季出貨量、光耦合對位平台訂單進度，以及TY ROBOTICS在美系客戶的驗證進度。證據顯示公司已獲日本自動化大廠CKD、山葉發動機入股，並因美系手機大廠訂單要求擴產，顯示外部需求增長。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-18T00:24:56.579484+00:00",
+      "source_url": "https://money.udn.com/money/story/11074/9946970",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "cf212ba85c2c0fd3b5b2"
+      ],
+      "title": "Interview: Humanoid robot hands face a manufacturing test as production scales",
+      "summary": "本篇採訪聚焦於人形機器人手部的設計與量產挑戰。MISUMI Americas 工程副總裁 Todd Taylor 指出，手部需容納 20+ 個自由度，包含馬達、齒輪、感測器與線纜，空間極為有限。觸覺感測與拇指運動範圍是目前成本最高、最難複製的技術。Taylor 認為初期工業應用仍以簡易可交換抓手為主，隨著需求擴大，具備多指靈活度的手部將成為關鍵。量產時，機械加工轉向成型、鑄造、沖壓與粉末冶金，並需確保小型精密零件的批次一致性與組裝可擴展性。MISUMI 可提供可配置的精密零件，協助標準化非關鍵部件，降低成本與交期。",
+      "observation": "採訪顯示人形機器人手部的主要製造瓶頸在於：1) 小型馬達與齒輪的尺寸與耐久度；2) 觸覺感測器的靈敏度與耐用性；3) 線纜與熱管理。這些問題在現階段仍缺乏成熟的量產解決方案，且需要在設計初期即考慮可組裝與維修性。未來觀察重點應聚焦於：- 小型驅動器與傳動系統的成本下降趨勢；- 觸覺感測技術的工業化進展；- 標準化零件供應鏈的成熟度。證據不足時，應直接指出缺乏具體數據。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-18T00:25:12.450379+00:00",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/17/humanoid-robot-hands-face-a-manufacturing-test-as-production-scales/108841/",
+      "confidence": "中"
     }
   ]
 }
