@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T00:27:17.232503+00:00",
+  "updated_at": "2026-12-19T01:40:27.824176+00:00",
   "retention_days": 30,
   "items": [
     {
@@ -45,26 +45,6 @@
       "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article",
       "title_zh": "無人機通訊方面的PDW & Sine工程合夥人-無人機系統技術",
       "translation_method": "argos_offline_machine_translation"
-    },
-    {
-      "id": "4eaee3c3df5f609bb5f7",
-      "title": "中小傳產怎轉型？經部：切入智慧機器人、航太無人機等領域 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBETWNVZklTdlNnSkxnRW9GVzI0ajFqOVExdkZCcWVhQmpHaEJEc0JMdDVGc3R2TWlPOGk4UTh0RTZNZnNaRDhseERMSTZ5WndRdkh2NVdQR3ZVQmfSAWBBVV95cUxQZjhybHJHOXUzT2Foa1hJUFJ6WG93M0JnSGdYU1dCMV9PYWYtU3ZuWWNNclhIV0JqY3dIRFItWkZTelpPZnFMOUJTdmVUak0wSjZXVlNQTmRFTlZBNkhsYjU?oc=5",
-      "source": "經濟日報",
-      "published_at": "2026-11-19T01:10:22+00:00",
-      "discovered_at": "2026-11-20T00:10:32.476864+00:00",
-      "industries": [
-        "無人載具及機器人"
-      ],
-      "tags": [],
-      "priority": "taiwan",
-      "region": "台灣",
-      "language_hint": null,
-      "topic": "產業動態",
-      "access_status": "unresolved",
-      "excerpt": "",
-      "read_checked_at": "2026-12-01T00:57:20.024090+00:00",
-      "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article"
     },
     {
       "id": "93ff052f7fefc440c87d",
