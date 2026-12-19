@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-18T00:25:28.385775+00:00",
+  "generated_at": "2026-12-19T00:27:17.309605+00:00",
   "method": "rule_based_source_backed_grouping_no_generative_ai",
-  "articles_total": 267,
-  "readable_total": 232,
+  "articles_total": 277,
+  "readable_total": 241,
   "sectors": [
     {
       "name": "總體情勢",
-      "articles": 97,
-      "readable": 68
+      "articles": 99,
+      "readable": 69
     },
     {
       "name": "機械與金屬加工",
-      "articles": 113,
-      "readable": 111
+      "articles": 117,
+      "readable": 114
     },
     {
       "name": "自行車",
-      "articles": 13,
-      "readable": 13
+      "articles": 14,
+      "readable": 14
     },
     {
       "name": "汽配",
@@ -31,11 +31,96 @@
     },
     {
       "name": "無人載具及機器人",
-      "articles": 116,
-      "readable": 107
+      "articles": 121,
+      "readable": 109
     }
   ],
   "events": [
+    {
+      "id": "article-1e85f7b28125ec64b3ac",
+      "title": "航港局「海員新星」獲政府服務獎 助偏鄉學子、轉職者投入航運業",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工"
+      ],
+      "preview": "行政院今（18）日舉行第9屆「政府服務獎」頒獎典禮，由行政院長卓榮泰親自頒獎，交通部航港局以「海員新星－翻轉偏原鄉人生，注入航運新活力！」榮獲「社會共融」類獎項。航港局表示，計畫推動至今已累計錄取152名海事校院學生，近3成來自偏原鄉及弱勢家庭，另有320名轉職培訓學員結訓，就業媒合率也由約65％提升至90％，未來將持續擴大產業合作及人才培育管道。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "1e85f7b28125ec64b3ac"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-18T19:55:10+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-985f7eede1d2a2af89b3",
+      "title": "巨大：自行車市場已見復甦 前景大有可為",
+      "sector": "自行車",
+      "sectors": [
+        "自行車"
+      ],
+      "preview": "巨大（9921）集團董事長劉湧昌昨（18）日表示，自行車產業的市場已見復甦，隨著美國對巨大的暫扣令撤除後，巨大的美國市場將立即調整產線與訂單配置，新年度對美市場可望出現新成長動能，這對巨大公司將是一劑強心劑。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "985f7eede1d2a2af89b3"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-18T18:16:38+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-fce88a4d2b08c6cc5bf0",
+      "title": "台航創立80年布局散裝　走過航運市場起伏",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工"
+      ],
+      "preview": "（中央社記者江明晏台北18日電）台航創立80週年，歷經航運市場起伏，業務逐步拓展至散裝航運、中油代營油輪等，目前擁有23艘散裝船，2026年第2季已有兩艘4萬載重噸級散裝新船交付，另有兩艘6.4萬載重噸級新船，預計於2028年交付。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "fce88a4d2b08c6cc5bf0"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-18T12:46:26+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-3a3e8962b116424800f8",
+      "title": "台灣機器人聯盟啟動　胡書賓：逾300家會員打造供應鏈樞紐",
+      "sector": "無人載具及機器人",
+      "sectors": [
+        "無人載具及機器人"
+      ],
+      "preview": "（中央社記者江明晏台北18日電）台灣智慧機器人應用聯盟（TIRAA）今天宣告成立，聯盟會長、華碩共同執行長胡書賓在致詞中表示，目前已逾300家會員，期望讓台灣成為全球智慧機器人供應鏈樞紐；針對近期美國收緊晶片出口管制，胡書賓則強調華碩「合規合法」。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "3a3e8962b116424800f8"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-18T11:27:47+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-028c8abb71d57a514e6b",
+      "title": "股匯雙揚　新台幣小升1.5分仍難逃週線連3黑",
+      "sector": "總體情勢",
+      "sectors": [
+        "總體情勢"
+      ],
+      "preview": "（中央社記者潘姿羽台北18日電）國際美元自高檔回落，加上台股延續反彈行情，出口商也積極拋匯，帶動新台幣匯率翻揚，新台幣兌美元今天收盤收33.105元，小升1.5分，台北及元太外匯市場總成交金額放大至27.91億美元。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "028c8abb71d57a514e6b"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-18T09:37:02+00:00",
+      "taiwan_focus": true
+    },
     {
       "id": "article-772923527a8e5f317018",
       "title": "中東油輪遇襲加劇供應疑慮　國際油價續漲",
@@ -86,6 +171,24 @@
       "readable_sources": 1,
       "source_count": 1,
       "latest_at": "2026-12-17T14:59:55+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-5d3f3cd61f96d78a57b4",
+      "title": "Motionnex攜手VicOne、Speed 3D新創奪冠 推動機器人走進高風險場域",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "面對現今AI機器人須兼顧功能性與資訊安全趨勢，自主巡邏安防機器人製造廠建東精工智控（Motionnex）、Physical AI 資安品牌 VicOne、與 AI 模型研發及軟硬體系統整合商啟雲科技（Speed 3D）今（17）日宣布，甫獲",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "5d3f3cd61f96d78a57b4"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-17T00:00:00+00:00",
       "taiwan_focus": true
     },
     {

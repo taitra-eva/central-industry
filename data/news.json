@@ -20,10 +20,13 @@
       "region": "歐洲",
       "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "Amazon has signed an agreement with autonomous drone delivery company Zipline to transport customer orders from selected US delivery sites starting in 2027.\nThe partnership will focus primarily on Amazon Now, the retailer’s quick-commerce service designed to deliver everyday purchases in 30 minutes or less. Some of",
       "publisher_excerpt": "Amazon has signed an agreement with autonomous drone delivery company Zipline to transport customer orders from selected US delivery sites starting in 2027. The partnership will focus primarily on Amazon Now, the retailer’s quick-commerce service designed to deliver everyday purchases in 30 minutes or less. Some of Amazon’s same-day delivery sites will also offer the […]",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-19T00:24:48.968471+00:00",
+      "body_length": 2682,
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "0d9c54f3c824c9bde9a2",
@@ -39,12 +42,13 @@
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "國際情勢與能源",
-      "access_status": "not_verified",
+      "access_status": "insufficient_text",
       "excerpt": "",
       "publisher_excerpt": "",
-      "publisher_excerpt_source": ""
+      "publisher_excerpt_source": "",
+      "read_checked_at": "2026-12-19T00:24:33.462589+00:00",
+      "read_reason": "Page retrieved but substantial article body not extracted"
     },
     {
       "id": "c5772c8a83bac7e65608",
@@ -55,17 +59,21 @@
       "published_at": "2026-12-18T21:32:52+00:00",
       "discovered_at": "2026-12-18T23:55:59.669646+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "歐洲",
       "language_hint": "en",
       "topic": "國際情勢與能源",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "When the three founders of Hai Robotics began working together a decade ago, they were investigating robots for rehabilitation and elderly care rather than designing warehouse automation systems.\nA visit to a friend’s warehouse, followed by visits to 30 warehouses in Beijing, persuaded them that logistics offered a",
       "publisher_excerpt": "When the three founders of Hai Robotics began working together a decade ago, they were investigating robots for rehabilitation and elderly care rather than designing warehouse automation systems. A visit to a friend’s warehouse, followed by visits to 30 warehouses in Beijing, persuaded them that logistics offered a more immediate opportunity to apply robotics to […]",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-19T00:24:49.524226+00:00",
+      "body_length": 3799,
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "16a30fd0a2ea95fe4f1e",
@@ -83,10 +91,13 @@
       "region": "歐洲",
       "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "Swiss start-up Grip Robotics has raised $3 million in pre-seed funding to develop robotic systems that remove plastic contamination from organic waste.\nThe round was co-led by VitaminºC and Movens Capital, with participation from Y Combinator, vastpoint, REALR and angel investors. Grip is working with Swiss waste",
       "publisher_excerpt": "Swiss start-up Grip Robotics has raised $3 million in pre-seed funding to develop robotic systems that remove plastic contamination from organic waste. The round was co-led by VitaminºC and Movens Capital, with participation from Y Combinator, vastpoint, REALR and angel investors. Grip is working with Swiss waste processing businesses Biogas Zürich and La Coulette, and […]",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-19T00:24:50.094031+00:00",
+      "body_length": 2463,
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "1e85f7b28125ec64b3ac",
@@ -97,17 +108,21 @@
       "published_at": "2026-12-18T19:55:10+00:00",
       "discovered_at": "2026-12-18T23:55:59.669646+00:00",
       "industries": [
-        "總體情勢"
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "物流與航運",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "行政院今（18）日舉行第9屆「政府服務獎」頒獎典禮，由行政院長卓榮泰親自頒獎，交通部航港局以「海員新星－翻轉偏原鄉人生，注入航運新活力！」榮獲「社會共融」類獎項。航港局表示，計畫推動至今已累計錄取152名海事校院學生，近3成來自偏原鄉及弱勢家庭，另有320名轉職培訓學員結訓，就業媒合率也由約65％提升至90％，未來將持續擴大產業合作及人才培育管道。\n行政院長卓榮泰致詞表示，政府存在的重要意義，就是透過各項公共服務改善人民生活，而服務的核心精神在於「關懷」。面對社會 需求及環境快速變化，公共服務更要持續創新，主動找出人民面臨的 問題，善用科技及 AI",
       "publisher_excerpt": "行政院今（18）日舉行第9屆「政府服務獎」頒獎典禮，由行政院長卓榮泰親自頒獎，交通部航港局以「海員新星－翻轉偏原鄉人生，注入航運新活力！」榮獲「社會共融」類獎項。航港局表示，計畫推動至今已累計錄取152名海事校院學生，近3成來自偏原鄉及弱勢家庭，另有320名轉職培訓學員結訓，就業媒合率也由約65％提升至90％，未來將持續擴大產業合作及人才培育管道。 行政院長卓榮泰致詞表示，政府存在的重要意義",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-19T00:24:34.670455+00:00",
+      "body_length": 1006,
+      "summary_zh": "行政院今（18）日舉行第9屆「政府服務獎」頒獎典禮，由行政院長卓榮泰親自頒獎，交通部航港局以「海員新星－翻轉偏原鄉人生，注入航運新活力！」榮獲「社會共融」類獎項。航港局表示，計畫推動至今已累計錄取152名海事校院學生，近3成來自偏原鄉及弱勢家庭，另有320名轉職培訓學員結訓，就業媒合率也由約65％提升至90％，未來將持續擴大產業合作及人才培育管道。\n\n行政院長卓榮泰致詞表示，政府存在的重要意義，就是透過各項公共服務改善人民生活，而服務的核心精神在於「關懷」。面對社會 需求及環境快速變化，公共服務更要持續創新，主動找出人民面臨的 問題，善用科技及 AI 等工具提升服務效率，同時打破機關間的橫向藩籬，讓跨機關合作更加順暢，提供民眾更便捷的一站式、一條龍服務。\n\n政府服務獎係國家發展委員會依行政院「政府服務躍升方案」辦理，獎勵各機關扣合施政主軸，以人為本，提出善用數位科技、跨機關合作、公私協力且具多元包容性的創新服務，兼顧經濟、環境及社會永續發展，讓人民有感，並樹立標竿學習楷模。\n\n航港局表示，計畫推動之初，面對的是船員高齡化、人才斷層的現實；而在另一端，則是許多懷抱航海夢想，卻因學費與生活費被迫放棄的學子。「海員新星培育計畫」便從這裡起步，不只是發一次獎學金，而是從就學、訓練、證照、實習到就業，一路陪伴到上船。\n\n「海員新星1.0」自111年至115年，累計錄取152名海事校院學生，由",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "985f7eede1d2a2af89b3",
@@ -123,12 +138,16 @@
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "本文共604字\n巨大（9921）集團董事長劉湧昌昨（18）日表示，自行車產業的市場已見復甦，隨著美國對巨大的暫扣令撤除後，巨大的美國市場將立即調整產線與訂單配置，新年度對美市場可望出現新成長動能，這對巨大公司將是一劑強心劑。劉湧昌認為，未來市場正值蓄勢待發，將出現大有可為的好時機。\n巨大近日傳出輸美暫扣令被撤銷，帶動公司股價連兩日大漲。劉湧昌說，投資方一方面同情巨大的遭遇，另一方面看好巨大的後續表現。\n在此之前巨大集團受惠新年度旗艦車款與新品帶動，自有品牌銷售動能延續，歐洲與中國市場前三季業績皆優於去年同期。此外，為了因應美國暫扣令，巨大將部分車款移至越南生產以供應美國市場，同步評估中國出口以對應客戶需求，目標為 2027 至",
       "publisher_excerpt": "巨大集團董事長劉湧昌昨（18）日表示，自行車產業的市場已見復甦，隨著美國對巨大的暫扣令撤除後，巨大的美國市場將立即調整產線與訂單配置，新年度對美市場可望出現新成長動能，這對巨大公司將是一劑強心劑。劉湧昌認為，未來市場正值蓄勢待發，將出現大有可為的好時機。",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-19T00:24:35.273832+00:00",
+      "body_length": 657,
+      "summary_zh": "巨大（9921）集團董事長劉湧昌昨（18）日表示，自行車產業的市場已見復甦，隨著美國對巨大的暫扣令撤除後，巨大的美國市場將立即調整產線與訂單配置，新年度對美市場可望出現新成長動能，這對巨大公司將是一劑強心劑。劉湧昌認為，未來市場正值蓄勢待發，將出現大有可為的好時機。\n\n巨大近日傳出輸美暫扣令被撤銷，帶動公司股價連兩日大漲。劉湧昌說，投資方一方面同情巨大的遭遇，另一方面看好巨大的後續表現。\n\n在此之前巨大集團受惠新年度旗艦車款與新品帶動，自有品牌銷售動能延續，歐洲與中國市場前三季業績皆優於去年同期。此外，為了因應美國暫扣令，巨大將部分車款移至越南生產以供應美國市場，同步評估中國出口以對應客戶需求，目標為 2027 至 2028 年的全球需求回溫預作準備。\n\n但16日美國暫扣令撤除，巨大台灣廠產品將重回美國市場，對應這項好消息，巨大的整體產線即將重新調整，以對應美國市場的訂單需求。劉湧昌認為未來的市場正值蓄勢待發、大有可為的時機。\n\n美國海關暨邊境保護局在去年9月對巨大發布暫扣令，因應台灣廠輸美受阻，巨大將資本支出與產能擴充重心轉往越南廠，調度車款至越南生產以供應美國市場，並同步評估中國出口作為短期權宜方案。美國市場需求復甦，客戶對於巨大台灣廠重新進入美國市場甚至比巨大更急。\n\n劉湧昌說，企業可以少賺錢，但不能不賺錢，在台灣廠不能輸美期間，巨大找了兩家OEM客戶，也從中國市場補了不少業",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "fce88a4d2b08c6cc5bf0",
@@ -139,17 +158,21 @@
       "published_at": "2026-12-18T12:46:26+00:00",
       "discovered_at": "2026-12-18T23:55:59.669646+00:00",
       "industries": [
-        "總體情勢"
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "物流與航運",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "台航創立80年布局散裝",
       "publisher_excerpt": "（中央社記者江明晏台北18日電）台航創立80週年，歷經航運市場起伏，業務逐步拓展至散裝航運、中油代營油輪等，目前擁有23艘散裝船，2026年第2季已有兩艘4萬載重噸級散裝新船交付，另有兩艘6.4萬載重噸級新船，預計於2028年交付。",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-19T00:24:36.319150+00:00",
+      "body_length": 578,
+      "summary_zh": "（中央社記者江明晏台北18日電）台航創立80週年，歷經航運市場起伏，業務逐步拓展至散裝航運、中油代營油輪等，目前擁有23艘散裝船，2026年第2季已有兩艘4萬載重噸級散裝新船交付，另有兩艘6.4萬載重噸級新船，預計於2028年交付。\n\n台航自1946年成立以來，歷經航運市場起伏，業務逐步拓展至遠洋散裝航運、港勤拖船及中油代營油輪等領域，並持續經營高雄與澎湖間的客貨運輸。\n\n今年6月接任董事長的魏健宏表示，台航走過80年，靠前輩一步一腳印打下基礎，他並向歷任經營團隊、退休員工及全體員工致意。\n\n台航表示，目前擁有23艘散裝船，平均船齡約6年，2026年第2季已有兩艘4萬載重噸級散裝新船交付並投入營運，另有兩艘已訂造的6.4萬載重噸級新船，預計分別於2028年第3季及第4季交付。\n\n台航前3季合併營收約新台幣37.22億元，稅後淨利約11.34億元，每股盈餘2.72元，營收及獲利均較去年同期成長。\n\n展望2027年，魏健宏表示，將以重視企業韌性、事業人才傳承及王道永續理念為經營方向。在國內航線，台航規劃於澎湖輪導入生質燃油，推動高雄與澎湖間客貨運輸減碳。（編輯：楊凱翔）1151218",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "3a3e8962b116424800f8",
@@ -165,12 +188,16 @@
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "供應鏈與原物料",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "台灣機器人聯盟啟動",
       "publisher_excerpt": "（中央社記者江明晏台北18日電）台灣智慧機器人應用聯盟（TIRAA）今天宣告成立，聯盟會長、華碩共同執行長胡書賓在致詞中表示，目前已逾300家會員，期望讓台灣成為全球智慧機器人供應鏈樞紐；針對近期美國收緊晶片出口管制，胡書賓則強調華碩「合規合法」。",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-19T00:24:37.379273+00:00",
+      "body_length": 940,
+      "summary_zh": "（中央社記者江明晏台北18日電）台灣智慧機器人應用聯盟（TIRAA）今天宣告成立，聯盟會長、華碩共同執行長胡書賓在致詞中表示，目前已逾300家會員，期望讓台灣成為全球智慧機器人供應鏈樞紐；針對近期美國收緊晶片出口管制，胡書賓則強調華碩「合規合法」。\n\n台灣智慧機器人應用聯盟今天宣告成立，聯盟會長、華碩共同執行長胡書賓在致詞中表示，目前已逾300家會員，是台灣規模最大的智慧機器人產業推動組織，今後將攜手產官學研各界力量，將攜手各界力量推動各種應用類型的智慧機器人關鍵功能模組，打造產業跨域合作平台，加快廠商開發實體AI產品的腳步。\n\n據了解，去年10月8日由工研院、台南市政府與台灣智慧城市產業聯盟（TSSA）三方合作在TSSA聯盟下成立的智慧機器人應用SIG（工作小組），由於活動頻繁且熱絡已形成產業匯聚效益，會員數從最初的數十家到目前已逾300家，廠商業務性質涵蓋關鍵零組件、系統整合、技術研發、安全驗證及場域應用等領域。\n\n面對全球實體AI（Physical AI）快速發展，聯盟將由產業交流平台進一步升級為推動產業協作、國際資源與市場需求的媒合，未來一年將聚焦3大推動主軸。第一，強化國產供應鏈：整合關鍵零組件、感測、控制、運算及系統整合業者，推動模組化技術（Building Blocks）與共同規格發展，深化安全及資安驗證，提升國產零組件自主供應能力與技術可信度。\n\n第二、拓展國際鏈結",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "028c8abb71d57a514e6b",
@@ -186,12 +213,16 @@
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "匯率與出口競爭力",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "股匯雙揚",
       "publisher_excerpt": "（中央社記者潘姿羽台北18日電）國際美元自高檔回落，加上台股延續反彈行情，出口商也積極拋匯，帶動新台幣匯率翻揚，新台幣兌美元今天收盤收33.105元，小升1.5分，台北及元太外匯市場總成交金額放大至27.91億美元。",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-19T00:24:39.457034+00:00",
+      "body_length": 722,
+      "summary_zh": "（中央社記者潘姿羽台北18日電）國際美元自高檔回落，加上台股延續反彈行情，出口商也積極拋匯，帶動新台幣匯率翻揚，新台幣兌美元今天收盤收33.105元，小升1.5分，台北及元太外匯市場總成交金額放大至27.91億美元。\n\n美國科技股強勢反彈，激勵台股今天早盤漲逾千點，隨後獲利了結賣壓湧現，指數拉回一度翻黑，終場漲170.15點，收在38437.38點，39000點得而復失。不過外資轉為買超，回補台股207.71億元。\n\n新台幣兌美元以33.08元開出後，雖受外資遞延匯出影響而翻貶，最低觸及33.161元，不過美元高檔回落，加上出口商於33.1元上方踴躍拋匯，匯價再次翻揚，交投量能也隨之放大，終場收在33.105元。\n\n外匯交易員表示，隨著超級央行週告一段落，主要國家貨幣政策大致符合市場預期，不確定性逐漸淡化，加上外資陸續進入耶誕及年底休假模式，預料接下來新台幣匯率將延續區間震盪格局。\n\n至於央行升息半碼的影響，外匯交易員分析，由於升息符合市場預期，且幅度有限，尚不足以扭轉新台幣偏弱走勢，資金流向仍是左右匯率的關鍵，短線須觀察台股是否能延續反彈行情，帶動外資回流，緩解新台幣貶值壓力。（編輯：楊凱翔）1151218",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "772923527a8e5f317018",
@@ -302,17 +333,23 @@
       "published_at": "2026-12-17T00:00:00+00:00",
       "discovered_at": "2026-12-18T23:56:06.088628+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "region": "台灣",
       "priority": "taiwan",
       "topic": "產業動態",
       "tags": [],
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "面對現今AI機器人須兼顧功能性與資訊安全趨勢，自主巡邏安防機器人製造廠建東精工智控（Motionnex）、Physical AI 資安品牌 VicOne、與 AI 模型研發及軟硬體系統整合商啟雲科技（Speed 3D）今（17）日宣布，甫獲得第八屆「QITC高通台灣創新競賽」冠軍的自主巡檢機器人 ANOR，將在 Qualcomm Dragonwing IQ-9075 邊緣 AI平台上，搭載 VicOne 機器人資安防護解決方案及 Speed 3D 的「AI 多模態智慧安巡系統」，導入石化及高科技業廠房的日常巡檢和風險管控。\n| ANOR 運用 AI 即時辨識環境風險，協助巡檢人員提前預警，提升場域安全。 |",
       "publisher_excerpt": "",
       "publisher_excerpt_source": "",
-      "source_content_policy": ""
+      "source_content_policy": "",
+      "read_checked_at": "2026-12-19T00:24:40.956671+00:00",
+      "body_length": 1530,
+      "summary_zh": "面對現今AI機器人須兼顧功能性與資訊安全趨勢，自主巡邏安防機器人製造廠建東精工智控（Motionnex）、Physical AI 資安品牌 VicOne、與 AI 模型研發及軟硬體系統整合商啟雲科技（Speed 3D）今（17）日宣布，甫獲得第八屆「QITC高通台灣創新競賽」冠軍的自主巡檢機器人 ANOR，將在 Qualcomm Dragonwing IQ-9075 邊緣 AI平台上，搭載 VicOne 機器人資安防護解決方案及 Speed 3D 的「AI 多模態智慧安巡系統」，導入石化及高科技業廠房的日常巡檢和風險管控。\n\n其中Motionnex團隊原本設計的消防機器人ANOR，已在台灣參與超過 400 次消防救災任務，曾在南部一場化工廠火災中，累積於1,000 度高溫連續作業 19 小時的經驗與技術，可望拓展至石化及高科技廠房的日常巡檢及風險管控應用。\n\n經由搭載 Qualcomm Dragonwing IQ-9075，在自主巡邏時能夠蒐集熱影像、可見光影像、聲學訊號與氣體感測資料，並運用邊緣 AI 運算能力，在機器人端執行 Motionnex 的風險基礎模型（Risk Foundation Model），即時分析巡檢資料，發現潛在的風險並進行升級管理。\n\n因為在高風險工業場域，巡檢機器人仰賴感測資料判斷現場風險，也必須依遠端指令採取行動。根據VicOne 研究顯示，當讀取的感",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "ca244e82615093236591",
@@ -364,7 +401,7 @@
       "excerpt": "",
       "publisher_excerpt": "",
       "publisher_excerpt_source": "",
-      "read_checked_at": "2026-12-18T00:24:11.436156+00:00",
+      "read_checked_at": "2026-12-19T00:24:41.438352+00:00",
       "read_reason": "Page retrieved but substantial article body not extracted"
     },
     {
@@ -572,7 +609,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-18T00:24:11.935242+00:00",
+      "read_checked_at": "2026-12-19T00:24:41.967017+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -591,7 +628,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-18T00:24:12.369331+00:00",
+      "read_checked_at": "2026-12-19T00:24:42.480872+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -932,7 +969,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-18T00:24:12.835689+00:00",
+      "read_checked_at": "2026-12-19T00:24:42.979018+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -951,7 +988,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-18T00:24:13.269878+00:00",
+      "read_checked_at": "2026-12-19T00:24:43.452884+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -970,7 +1007,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-18T00:24:13.710346+00:00",
+      "read_checked_at": "2026-12-19T00:24:43.910493+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -3191,7 +3228,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-18T00:24:14.086161+00:00",
+      "read_checked_at": "2026-12-19T00:24:44.323975+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -3214,7 +3251,7 @@
       "excerpt": "",
       "publisher_excerpt": "華新麗華（1605）說航太領域供不應求，規劃在英國擴產，原因是什麼，大家都很好奇。據悉，其中一個關鍵是，下游航太客戶需求強，現有產線做不夠。後續華新在各創新領域的利基，才是投資人最關注的地方，有哪些看點？",
       "publisher_excerpt_source": "official_rss",
-      "read_checked_at": "2026-12-18T00:24:14.656957+00:00",
+      "read_checked_at": "2026-12-19T00:24:44.944409+00:00",
       "read_reason": "Page retrieved but substantial article body not extracted",
       "ai_summary_status": "generated_unreviewed"
     },
@@ -3890,7 +3927,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-18T00:24:15.114623+00:00",
+      "read_checked_at": "2026-12-19T00:24:45.393049+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -3909,7 +3946,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-18T00:24:15.591008+00:00",
+      "read_checked_at": "2026-12-19T00:24:45.881255+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -3928,7 +3965,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-18T00:24:15.995604+00:00",
+      "read_checked_at": "2026-12-19T00:24:46.284561+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -3947,7 +3984,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-18T00:24:16.393898+00:00",
+      "read_checked_at": "2026-12-19T00:24:46.782764+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -4363,7 +4400,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-18T00:24:16.819126+00:00",
+      "read_checked_at": "2026-12-19T00:24:47.243421+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -4382,7 +4419,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-18T00:24:17.271766+00:00",
+      "read_checked_at": "2026-12-19T00:24:47.749642+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -4721,7 +4758,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-18T00:24:17.752371+00:00",
+      "read_checked_at": "2026-12-19T00:24:48.217368+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
