@@ -1,46 +1,98 @@
 {
-  "generated_at": "2026-12-19T01:40:27.890398+00:00",
+  "generated_at": "2026-12-20T00:17:29.305500+00:00",
   "method": "rule_based_source_backed_grouping_no_generative_ai",
-  "articles_total": 277,
-  "readable_total": 241,
+  "articles_total": 236,
+  "readable_total": 220,
   "sectors": [
     {
       "name": "總體情勢",
-      "articles": 99,
-      "readable": 69
+      "articles": 74,
+      "readable": 62
     },
     {
       "name": "機械與金屬加工",
-      "articles": 117,
+      "articles": 119,
       "readable": 114
     },
     {
       "name": "自行車",
-      "articles": 14,
-      "readable": 14
+      "articles": 13,
+      "readable": 13
     },
     {
       "name": "汽配",
-      "articles": 23,
-      "readable": 23
+      "articles": 22,
+      "readable": 22
     },
     {
       "name": "手工具",
-      "articles": 2,
-      "readable": 2
+      "articles": 1,
+      "readable": 1
     },
     {
       "name": "無人載具及機器人",
-      "articles": 121,
-      "readable": 109
+      "articles": 108,
+      "readable": 98
     }
   ],
   "events": [
     {
-      "id": "article-1e85f7b28125ec64b3ac",
-      "title": "航港局「海員新星」獲政府服務獎 助偏鄉學子、轉職者投入航運業",
+      "id": "article-248af7e8e977d4d70d19",
+      "title": "中油：21日起汽柴油價格不調整　累計吸收約383億元",
+      "sector": "汽配",
+      "sectors": [
+        "汽配"
+      ],
+      "preview": "（中央社記者梁家柔台北19日電）台灣中油公司今天宣布，自下週一（21日）凌晨零時起至12月27日晚上12時止，汽、柴油價格維持不調整，分別為92無鉛汽油每公升新台幣31.2元、95無鉛汽油每公升32.7元、98無鉛汽油每公升34.7元、超級柴油每公升29.9元。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "248af7e8e977d4d70d19"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-19T09:49:19+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-071489d25096800624f5",
+      "title": "台企遭列美國出口管制清單　經部：部分已被地檢署起訴",
       "sector": "機械與金屬加工",
       "sectors": [
+        "機械與金屬加工"
+      ],
+      "preview": "（中央社記者梁家柔台北19日電）美國商務部工業暨安全局（BIS）今天發布出口管制清單，包括10家台灣企業及2名個人。經濟部表示，這次被美方納入的企業與個人，部分已因相關案件遭台灣地檢署起訴，未來也會與美方共同合作打擊違規轉運，並主動瞭解涉案廠商出口資料與違規情形，未來也會強化法規基礎及產業界宣導。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "071489d25096800624f5"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-19T06:52:38+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-c038cfbf785d6b4c4d4b",
+      "title": "美新增47實體出口管制黑名單　台灣10企業2人入列",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工"
+      ],
+      "preview": "（中央社記者張欣瑜舊金山18日專電）美國商務部工業暨安全局今天公布新一波出口管制措施，將47個實體列入出口管制清單，其中台灣名下有10家企業及2名個人。企業包括上櫃公司德晉科技；瑞仕通科技、阿普洛科技面臨更嚴格出口管制。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "c038cfbf785d6b4c4d4b"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-19T02:04:38+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-1e85f7b28125ec64b3ac",
+      "title": "航港局「海員新星」獲政府服務獎 助偏鄉學子、轉職者投入航運業",
+      "sector": "總體情勢",
+      "sectors": [
+        "總體情勢",
         "機械與金屬加工"
       ],
       "preview": "行政院今（18）日舉行第9屆「政府服務獎」頒獎典禮，由行政院長卓榮泰親自頒獎，交通部航港局以「海員新星－翻轉偏原鄉人生，注入航運新活力！」榮獲「社會共融」類獎項。航港局表示，計畫推動至今已累計錄取152名海事校院學生，近3成來自偏原鄉及弱勢家庭，另有320名轉職培訓學員結訓，就業媒合率也由約65％提升至90％，未來將持續擴大產業合作及人才培育管道。",
@@ -1939,41 +1991,6 @@
       "taiwan_focus": true
     },
     {
-      "id": "article-4dd3f426126d31d010c1",
-      "title": "海巡V-BAT軍用無人機恆春升空 民航局實施適航驗證 - 經濟日報",
-      "sector": "無人載具及機器人",
-      "sectors": [
-        "無人載具及機器人"
-      ],
-      "preview": "海巡署採購12架美國國防科技公司Shield AI生產的V-BAT軍用垂直起降無人機，日前在屏東恆春機場升空驗測。軍方人士指出，相關驗測是民航局針對V-BAT實施適航驗證，海軍也派人到現場觀察。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "4dd3f426126d31d010c1"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-19T11:34:12+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-27249349a6b343634e3f",
-      "title": "伯鑫工具串聯同業與加工夥伴 組成六強聯盟",
-      "sector": "機械與金屬加工",
-      "sectors": [
-        "機械與金屬加工",
-        "手工具"
-      ],
-      "preview": "臺灣手工具出口穩居全球前三大，背後卻是2千多家中小企業構成的綿密分工體系，九成以上業者員工不到50人。當美國關稅來襲，伯鑫工具如何透過經濟部產業發展署推動「提升產業競爭力-研發轉型支持產業聯盟」計畫合組六強聯盟，把分散的製造強項轉化為整條供應鏈的競爭力？",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "27249349a6b343634e3f"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-19T02:02:09+00:00",
-      "taiwan_focus": true
-    },
-    {
       "id": "article-b54ff84f0c3efa338037",
       "title": "台灣工具機轉型半導體設備鏈 精密加工與自動化技術迎新商機",
       "sector": "機械與金屬加工",
@@ -1988,40 +2005,6 @@
       "readable_sources": 1,
       "source_count": 1,
       "latest_at": "2026-11-19T00:00:00+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-0da396402460d8cf1914",
-      "title": "嘉聯益攻機器人 專案明年量產",
-      "sector": "無人載具及機器人",
-      "sectors": [
-        "無人載具及機器人"
-      ],
-      "preview": "嘉聯益（6153）昨（18）日召開法說會，公司表示，隨客戶端往AI領域不斷靠攏，加上新承接機器人應用專案明年陸續進入量產，為營運添新動能。 嘉聯益第3季每股淨損0.27元，累計前三季合併營收44.04億元，年增4.8%，淨損7.2億元，虧損收斂，每股淨損1.13元。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "0da396402460d8cf1914"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-18T16:00:00+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-8760a29286c5f12174ae",
-      "title": "搶攻無人化晶圓廠，三星、SK 海力士、美光聯手制定機器人充電標準 - TechNews 科技新報",
-      "sector": "無人載具及機器人",
-      "sectors": [
-        "無人載具及機器人"
-      ],
-      "preview": "隨著機器人應用越來越廣泛，市場消息傳出，三星、SK 海力士與美光正攜手制定半導體晶圓廠行動機器人的共同充電標準。三間公司已經組成初步協商小組，負責推動標準化工作，包括 SEMI 等主要產業組織也參與其中。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "8760a29286c5f12174ae"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-18T06:56:46+00:00",
       "taiwan_focus": true
     },
     {
@@ -2078,91 +2061,6 @@
       "taiwan_focus": true
     },
     {
-      "id": "article-827b1cf36512e7e1b15a",
-      "title": "鴻海斥資 14 億買 Sony 子公司 深耕日本車用零組件市場",
-      "sector": "汽配",
-      "sectors": [
-        "汽配"
-      ],
-      "preview": "鴻海（2317）昨（17）日宣布，與索尼半導體解決方案公司（Sony Semiconductor Solutions Corporation，「SSS」）簽署協議，擬以72.4億日元（約新台幣14.5億元）現金收購SSS旗下車載相機模組事業。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "827b1cf36512e7e1b15a"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-17T16:00:00+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-837a827aee4a22bd5d12",
-      "title": "歐盟祭高關稅 我冷軋鋼廠陷苦戰",
-      "sector": "總體情勢",
-      "sectors": [
-        "總體情勢"
-      ],
-      "preview": "台灣冷軋鋼材每年輸歐金額高達3.45億歐元、約新台幣125億元，換算年出口量約45萬～55萬公噸，占台灣整體冷軋鋼品外銷比重高達逾5成。隨輸歐將遭課徵20.7％～27％的懲罰性關稅，歐洲這塊台灣冷軋鋼廠最核心的海外市場，瞬間被築起高牆，包括中鋼、中鴻、燁輝、盛餘及裕鐵等國內鋼廠首當其衝，外銷接單與產能去化，面臨嚴峻考驗。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "837a827aee4a22bd5d12"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-17T16:00:00+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-ed629697ab15e1752cec",
-      "title": "中加走近…卡尼赴APEC會習近平 雙方宣布擴大關稅減免",
-      "sector": "總體情勢",
-      "sectors": [
-        "總體情勢"
-      ],
-      "preview": "中國大陸國家主席習近平昨在深圳會見赴陸出席亞太經合會（ＡＰＥＣ）的加拿大總理卡尼，會後雙方宣布將延長並擴大經貿問題初步聯合安排，包括中方進一步放寬加拿大農漁產品的關稅減免，加方則延長並擴大部分大陸鋼鋁產品的關稅減免二年。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "ed629697ab15e1752cec"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-17T16:00:00+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-19ae260e19ebbb49a43a",
-      "title": "ABAC支持亞太自貿區 籲數位產品永久零關稅",
-      "sector": "總體情勢",
-      "sectors": [
-        "總體情勢"
-      ],
-      "preview": "APEC領袖峰會17日登場，ABAC（APEC企業諮詢委員會）則在16日順利結束年內最後一次會議，共達成14份成果文件，包括支持亞太自貿區等區域貿易一體化方針，並呼籲永久免徵數位產品關稅。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "19ae260e19ebbb49a43a"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-16T16:00:00+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-3c76bd961330ec3190e1",
-      "title": "機器人通用化指引發布論壇 產官研雲集",
-      "sector": "無人載具及機器人",
-      "sectors": [
-        "無人載具及機器人"
-      ],
-      "preview": "為協助臺灣業者掌握市場商機、跨足機器人生態系，經濟部產發署、資策會及精機中心，共同舉辦「ROBOT READY 2026機器人通用化指引發布暨技術生態論壇」，透過指引發布、技術論壇與實體展示，聚焦關鍵零組件的技術發展與應用，以此勾勒臺灣機器人產業下一階段的發展方向。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "3c76bd961330ec3190e1"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-16T16:00:00+00:00",
-      "taiwan_focus": true
-    },
-    {
       "id": "article-d6c109731b80a2c5ccd7",
       "title": "陳柏廷的航運攻防學 萬海如何在變局中搶下全球商機？",
       "sector": "總體情勢",
@@ -2198,227 +2096,6 @@
       "taiwan_focus": true
     },
     {
-      "id": "article-2f7e34475f02eb85a14f",
-      "title": "台美機器人無人載具論壇 促成8項台美產業MOU簽署 | 熱門亮點 | 商情 - 經濟日報",
-      "sector": "無人載具及機器人",
-      "sectors": [
-        "無人載具及機器人"
-      ],
-      "preview": "隨著全球AI浪潮從虛擬走向實體世界（Physical AI），機器人與無人載具已成為各國兵家必爭之地。由經濟部產業發展署指導，工業技術研究院與中華民國無人載具系統產業發展協會（TUVIDA）承辦、美國硬體新創平台 Atomica 協辦的「台美機器人×無人載具×高科技供應鏈媒合論壇」，11月11、12日一連兩天於台北圓山大飯店盛大登場。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "2f7e34475f02eb85a14f"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-16T02:31:12+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-53ea1cb998fe0a492dec",
-      "title": "研揚總經理林建宏：機器人應用升溫",
-      "sector": "無人載具及機器人",
-      "sectors": [
-        "無人載具及機器人"
-      ],
-      "preview": "隨著AI逐漸延伸至實體設備，機器人與Physical AI成為工業電腦產業下一波重要發展方向，研揚看好人形機器人、四足機器人及自主移動機器人等應用需求持續增加，將機器人控制器列為未來重要布局主軸，並憑藉高效能、小型化運算平台及客製化能力，積極爭取全球機器人產業商機。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "53ea1cb998fe0a492dec"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-15T16:00:00+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-774748524118645e559d",
-      "title": "陸機器人退燒 資金回流半導體",
-      "sector": "無人載具及機器人",
-      "sectors": [
-        "無人載具及機器人"
-      ],
-      "preview": "中國大陸具身智慧投資熱潮降溫，創投資金重新轉向半導體產業。最新數據顯示，大陸10月具身智慧領域融資件數月減45％，相較之下，第三季半導體融資金額年增逾9成，AI晶片、先進封裝等領域持續吸引大額投資。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "774748524118645e559d"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-15T16:00:00+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-0477154adc4469aa5e41",
-      "title": "COP31示警 戰爭、關稅不應耽擱氣候改善",
-      "sector": "總體情勢",
-      "sectors": [
-        "總體情勢"
-      ],
-      "preview": "第31屆聯合國氣候變遷大會（COP31）正在土耳其舉行。會議期間，巴西與土耳其等國領袖警告，全球不應因戰爭與貿易衝突而分散改善氣候的努力。此外土耳其與亞洲基礎設施投資銀行（AIIB）達成16億美元融資協議，創下氣候政策融資新高。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "0477154adc4469aa5e41"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-12T16:00:00+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-d38124750d9ad3cc552a",
-      "title": "零關稅卡關 美系車廠訂價策略轉彎",
-      "sector": "總體情勢",
-      "sectors": [
-        "總體情勢"
-      ],
-      "preview": "《台美對等貿易協定》難上路，美製車零關稅恐胎死腹中，也讓看好零關稅效應的美系車廠策略轉彎。美系越野吉普車品牌Jeep去年底喊出「零關稅計價」，不過12日發表Jeep Wrangler雙限量版特仕車時，已不再以「零關稅計價」為號召，改以購車禮遇與原廠延長保固為配套，透露出政策轉變的味道。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "d38124750d9ad3cc552a"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-12T16:00:00+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-c4993511f0584b9f0b67",
-      "title": "元太報喜 大咬 Google 最強 VLA 機器人商機",
-      "sector": "無人載具及機器人",
-      "sectors": [
-        "無人載具及機器人"
-      ],
-      "preview": "雲端巨頭Google旗下最強視覺語言模型（VLA）機器人模型Gemini Robotics 2.5問世，機器人戰力躍進。台廠中，元太（8069）供貨電子紙產品，扮演串聯人機介面溝通要角，跟著大咬商機。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "c4993511f0584b9f0b67"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-11T16:00:00+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-e35c40020d573135bd70",
-      "title": "亞洲鋼價築底 明年Q1拚開門紅",
-      "sector": "總體情勢",
-      "sectors": [
-        "總體情勢"
-      ],
-      "preview": "亞洲主要鋼廠12月盤價呈「平高盤」的築底整理格局，市場專家與鋼鐵業者普遍預期，隨著第四季淡季效應逐漸出盡、下游供應鏈庫存落底補庫潮啟動，明年第一季鋼價有望一舉走出維穩行情迎來「開門紅」。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "e35c40020d573135bd70"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-11T16:00:00+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-24338fe3076d2b5ec7c6",
-      "title": "元太電子紙打進Google機器人鏈！串聯人機介面溝通要角 可望大咬商機",
-      "sector": "無人載具及機器人",
-      "sectors": [
-        "無人載具及機器人"
-      ],
-      "preview": "雲端巨頭Google旗下最強VLA機器人模型Gemini Robotics 2.5問世，機器人戰力躍進。台廠中，元太（8069）供貨Google機器人電子紙產品，扮演串聯人機介面溝通要角，跟著大咬商機。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "24338fe3076d2b5ec7c6"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-11T16:00:00+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-cc614b12bb48769672c4",
-      "title": "美利達前3季每股賺2.74元　自行車市場去庫存步尾聲 - 經濟日報",
-      "sector": "自行車",
-      "sectors": [
-        "自行車"
-      ],
-      "preview": "自行車廠美利達今天董事會通過第3季財報。前3季集團合併累計營收新台幣184億元，年減16%，歸屬母公司稅後淨利8.2億元，年減43%，每股盈餘（EPS）2.74元。 美利達說明，全球自行車市場目前已到去庫存尾聲階段，各區域市場表現略有不同，將持續依各市場消費趨勢及產品需求，調整銷售策略與市場布局。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "cc614b12bb48769672c4"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-11T12:21:52+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-98ba1184d41156422d28",
-      "title": "上銀訂單旺到2027年中，擴產螺桿線軌攻機器人- 新聞 - MoneyDJ",
-      "sector": "機械與金屬加工",
-      "sectors": [
-        "機械與金屬加工"
-      ],
-      "preview": "上銀（2049）持續擴充滾珠螺桿、線性滑軌與半導體設備產能，因應半導體、AI資料中心與自動化設備接單增加。研磨級滾珠螺桿交期已逾6.5個月，線性滑軌交期約4至6個月，部分半導體設備訂單能見度已看到2027年中。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "98ba1184d41156422d28"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-11T01:58:00+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-592f2daab4316ee77ff9",
-      "title": "蘋果秀機器人大腦 人形產品出現重大突破 鴻準受惠將拿下大單",
-      "sector": "無人載具及機器人",
-      "sectors": [
-        "無人載具及機器人"
-      ],
-      "preview": "蘋果自主開發的人形機器人「大腦」問世，並於公司機器人研究專案官網（Apple AIML Research）大秀成果，單次任務測試平均成功率超過九成，意味蘋果正加速開發機器人產品並且有重大突破，台廠當中，鴻準有望成為大贏家，拿下蘋果機器人大單，台達電也可望沾光。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "592f2daab4316ee77ff9"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-09T16:00:00+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-10372bfcfe83d1819c6a",
-      "title": "大陸華北鋼廠限產 支撐亞洲鋼價 中鋼、中鴻等台廠迎轉單",
-      "sector": "總體情勢",
-      "sectors": [
-        "總體情勢"
-      ],
-      "preview": "中國大陸華北鋼鐵重鎮掀起新一波「環保限產潮」，唐山、邢台、天津接連啟動重汙染天氣應急措施，鋼材供給面臨收縮，有助緩解大陸低價鋼品出口壓力，支撐亞洲鋼價，中鋼（2002）、中鴻（2014）、燁輝（2023）及盛餘（2029）等四大鋼廠可望受惠。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "10372bfcfe83d1819c6a"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-08T16:00:00+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-777e32e3becf6cafecb9",
-      "title": "經部旗艦臺灣館首結合AAPEX及SEMA 同步搶攻北美汽車零配件及改裝車商機 - 中央社 CNA",
-      "sector": "汽配",
-      "sectors": [
-        "汽配"
-      ],
-      "preview": "(中央社訊息服務20261106 11:56:07)「美國汽車售後服務零配件展（AAPEX）」於本（11）月3日至5日在美國拉斯維加斯盛大登場，為協助業者深耕北美市場，經濟部攜手車輛公會、手工具公會及汽配業者籌組「旗艦臺灣館」，邀集219家",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "777e32e3becf6cafecb9"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-06T08:00:00+00:00",
-      "taiwan_focus": true
-    },
-    {
       "id": "article-0ede884232cb9980d574",
       "title": "中鋼擬投資逾10億推動固態氧化物燃料電池及碳捕捉與利用| 產經 - 中央社 CNA",
       "sector": "機械與金屬加工",
@@ -2433,23 +2110,6 @@
       "readable_sources": 1,
       "source_count": 1,
       "latest_at": "2026-11-06T08:00:00+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-213da3b194bf8983da27",
-      "title": "藍潮擋關！川普關稅仍有牌面 對伊朗陷入困局",
-      "sector": "總體情勢",
-      "sectors": [
-        "總體情勢"
-      ],
-      "preview": "美國民主黨在期中選舉掀起「藍潮」大勝拿下國會，川普未來兩年內政施政受阻，可能把更多心力轉向外交和貿易，爭取政績。關稅仍是他不願放手的工具，伊朗戰爭則讓他面臨降低物價和維持施壓的兩難。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "213da3b194bf8983da27"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-05T16:00:00+00:00",
       "taiwan_focus": true
     },
     {
@@ -4057,23 +3717,6 @@
       "readable_sources": 1,
       "source_count": 1,
       "latest_at": "2026-11-16T07:32:09+00:00",
-      "taiwan_focus": false
-    },
-    {
-      "id": "article-2a43bb2c36222cd09d1c",
-      "title": "Physicl 籌集了 1 000 萬美元,用於改進物理AI 培訓,同時提供合成資料 - Robotics & Automation News",
-      "sector": "無人載具及機器人",
-      "sectors": [
-        "無人載具及機器人"
-      ],
-      "preview": "巴黎啟動 Physicl籌集了1000萬美元的種子資金來開發技術來幫助機器人和物理AI研究人員發現並解決其AI模型中的弱點. 資助回合由Inovia Capital領導,美國風險夥伴參與,並將支援擴大Physicl的團隊,並進一步發展其合成資料生成平臺。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "2a43bb2c36222cd09d1c"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-15T15:45:16+00:00",
       "taiwan_focus": false
     },
     {
