@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-20T00:17:29.305500+00:00",
+  "generated_at": "2026-12-21T02:57:15.606766+00:00",
   "method": "rule_based_source_backed_grouping_no_generative_ai",
-  "articles_total": 236,
-  "readable_total": 220,
+  "articles_total": 222,
+  "readable_total": 206,
   "sectors": [
     {
       "name": "總體情勢",
-      "articles": 74,
-      "readable": 62
+      "articles": 71,
+      "readable": 59
     },
     {
       "name": "機械與金屬加工",
-      "articles": 119,
-      "readable": 114
+      "articles": 114,
+      "readable": 106
     },
     {
       "name": "自行車",
-      "articles": 13,
-      "readable": 13
+      "articles": 2,
+      "readable": 2
     },
     {
       "name": "汽配",
-      "articles": 22,
-      "readable": 22
+      "articles": 20,
+      "readable": 20
     },
     {
       "name": "手工具",
@@ -31,11 +31,96 @@
     },
     {
       "name": "無人載具及機器人",
-      "articles": 108,
+      "articles": 112,
       "readable": 98
     }
   ],
   "events": [
+    {
+      "id": "article-7a0cd7f595749b3f081f",
+      "title": "強化國產啤酒競爭力！麥芽、啤酒花 進口關稅調降",
+      "sector": "汽配",
+      "sectors": [
+        "汽配"
+      ],
+      "preview": "台灣啤酒近年面臨海外品牌低價競爭，為降低啤酒生產成本，強化競爭力，立法院今年1月通過海關進口稅則修正案，將麥芽及啤酒花進口關稅調降為零，財政部最新報告指出，以台酒公司的金牌啤酒為例，每罐成本可省0.034元。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "7a0cd7f595749b3f081f"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-21T03:00:00+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-c82381ed1435620123a1",
+      "title": "12/24經部訪機械業者 闡關稅優勢",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工"
+      ],
+      "preview": "美國11月28日公布「結構性產能過剩301調查報告」，對台灣建議稅率為15％不疊加，最終稅率估計明年初確認，政府有信心回歸台美ART談判結果15％不疊加，與日韓立足點相同，還比東南亞各國及中國更具優勢。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "c82381ed1435620123a1"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-21T03:00:00+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-1c730e86267376c80f14",
+      "title": "新台幣開盤升2.5分　為33.08元",
+      "sector": "總體情勢",
+      "sectors": [
+        "總體情勢"
+      ],
+      "preview": "本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意上述規範。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "1c730e86267376c80f14"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-21T01:08:37+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-f2be97651f73d6e35dc0",
+      "title": "施崇棠：華碩主動暫停出貨至美國出口管制東南亞D：1國家",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工"
+      ],
+      "preview": "（中央社記者吳家豪台北20日電）電腦品牌廠華碩今天舉行歲末聯歡晚會，董事長施崇棠受訪時談到輝達（NVIDIA）執行長黃仁勳近期面臨的合規風波，直言「為他非常抱屈」，並肯定黃仁勳是全球人工智慧（AI）產業的關鍵領袖。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "f2be97651f73d6e35dc0"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-20T11:30:50+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-16647833572546c839d4",
+      "title": "總統盃無人機競賽評選惹議　經部：將檢視評審紀錄",
+      "sector": "無人載具及機器人",
+      "sectors": [
+        "無人載具及機器人"
+      ],
+      "preview": "（中央社記者曾筠庭台北20日電）「2026總統盃無人機競賽」各部會無人機應用影片競賽傳出評選過程及獎項內定疑義，經濟部今天表示，將檢視當日評審紀錄、評選方式及評選迴避情形，並據以改善精進，以維護競賽公平性及公信力。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "16647833572546c839d4"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-20T09:42:17+00:00",
+      "taiwan_focus": true
+    },
     {
       "id": "article-248af7e8e977d4d70d19",
       "title": "中油：21日起汽柴油價格不調整　累計吸收約383億元",
@@ -1923,196 +2008,6 @@
       "taiwan_focus": true
     },
     {
-      "id": "article-e5423be782c6f975b68b",
-      "title": "6,076億元追加預算過關 油價、民生電價凍漲到2028年1月底",
-      "sector": "總體情勢",
-      "sectors": [
-        "總體情勢"
-      ],
-      "preview": "立法院20日三讀通過115年度中央政府總預算追加預算案，歲出追加預算6,076億餘元全數照列，其中最大宗的中油增資2,338億元也全數過關。院會另通過主決議，要求政府在2028年1月底前凍漲油價，住宅每月用電500度以下、小商家每月用電1,500度以下的電價也應維持不變。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "e5423be782c6f975b68b"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-20T15:33:40+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-3790e57c8c1f01b30230",
-      "title": "台日工具機市場趨向分化 精密傳動與自動化設備迎新商機",
-      "sector": "機械與金屬加工",
-      "sectors": [
-        "機械與金屬加工"
-      ],
-      "preview": "全球製造業設備投資逐步回升，帶動日本工具機訂單明顯成長，台灣則呈現整機出口持平、關鍵零組件需求相對強勁的市場結構。隨著汽車、電子、半導體及精密製造產業提高自動化與加工精度要求，工具機競爭正由單機設備延伸至精密傳動、智慧控制與整線整合能力。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "3790e57c8c1f01b30230"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-20T00:00:00+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-5005127a46634c65bab2",
-      "title": "特斯拉衝刺人形機器人、自駕車 盟立、亞光等台鏈受惠",
-      "sector": "無人載具及機器人",
-      "sectors": [
-        "無人載具及機器人"
-      ],
-      "preview": "特斯拉執行長馬斯克18日預告，將在兩個月內進行Optimus人形機器人示範展示，有望在12至18個月內完成多步驟複雜操作，先用於重工業，再進入家庭；特斯拉也計劃生產沒有方向盤、具有自動駕駛功能的Model Y休旅車。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "5005127a46634c65bab2"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-19T16:00:00+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-42cb48f7469ea7ce4ca6",
-      "title": "台中精機布局東南亞智慧製造 CNC工具機與自動化設備搶商機 - CTIMES",
-      "sector": "機械與金屬加工",
-      "sectors": [
-        "機械與金屬加工"
-      ],
-      "preview": "東南亞製造業持續朝電動車、汽車零組件、電子製造及精密加工發展，帶動高效率工具機與自動化設備需求。台灣工具機大廠台中精機參加11月18~21日在泰國曼谷舉行的METALEX 2026國際金屬加工展，展示CNC車床、立式加工中心及伺服驅動射出成型機，積極拓展東南亞智慧製造市場。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "42cb48f7469ea7ce4ca6"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-19T11:52:24+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-b54ff84f0c3efa338037",
-      "title": "台灣工具機轉型半導體設備鏈 精密加工與自動化技術迎新商機",
-      "sector": "機械與金屬加工",
-      "sectors": [
-        "機械與金屬加工"
-      ],
-      "preview": "全球半導體先進製程、先進封裝及高階IC載板持續擴產，帶動精密加工、自動化搬送與製程設備需求，也為台灣工具機及機械零組件產業創造跨域轉型機會。包括東台、上銀等精密機械業者，近年積極布局半導體相關設備與次系統，從傳統金屬加工延伸至高精度製程及自動化應用，反映台灣機械產業正尋求新的技術成長市場。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "b54ff84f0c3efa338037"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-19T00:00:00+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-553334688ab921b58017",
-      "title": "日本工具機訂單年增42.5% 精密零組件與高階設備迎新商機",
-      "sector": "機械與金屬加工",
-      "sectors": [
-        "機械與金屬加工"
-      ],
-      "preview": "全球製造業設備投資需求回升，帶動日本工具機訂單明顯成長，台灣則呈現整機出口持平、關鍵零組件持續擴張的不同發展態勢。隨著半導體、航太、汽車及自動化產業提高精密加工需求，工具機市場競爭正由設備價格延伸至控制技術、加工精度與系統整合能力。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "553334688ab921b58017"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-18T00:00:00+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-9deb5e1b3b226d885c8b",
-      "title": "稅率最高27% 歐課鋼材反傾銷稅 中鋼、中鴻承壓",
-      "sector": "總體情勢",
-      "sectors": [
-        "總體情勢",
-        "機械與金屬加工"
-      ],
-      "preview": "路透報導，歐盟在調查認定，來自台灣、日本、越南、印度及土耳其的冷軋扁鋼產品，在歐盟市場以不公平的低價銷售後，17日起對這些鋼材課徵最高27.9%的反傾銷關稅，台灣的稅率介於20.7%-27%之間。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "9deb5e1b3b226d885c8b"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-17T18:23:26+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-436574530ebeed8e6918",
-      "title": "面對歐課鋼材反傾銷稅 中鋼：推多元去化策略 降低衝擊",
-      "sector": "總體情勢",
-      "sectors": [
-        "總體情勢",
-        "機械與金屬加工"
-      ],
-      "preview": "針對歐盟對以中鋼（2002）為主的台灣冷軋扁鋼進口產品課徵反傾銷關稅，中鋼表示，將採「多元去化」策略降低影響，轉向包括南韓、中美洲的巴西、阿根廷，以及非洲等地積極開發新客源。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "436574530ebeed8e6918"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-17T18:22:27+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-d6c109731b80a2c5ccd7",
-      "title": "陳柏廷的航運攻防學 萬海如何在變局中搶下全球商機？",
-      "sector": "總體情勢",
-      "sectors": [
-        "總體情勢",
-        "機械與金屬加工"
-      ],
-      "preview": "陳柏廷以球場比喻航運，強調市場受地緣政治與港口政策影響。 萬海持續擴張遠洋航線，並評估購買大型船舶強化歐美南美布局。 公司船隊與櫃隊年輕化，未來新船交付將推動規模邁向百萬TEU 「人在跑、手在動、球也在動。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "d6c109731b80a2c5ccd7"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-16T15:48:03+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-0014c4abe421527ad4f9",
-      "title": "Pon.Bike擴充零配件版圖 整合四品牌通路 - 輪彥國際有限公司",
-      "sector": "自行車",
-      "sectors": [
-        "自行車"
-      ],
-      "preview": "荷蘭自行車集團Pon.Bike持續擴大零配件事業布局，旗下Pon.Bike Parts & Accessories（P&A）宣布新增Fabric、Reserve Wheels及OneUp Components三大品牌，與原有BBB Cycling整合經銷資源，強化德國及比荷盧市場的產品供應與通路服務。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "0014c4abe421527ad4f9"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-16T04:34:36+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-0ede884232cb9980d574",
-      "title": "中鋼擬投資逾10億推動固態氧化物燃料電池及碳捕捉與利用| 產經 - 中央社 CNA",
-      "sector": "機械與金屬加工",
-      "sectors": [
-        "機械與金屬加工"
-      ],
-      "preview": "（中央社記者潘智義台北6日電）中鋼公司今天董事會通過投資新台幣10億7921萬8000元，推動固態氧化物燃料電池暨碳捕捉與利用計畫，以因應未來製程電氣化之電力需求，並配合中鋼119年後碳中和及製程電氣化策略，強化能源彈性及營運穩定性。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "0ede884232cb9980d574"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-06T08:00:00+00:00",
-      "taiwan_focus": true
-    },
-    {
       "id": "article-ca244e82615093236591",
       "title": "Pudu機器人在CES 2027首發人造機器人",
       "sector": "機械與金屬加工",
@@ -3561,213 +3456,6 @@
       "readable_sources": 1,
       "source_count": 1,
       "latest_at": "2026-11-22T15:56:51+00:00",
-      "taiwan_focus": false
-    },
-    {
-      "id": "article-826f156c21d6444050dd",
-      "title": "同時暫停電子電車的交付以解決軟體問題",
-      "sector": "自行車",
-      "sectors": [
-        "自行車"
-      ],
-      "preview": "裡維安的附帶產品也暫停了TM-B電子機的交付,以解決軟體問題,包括充電問題. 大約兩週後應恢復運輸。 - 同時暫停e-bike的交付,以解決軟體問題 Rivian spin-off 也暫停 TM-B e-bike的交付,以解決軟體問題,包括充電問題。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "826f156c21d6444050dd"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-19T09:07:56+00:00",
-      "taiwan_focus": false
-    },
-    {
-      "id": "article-64cf531308279d665aa8",
-      "title": "HDAD 2027 面板:市場的真實世界檢視",
-      "sector": "汽配",
-      "sectors": [
-        "汽配"
-      ],
-      "preview": "MEMA宣佈參加將於1月18日在TXGaylord Texan度假村和Grapevine會議中心舉行的 \" 事後市場真實世界觀 \" 小組。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "64cf531308279d665aa8"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-18T00:00:00+00:00",
-      "taiwan_focus": false
-    },
-    {
-      "id": "article-562716e9d8f9f403334e",
-      "title": "AI & the Aftermarket: NTN 美國控股公司查爾斯·哈里斯",
-      "sector": "汽配",
-      "sectors": [
-        "汽配"
-      ],
-      "preview": "AftermarketNews向主要廠商/供應商的主管們詢問了他們的公司如何使用人工智慧,他們希望解決什麼問題,以及他們如何看待AI在未來幾年影響他們的業務. 我們很高興分享他們的見解,今天,我們聽到美國NTN Bearing公司副總裁查爾斯·哈里斯的演講。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "562716e9d8f9f403334e"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-18T00:00:00+00:00",
-      "taiwan_focus": false
-    },
-    {
-      "id": "article-a1728520d5eaa35fc01d",
-      "title": "DJI 支援的 Amflow 以內部自動中樞進入城市電子腳踏車市場",
-      "sector": "自行車",
-      "sectors": [
-        "自行車"
-      ],
-      "preview": "DJI 支援的 Amflow 以內部自動中樞進入城市電子腳踏車市場 Amflow正與UE(Urban & Easy)一起進入城市電子腳踏車段,價格為3,099歐元。 頂部版本UE Carbon Pro將Avinox驅動系統與Amflow開發並自行建設的電子三速自動中樞結合. 它於2026年11月17日以3,499歐元在全球銷售.",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "a1728520d5eaa35fc01d"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-17T12:48:51+00:00",
-      "taiwan_focus": false
-    },
-    {
-      "id": "article-8d26d7c1a2cacd51ecc9",
-      "title": "Amflow透過內部自動樞紐進入城市電子腳踏車市場",
-      "sector": "機械與金屬加工",
-      "sectors": [
-        "機械與金屬加工",
-        "自行車"
-      ],
-      "preview": "Amflow透過內部自動樞紐進入城市電子腳踏車市場 Amflow正與UE(Urban & Easy)一起進入城市電子腳踏車段,價格為3,099歐元. 頂部版本為UE Carbon Pro,將Avinox驅動系統與Amflow開發並自建的電子三速自動中樞結合. 它於2026年11月17日以3,499歐元在全球銷售.",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "8d26d7c1a2cacd51ecc9"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-17T12:48:51+00:00",
-      "taiwan_focus": false
-    },
-    {
-      "id": "article-aed61620eb8e5fe20863",
-      "title": "Avinox 在e-bike系統中增加了鎖、後光和電話掛載",
-      "sector": "機械與金屬加工",
-      "sectors": [
-        "機械與金屬加工",
-        "自行車"
-      ],
-      "preview": "Rivian spin-off又暫停了TM-B電子電動的交付,以解決軟體問題,包括充電問題。 大約兩週後應恢復運輸。 - 同時暫停電子電機交付,以解決軟體問題 Rivian spin-off 同時暫停TM-B電子電機的交付,以解決軟體問題,包括充電問題。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "aed61620eb8e5fe20863"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-17T08:45:35+00:00",
-      "taiwan_focus": false
-    },
-    {
-      "id": "article-56caead1ef0165ea9056",
-      "title": "隨著2025年收入下降7%,德國腳踏車工業削減了就業機會,降至25.2bn歐元。",
-      "sector": "自行車",
-      "sectors": [
-        "自行車"
-      ],
-      "preview": "隨著2025年收入下降7%,德國腳踏車工業削減了就業機會,降至25.2bn歐元。 根據T3運輸智囊團的統計,德國腳踏車業的收入在2025年下降了7%,達到252億歐元,僱員人數下降了3%,約為74,300人. Canyon,保時捷,JobRad和破產的德國Accell子公司是2026年裁員的公司之一,而製造商和協會則將部分壓力歸咎於從中國低價進口.",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "56caead1ef0165ea9056"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-16T15:54:54+00:00",
-      "taiwan_focus": false
-    },
-    {
-      "id": "article-fd7bb99ce53bf6880e4f",
-      "title": "從汽車到電子腳踏車:瓦萊奧如何帶動微移動",
-      "sector": "自行車",
-      "sectors": [
-        "自行車",
-        "汽配"
-      ],
-      "preview": "贊助從汽車到電子腳踏車:Valeo如何推動微移動 經過多年的爆炸性增長,歐洲電子腳踏車市場似乎已進入一個新的階段。 人們不再需要說服力電動踏板輔助,但他們的注意力轉移到了電子腳踏車的可靠性,易用性和耐久性上. 隨著Cyclee,瓦萊奧希望支援這個新的增長階段.",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "fd7bb99ce53bf6880e4f"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-16T08:00:00+00:00",
-      "taiwan_focus": false
-    },
-    {
-      "id": "article-409b5a7aa189ab060eb8",
-      "title": "德國電子腳踏車車主騎車越遠越少",
-      "sector": "自行車",
-      "sectors": [
-        "自行車"
-      ],
-      "preview": "班輪日記研究:德國電子腳踏車車主乘3.3 每週2公里,比腳踏車所有人多18%,但僅列出27%的通勤對37%。 - 德國電子腳踏車所有者騎車18%,但通勤率較低:德國電子腳踏車所有者騎車3.3 每週2公里,比腳踏車所有人多18%,但僅列出27%的通勤對37%。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "409b5a7aa189ab060eb8"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-16T07:32:09+00:00",
-      "taiwan_focus": false
-    },
-    {
-      "id": "article-250ef40e5caebe0a3325",
-      "title": "55%的荷蘭腳踏車購買者計劃使用電子腳踏車",
-      "sector": "自行車",
-      "sectors": [
-        "自行車"
-      ],
-      "preview": "從1月份起透過租賃商提供腳踏車租賃的大型Benelux交易商 從2027年1月起,巨型貝納盧斯經銷商可以透過Lserfiets提供巨型和利夫機車的租賃,不承擔回購義務. - 從2027年1月起,大貝勒盧克經銷商透過Lserfiets提供腳踏",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "250ef40e5caebe0a3325"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-11T07:00:00+00:00",
-      "taiwan_focus": false
-    },
-    {
-      "id": "article-8add8812531e0d25140e",
-      "title": "平臺Group QQ039;s 腳踏車段損失6%的收入",
-      "sector": "自行車",
-      "sectors": [
-        "自行車"
-      ],
-      "preview": "平臺集團擁有腳踏車和傢俱平臺的貨運貨物部分的收入在2026年前9個月逐年下降6%。 德國電子商務公司的集團淨收入上升了17%,達到6.227億歐元.",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "8add8812531e0d25140e"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-09T06:00:00+00:00",
-      "taiwan_focus": false
-    },
-    {
-      "id": "article-0164651e5f914f8acdb7",
-      "title": "福克斯工廠的銷售額在Marucci銷售和機車脫產時下降了10.1%。",
-      "sector": "自行車",
-      "sectors": [
-        "自行車"
-      ],
-      "preview": "以更綠色的鋁和電池減少25.3%的排放量 2025年,用再生鋁和液化石油氣電池,萊姆將每臺電子腳踏車、電子煙霧器和電池的排放量減少25.3%。 範圍3是其足跡的97.5%。 - 2025年,用更綠色的鋁和電池將排放量減少25.3%,用再生鋁和LG電池將每臺電子腳踏車、電子煙霧器和電池的排放量減少25.3%。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "0164651e5f914f8acdb7"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-06T09:00:58+00:00",
       "taiwan_focus": false
     }
   ]
