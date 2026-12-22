@@ -1,9 +1,131 @@
 {
-  "updated_at": "2026-12-21T02:28:45.018074+00:00",
+  "updated_at": "2026-12-22T04:04:35.970499+00:00",
   "status": "partial",
   "sources_checked": 24,
   "sources_successful": 23,
   "items": [
+    {
+      "id": "a3578021a8a50f8e273c",
+      "title": "黃仁勳回鍋首受訪談國安角色　稱遵守出口管制只是第一步",
+      "url": "https://www.cna.com.tw/news/aopl/202612220038.aspx",
+      "source_url": "https://www.cna.com.tw/news/aopl/202612220038.aspx",
+      "source": "中央社 CNA",
+      "published_at": "2026-12-22T02:35:00+00:00",
+      "discovered_at": "2026-12-22T04:03:21.905929+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "政策與貿易措施",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "（中央社聖克拉拉21日綜合外電報導）輝達（Nvidia）執行長黃仁勳回鍋後首度接受專訪，表示輝達已轉型為全球仰賴的關鍵基礎設施公司，遵守法律與出口管制只是協助美國維護國家安全的第一步。",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "e3f38e3df48d391f5dde",
+      "title": "新台幣開盤貶0.8分　為33.04元",
+      "url": "https://www.cna.com.tw/news/afe/202612220021.aspx",
+      "source_url": "https://www.cna.com.tw/news/afe/202612220021.aspx",
+      "source": "中央社 CNA",
+      "published_at": "2026-12-22T01:05:23+00:00",
+      "discovered_at": "2026-12-22T04:03:21.905929+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "匯率與出口競爭力",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "",
+      "publisher_excerpt_source": ""
+    },
+    {
+      "id": "acd3c9bd34072d7c7caf",
+      "title": "Xsens integrates motion capture technology with Nvidia’s humanoid robot training platform",
+      "url": "https://roboticsandautomationnews.com/2026/12/21/xsens-integrates-motion-capture-technology-with-nvidias-humanoid-robot-training-platform/109247/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/21/xsens-integrates-motion-capture-technology-with-nvidias-humanoid-robot-training-platform/109247/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-21T23:36:06+00:00",
+      "discovered_at": "2026-12-22T04:03:21.905929+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "Xsens, a Dutch developer of wearable motion capture technology, has introduced an integration with Nvidia Isaac Capture to help robotics developers collect and use human movement data for humanoid robot training. The integration connects Xsens’ motion capture systems directly to Nvidia’s robot development software, reducing the need for engineering teams to create their own interfaces […]",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "aa729deeeff1e01d74b7",
+      "title": "Atlas Robotics to showcase autonomous pallet jack at CES 2027",
+      "url": "https://roboticsandautomationnews.com/2026/12/21/atlas-robotics-to-showcase-autonomous-pallet-jack-at-ces-2027/109239/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/21/atlas-robotics-to-showcase-autonomous-pallet-jack-at-ces-2027/109239/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-21T23:05:22+00:00",
+      "discovered_at": "2026-12-22T04:03:21.905929+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "Atlas Robotics will showcase LeVO, an AI-operated autonomous pallet jack designed to transport pallets through existing warehouses, at CES 2027 in Las Vegas. The Pittsburgh-based company offers the robot through a robots-as-a-service model, charging customers a monthly fee rather than requiring them to purchase the equipment outright. It says customers can use LeVO for inbound […]",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "ced8a9b149d00d73a93b",
+      "title": "市場關注中東航運持續遇襲　國際油價小升",
+      "url": "https://www.cna.com.tw/news/afe/202612220009.aspx",
+      "source_url": "https://www.cna.com.tw/news/afe/202612220009.aspx",
+      "source": "中央社 CNA",
+      "published_at": "2026-12-21T21:44:52+00:00",
+      "discovered_at": "2026-12-22T04:03:21.905929+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "物流與航運",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "（中央社紐約21日綜合外電報導）伊朗及其盟友近期持續對中東地區航運和基礎設施發動襲擊，投資人正評估此事對於原油供應構成的威脅，加上耶誕假期前市場交投清淡，國際油價今天小幅上漲。",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "0734eb41fe0675d63616",
+      "title": "歐盟與英國再延電動車關稅 盼減輕車廠負擔",
+      "url": "https://money.udn.com/money/story/5599/9954365",
+      "source": "經濟日報",
+      "published_at": "2026-12-21T16:00:00+00:00",
+      "date_precision": "itis_index_date_not_original_pubdate",
+      "discovered_at": "2026-12-22T04:04:05.129187+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "region": "台灣",
+      "topic": "政策與貿易措施",
+      "access_status": "not_verified",
+      "discovery_source": "ITIS 每日重點新聞",
+      "tags": []
+    },
     {
       "id": "7a0cd7f595749b3f081f",
       "title": "強化國產啤酒競爭力！麥芽、啤酒花 進口關稅調降",
@@ -77,6 +199,27 @@
       "body_length": 432,
       "summary_zh": "本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意上述規範。\n\nYour browser does not appear to support Traditional Chinese. Would you like to go to CNA’s English website, “Focus Taiwan”?",
       "summary_status": "source_excerpt_translated"
+    },
+    {
+      "id": "1c04cd21477f10608149",
+      "title": "Advance Auto Parts Opens New Store in Louisville",
+      "url": "https://www.aftermarketnews.com/advance-auto-parts-opens-new-store-in-louisville/",
+      "source_url": "https://www.aftermarketnews.com/advance-auto-parts-opens-new-store-in-louisville/",
+      "source": "AftermarketNews",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "discovered_at": "2026-12-22T04:03:26.876912+00:00",
+      "industries": [
+        "汽配"
+      ],
+      "region": "北美",
+      "priority": "international",
+      "topic": "產業動態",
+      "tags": [],
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "",
+      "publisher_excerpt_source": "",
+      "source_content_policy": ""
     },
     {
       "id": "6a855ac3eb4523da2b6c",
@@ -5815,131 +5958,6 @@
       "read_checked_at": "2026-11-23T00:36:24.833060+00:00",
       "body_length": 431,
       "summary_zh": "（中央社記者鍾榮峰台北22日電）台塑石化今天網站資料顯示汽油及柴油價格維持不變，是從9月13日宣布9月14日調漲汽油價格以來，連續10週未調整油價。\n\n台塑石化網站公布加盟加油站11月23日凌晨1時起，參考零售價為92無鉛汽油每公升新台幣31.2元、95+無鉛汽油每公升32.7元、98無鉛汽油每公升34.7元、超級柴油每公升29.7元。（編輯：潘羿菁）1151122\n\n本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意上述規範。\n\nYour browser does not appear to support Traditional Chinese. Would you like to go to CNA’s English website, “Focus Taiwan”?",
-      "summary_status": "source_excerpt_translated",
-      "ai_summary_status": "generated_unreviewed"
-    },
-    {
-      "id": "5e3b9126dd97ead0131b",
-      "title": "限空令擋不住台股跌勢！卓榮泰提4點裁示 國安基金強化穩市、央行緊盯匯率",
-      "url": "https://www.ctee.com.tw/news/20261121700596-430101",
-      "source_url": "https://www.ctee.com.tw/news/20261121700596-430101",
-      "source": "工商時報",
-      "published_at": "2026-11-21T14:38:55+00:00",
-      "discovered_at": "2026-11-22T00:03:38.562975+00:00",
-      "industries": [
-        "總體情勢"
-      ],
-      "tags": [],
-      "priority": "international",
-      "region": "台灣",
-      "topic": "匯率與出口競爭力",
-      "access_status": "readable",
-      "excerpt": "台股連番重挫，為穩定國內資本市場，行政院長卓榮泰今天召集財經首長舉行會議時指示財政部關注產業資金流動情形，強化企業融資、信用保證支持及國安基金安定市場力道，同時也要求金管會須針對穩定市場提出妥適因應措施。\n因應股市波動，政府祭出多道措施，包含國安基金6日宣布啟動史上第10次護盤，金管會當天也說明要祭出限空5大措施，隨後金管會又在19日宣布第2波限空令新措施，但台股20日仍重挫，最終收在36033.29點，創下近7個月新低，且台股跌幅6.23%較主要亞股來得深。\n為因應股市巨幅震盪，卓榮泰今天上午10時再度召集財經首長舉行專案會議，聽取財經相關部會報告國際股市及國內資本市場走勢，包括行政院副院長鄭麗君、秘書長張惇涵、財政部部長莊翠雲、",
-      "publisher_excerpt": "台股連番重挫，為穩定國內資本市場，行政院長卓榮泰今天召集財經首長舉行會議時指示財政部關注產業資金流動情形，強化企業融資、信用保證支持及國安基金安定市場力道，同時也要求金管會須針對穩定市場提出妥適因應措施。 因應股市波動，政府祭出多道措施，包含國安基金6日宣布啟動史上第10次護盤，金管會當天也說明要祭出限空5大措施，隨後金管會又在19日宣布第2波限空令新措施，但台股20日仍重挫，最終收在36033",
-      "publisher_excerpt_source": "official_rss",
-      "read_checked_at": "2026-11-22T00:29:43.663326+00:00",
-      "body_length": 1089,
-      "summary_zh": "台股連番重挫，為穩定國內資本市場，行政院長卓榮泰今天召集財經首長舉行會議時指示財政部關注產業資金流動情形，強化企業融資、信用保證支持及國安基金安定市場力道，同時也要求金管會須針對穩定市場提出妥適因應措施。\n\n因應股市波動，政府祭出多道措施，包含國安基金6日宣布啟動史上第10次護盤，金管會當天也說明要祭出限空5大措施，隨後金管會又在19日宣布第2波限空令新措施，但台股20日仍重挫，最終收在36033.29點，創下近7個月新低，且台股跌幅6.23%較主要亞股來得深。\n\n為因應股市巨幅震盪，卓榮泰今天上午10時再度召集財經首長舉行專案會議，聽取財經相關部會報告國際股市及國內資本市場走勢，包括行政院副院長鄭麗君、秘書長張惇涵、財政部部長莊翠雲、經濟部長龔明鑫、金管會主委彭金隆、中央銀行總裁楊金龍、財政部次長阮清華、證券交易所董事長林修銘等相關首長皆出席，會議約在12時左右結束。\n\n行政院發言人李慧芝會後透過媒體群組說明，為協助穩定國內資本市場，支持產業穩健發展，卓榮泰會中做出4點裁示，首先，請財政部關注產業資金流動情形，強化企業融資、信用保證支持及國安基金安定市場力道；第二，金管會應持續掌握市場交易秩序，針對穩定市場，提出妥適因應措施。\n\n第三，卓榮泰提醒經濟部應持續協助產業穩健經營及對外拓展國際市場；第四，請中央銀行密切關注匯率及外匯市場動態，適時掌握國內外金融情勢。\n\n至於部會相關報告",
-      "summary_status": "source_excerpt_translated",
-      "ai_summary_status": "generated_unreviewed"
-    },
-    {
-      "id": "c7e6c5ff501d95fca2b2",
-      "title": "中油：23日起汽柴油價格維持不調整",
-      "url": "https://www.cna.com.tw/news/ahel/202611210162.aspx",
-      "source_url": "https://www.cna.com.tw/news/ahel/202611210162.aspx",
-      "source": "中央社 CNA",
-      "published_at": "2026-11-21T09:15:49+00:00",
-      "discovered_at": "2026-11-22T00:03:38.562975+00:00",
-      "industries": [
-        "汽配"
-      ],
-      "tags": [],
-      "priority": "international",
-      "region": "台灣",
-      "topic": "國際情勢與能源",
-      "access_status": "readable",
-      "excerpt": "中油：23日起汽柴油價格維持不調整\n（中央社記者曾筠庭台北21日電）台灣中油公司今天表示，為平穩物價及照顧民生，自23日凌晨零時起至11月29日晚上12時止，汽、柴油價格維持不調整；自2月28日至11月22日執行專案平穩各項措施期間，汽、柴油合計擴大吸收約新台幣357.3億元。\n11月23日至11月29日各式油品參考零售價格，分別為92無鉛汽油每公升31.2元、95無鉛汽油每公升32.7元、98無鉛汽油每公升34.7元、超級柴油每公升29.9元。\n中油說明，中東地緣政治風險猶存，國際油價仍處高檔。為照顧國內民生與平穩物價，經整體評估，政府擴大貨物稅減徵，汽、柴油分別吸收3.7元及2.1元，以維持亞鄰最低價並持續執行美伊戰爭專案平穩機",
-      "publisher_excerpt": "（中央社記者曾筠庭台北21日電）台灣中油公司今天表示，為平穩物價及照顧民生，自23日凌晨零時起至11月29日晚上12時止，汽、柴油價格維持不調整；自2月28日至11月22日執行專案平穩各項措施期間，汽、柴油合計擴大吸收約新台幣357.3億元。",
-      "publisher_excerpt_source": "official_rss",
-      "read_checked_at": "2026-11-22T00:29:44.903777+00:00",
-      "body_length": 476,
-      "summary_zh": "（中央社記者曾筠庭台北21日電）台灣中油公司今天表示，為平穩物價及照顧民生，自23日凌晨零時起至11月29日晚上12時止，汽、柴油價格維持不調整；自2月28日至11月22日執行專案平穩各項措施期間，汽、柴油合計擴大吸收約新台幣357.3億元。\n\n11月23日至11月29日各式油品參考零售價格，分別為92無鉛汽油每公升31.2元、95無鉛汽油每公升32.7元、98無鉛汽油每公升34.7元、超級柴油每公升29.9元。\n\n中油說明，中東地緣政治風險猶存，國際油價仍處高檔。為照顧國內民生與平穩物價，經整體評估，政府擴大貨物稅減徵，汽、柴油分別吸收3.7元及2.1元，以維持亞鄰最低價並持續執行美伊戰爭專案平穩機制。\n\n中油表示，11月23日至11月29日台灣中油公司各再加碼吸收2.2元及3.6元，合計汽、柴油各共吸收5.9元及5.7元，國內汽、柴油價格維持不調整。\n\n中油說明，將持續掌握國際政經情勢及油品市場供需變化，同時配合政府穩定物價政策滾動檢討。（編輯：張均懋）1151121",
-      "summary_status": "source_excerpt_translated",
-      "ai_summary_status": "generated_unreviewed"
-    },
-    {
-      "id": "d681fdee8138aebbc91f",
-      "title": "智慧製造研發計畫促投資逾154億　經部助攻高階工具機自主化",
-      "url": "https://www.cna.com.tw/news/afe/202611210042.aspx",
-      "source_url": "https://www.cna.com.tw/news/afe/202611210042.aspx",
-      "source": "中央社 CNA",
-      "published_at": "2026-11-21T01:54:22+00:00",
-      "discovered_at": "2026-11-22T00:03:38.562975+00:00",
-      "industries": [
-        "機械與金屬加工"
-      ],
-      "tags": [],
-      "priority": "international",
-      "region": "台灣",
-      "topic": "技術發展與產業轉型",
-      "access_status": "readable",
-      "excerpt": "智慧製造研發計畫促投資逾154億",
-      "publisher_excerpt": "（中央社記者曾筠庭台北21日電）為支持國內產業提升高階設備及智慧製造技術能量，經濟部自112年起推動「智慧化製造核心關鍵技術研發計畫」，3年內累計完成逾千案技術移轉及廠商服務，金額約9.44億元，並促成企業投資金額逾新台幣154億元。其中，與大君鴻科技公司合作開發的五軸工具機切入半導體腔體加工市場，已取得德國業者30台訂單，預估可創造約4.5億元產值。",
-      "publisher_excerpt_source": "official_rss",
-      "read_checked_at": "2026-11-22T00:29:45.965820+00:00",
-      "body_length": 1099,
-      "summary_zh": "（中央社記者曾筠庭台北21日電）為支持國內產業提升高階設備及智慧製造技術能量，經濟部自112年起推動「智慧化製造核心關鍵技術研發計畫」，3年內累計完成逾千案技術移轉及廠商服務，金額約9.44億元，並促成企業投資金額逾新台幣154億元。其中，與大君鴻科技公司合作開發的五軸工具機切入半導體腔體加工市場，已取得德國業者30台訂單，預估可創造約4.5億元產值。\n\n經濟部產業技術司副司長周崇斌接受中央社記者訪問時表示，「智慧化製造核心關鍵技術研發計畫」自112年推動，屬於「智慧機械2.0」政策中的技術開發面向，主要透過支持學界、法人及業者投入前瞻及關鍵技術研發，強化國內基礎工藝、雲端服務平台及智慧化系統整合能力，協助製造業從硬體設備研發進一步朝軟硬體整合及智慧化應用發展。\n\n周崇斌指出，計畫主要分為「智慧機械關鍵技術自主化」及「智慧製造雲端技術產業化」2大項，前者聚焦國產高階工具機所需的關鍵零組件、智慧化控制及軟硬體整合技術；後者則針對智慧工廠及製造現場數位化需求，投入AI應用最佳化、數位工廠虛擬與AI系統，以及虛實整合智慧製造產線等技術研發。\n\n在智慧機械方面，經濟部與大君鴻公司合作開發「千萬級天車搖籃式五軸工具機」，應用於半導體腔體加工需求，提升加工精度管理能力，相關成果已取得德國先進製程腔體製造業者30台訂單，預估可創造約4.5億元產值。\n\n智慧製造方面，則開發結合即時感測數據及AI應",
-      "summary_status": "source_excerpt_translated",
-      "ai_summary_status": "generated_unreviewed"
-    },
-    {
-      "id": "a060d5279c7db01ee487",
-      "title": "雷虎科技董事長陳冠如：無人機非藝術品　消耗戰須具大量生產能力【專訪】",
-      "url": "https://www.cna.com.tw/news/afe/202611210032.aspx",
-      "source_url": "https://www.cna.com.tw/news/afe/202611210032.aspx",
-      "source": "中央社 CNA",
-      "published_at": "2026-11-21T00:50:00+00:00",
-      "discovered_at": "2026-11-22T00:03:38.562975+00:00",
-      "industries": [
-        "無人載具及機器人"
-      ],
-      "tags": [],
-      "priority": "international",
-      "region": "台灣",
-      "topic": "產業動態",
-      "access_status": "readable",
-      "excerpt": "雷虎科技董事長陳冠如：無人機非藝術品 消耗戰須具大量生產能力【專訪】\n（中央社記者潘智義台北21日電）俄烏戰爭自2022年2月開打迄今已逾4年半，傳統兵力交鋒逐步淡去，無人機長程攻擊成為延續戰局的主角。無人機製造商雷虎科技董事長陳冠如思考產業發展趨勢表示，除近年看到的非紅供應鏈商機外，現在更深刻感受無人機「消耗戰」的龐大需求。\n陳冠如接受中央社專訪時強調，一年多前認為台灣面對中國軍事威脅，又位處美國全球軍事布局的第一島鏈位置，無人機產業正可扮演「非紅供應鏈」的最重要角色，供應「民主陣營」。\n陳冠如重新定位無人機在戰爭中角色",
-      "publisher_excerpt": "（中央社記者潘智義台北21日電）俄烏戰爭自2022年2月開打迄今已逾4年半，傳統兵力交鋒逐步淡去，無人機長程攻擊成為延續戰局的主角。無人機製造商雷虎科技董事長陳冠如思考產業發展趨勢表示，除近年看到的非紅供應鏈商機外，現在更深刻感受無人機「消耗戰」的龐大需求。",
-      "publisher_excerpt_source": "official_rss",
-      "read_checked_at": "2026-11-22T00:29:46.564166+00:00",
-      "body_length": 2519,
-      "summary_zh": "（中央社記者潘智義台北21日電）俄烏戰爭自2022年2月開打迄今已逾4年半，傳統兵力交鋒逐步淡去，無人機長程攻擊成為延續戰局的主角。無人機製造商雷虎科技董事長陳冠如思考產業發展趨勢表示，除近年看到的非紅供應鏈商機外，現在更深刻感受無人機「消耗戰」的龐大需求。\n\n陳冠如接受中央社專訪時強調，一年多前認為台灣面對中國軍事威脅，又位處美國全球軍事布局的第一島鏈位置，無人機產業正可扮演「非紅供應鏈」的最重要角色，供應「民主陣營」。\n\n但在思考未來戰爭的發展趨勢後，陳冠如現在有新的體認。他認為，「無人機是消耗品、不是藝術品」，先求有，再求好，不是每一架無人機都要做到完美才能使用；在戰爭朝消耗戰的方向發展下，現階段最需要的是「能夠大量生產的無人機種」。\n\n俄烏戰爭歷經4年多時間，無人機需求不減反增，加上今年2月開始的美伊戰爭，低價的無人機消耗超高價導彈的戲碼持續上演，讓陳冠如重新思考無人機產業的定位。\n\n陳冠如強調，無人機攻擊效應很大，可讓遭受攻擊的國家人民情緒緊張，社會恐慌，無法正常作息；而自殺式無人機更是消耗品，和攻擊目標同歸於盡，現階段無人機產業必須具備大量生產的能力。\n\n陳冠如說，政府鼓勵發展無人機產業，可依用途不同，有不同的驗收標準。如訓練機需回收重複使用、深入戰場的自殺無人機有去無回，依其重視的功能不同，材料選用自然也不一樣，讓製造商能在成本考量下做最適合搭配。\n\n他認為，投入軍用",
-      "summary_status": "source_excerpt_translated",
-      "ai_summary_status": "generated_unreviewed"
-    },
-    {
-      "id": "87727143c760efdf8444",
-      "title": "燃油價格飆升、空域受限　印度航空2026財年虧損逾781億元",
-      "url": "https://www.cna.com.tw/news/aopl/202611210025.aspx",
-      "source_url": "https://www.cna.com.tw/news/aopl/202611210025.aspx",
-      "source": "中央社 CNA",
-      "published_at": "2026-11-21T00:26:45+00:00",
-      "discovered_at": "2026-11-22T00:03:38.562975+00:00",
-      "industries": [
-        "總體情勢"
-      ],
-      "tags": [],
-      "priority": "international",
-      "region": "台灣",
-      "topic": "國際情勢與能源",
-      "access_status": "readable",
-      "excerpt": "燃油價格飆升、空域受限 印度航空2026財年虧損逾781億元\n（中央社記者李晉緯新德里20日專電）印度航空（Air India）正面臨燃油價格飆升等問題帶來的挑戰，讓該公司2026財政年度已虧損超過2200億盧比（約新台幣781億元）。\n印度經濟時報（Economic Times）指出，印度航空目前正面臨巨大的財務壓力，2026財政年度累積超過2200億盧比，這可能會影響未來營運方針。\n印度財政年度自每年4月1日起至次年3月31日止。消息人士告訴印度新聞信託社（PTI），因財務壓力加劇，印度航空試圖找到提高獲利的方式，討論的方案包括增加與旗下低成本航空公司（廉航）印度快運航空（Air India",
-      "publisher_excerpt": "（中央社記者李晉緯新德里20日專電）印度航空（Air India）正面臨燃油價格飆升等問題帶來的挑戰，讓該公司2026財政年度已虧損超過2200億盧比（約新台幣781億元）。",
-      "publisher_excerpt_source": "official_rss",
-      "read_checked_at": "2026-11-22T00:29:47.619785+00:00",
-      "body_length": 664,
-      "summary_zh": "（中央社記者李晉緯新德里20日專電）印度航空（Air India）正面臨燃油價格飆升等問題帶來的挑戰，讓該公司2026財政年度已虧損超過2200億盧比（約新台幣781億元）。\n\n印度經濟時報（Economic Times）指出，印度航空目前正面臨巨大的財務壓力，2026財政年度累積超過2200億盧比，這可能會影響未來營運方針。\n\n印度財政年度自每年4月1日起至次年3月31日止。消息人士告訴印度新聞信託社（PTI），因財務壓力加劇，印度航空試圖找到提高獲利的方式，討論的方案包括增加與旗下低成本航空公司（廉航）印度快運航空（Air India Express）潛在的合作，以改善獲利情況。\n\n印度新聞信託社報導指出，印度航空財務吃緊，是由多重外部因素導致，當中包含燃油價格上漲增加了營運成本、巴基斯坦限制空域影響國際航班營運、供應鏈問題讓機隊擴張與現代化進度受影響等。\n\n印度航空的長期轉型計畫，正持續設法改善業績，並讓營利成長，但在該公司努力提升服務、強化航線網絡、積極在國際市場與其他航空公司競爭之際，卻面臨重重挑戰。\n\n印度航空董事會已針對多種能降低成本的方案進行研究，其中包含加強印度航空與印度快運航空的合作。此外，也成立專門的團隊，由跨領域專家共同研議找尋降低成本的方法。\n\n印度航空目前由塔塔集團（Tata Group）和新加坡航空（Singapore Airlines）共同持有，印度",
       "summary_status": "source_excerpt_translated",
       "ai_summary_status": "generated_unreviewed"
     }
