@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T02:57:14.999822+00:00",
+  "updated_at": "2026-12-22T04:42:17.597682+00:00",
   "method": "editorial_summary_based_on_extracted_publisher_content_not_automated_ai",
   "items": [
     {
@@ -3974,6 +3974,141 @@
       "model": "openai/gpt-oss-20b",
       "generated_at": "2026-12-21T02:56:59.999673+00:00",
       "source_url": "https://roboticsandautomationnews.com/2026/12/20/agility-robotics-to-demonstrate-next-generation-digit-humanoid-at-ces/109122/",
+      "confidence": "中"
+    },
+    {
+      "article_ids": [
+        "a3578021a8a50f8e273c"
+      ],
+      "title": "黃仁勳回鍋首受訪談國安角色　稱遵守出口管制只是第一步",
+      "summary": "黃仁勳在回鍋後首次接受專訪，強調輝達已轉型為全球關鍵基礎設施公司，並表示遵守法律與出口管制只是協助美國維護國家安全的第一步。專訪內容涵蓋開放模型、國家安全、供應鏈監控與資安策略，並提及美國眾議院通過晶片出口管制法案。",
+      "observation": "此報導顯示輝達在國家安全與出口管制議題上正加強合規與監控，可能對台灣相關供應鏈企業產生合規壓力。需追蹤輝達在台灣的供應鏈管理變化及相關法規更新。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-22T04:39:57.258048+00:00",
+      "source_url": "https://www.cna.com.tw/news/aopl/202612220038.aspx",
+      "confidence": "中"
+    },
+    {
+      "article_ids": [
+        "e3f38e3df48d391f5dde"
+      ],
+      "title": "新台幣開盤貶0.8分　為33.04元",
+      "summary": "新台幣於2026年12月22日開盤時兌美元匯率為33.04元，較前一交易日下跌0.8分。交易區間為33.04元至33.055元。此變動由中央社報導，並未提及任何特定產業或公司。",
+      "observation": "本報僅記錄匯率開盤變動，未涉及任何製造業或產業鏈動態。若需評估匯率對台灣製造業成本或出口競爭力之影響，需追蹤後續匯率走勢及相關企業財報。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-22T04:40:12.823916+00:00",
+      "source_url": "https://www.cna.com.tw/news/afe/202612220021.aspx",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "ced8a9b149d00d73a93b"
+      ],
+      "title": "市場關注中東航運持續遇襲　國際油價小升",
+      "summary": "伊朗及其盟友近期持續對中東地區航運和基礎設施發動襲擊，投資人正評估此事對於原油供應構成的威脅。加上耶誕假期前市場交投清淡，國際油價今天小幅上漲。紐約商品交易所西德州中級原油2027年1月交割價小升69美分或0.85%，至每桶81.94美元；倫敦北海布倫特原油2027年2月交割價小漲59美分或0.66%，至每桶90.61美元。",
+      "observation": "此新聞主要關注中東航運持續遭襲對原油供應的潛在威脅，並報導近期油價小幅上漲。觀察重點應追蹤伊朗及其盟友的攻擊頻率、航運路線安全情況，以及油價對台灣進口成本與能源政策的短期影響。證據顯示油價波動已經開始，但尚無具體數據顯示對台灣市場的直接衝擊。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-22T04:40:28.369750+00:00",
+      "source_url": "https://www.cna.com.tw/news/afe/202612220009.aspx",
+      "confidence": "中"
+    },
+    {
+      "article_ids": [
+        "0734eb41fe0675d63616"
+      ],
+      "title": "歐盟與英國再延電動車關稅 盼減輕車廠負擔",
+      "summary": "歐盟與英國於今日同意將原定於明年1月生效的電動車關稅延後，最長可達三年。此舉被歐洲汽車製造商視為緩解成本壓力的重要措施。關稅原本針對未達英國或歐盟製造門檻的車用電池，目的是鼓勵本土生產。雖已延後三年，車廠仍擔憂本土電池標準未達成，關稅一旦開徵將帶來巨額成本。歐盟執委會提出的替代方案將供應商聲明有效期限延長兩年，等同提供兩年關稅豁免。至2029年底，符合當地原產標準但銷往其他市場的電池亦可抵銷關稅。歐洲汽車製造商協會與英國汽車製造商和貿易商協會均表示此協議為「紓困措施」，可暫時減輕18億歐元的關稅負擔。",
+      "observation": "此協議主要影響電動車產業的供應鏈與成本結構。車廠仍需關注本土電池標準的落實進度，因關稅一旦開徵將產生高昂成本。觀察點包括：1) 本土電池產業的發展進度；2) 供應商對替代方案的接受度；3) 兩國關稅豁免期限的實際執行與合規性。證據顯示目前仍缺乏具體的本土電池產能數據，需進一步追蹤。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-22T04:40:44.248309+00:00",
+      "source_url": "https://money.udn.com/money/story/5599/9954365",
+      "confidence": "中"
+    },
+    {
+      "article_ids": [
+        "1c730e86267376c80f14"
+      ],
+      "title": "新台幣開盤升2.5分　為33.08元",
+      "summary": "台北外匯市場於2026年12月21日開盤時，新台幣兌美元匯率為33.08元，較前一交易日上升2.5分。開盤交易區間為33.08元至33.10元。此為當日台幣升值的主要數據。",
+      "observation": "本報僅報告開盤匯率變動，未提及任何對台灣製造業產業鏈或出口貿易的直接影響。若需評估匯率升值對進口原料成本或出口競爭力的影響，需追蹤後續報導或官方統計資料。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-22T04:40:59.912639+00:00",
+      "source_url": "https://www.cna.com.tw/news/afe/202612210014.aspx",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "78574e091fbc1641e91a"
+      ],
+      "title": "中東情勢未緩外加跌深回彈　油價走揚",
+      "summary": "中東局勢未緩，油價因技術指標顯示跌勢過深而回彈。紐約商品交易所西德州中級原油1月交割價上揚3%，收報每桶78.34美元；倫敦北海布倫特原油2月交割價上揚3.6%，收在每桶86.18美元。",
+      "observation": "油價回升主要受中東緊張局勢持續與技術指標顯示跌勢過深的雙重影響。需持續追蹤中東局勢變化、原油供需動態及技術指標走勢，以評估油價是否能維持上揚趨勢。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-22T04:41:15.741431+00:00",
+      "source_url": "https://www.cna.com.tw/news/afe/202612170015.aspx",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "acd3c9bd34072d7c7caf"
+      ],
+      "title": "Xsens integrates motion capture technology with Nvidia’s humanoid robot training platform",
+      "summary": "Xsens（荷蘭可穿戴動作捕捉技術開發商）宣布與 Nvidia Isaac Capture 平台整合，允許機器人開發者直接將 Xsens 的動作捕捉系統與 Nvidia 的機器人開發軟體連接。此整合可將錄製或即時動作資料以 MCAP 開放標準傳輸至 Isaac Capture，支援錄製示範與低延遲即時遙控。Xsens 的慣性感測器可在工廠、倉庫等非專業動作捕捉工作室環境中收集資料，已被 Ti5 Robotics、Kepler Robots、Max Planck Institute、Italian Institute of Technology 等人類型機器人開發者與研究機構使用。",
+      "observation": "此合作主要提升機器人開發者收集人類動作資料的便利性，減少自行開發介面成本。觀察重點包括：1) 整合後資料流量與延遲對實時遙控的影響；2) Xsens 感測器在不同環境（工廠、倉庫）下的準確度與穩定性；3) 企業是否已將此技術應用於實際機器人訓練與測試。可能需要追蹤 Xsens 與 Nvidia 之間的商業合作模式、授權條款及未來更新計畫。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-22T04:41:31.384367+00:00",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/21/xsens-integrates-motion-capture-technology-with-nvidias-humanoid-robot-training-platform/109247/",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "aa729deeeff1e01d74b7"
+      ],
+      "title": "Atlas Robotics to showcase autonomous pallet jack at CES 2027",
+      "summary": "Atlas Robotics將於2027年CES於拉斯維加斯展示其AI操作的自動托盤搬運機LeVO。該機型可在現有倉庫內搬運托盤，採用機器人即服務模式，收取月費。LeVO具備5,500磅（2,500公斤）提升容量、最高5.6英里/小時（2.5米/秒）速度、12小時以上電池續航，充電約兩小時。自2024年8月起已在兩班制運營，日均搬運超過135,000托盤，99%正常運行率，無安全事故。Atlas表示LeVO已在客戶倉庫中排名第二，並已符合ANSI/ITSDF B56.5-2024、ISO 3691-4:2023等安全標準。",
+      "observation": "LeVO的性能數據（如搬運量、正常運行率）來自Atlas自述，缺乏獨立驗證，故需追蹤其第三方測試或客戶報告以確認實際效能。機器人即服務模式的商業模式尚未有市場案例，應觀察其客戶採用率與續約情況。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-22T04:41:47.098280+00:00",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/21/atlas-robotics-to-showcase-autonomous-pallet-jack-at-ces-2027/109239/",
+      "confidence": "中"
+    },
+    {
+      "article_ids": [
+        "1c04cd21477f10608149"
+      ],
+      "title": "Advance Auto Parts Opens New Store in Louisville",
+      "summary": "Advance Auto Parts於今日在路易斯維爾開設新店，地址為3700 Bardstown Rd。開幕式由公司高層、地方官員及傑斐遜社區與技術學院代表共同參加，並捐贈金額以支持學院汽車技術課程。此舉旨在提升當地車主與汽車專業人士的零件與工具可及性，並協助培養未來技術人員。",
+      "observation": "此新聞僅報導店鋪開幕與捐贈行動，未提及任何訂單、產能或營收變動。觀察重點應追蹤：1) 新店對當地市場銷售影響；2) 捐贈對學院學生實務訓練的具體成效；3) 進一步的社區合作計畫。缺乏具體數字與長期效益資料，故觀察僅以可能性說明。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-22T04:42:02.597554+00:00",
+      "source_url": "https://www.aftermarketnews.com/advance-auto-parts-opens-new-store-in-louisville/",
       "confidence": "中"
     }
   ]

@@ -13,17 +13,21 @@
       "published_at": "2026-12-22T02:35:00+00:00",
       "discovered_at": "2026-12-22T04:03:21.905929+00:00",
       "industries": [
-        "總體情勢"
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "政策與貿易措施",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "黃仁勳回鍋首受訪談國安角色 稱遵守出口管制只是第一步\n（中央社聖克拉拉21日綜合外電報導）輝達（Nvidia）執行長黃仁勳回鍋後首度接受專訪，表示輝達已轉型為全球仰賴的關鍵基礎設施公司，遵守法律與出口管制只是協助美國維護國家安全的第一步。\n科技播客（Podcast）節目No Priors共同主持人郭睿（Sarah",
       "publisher_excerpt": "（中央社聖克拉拉21日綜合外電報導）輝達（Nvidia）執行長黃仁勳回鍋後首度接受專訪，表示輝達已轉型為全球仰賴的關鍵基礎設施公司，遵守法律與出口管制只是協助美國維護國家安全的第一步。",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-22T04:39:31.202814+00:00",
+      "body_length": 1100,
+      "summary_zh": "（中央社聖克拉拉21日綜合外電報導）輝達（Nvidia）執行長黃仁勳回鍋後首度接受專訪，表示輝達已轉型為全球仰賴的關鍵基礎設施公司，遵守法律與出口管制只是協助美國維護國家安全的第一步。\n\n科技播客（Podcast）節目No Priors共同主持人郭睿（Sarah Guo）今天在社群平台X發布這場專訪的預告片段，完整節目預計明天播出，內容涵蓋開放模型、輝達作為關鍵基礎設施、國家安全，以及黃仁勳的個人反思。\n\n被問到如何看待人工智慧（AI）與國家安全的交集，以及他如今在其中扮演的核心角色，黃仁勳表示，輝達已從一家快速成長的科技公司，轉型為一家關鍵基礎設施公司。整個產業當中、數十萬家企業都仰賴輝達，不只在美國，甚至美國以外的許多國家也仰賴輝達。\n\n黃仁勳談到，要打造一家具備韌性、能承擔如今他們肩負這些責任的企業，並成為美國國家安全的一環，「我們一向以遵守法律和出口管制並確實合規為榮。但那只是開始，是協助我們保護國家安全的第一步。」\n\n他表示：「讓我非常、非常自豪的一件事，是我們在如何打造產品、如何交付產品，以及如何在整條供應鏈中全程監控與管制產品方面所提出的新構想。」\n\n黃仁勳說，這方面有很多值得談的地方，從強化團隊的新能力、以企業文化為基礎的公司內部新系統，到全新的商業模式與產品，無所不包。\n\n談到資訊安全，黃仁勳為開放和免費模型辯護。他說：「你仍然可以用最先進、因此也最昂貴的模型處理",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "e3f38e3df48d391f5dde",
@@ -39,12 +43,16 @@
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "匯率與出口競爭力",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "新台幣開盤貶0.8分 為33.04元\n（中央社台北22日電）台北外匯市場新台幣兌美元匯率今天以33.04元開盤，貶0.8分。\n新台幣兌美元開盤交易區間為33.04元至33.055元。1151222\n- 2026/12/22 12:05\n- 新台幣開盤貶0.8分 為33.04元2026/12/22 09:05\n- 2026/12/21 17:35\n- 2026/12/21 12:07\n請繼續下滑閱讀\n熱錢回流股匯雙漲　新台幣連2升收33.032元\n本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意上述規範。\n Your browser does not appear to",
       "publisher_excerpt": "",
-      "publisher_excerpt_source": ""
+      "publisher_excerpt_source": "",
+      "read_checked_at": "2026-12-22T04:39:32.348622+00:00",
+      "body_length": 454,
+      "summary_zh": "本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意上述規範。\n\nYour browser does not appear to support Traditional Chinese. Would you like to go to CNA’s English website, “Focus Taiwan”?",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "acd3c9bd34072d7c7caf",
@@ -55,17 +63,21 @@
       "published_at": "2026-12-21T23:36:06+00:00",
       "discovered_at": "2026-12-22T04:03:21.905929+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "歐洲",
       "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "Xsens, a Dutch developer of wearable motion capture technology, has introduced an integration with Nvidia Isaac Capture to help robotics developers collect and use human movement data for humanoid robot training.\nThe integration connects Xsens’ motion capture systems directly to Nvidia’s robot development software,",
       "publisher_excerpt": "Xsens, a Dutch developer of wearable motion capture technology, has introduced an integration with Nvidia Isaac Capture to help robotics developers collect and use human movement data for humanoid robot training. The integration connects Xsens’ motion capture systems directly to Nvidia’s robot development software, reducing the need for engineering teams to create their own interfaces […]",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-22T04:39:47.044529+00:00",
+      "body_length": 2633,
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "aa729deeeff1e01d74b7",
@@ -83,10 +95,13 @@
       "region": "歐洲",
       "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "Atlas Robotics will showcase LeVO, an AI-operated autonomous pallet jack designed to transport pallets through existing warehouses, at CES 2027 in Las Vegas.\nThe Pittsburgh-based company offers the robot through a robots-as-a-service model, charging customers a monthly fee rather than requiring them to purchase the",
       "publisher_excerpt": "Atlas Robotics will showcase LeVO, an AI-operated autonomous pallet jack designed to transport pallets through existing warehouses, at CES 2027 in Las Vegas. The Pittsburgh-based company offers the robot through a robots-as-a-service model, charging customers a monthly fee rather than requiring them to purchase the equipment outright. It says customers can use LeVO for inbound […]",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-22T04:39:47.621977+00:00",
+      "body_length": 2977,
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "ced8a9b149d00d73a93b",
@@ -102,12 +117,16 @@
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "物流與航運",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "市場關注中東航運持續遇襲 國際油價小升\n（中央社紐約21日綜合外電報導）伊朗及其盟友近期持續對中東地區航運和基礎設施發動襲擊，投資人正評估此事對於原油供應構成的威脅，加上耶誕假期前市場交投清淡，國際油價今天小幅上漲。\n紐約商品交易所西德州中級原油2027年1月交割價小升69美分或0.85%，來到每桶81.94美元。\n倫敦北海布倫特原油2027年2月交割價小漲59美分或0.66%，來到每桶90.61美元。（編譯：陳彥鈞）1151222\n本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意上述規範。\n Your browser does not appear to",
       "publisher_excerpt": "（中央社紐約21日綜合外電報導）伊朗及其盟友近期持續對中東地區航運和基礎設施發動襲擊，投資人正評估此事對於原油供應構成的威脅，加上耶誕假期前市場交投清淡，國際油價今天小幅上漲。",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-22T04:39:32.847578+00:00",
+      "body_length": 447,
+      "summary_zh": "（中央社紐約21日綜合外電報導）伊朗及其盟友近期持續對中東地區航運和基礎設施發動襲擊，投資人正評估此事對於原油供應構成的威脅，加上耶誕假期前市場交投清淡，國際油價今天小幅上漲。\n\n倫敦北海布倫特原油2027年2月交割價小漲59美分或0.66%，來到每桶90.61美元。（編譯：陳彥鈞）1151222\n\n本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意上述規範。\n\nYour browser does not appear to support Traditional Chinese. Would you like to go to CNA’s English website, “Focus Taiwan”?",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "0734eb41fe0675d63616",
@@ -118,13 +137,20 @@
       "date_precision": "itis_index_date_not_original_pubdate",
       "discovered_at": "2026-12-22T04:04:05.129187+00:00",
       "industries": [
-        "總體情勢"
+        "汽配"
       ],
       "region": "台灣",
       "topic": "政策與貿易措施",
-      "access_status": "not_verified",
+      "access_status": "readable",
       "discovery_source": "ITIS 每日重點新聞",
-      "tags": []
+      "tags": [],
+      "read_checked_at": "2026-12-22T04:39:33.687780+00:00",
+      "source_url": "https://money.udn.com/money/story/5599/9954365",
+      "body_length": 744,
+      "excerpt": "本文共687字\n歐盟與英國今天同意延後課徵雙方的電動車關稅，最長可達3年。歐洲汽車製造商樂見此事，並認為對於汽車業目前的困境至關重要。這項協議已經延長了第二次。\n法新社報導，歐盟與英國今天宣布談妥此事。這項協議能避開原定明年1月生效、脫歐後實施的10%關稅。原定下月生效的這項關稅，令英國及歐盟27個會員國的車廠深感不滿。\n這項關稅是脫歐（Brexit）談判期間達成的協議之一，原定鎖定電池未達英國或歐盟當地製造門檻的車輛課稅，目的是鼓勵車廠在當地生產。\n儘管雙方已在2023年同意延後實施3年，車廠仍抱怨當地製造的車用電池至今尚未達成標準，因此一旦開徵關稅，將衍生龐大成本。\n英國貿易大臣雷諾茲（Jonathan",
+      "summary_zh": "歐盟與英國今天同意延後課徵雙方的電動車關稅，最長可達3年。歐洲汽車製造商樂見此事，並認為對於汽車業目前的困境至關重要。這項協議已經延長了第二次。\n\n法新社報導，歐盟與英國今天宣布談妥此事。這項協議能避開原定明年1月生效、脫歐後實施的10%關稅。原定下月生效的這項關稅，令英國及歐盟27個會員國的車廠深感不滿。\n\n這項關稅是脫歐（Brexit）談判期間達成的協議之一，原定鎖定電池未達英國或歐盟當地製造門檻的車輛課稅，目的是鼓勵車廠在當地生產。\n\n儘管雙方已在2023年同意延後實施3年，車廠仍抱怨當地製造的車用電池至今尚未達成標準，因此一旦開徵關稅，將衍生龐大成本。\n\n根據歐洲聯盟執行委員會（簡稱歐盟執委會）提出的替代方案，供應商聲明的有效期限將延長2年，實際上等同提供2年的關稅豁免。\n\n此外，在2029年底前，車廠可把符合當地原產標準、但最終銷往其他市場的電池，則能抵銷英國與歐盟之間貿易車輛未達標準的電池。\n\n歐洲汽車製造商協會（ACEA）樂見達成這項協議，認為這是「令人欣慰的紓困措施」；英國的汽車製造商和貿易商協會（SMMT）也表示，「雙方業界長期尋求的這項協議得來不易，讓英國與歐盟兩地的製造商能暫時喘息，免於承擔總額18億歐元的關稅」。\n\n英國與歐盟在發展本土電池產業均舉步維艱。瑞典車用電池製造公司Northvolt與英國車用電池新創公司Britishvolt等企業的相關努力均以失",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "7a0cd7f595749b3f081f",
@@ -192,13 +218,14 @@
       "region": "台灣",
       "topic": "匯率與出口競爭力",
       "access_status": "readable",
-      "excerpt": "新台幣開盤升2.5分 為33.08元\n（中央社台北21日電）台北外匯市場新台幣兌美元匯率今天以33.08元開盤，升2.5分。\n新台幣兌美元開盤交易區間為33.08元至33.10元。1151221\n- 新台幣開盤升2.5分 為33.08元2026/12/21 09:08\n- 2026/12/18 17:37\n- 2026/12/18 16:05\n請繼續下滑閱讀\n股匯雙揚　新台幣小升1.5分仍難逃週線連3黑\n本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意上述規範。\n Your browser does not appear to support Traditional",
+      "excerpt": "新聞專題 台幣匯率5/300 首頁 / 產經 新台幣開盤升2.5分 為33.08元 2026/12/21 09:08 請同意我們的隱私權規範，才能啟用聽新聞的功能。 （中央社台北21日電）台北外匯市場新台幣兌美元匯率今天以33.08元開盤，升2.5分。 新台幣兌美元開盤交易區間為33.08元至33.10元。1151221 #台北外匯市場 #升值 #開盤 #新台幣匯率 #美元 #新台幣兌美元 台幣匯率 新台幣午盤貶8.3分 暫收33.115元 2026/12/22 12:05 熱錢回流股匯雙漲 新台幣連2升收33.032元 2026/12/21 17:35 新台幣午盤升4.8分 暫收33.057元 2026/12/21 12:07",
       "publisher_excerpt": "",
       "publisher_excerpt_source": "",
-      "read_checked_at": "2026-12-21T02:54:49.431465+00:00",
-      "body_length": 432,
+      "read_checked_at": "2026-12-22T04:39:46.216829+00:00",
+      "body_length": 562,
       "summary_zh": "本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意上述規範。\n\nYour browser does not appear to support Traditional Chinese. Would you like to go to CNA’s English website, “Focus Taiwan”?",
-      "summary_status": "source_excerpt_translated"
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "1c04cd21477f10608149",
@@ -215,11 +242,14 @@
       "priority": "international",
       "topic": "產業動態",
       "tags": [],
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "Advance Auto Parts opened its newest store in Louisville today, expanding access to parts, tools and expertise for local drivers and automotive professionals. The company marked the opening of the store at 3700 Bardstown Rd. with a ribbon-cutting ceremony alongside local officials and representatives from Jefferson",
       "publisher_excerpt": "",
       "publisher_excerpt_source": "",
-      "source_content_policy": ""
+      "source_content_policy": "",
+      "read_checked_at": "2026-12-22T04:39:48.054005+00:00",
+      "body_length": 1563,
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "6a855ac3eb4523da2b6c",
@@ -538,7 +568,7 @@
       "excerpt": "",
       "publisher_excerpt": "",
       "publisher_excerpt_source": "",
-      "read_checked_at": "2026-12-21T02:54:52.561422+00:00",
+      "read_checked_at": "2026-12-22T04:39:34.702929+00:00",
       "read_reason": "Page retrieved but substantial article body not extracted"
     },
     {
@@ -889,12 +919,15 @@
       "priority": "international",
       "region": "台灣",
       "topic": "國際情勢與能源",
-      "access_status": "insufficient_text",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "中東情勢未緩外加跌深回彈 油價走揚\n（中央社紐約16日綜合外電報導）技術指標顯示近期跌勢過深，與此同時中東緊繃態勢仍未緩解，國際油價今微幅走高。\n紐約商品交易所西德州中級原油1月交割價上揚3%，收報每桶78.34美元。\n倫敦北海布倫特原油2月交割價上揚3.6%，收在每桶86.18美元。（編譯：陳亦偉）1151217\n本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意上述規範。\n Your browser does not appear to support Traditional Chinese. Would you like to go to CNA’s English",
       "publisher_excerpt": "",
       "publisher_excerpt_source": "",
-      "read_checked_at": "2026-12-21T02:54:53.423842+00:00",
-      "read_reason": "Page retrieved but substantial article body not extracted"
+      "read_checked_at": "2026-12-22T04:39:37.369440+00:00",
+      "body_length": 388,
+      "summary_zh": "本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意上述規範。\n\nYour browser does not appear to support Traditional Chinese. Would you like to go to CNA’s English website, “Focus Taiwan”?",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "4b6f0be48cb2855e4b62",
@@ -1101,7 +1134,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-21T02:54:53.986010+00:00",
+      "read_checked_at": "2026-12-22T04:39:37.946845+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -1120,7 +1153,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-21T02:54:54.405876+00:00",
+      "read_checked_at": "2026-12-22T04:39:38.496431+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -1461,7 +1494,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-21T02:54:54.790165+00:00",
+      "read_checked_at": "2026-12-22T04:39:39.006597+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -1480,7 +1513,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-21T02:54:55.253561+00:00",
+      "read_checked_at": "2026-12-22T04:39:39.519706+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -1499,7 +1532,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-21T02:54:55.699745+00:00",
+      "read_checked_at": "2026-12-22T04:39:40.036008+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -3720,7 +3753,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-21T02:54:56.173482+00:00",
+      "read_checked_at": "2026-12-22T04:39:40.525025+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -3743,7 +3776,7 @@
       "excerpt": "",
       "publisher_excerpt": "華新麗華（1605）說航太領域供不應求，規劃在英國擴產，原因是什麼，大家都很好奇。據悉，其中一個關鍵是，下游航太客戶需求強，現有產線做不夠。後續華新在各創新領域的利基，才是投資人最關注的地方，有哪些看點？",
       "publisher_excerpt_source": "official_rss",
-      "read_checked_at": "2026-12-21T02:54:56.857536+00:00",
+      "read_checked_at": "2026-12-22T04:39:41.351022+00:00",
       "read_reason": "Page retrieved but substantial article body not extracted",
       "ai_summary_status": "generated_unreviewed"
     },
@@ -4419,7 +4452,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-21T02:54:57.302001+00:00",
+      "read_checked_at": "2026-12-22T04:39:41.876463+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -4438,7 +4471,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-21T02:54:57.723887+00:00",
+      "read_checked_at": "2026-12-22T04:39:42.406254+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -4457,7 +4490,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-21T02:54:58.176828+00:00",
+      "read_checked_at": "2026-12-22T04:39:42.973664+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -4476,7 +4509,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-21T02:54:58.634511+00:00",
+      "read_checked_at": "2026-12-22T04:39:43.499390+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -4892,7 +4925,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-21T02:54:59.058998+00:00",
+      "read_checked_at": "2026-12-22T04:39:44.031325+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -4911,7 +4944,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-21T02:54:59.536500+00:00",
+      "read_checked_at": "2026-12-22T04:39:44.572677+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -5250,7 +5283,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-21T02:55:00.023159+00:00",
+      "read_checked_at": "2026-12-22T04:39:45.027532+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {

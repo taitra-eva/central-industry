@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-21T02:57:15.606766+00:00",
+  "generated_at": "2026-12-22T04:42:18.278474+00:00",
   "method": "rule_based_source_backed_grouping_no_generative_ai",
-  "articles_total": 222,
-  "readable_total": 206,
+  "articles_total": 224,
+  "readable_total": 209,
   "sectors": [
     {
       "name": "總體情勢",
       "articles": 71,
-      "readable": 59
+      "readable": 60
     },
     {
       "name": "機械與金屬加工",
-      "articles": 114,
+      "articles": 115,
       "readable": 106
     },
     {
@@ -21,7 +21,7 @@
     },
     {
       "name": "汽配",
-      "articles": 20,
+      "articles": 21,
       "readable": 20
     },
     {
@@ -31,11 +31,79 @@
     },
     {
       "name": "無人載具及機器人",
-      "articles": 112,
-      "readable": 98
+      "articles": 113,
+      "readable": 97
     }
   ],
   "events": [
+    {
+      "id": "article-a3578021a8a50f8e273c",
+      "title": "黃仁勳回鍋首受訪談國安角色　稱遵守出口管制只是第一步",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工"
+      ],
+      "preview": "（中央社聖克拉拉21日綜合外電報導）輝達（Nvidia）執行長黃仁勳回鍋後首度接受專訪，表示輝達已轉型為全球仰賴的關鍵基礎設施公司，遵守法律與出口管制只是協助美國維護國家安全的第一步。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "a3578021a8a50f8e273c"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-22T02:35:00+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-e3f38e3df48d391f5dde",
+      "title": "新台幣開盤貶0.8分　為33.04元",
+      "sector": "總體情勢",
+      "sectors": [
+        "總體情勢"
+      ],
+      "preview": "本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意上述規範。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "e3f38e3df48d391f5dde"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-22T01:05:23+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-ced8a9b149d00d73a93b",
+      "title": "市場關注中東航運持續遇襲　國際油價小升",
+      "sector": "總體情勢",
+      "sectors": [
+        "總體情勢"
+      ],
+      "preview": "（中央社紐約21日綜合外電報導）伊朗及其盟友近期持續對中東地區航運和基礎設施發動襲擊，投資人正評估此事對於原油供應構成的威脅，加上耶誕假期前市場交投清淡，國際油價今天小幅上漲。 倫敦北海布倫特原油2027年2月交割價小漲59美分或0.66%，來到每桶90.61美元。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "ced8a9b149d00d73a93b"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-21T21:44:52+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-0734eb41fe0675d63616",
+      "title": "歐盟與英國再延電動車關稅 盼減輕車廠負擔",
+      "sector": "汽配",
+      "sectors": [
+        "汽配"
+      ],
+      "preview": "歐盟與英國今天同意延後課徵雙方的電動車關稅，最長可達3年。歐洲汽車製造商樂見此事，並認為對於汽車業目前的困境至關重要。這項協議已經延長了第二次。 法新社報導，歐盟與英國今天宣布談妥此事。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "0734eb41fe0675d63616"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-21T16:00:00+00:00",
+      "taiwan_focus": true
+    },
     {
       "id": "article-7a0cd7f595749b3f081f",
       "title": "強化國產啤酒競爭力！麥芽、啤酒花 進口關稅調降",
@@ -326,6 +394,23 @@
       "readable_sources": 1,
       "source_count": 1,
       "latest_at": "2026-12-17T00:00:00+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-78574e091fbc1641e91a",
+      "title": "中東情勢未緩外加跌深回彈　油價走揚",
+      "sector": "總體情勢",
+      "sectors": [
+        "總體情勢"
+      ],
+      "preview": "本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意上述規範。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "78574e091fbc1641e91a"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-16T22:11:23+00:00",
       "taiwan_focus": true
     },
     {
@@ -1920,91 +2005,6 @@
       "readable_sources": 1,
       "source_count": 1,
       "latest_at": "2026-11-22T05:48:43+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-5e3b9126dd97ead0131b",
-      "title": "限空令擋不住台股跌勢！卓榮泰提4點裁示 國安基金強化穩市、央行緊盯匯率",
-      "sector": "總體情勢",
-      "sectors": [
-        "總體情勢"
-      ],
-      "preview": "台股連番重挫，為穩定國內資本市場，行政院長卓榮泰今天召集財經首長舉行會議時指示財政部關注產業資金流動情形，強化企業融資、信用保證支持及國安基金安定市場力道，同時也要求金管會須針對穩定市場提出妥適因應措施。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "5e3b9126dd97ead0131b"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-21T14:38:55+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-c7e6c5ff501d95fca2b2",
-      "title": "中油：23日起汽柴油價格維持不調整",
-      "sector": "汽配",
-      "sectors": [
-        "汽配"
-      ],
-      "preview": "（中央社記者曾筠庭台北21日電）台灣中油公司今天表示，為平穩物價及照顧民生，自23日凌晨零時起至11月29日晚上12時止，汽、柴油價格維持不調整；自2月28日至11月22日執行專案平穩各項措施期間，汽、柴油合計擴大吸收約新台幣357.3億元。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "c7e6c5ff501d95fca2b2"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-21T09:15:49+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-d681fdee8138aebbc91f",
-      "title": "智慧製造研發計畫促投資逾154億　經部助攻高階工具機自主化",
-      "sector": "機械與金屬加工",
-      "sectors": [
-        "機械與金屬加工"
-      ],
-      "preview": "（中央社記者曾筠庭台北21日電）為支持國內產業提升高階設備及智慧製造技術能量，經濟部自112年起推動「智慧化製造核心關鍵技術研發計畫」，3年內累計完成逾千案技術移轉及廠商服務，金額約9.44億元，並促成企業投資金額逾新台幣154億元。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "d681fdee8138aebbc91f"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-21T01:54:22+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-a060d5279c7db01ee487",
-      "title": "雷虎科技董事長陳冠如：無人機非藝術品　消耗戰須具大量生產能力【專訪】",
-      "sector": "無人載具及機器人",
-      "sectors": [
-        "無人載具及機器人"
-      ],
-      "preview": "（中央社記者潘智義台北21日電）俄烏戰爭自2022年2月開打迄今已逾4年半，傳統兵力交鋒逐步淡去，無人機長程攻擊成為延續戰局的主角。無人機製造商雷虎科技董事長陳冠如思考產業發展趨勢表示，除近年看到的非紅供應鏈商機外，現在更深刻感受無人機「消耗戰」的龐大需求。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "a060d5279c7db01ee487"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-21T00:50:00+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-87727143c760efdf8444",
-      "title": "燃油價格飆升、空域受限　印度航空2026財年虧損逾781億元",
-      "sector": "總體情勢",
-      "sectors": [
-        "總體情勢"
-      ],
-      "preview": "（中央社記者李晉緯新德里20日專電）印度航空（Air India）正面臨燃油價格飆升等問題帶來的挑戰，讓該公司2026財政年度已虧損超過2200億盧比（約新台幣781億元）。 印度經濟時報（Economic Times）指出，印度航空目前正面臨巨大的財務壓力，2026財政年度累積超過2200億盧比，這可能會影響未來營運方針。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "87727143c760efdf8444"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-21T00:26:45+00:00",
       "taiwan_focus": true
     },
     {
