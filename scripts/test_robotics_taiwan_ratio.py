@@ -15,13 +15,13 @@ def selected(local,foreign):
 
 assert selected(10,10)==(8,6,2),selected(10,10)
 assert selected(5,10)==(8,5,3),selected(5,10)
-assert selected(2,10)==(8,2,6),selected(2,10)
+assert selected(2,10)==(6,2,4),selected(2,10)
 assert selected(8,0)==(8,8,0),selected(8,0)
 assert selected(4,1)==(5,4,1),selected(4,1)
 assert selected(1,0)==(1,1,0),selected(1,0)
-assert selected(0,8)==(8,0,8),selected(0,8)
+assert selected(0,8)==(4,0,4),selected(0,8)
 assert robotics_taiwan_news(make(300,"北美","Taiwan robotics manufacturer expands drone orders"))
 assert robotics_taiwan_news(make(301,"歐洲","達明機器人海外製造合作"))
 assert not robotics_taiwan_news(make(302,"歐洲","European robot factory investment"))
 assert CAP==8
-print("PASS: Taiwan robotics target 6/8, normal foreign cap 2/8, eligible foreign fallback when Taiwan shortages")
+print("PASS: Taiwan robotics target 6/8, normal foreign cap 2/8, limited foreign fallback when Taiwan shortages")
