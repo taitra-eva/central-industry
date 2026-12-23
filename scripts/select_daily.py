@@ -121,12 +121,15 @@ def robotics_daily_choice(bucket,verified):
                  key=lambda a:score(a,verified),reverse=True)
     foreign=sorted((a for a in relevant if not robotics_taiwan_news(a)),
                    key=lambda a:score(a,verified),reverse=True)
-    # Fill all available Taiwanese coverage first. Foreign news is limited
+    # Prioritize up to six Taiwanese stories first. Foreign news is limited
     # to two per day normally; at most four if fewer than six local stories
     # exist. Do not pad an overseas-heavy day to eight merely to fill slots.
-    selected=local[:CAP]
+    selected=local[:ROBOT_TAIWAN_TARGET]
     foreign_cap=ROBOT_FOREIGN_NORMAL_CAP if len(local)>=ROBOT_TAIWAN_TARGET else 4
     selected+=foreign[:min(foreign_cap,CAP-len(selected))]
+    if len(selected)<CAP:
+        used={a["id"] for a in selected}
+        selected += [a for a in local if a["id"] not in used][:CAP-len(selected)]
     return {a["id"] for a in selected}
 
 def main():
