@@ -9,9 +9,9 @@ import requests, feedparser
 from relevance import should_keep, is_government_source
 from topic_taxonomy import normalize_article
 from industry_entities import entity_sectors, entity_event
+from retention import retain_articles
 ROOT=Path(__file__).resolve().parents[1]
 NOW=datetime.now(timezone.utc)
-CUTOFF=NOW-timedelta(days=30)
 PUBLICATION_WINDOW=NOW-timedelta(days=14)
 cfg=json.loads((ROOT/'config/queries.json').read_text(encoding='utf8'))['queries']
 # Secondary discovery only: four regions per sector, at most 24 requests,
@@ -30,7 +30,7 @@ EXCLUDED=set(json.loads((ROOT/'config/excluded_news_ids.json').read_text(encodin
 path=ROOT/'data/news.json'
 previous=json.loads(path.read_text(encoding='utf8'))
 blocked=('經濟部國際貿易署','國際貿易署經貿資訊網','國貿署','international trade administration','indexbox','bloomberg','financial times','wall street journal','nikkei asia','the information','market research future')
-news={n['id']:n for n in previous.get('items',[]) if n['id'] not in EXCLUDED and datetime.fromisoformat(n.get('discovered_at',NOW.isoformat())) >= CUTOFF and not any(word in (n.get('source','')+' '+n.get('url','')).casefold() for word in blocked) and 'trade.gov.tw' not in n.get('url','').lower() and not is_government_source(n.get('source',''), n.get('source_url') or n.get('url','')) and should_keep(n.get('title',''), '總體情勢' if '總體情勢' in n.get('industries',[]) else None)[0]}
+news={n['id']:n for n in previous.get('items',[]) if n['id'] not in EXCLUDED and not any(word in (n.get('source','')+' '+n.get('url','')).casefold() for word in blocked) and 'trade.gov.tw' not in n.get('url','').lower() and not is_government_source(n.get('source',''), n.get('source_url') or n.get('url','')) and should_keep(n.get('title',''), '總體情勢' if '總體情勢' in n.get('industries',[]) else None)[0]}
 for entry in news.values():
     if entry.get('region')=='日本':entry['region']='亞洲'
     # A hand-tool firm can be described as a "工具" company without the
@@ -124,8 +124,9 @@ for query in cfg:
     except Exception as ex:print('FAILED',query['q'],str(ex)[:150])
     time.sleep(1.0)
 if not success:print('All Google News fallback queries failed or were disabled; prior/direct publisher news retained.')
-items=sorted((normalize_article(n) for n in news.values() if datetime.fromisoformat(n.get('discovered_at',NOW.isoformat()))>=CUTOFF and should_keep(n.get('title',''), '總體情勢' if n.get('industries')==['總體情勢'] else None)[0]),key=lambda n:n.get('published_at') or n['discovered_at'],reverse=True)
-# News.json is the 30-day online archive. Avoid daily duplicate snapshots
+items=retain_articles((normalize_article(n) for n in news.values() if should_keep(n.get('title',''), '總體情勢' if n.get('industries')==['總體情勢'] else None)[0]),NOW)
+# News.json keeps all recent 30-day reports or at least 150 latest reports,
+# whichever yields more, plus independently marked important industry cases. Avoid daily duplicate snapshots
 # to reduce repository growth. Existing snapshots are removed from the working tree;
 # historical Git commits may still retain those blobs until repository maintenance.
 archive=ROOT/'data/archive'
