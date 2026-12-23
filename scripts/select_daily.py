@@ -113,22 +113,20 @@ def robotics_taiwan_news(article):
 def robotics_daily_choice(bucket,verified):
     """Prefer up to 6 Taiwan items, then at most 2 foreign items.
 
-    When fewer than six eligible Taiwan stories exist, foreign items may
-    fill the unused eight-story quota. No low-quality filler is invented.
+    When fewer than six eligible Taiwan stories exist, allow up to four
+    foreign items, but do not fill all eight slots with unrelated foreign news.
     """
     relevant=[a for a in bucket if relevant_to_sector(a,ROBOT_SECTOR,verified)]
     local=sorted((a for a in relevant if robotics_taiwan_news(a)),
                  key=lambda a:score(a,verified),reverse=True)
     foreign=sorted((a for a in relevant if not robotics_taiwan_news(a)),
                    key=lambda a:score(a,verified),reverse=True)
-    selected=local[:ROBOT_TAIWAN_TARGET]
-    selected+=foreign[:min(ROBOT_FOREIGN_NORMAL_CAP,CAP-len(selected))]
-    # A missing domestic or foreign allocation is filled by eligible stories,
-    # with domestic content still having priority.
-    if len(selected)<CAP:
-        used={a["id"] for a in selected}
-        remaining=[a for a in local+foreign if a["id"] not in used]
-        selected+=remaining[:CAP-len(selected)]
+    # Fill all available Taiwanese coverage first. Foreign news is limited
+    # to two per day normally; at most four if fewer than six local stories
+    # exist. Do not pad an overseas-heavy day to eight merely to fill slots.
+    selected=local[:CAP]
+    foreign_cap=ROBOT_FOREIGN_NORMAL_CAP if len(local)>=ROBOT_TAIWAN_TARGET else 4
+    selected+=foreign[:min(foreign_cap,CAP-len(selected))]
     return {a["id"] for a in selected}
 
 def main():
