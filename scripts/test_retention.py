@@ -6,7 +6,7 @@ def news(i,ago,important=False):
     return {"id":str(i),"title":f"News {i}",
             "published_at":(now-timedelta(days=ago)).isoformat(),
             "discovered_at":now.isoformat(),
-            **({"important_case":True} if important else {})}
+            **({"archive_preserve":True} if important else {})}
 # A large recent archive must retain everything, not truncate to 150.
 large=[news(i,i/6) for i in range(180)]+[news(200+i,45+i) for i in range(20)]
 kept=retain_articles(large,now)
