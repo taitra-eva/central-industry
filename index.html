@@ -61,10 +61,11 @@ main.shell{padding-top:37px;padding-bottom:70px}.section{margin-top:38px}.sectio
 @media(max-width:690px){.hero .hero-info-line{gap:5px 9px}.hero .hero-info-line .hero-ai-note{flex-basis:100%}}
 
 .unavailable-original{color:#5a4b40!important;font-size:12px;font-weight:650;border-bottom:1px dashed #b8a79a;cursor:help}
+.important-case-card{border:1px solid #e4c8b2;border-left:5px solid #a85d29;background:#fffdf9;border-radius:12px;padding:20px;margin-bottom:12px}.important-case-card h3{margin:0 0 9px;font-size:17px;color:#58351f}.important-case-card p{font-size:13px;color:#322a25;line-height:1.85;margin:10px 0}.important-case-meta{font-size:12px;color:#785a43}.important-case-note{font-size:12px;font-weight:750;color:#88502c;margin:10px 0}.important-case-observation{background:#f8f0e9;border-radius:8px;padding:11px 14px}
 </style></head>
 <body>
 <header class="masthead"><div class="shell"><a class="brand" href="./"><img id="header-logo" src="./assets/taitra-logo.svg" class="brand-mark" alt="TAITRA 貿協標誌"><span class="brand-name"><strong>DAILY INDUSTRY NEWS</strong><small>中部產業情報中心</small></span></a><nav class="toplinks"><a href="#focus">01 焦點解讀</a><a href="#sectors">02 產業動態</a><a href="#archive">03 歷史新聞資料庫</a></nav></div></header>
-<section class="hero"><div class="shell"><div class="eyebrow">DAILY INDUSTRY NEWS</div><h1>中部產業情報<span style="color:#ab6e44">．</span><em>每日精選</em></h1><p>彙整產業、廠商與供應鏈的近期動態，提供中文資訊與原始報導連結。</p><div class="hero-info-line"><span class="hero-ai-note">摘要及觀察重點由AI自動生成，未經人工審核</span><span class="hero-info-tag">近 30 天資訊</span><span class="hero-info-tag" id="hero-date">最近更新載入中</span></div><div class="market-strip" aria-label="外匯與國際原油行情"><div class="market-heading"><strong>匯率及國際原油參考行情</strong></div><div class="market-wrap">
+<section class="hero"><div class="shell"><div class="eyebrow">DAILY INDUSTRY NEWS</div><h1>中部產業情報<span style="color:#ab6e44">．</span><em>每日精選</em></h1><p>彙整產業、廠商與供應鏈的近期動態，提供中文資訊與原始報導連結。</p><div class="hero-info-line"><span class="hero-ai-note">摘要及觀察重點由AI自動生成，未經人工審核</span><span class="hero-info-tag">近 30 天或最新 150 篇</span><span class="hero-info-tag" id="hero-date">最近更新載入中</span></div><div class="market-strip" aria-label="外匯與國際原油行情"><div class="market-heading"><strong>匯率及國際原油參考行情</strong></div><div class="market-wrap">
 <div class="market-tile"><span>美元 USD／TWD</span><strong id="market-usd">—</strong><small>玉山銀行即期買入・1 美元</small></div>
 <div class="market-tile"><span>歐元 EUR／TWD</span><strong id="market-eur">—</strong><small>玉山銀行即期買入・1 歐元</small></div>
 <div class="market-tile"><span>日圓 JPY／TWD</span><strong id="market-jpy">—</strong><small>玉山銀行即期買入・1 日圓</small></div>
@@ -74,9 +75,10 @@ main.shell{padding-top:37px;padding-bottom:70px}.section{margin-top:38px}.sectio
 
 <main class="shell">
 <section class="section" id="focus"><div class="section-head"><div class="section-name"><span class="num">01</span><h2>焦點解讀</h2></div><small>INDUSTRY INTELLIGENCE & ANALYSIS</small></div><div class="focus-grid" id="focus-grid"><div class="empty">讀取重要事件中…</div></div></section>
-<section class="section" id="sectors"><div class="section-head"><div class="section-name"><span class="num">02</span><h2>產業動態</h2></div><small>SECTOR WATCH</small></div><div class="sector-grid" id="sector-grid"></div><p class="footnote" id="sector-hint">點選產業，下方列出最近 30 天收錄的全部新聞；每頁 30 則。</p><div class="watch-subheading"><span id="watch-sector">目前分類：總體情勢</span><span class="watch-count" id="watch-count"></span></div><div class="watch" id="watch-list"></div><nav class="watch-pagination" id="watch-pagination" aria-label="產業新聞分頁"></nav></section>
+<section class="section" id="sectors"><div class="section-head"><div class="section-name"><span class="num">02</span><h2>產業動態</h2></div><small>SECTOR WATCH</small></div><div class="sector-grid" id="sector-grid"></div><p class="footnote" id="sector-hint">點選產業，下方列出已收錄新聞；保留最近 30 天或最新 150 篇（取較多者），重要案例獨立保留。每頁 30 則。</p><div class="watch-subheading"><span id="watch-sector">目前分類：總體情勢</span><span class="watch-count" id="watch-count"></span></div><div class="watch" id="watch-list"></div><nav class="watch-pagination" id="watch-pagination" aria-label="產業新聞分頁"></nav></section>
 
-<section class="section" id="archive"><div class="section-head"><div class="section-name"><span class="num">03</span><h2>歷史新聞資料庫</h2></div><small>30-DAY ARTICLE ARCHIVE</small></div><div class="archive-panel"><div class="controls"><input id="keyword" placeholder="搜尋標題、廠商、來源及標籤" aria-label="新聞搜尋"><select id="industry" aria-label="產業分類"></select><select id="region" aria-label="區域"><option value="">所有地區</option><option>台灣</option><option>北美</option><option>歐洲</option><option>亞洲</option><option>其他</option></select><select id="topic" aria-label="資訊屬性"><option value="">所有資訊屬性</option></select></div><div class="mini" id="archive-count"></div><div class="archive-list" id="archive-list"></div><div id="pager" class="pager"></div></div><p class="footnote">資料庫每頁顯示 30 篇，按原始發布日期排序。原文連結由新聞來源提供；個別媒體可能有會員或閱讀限制。</p></section>
+<section class="section" id="important"><div class="section-head"><div class="section-name"><h2>產業重要案例</h2></div><small>LONG-TERM INDUSTRY CASES</small></div><p class="footnote">具有代表性的中部產業合作與轉型案例，獨立於一般新聞保存期限及每日收錄名額。</p><div id="important-list"></div></section>
+<section class="section" id="archive"><div class="section-head"><div class="section-name"><span class="num">03</span><h2>歷史新聞資料庫</h2></div><small>30-DAY OR LATEST 150 ARTICLES</small></div><div class="archive-panel"><div class="controls"><input id="keyword" placeholder="搜尋標題、廠商、來源及標籤" aria-label="新聞搜尋"><select id="industry" aria-label="產業分類"></select><select id="region" aria-label="區域"><option value="">所有地區</option><option>台灣</option><option>北美</option><option>歐洲</option><option>亞洲</option><option>其他</option></select><select id="topic" aria-label="資訊屬性"><option value="">所有資訊屬性</option></select></div><div class="mini" id="archive-count"></div><div class="archive-list" id="archive-list"></div><div id="pager" class="pager"></div></div><p class="footnote">資料庫每頁顯示 30 篇，按原始發布日期排序。原文連結由新聞來源提供；個別媒體可能有會員或閱讀限制。</p></section>
 </main><button id="backtop" class="backtop" type="button" title="返回頂端" aria-label="返回頂端">↑</button><footer class="sitefooter"><div class="shell footer-brand"><img id="footer-logo" src="./assets/taitra-logo.svg" class="footer-logo" alt="TAITRA 貿協標誌"><div class="footer-org">中華民國對外貿易發展協會　台中辦事處</div><div class="footer-en">TAITRA Taichung Office</div><div class="footer-contact">E-mail：<a href="mailto:taichung@taitra.org.tw">taichung@taitra.org.tw</a></div><div class="footer-date" id="footer-update">中部產業情報中心 · 資料更新日期載入中</div><div class="footer-note">本報告僅供參考，新聞及數據請以原始來源為準。</div></div></footer>
 <script>
 const SECTORS=['總體情勢','機械與金屬加工','自行車','汽配','手工具','無人載具及機器人'];
@@ -241,6 +243,28 @@ function renderWatch(){
   nav.append(prev,node('span','第 '+watchPage+' / '+pages+' 頁','mini'),next)
  }
 }
+function renderImportantCases(){
+ const out=$('important-list');out.replaceChildren();
+ const cases=records.filter(x=>x.important_case)
+  .sort((a,b)=>(Date.parse(b.published_at||b.discovered_at)||0)-(Date.parse(a.published_at||a.discovered_at)||0));
+ $('important').classList.toggle('hidden',cases.length===0);
+ for(const article of cases){
+  const e=(insights.items||[]).find(x=>(x.article_ids||[]).includes(article.id)&&x.summary);
+  const card=node('article',undefined,'important-case-card');
+  card.append(node('h3',displayTitle(article)));
+  card.append(node('div',sourceName(article)+' · '+date(article.published_at)+' · '+(article.industries||[]).join('、'),'important-case-meta'));
+  if(article.important_case_reason)card.append(node('div','保留原因：'+article.important_case_reason,'important-case-note'));
+  if(e?.summary)card.append(node('p',e.summary));
+  else if(isSourced(article))card.append(node('p',article.summary_zh));
+  if(e?.observation){
+   const observation=node('div',undefined,'important-case-observation');
+   observation.append(node('strong','觀察重點'),node('p',e.observation));
+   card.append(observation);
+  }
+  card.append(link('閱讀原文',original(article),true));
+  out.append(card);
+ }
+}
 function renderArchive(){
  const q=$('keyword').value.trim().toLowerCase(),r=$('region').value,sector=$('industry').value,topic=$('topic').value;
  const items=records.filter(x=>(!sector||x.industries?.includes(sector))&&(!r||x.region===r||(r==='亞洲'&&x.region==='日本'))&&(!topic||x.topic===topic)&&(!q||[x.title,x.title_zh,x.source,x.region,x.topic,...(x.industries||[]),...(x.tags||[])].join(' ').toLowerCase().includes(q)))
@@ -311,5 +335,5 @@ async function loadMarket(){
  }catch(e){document.getElementById('market-dates').textContent='市場行情資料暫時無法取得；請查看來源連結。'}
 }
 loadMarket();
-async function init(){const sel=$('industry');sel.append(new Option('所有產業',''));for(const sector of SECTORS)sel.append(new Option(sector,sector));try{const [nr,br,ir,tr]=await Promise.all([fetch('./data/news.json?v='+Date.now()),fetch('./data/brief.json?v='+Date.now()),fetch('./data/insights.json?v='+Date.now()),fetch('./config/topic_taxonomy.json?v='+Date.now())]);if(tr.ok){const taxonomy=await tr.json();if(Array.isArray(taxonomy.topics)&&taxonomy.topics.length)TOPICS=taxonomy.topics.map(x=>x.name)}const topicSelect=$('topic');for(const item of TOPICS)topicSelect.append(new Option(item,item));if(!nr.ok)throw new Error('新聞資料 HTTP '+nr.status);const news=await nr.json();records=news.items||[];if(br.ok)brief=await br.json();if(ir.ok)insights=await ir.json();setText('hero-date','資料更新 '+date(news.updated_at));setText('footer-update','中部產業情報中心 · '+twDateTime(news.updated_at)+'（台灣時間 UTC+8）');renderFocus();renderSectorGrid();renderWatch();renderArchive()}catch(e){$('focus-grid').replaceChildren(node('div','資料載入失敗：'+e.message,'empty'))}}$('keyword').addEventListener('input',()=>{page=1;renderArchive()});for(const x of ['industry','region','topic'])$(x).addEventListener('change',()=>{page=1;renderArchive()});$('backtop').addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));window.addEventListener('scroll',()=>{$('backtop').classList.toggle('show',window.scrollY>480);let active='focus';for(const sec of ['focus','sectors','archive']){if($(sec).getBoundingClientRect().top<160)active=sec}document.querySelectorAll('.toplinks a').forEach(a=>a.classList.toggle('active',a.hash==='#'+active))},{passive:true});init();
+async function init(){const sel=$('industry');sel.append(new Option('所有產業',''));for(const sector of SECTORS)sel.append(new Option(sector,sector));try{const [nr,br,ir,tr]=await Promise.all([fetch('./data/news.json?v='+Date.now()),fetch('./data/brief.json?v='+Date.now()),fetch('./data/insights.json?v='+Date.now()),fetch('./config/topic_taxonomy.json?v='+Date.now())]);if(tr.ok){const taxonomy=await tr.json();if(Array.isArray(taxonomy.topics)&&taxonomy.topics.length)TOPICS=taxonomy.topics.map(x=>x.name)}const topicSelect=$('topic');for(const item of TOPICS)topicSelect.append(new Option(item,item));if(!nr.ok)throw new Error('新聞資料 HTTP '+nr.status);const news=await nr.json();records=news.items||[];if(br.ok)brief=await br.json();if(ir.ok)insights=await ir.json();setText('hero-date','資料更新 '+date(news.updated_at));setText('footer-update','中部產業情報中心 · '+twDateTime(news.updated_at)+'（台灣時間 UTC+8）');renderFocus();renderSectorGrid();renderWatch();renderImportantCases();renderArchive()}catch(e){$('focus-grid').replaceChildren(node('div','資料載入失敗：'+e.message,'empty'))}}$('keyword').addEventListener('input',()=>{page=1;renderArchive()});for(const x of ['industry','region','topic'])$(x).addEventListener('change',()=>{page=1;renderArchive()});$('backtop').addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));window.addEventListener('scroll',()=>{$('backtop').classList.toggle('show',window.scrollY>480);let active='focus';for(const sec of ['focus','sectors','archive']){if($(sec).getBoundingClientRect().top<160)active=sec}document.querySelectorAll('.toplinks a').forEach(a=>a.classList.toggle('active',a.hash==='#'+active))},{passive:true});init();
 </script></body></html>
