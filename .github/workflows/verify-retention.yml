@@ -1,0 +1,26 @@
+name: Verify news retention rules
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/verify-retention.yml
+      - scripts/retention.py
+      - scripts/test_retention.py
+      - scripts/collect.py
+      - scripts/select_daily.py
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  retention:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check retention logic and regression scenarios
+        run: |
+          python -m py_compile scripts/retention.py scripts/collect.py scripts/select_daily.py
+          python scripts/test_retention.py
