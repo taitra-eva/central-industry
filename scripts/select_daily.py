@@ -157,9 +157,9 @@ def main():
     if INSIGHTS.exists():
         i=json.loads(INSIGHTS.read_text(encoding="utf-8"))
         verified={ident for entry in i.get("items",[]) if entry.get("summary") and entry.get("observation") for ident in entry.get("article_ids",[])}
-    # Important cases are published separately from daily per-sector caps.
-    important=[article for article in articles if article.get("important_case")]
-    articles=[article for article in articles if not article.get("important_case")]
+    # Preserved historical reports remain in existing sectors, outside new daily collection slots.
+    important=[article for article in articles if article.get("archive_preserve")]
+    articles=[article for article in articles if not article.get("archive_preserve")]
     # Keep separate day buckets; never truncate history to 8 articles total.
     byday=defaultdict(list)
     for article in articles:
@@ -212,7 +212,7 @@ def main():
     print("Original-link gate:",withheld,"withheld;",len(pending_items[:PENDING_LIMIT]),
           "pending verification; publishable:",len(articles))
     data["daily_category_cap"]=CAP
-    data["daily_selection_limit_note"]="每個產業依原始發布日最多8則；歷史保留最近30天或最新150篇取較多者，重要產業案例獨立保留"
+    data["daily_selection_limit_note"]="每個產業依原始發布日最多8則；歷史保留最近30天或最新150篇取較多者；特別還原的歷史報導保留在原有分類"
     DB.write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print("Daily cap selection:",len(articles),"->",len(retained),"; dropped:",dict(rejected))
 if __name__=="__main__":main()
