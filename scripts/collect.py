@@ -24,8 +24,21 @@ if max_google<len(cfg):
         for region in ("台灣","北美","歐洲","亞洲"):
             entry=next((x for x in cfg if x.get("industry")==industry and x.get("region")==region),None)
             if entry and entry not in picked:picked.append(entry)
+    # Favor Taiwan makers in robotics: 3 Taiwan queries + 1 rotating overseas
+    # query, instead of 1 Taiwan + 3 overseas. Other five sectors unchanged.
+    robot="無人載具及機器人"
+    domestic=[x for x in cfg if x.get("industry")==robot and x.get("region")=="台灣"]
+    overseas=[x for x in cfg if x.get("industry")==robot and x.get("region")!="台灣"]
+    if domestic:
+        picked=[x for x in picked if x.get("industry")!=robot]
+        picked+=domestic[:3]
+        if overseas:
+            picked.append(overseas[NOW.date().toordinal()%len(overseas)])
     cfg=picked[:max_google]
 print("Google News fallback queries:",len(cfg),"max",max_google)
+print("Robotics Taiwan/foreign discovery queries:",
+      sum(x.get("industry")=="無人載具及機器人" and x.get("region")=="台灣" for x in cfg),"/",
+      sum(x.get("industry")=="無人載具及機器人" and x.get("region")!="台灣" for x in cfg))
 EXCLUDED=set(json.loads((ROOT/'config/excluded_news_ids.json').read_text(encoding='utf8'))['ids'])
 path=ROOT/'data/news.json'
 previous=json.loads(path.read_text(encoding='utf8'))
