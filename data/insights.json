@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T03:54:05.872097+00:00",
+  "updated_at": "2026-12-24T03:56:27.427683+00:00",
   "method": "editorial_summary_based_on_extracted_publisher_content_not_automated_ai",
   "items": [
     {
@@ -4229,6 +4229,81 @@
       "model": "openai/gpt-oss-20b",
       "generated_at": "2026-12-23T03:53:50.871964+00:00",
       "source_url": "https://www.aftermarketnews.com/advance-auto-parts-opens-new-store-in-bristol-virginia/",
+      "confidence": "中"
+    },
+    {
+      "article_ids": [
+        "0a5a4498d3a1e4d63f1f"
+      ],
+      "title": "翻轉關稅危機 國發會：臺灣經濟交亮眼成績",
+      "summary": "國發會主委葉俊顯於23日表示，2026年初臺美簽署對等貿易協定（ART）及投資合作備忘錄（MOU），成功將稅率調降至15％並取得半導體及其衍生品232關稅最優惠待遇，翻轉美國關稅危機。此舉帶來近年創新記錄的經濟高成長，外銷訂單前11個月約1兆740億美元，年增60.9％。機械、基本金屬等傳統產業亦因關稅改善與AI發展而顯著提升，第三季金屬製品、機械設備、電力設備產值分別年增30.8％、22.7％、20.9％。政府亦提出支持中小微企業與AI新十大建設，以轉化關稅談判成果為長期經濟實力。",
+      "observation": "根據新聞，關稅調降與AI發展已顯著提升台灣傳統產業競爭力，特別是機械與金屬加工領域。觀察重點應追蹤：1) 進一步的外銷訂單增長是否持續；2) AI供應鏈對半導體及相關產業的具體貢獻；3) 中小微企業轉型升級方案的落地成效。證據不足於評估長期產值增長的可持續性與具體投資規模。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-24T03:55:09.697364+00:00",
+      "source_url": "https://www.ctee.com.tw/news/20261224700109-430104",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "1c02fc7e0c1f222d13fb"
+      ],
+      "title": "新台幣開盤升2.6分　為33.07元",
+      "summary": "新台幣於2026年12月24日開盤升2.6分，為33.07元／美元，交易區間為33.07元至33.135元。",
+      "observation": "本日台北外匯市場新台幣對美元匯率上升，顯示短期內貨幣走強。觀察匯率走勢與台股表現關聯，需追蹤AI利空訊息對市場情緒之影響。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-24T03:55:25.258381+00:00",
+      "source_url": "https://www.cna.com.tw/news/afe/202612240028.aspx",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "5ea0f3dfecec54e5c6c1"
+      ],
+      "title": "川普暗示短期不再打擊伊朗　國際油價下跌",
+      "summary": "美國總統川普於紐約報導中暗示，短期內不會恢復對伊朗的打擊行動，緩解市場對石油供應受阻的擔憂，導致國際油價下跌。紐約商品交易所西德州中級原油2月交割價下滑3.6%，收每桶81.29美元；倫敦北海布倫特原油2月交割價下跌3.5%，收每桶90.65美元。",
+      "observation": "此新聞顯示美國政策對油價的短期影響，可能對全球能源市場及相關產業產生波動。需追蹤伊朗政策變化、油價走勢及相關供應鏈調整。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-24T03:55:40.855923+00:00",
+      "source_url": "https://www.cna.com.tw/news/afe/202612240013.aspx",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "9a206e6a4d1d1226d4e8"
+      ],
+      "title": "工業生產指數連33紅 經部：美出口管制不影響成長態勢",
+      "summary": "經濟部於23日公布11月工業生產指數156.91，年增29.38%，製造業生產指數161.41，年增31.42%，連續33個月正成長。統計處指出，美國晶片出口管制可能短期增加庫存，但長期生產動能仍呈成長態勢。11月製造業指數受AI及高效能運算需求、半導體投資動能帶動，資訊電子產業及部分傳統產業同步增產，累計1–11月較上年同期增23.67%。電子零組件業11月指數183.22為歷年單月新高，連續35個月正成長；汽車及其零件業因新車量產及庫存去化，指數94.89年增9.47%。統計處預估12月製造業指數160.33–165.17，年增18.2%–21.8%。",
+      "observation": "本報顯示台灣製造業在AI、半導體及資訊電子需求帶動下持續成長，且美國晶片出口管制短期內可能造成庫存上升，但不影響長期生產動能。觀察重點應追蹤：1) AI與雲端服務訂單持續支撐的持續性；2) 半導體供應鏈擴產對電子零組件及相關產業的影響；3) 美國出口管制對特定市場（如東南亞）庫存與出貨的實際影響。證據顯示長期成長態勢，但對於出口管制的具體成本與庫存變化仍需進一步數據。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-24T03:55:56.762877+00:00",
+      "source_url": "https://www.ctee.com.tw/news/20261223701977-430104",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "96e46e41261eb1f91ae5"
+      ],
+      "title": "Aftermarket Implications of EPA’s Phase Out of Mandatory Diesel Safety Feature",
+      "summary": "美國環保署（EPA）於12月18日完成規則，逐步淘汰新柴油卡車的強制DEF降速功能。取而代之的是在DEF系統失效時提供可聽見或可見的警示，允許司機在解決問題前繼續安全行駛。2027年型號的卡車仍可能受限，製造商至2029年需改用警示；部分廠商亦表示仍會在油箱低或乾時限制動力以保護DEF噴射器。Cummins與Daimler Truck已發布軟體更新，將某些故障的最高速度限制從5英里/小時提升至25英里/小時。EPA亦延後了排放標準的使用壽命，將典型Class 8拖拉機的里程要求從435,000英里提升至650,000英里，直至2031年。",
+      "observation": "此規則改變將影響柴油卡車的維修與零件需求，尤其是DEF系統與SCR相關零件。廠商需調整軟體與警示機制，台灣相關零件供應商應關注DEF泵、感測器與噴射器的市場需求變化。需追蹤EPA對已在台灣市場銷售卡車的後續指引與可能的合規成本。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-24T03:56:12.427541+00:00",
+      "source_url": "https://www.aftermarketnews.com/implications-of-epas-def-compliance-feature-phaseout/",
       "confidence": "中"
     }
   ]
