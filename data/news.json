@@ -13,17 +13,22 @@
       "published_at": "2026-12-24T21:57:10+00:00",
       "discovered_at": "2026-12-25T03:18:15.212798+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "總體情勢"
       ],
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "國際情勢與能源",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "為強化能源及關鍵基礎設施維運，經濟部長龔明鑫今（24日）表示，除了台電、中油、台水持續配合辦理演習，也開始建置無人機反制系統，明年規劃建置28套無人機反制系統，透過演習驗證處置能力與防護成效，檢討相關能源及關鍵基礎設施的處置作為及計畫。\n總統賴清德下午主持全社會防衛韌性委員會，龔明鑫就重要民生物資盤整暨配送、能源及關鍵基礎設施維運等兩大主軸進行報告。\n在能源與供電韌性方面，龔說，自主能源預估2026年底占比可達14％至15％，2030年後朝20％邁進；而備轉容量率，維持10％以上天數自2016年126天增至2026年的353天。\n在供電調度與備援上，他說，將透過增氣減煤、燃煤機組轉為緊急備用，例如興達電廠1至4號燃煤機組2.1GW轉",
       "publisher_excerpt": "為強化能源及關鍵基礎設施維運，經濟部長龔明鑫今（24日）表示，除了台電、中油、台水持續配合辦理演習，也開始建置無人機反制系統，明年規劃建置28套無人機反制系統，透過演習驗證處置能力與防護成效，檢討相關能源及關鍵基礎設施的處置作為及計畫。 總統賴清德下午主持全社會防衛韌性委員會，龔明鑫就重要民生物資盤整暨配送、能源及關鍵基礎設施維運等兩大主軸進行報告。 在能源與供電韌性方面，龔說，自主能",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-25T03:40:32.921654+00:00",
+      "body_length": 696,
+      "summary_zh": "為強化能源及關鍵基礎設施維運，經濟部長龔明鑫今（24日）表示，除了台電、中油、台水持續配合辦理演習，也開始建置無人機反制系統，明年規劃建置28套無人機反制系統，透過演習驗證處置能力與防護成效，檢討相關能源及關鍵基礎設施的處置作為及計畫。\n\n總統賴清德下午主持全社會防衛韌性委員會，龔明鑫就重要民生物資盤整暨配送、能源及關鍵基礎設施維運等兩大主軸進行報告。\n\n在能源與供電韌性方面，龔說，自主能源預估2026年底占比可達14％至15％，2030年後朝20％邁進；而備轉容量率，維持10％以上天數自2016年126天增至2026年的353天。\n\n在供電調度與備援上，他說，將透過增氣減煤、燃煤機組轉為緊急備用，例如興達電廠1至4號燃煤機組2.1GW轉為緊急備用，若有緊急需求就可恢復供電。\n\n在電網韌性方面，龔說，積極推動電網分散化建設，主要就是直供部分，有些高壓電網可直供到科學園區、工業區，會避免跟民生用電做競合。有關於區域型、校園型、防災型的微電網則加強建置，今年共推動40處。\n\n展望新的一年，龔說，提升自主能源和備援韌性是強化重點，經部會持續提升自主能源比例，希望2030年自主能源占比可達到20％目標邁進；另會維持「全年」備轉容量率都可在10％以上的綠燈狀態；也會透過增氣減煤，還有燃煤機組轉為緊急備用措施來穩定供電。\n\n微電網區域電網部分，他說，系統性布建防災及區域型微電網，會就過去歷史的",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "5eadca2dd6ab2f8d6153",
@@ -39,12 +44,16 @@
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "國際情勢與能源",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "首頁 / 產經\n國際油價持穩　全年漲幅估至少4成\n（中央社倫敦24日綜合外電報導）美國總統川普（Donald",
       "publisher_excerpt": "（中央社倫敦24日綜合外電報導）美國總統川普（Donald Trump）排除立即對伊朗採取軍事行動，緩解市場對中東原油供應進一步中斷的疑慮，國際油價今天終場大致持平，但全年漲幅仍可能達到至少40%。",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-25T03:40:33.650708+00:00",
+      "body_length": 311,
+      "summary_zh": "（中央社倫敦24日綜合外電報導）美國總統川普（Donald Trump）排除立即對伊朗採取軍事行動，緩解市場對中東原油供應進一步中斷的疑慮，國際油價今天終場大致持平，但全年漲幅仍可能達到至少40%。",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "0a5a4498d3a1e4d63f1f",
@@ -100,22 +109,28 @@
       "id": "a6c5f4cf6b30fca1b486",
       "title": "精密傳動與工控供應鏈加速整合 智慧機器人應用拓商機",
       "url": "https://www.ctimes.com.tw/智慧機器人/傳動元件/工業自動控制/2612241056XA.shtml",
-      "source_url": "https://www.ctimes.com.tw/智慧機器人/傳動元件/工業自動控制/2612241056XA.shtml",
+      "source_url": "https://www.ctimes.com.tw/%E6%99%BA%E6%85%A7%E6%A9%9F%E5%99%A8%E4%BA%BA/%E5%82%B3%E5%8B%95%E5%85%83%E4%BB%B6/%E5%B7%A5%E6%A5%AD%E8%87%AA%E5%8B%95%E6%8E%A7%E5%88%B6/2612241056XA.shtml",
       "source": "CTIMES",
       "published_at": "2026-12-24T00:00:00+00:00",
       "discovered_at": "2026-12-25T03:18:19.725787+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "region": "台灣",
       "priority": "taiwan",
       "topic": "供應鏈與原物料",
       "tags": [],
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "全球智慧機器人朝向實體AI（Physical AI）、自主感知及精密運動控制發展，帶動機械、電子零組件與工業自動化產業加速整合。台灣智慧機器人應用聯盟（TIRAA）日前正式成立，目前匯聚逾300家會員，涵蓋關鍵零組件、系統整合、技術研發、安全驗證及場域應用等領域，期望透過跨產業協作，建立具國際競爭力的智慧機器人自主供應鏈。\n該聯盟前身為工研院、台南市政府及台灣智慧城市產業聯盟於2025年10月共同推動的智慧機器人應用工作小組。台灣智慧機器人應用聯盟會長暨華碩共同執行長胡書賓表示，未來將聚焦國產供應鏈整合、國際市場鏈結及商業應用落地，透過關鍵功能模組（Building Blocks）及共通規格開發，加速機器人產品研發與產業應用。\n|",
       "publisher_excerpt": "",
       "publisher_excerpt_source": "",
-      "source_content_policy": ""
+      "source_content_policy": "",
+      "read_checked_at": "2026-12-25T03:40:34.858704+00:00",
+      "body_length": 749,
+      "summary_zh": "全球智慧機器人朝向實體AI（Physical AI）、自主感知及精密運動控制發展，帶動機械、電子零組件與工業自動化產業加速整合。台灣智慧機器人應用聯盟（TIRAA）日前正式成立，目前匯聚逾300家會員，涵蓋關鍵零組件、系統整合、技術研發、安全驗證及場域應用等領域，期望透過跨產業協作，建立具國際競爭力的智慧機器人自主供應鏈。\n\n該聯盟前身為工研院、台南市政府及台灣智慧城市產業聯盟於2025年10月共同推動的智慧機器人應用工作小組。台灣智慧機器人應用聯盟會長暨華碩共同執行長胡書賓表示，未來將聚焦國產供應鏈整合、國際市場鏈結及商業應用落地，透過關鍵功能模組（Building Blocks）及共通規格開發，加速機器人產品研發與產業應用。\n\n智慧機器人的技術競爭已由傳統機械結構及單軸控制，延伸至多軸協同運動、環境感知、即時運算及自主決策。其中，精密減速機、滾珠螺桿、線性滑軌、伺服馬達、驅動器及編碼器等零組件，直接影響機器人的定位精度、負載能力、運動效率與使用壽命。\n\n隨人形機器人、協作型機器人及自主移動機器人（AMR）應用增加，傳動元件亦朝輕量化、小型化、高剛性及高功率密度發展。台灣包括上銀、全球傳動、直得等精密機械與傳動業者，具備由既有加工及傳動技術延伸至機器人關節、致動器及運動模組的產業基礎。\n\n在工業控制方面，智慧機器人須整合力矩感測器、機器視覺、邊緣運算平台、即時控制器及工業通訊技術",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "5ea0f3dfecec54e5c6c1",
@@ -183,7 +198,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-24T03:54:51.185076+00:00",
+      "read_checked_at": "2026-12-25T03:40:35.472922+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -399,7 +414,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-24T03:54:51.612659+00:00",
+      "read_checked_at": "2026-12-25T03:40:36.006769+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -418,7 +433,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-24T03:54:52.107319+00:00",
+      "read_checked_at": "2026-12-25T03:40:36.529222+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -437,7 +452,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-24T03:54:52.548014+00:00",
+      "read_checked_at": "2026-12-25T03:40:37.052016+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -1029,7 +1044,7 @@
       "excerpt": "",
       "publisher_excerpt": "",
       "publisher_excerpt_source": "",
-      "read_checked_at": "2026-12-24T03:54:53.611587+00:00",
+      "read_checked_at": "2026-12-25T03:40:37.505414+00:00",
       "read_reason": "Page retrieved but substantial article body not extracted"
     },
     {
@@ -1595,7 +1610,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-24T03:54:54.066989+00:00",
+      "read_checked_at": "2026-12-25T03:40:38.105889+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -1614,7 +1629,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-24T03:54:54.492459+00:00",
+      "read_checked_at": "2026-12-25T03:40:38.604930+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -1955,7 +1970,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-24T03:54:54.993351+00:00",
+      "read_checked_at": "2026-12-25T03:40:39.090769+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -1974,7 +1989,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-24T03:54:55.491878+00:00",
+      "read_checked_at": "2026-12-25T03:40:39.635423+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -1993,7 +2008,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-24T03:54:55.989995+00:00",
+      "read_checked_at": "2026-12-25T03:40:40.144180+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -4210,7 +4225,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-24T03:54:56.444894+00:00",
+      "read_checked_at": "2026-12-25T03:40:40.736555+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -4233,7 +4248,7 @@
       "excerpt": "",
       "publisher_excerpt": "華新麗華（1605）說航太領域供不應求，規劃在英國擴產，原因是什麼，大家都很好奇。據悉，其中一個關鍵是，下游航太客戶需求強，現有產線做不夠。後續華新在各創新領域的利基，才是投資人最關注的地方，有哪些看點？",
       "publisher_excerpt_source": "official_rss",
-      "read_checked_at": "2026-12-24T03:54:57.275376+00:00",
+      "read_checked_at": "2026-12-25T03:40:41.631615+00:00",
       "read_reason": "Page retrieved but substantial article body not extracted",
       "ai_summary_status": "generated_unreviewed"
     },
@@ -4909,7 +4924,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-24T03:54:57.769962+00:00",
+      "read_checked_at": "2026-12-25T03:40:42.149685+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -4928,7 +4943,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-24T03:54:58.268615+00:00",
+      "read_checked_at": "2026-12-25T03:40:42.679869+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -4947,7 +4962,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-24T03:54:58.734536+00:00",
+      "read_checked_at": "2026-12-25T03:40:43.206449+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -4966,7 +4981,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-24T03:54:59.191466+00:00",
+      "read_checked_at": "2026-12-25T03:40:43.770020+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -5382,7 +5397,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-24T03:54:59.702323+00:00",
+      "read_checked_at": "2026-12-25T03:40:44.274606+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -5401,7 +5416,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-24T03:55:00.196059+00:00",
+      "read_checked_at": "2026-12-25T03:40:44.803059+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {

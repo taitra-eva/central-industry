@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-24T03:56:28.261775+00:00",
+  "generated_at": "2026-12-25T03:41:39.126108+00:00",
   "method": "rule_based_source_backed_grouping_no_generative_ai",
-  "articles_total": 246,
-  "readable_total": 227,
+  "articles_total": 238,
+  "readable_total": 220,
   "sectors": [
     {
       "name": "總體情勢",
-      "articles": 82,
-      "readable": 69
+      "articles": 78,
+      "readable": 66
     },
     {
       "name": "機械與金屬加工",
-      "articles": 117,
-      "readable": 108
+      "articles": 115,
+      "readable": 106
     },
     {
       "name": "自行車",
@@ -26,16 +26,51 @@
     },
     {
       "name": "手工具",
-      "articles": 2,
-      "readable": 2
+      "articles": 1,
+      "readable": 1
     },
     {
       "name": "無人載具及機器人",
-      "articles": 112,
-      "readable": 93
+      "articles": 111,
+      "readable": 92
     }
   ],
   "events": [
+    {
+      "id": "article-4816a09b18b597f67fac",
+      "title": "油電水建置28套無人機反制系統 經長：強化能源關鍵基礎設施韌性",
+      "sector": "總體情勢",
+      "sectors": [
+        "總體情勢",
+        "無人載具及機器人"
+      ],
+      "preview": "為強化能源及關鍵基礎設施維運，經濟部長龔明鑫今（24日）表示，除了台電、中油、台水持續配合辦理演習，也開始建置無人機反制系統，明年規劃建置28套無人機反制系統，透過演習驗證處置能力與防護成效，檢討相關能源及關鍵基礎設施的處置作為及計畫。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "4816a09b18b597f67fac"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-24T21:57:10+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-5eadca2dd6ab2f8d6153",
+      "title": "國際油價持穩　全年漲幅估至少4成",
+      "sector": "總體情勢",
+      "sectors": [
+        "總體情勢"
+      ],
+      "preview": "（中央社倫敦24日綜合外電報導）美國總統川普（Donald Trump）排除立即對伊朗採取軍事行動，緩解市場對中東原油供應進一步中斷的疑慮，國際油價今天終場大致持平，但全年漲幅仍可能達到至少40%。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "5eadca2dd6ab2f8d6153"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-24T20:29:45+00:00",
+      "taiwan_focus": true
+    },
     {
       "id": "article-0a5a4498d3a1e4d63f1f",
       "title": "翻轉關稅危機 國發會：臺灣經濟交亮眼成績",
@@ -68,6 +103,24 @@
       "readable_sources": 1,
       "source_count": 1,
       "latest_at": "2026-12-24T01:08:02+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-a6c5f4cf6b30fca1b486",
+      "title": "精密傳動與工控供應鏈加速整合 智慧機器人應用拓商機",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "全球智慧機器人朝向實體AI（Physical AI）、自主感知及精密運動控制發展，帶動機械、電子零組件與工業自動化產業加速整合。台灣智慧機器人應用聯盟（TIRAA）日前正式成立，目前匯聚逾300家會員，涵蓋關鍵零組件、系統整合、技術研發、安全驗證及場域應用等領域，期望透過跨產業協作，建立具國際競爭力的智慧機器人自主供應鏈。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "a6c5f4cf6b30fca1b486"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-24T00:00:00+00:00",
       "taiwan_focus": true
     },
     {
@@ -1993,108 +2046,6 @@
       "taiwan_focus": true
     },
     {
-      "id": "article-0a1f805c38a023734c1d",
-      "title": "台五軸工具機取得德製造商多量訂單 精密加工切入半導體供應鏈",
-      "sector": "機械與金屬加工",
-      "sectors": [
-        "機械與金屬加工"
-      ],
-      "preview": "全球半導體設備朝高精度、複合加工及製程自主化發展，帶動高階工具機與精密零組件需求。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "0a1f805c38a023734c1d"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-25T00:00:00+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-096639e7fcfd68a7c7be",
-      "title": "荷莫茲海峽頻傳油輪遇襲　國際油價小升",
-      "sector": "總體情勢",
-      "sectors": [
-        "總體情勢"
-      ],
-      "preview": "（中央社紐約24日綜合外電報導）荷莫茲海峽（Strait of Hormuz）傳出又有油輪遭遇襲擊，這使美國與伊朗戰事的最新外交努力顯得黯然失色，國際油價今天便在交投清淡之下小幅走高。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "096639e7fcfd68a7c7be"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-24T21:03:13+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-0424728c4f962e16d385",
-      "title": "受美國關稅消息拖累　歐洲股市收盤下跌",
-      "sector": "總體情勢",
-      "sectors": [
-        "總體情勢"
-      ],
-      "preview": "（中央社倫敦24日綜合外電報導）有媒體引述知情人士說法指出，美國政府預計最快本週公布一項歷時數個月的關稅調查結果，調查對象為歐盟、中國等國家的產業補貼措施，此消息使歐洲股市主要指數今天收低。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "0424728c4f962e16d385"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-24T17:20:56+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-73e7421129cfe788d5ae",
-      "title": "傳美國準備調高對中國與其他國家關稅　最快本週公布",
-      "sector": "總體情勢",
-      "sectors": [
-        "總體情勢"
-      ],
-      "preview": "（中央社華盛頓24日綜合外電報導）「華爾街日報」獨家報導，知情人士表示，美國貿易代表葛里爾預計最快本週公布一項歷時數月的關稅調查結果，調查對象為中國、歐盟及其他14國的產業補貼措施，但公布時間仍可能變動。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "73e7421129cfe788d5ae"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-24T16:19:50+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-96595434708de5bccfb0",
-      "title": "彭博：美新關稅稅率 不會高於已談定貿易協議約定水準",
-      "sector": "總體情勢",
-      "sectors": [
-        "總體情勢"
-      ],
-      "preview": "美國傳出最快24日公布301新關稅，彭博資訊引述消息人士說法，表示新關稅的稅率不會超過已談妥的貿易協議的水準，且會針對不同經濟體，採取不同稅率，而非對所有國家實施統一稅率。 今年3月，美國貿易代表署（USTR）針對16個國家對產業提供的補貼展開調查，包含台灣、中國大陸、歐盟等。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "96595434708de5bccfb0"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-24T16:00:00+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-f33639d21d82515432d6",
-      "title": "最快本周…川普將推新關稅 陸稅率恐高於他國",
-      "sector": "總體情勢",
-      "sectors": [
-        "總體情勢"
-      ],
-      "preview": "華爾街日報廿四日獨家報導，美國總統川普正準備提高對中國大陸、日本、南韓等數十國的「新關稅」，大陸關稅稅率可能高於其他許多國家，因為北京補貼範圍特別廣大；川普政府認為，這些國家扶植本國企業生產，傷害美國企業。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "f33639d21d82515432d6"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-24T16:00:00+00:00",
-      "taiwan_focus": true
-    },
-    {
       "id": "article-5e3b9126dd97ead0131b",
       "title": "限空令擋不住台股跌勢！卓榮泰提4點裁示 國安基金強化穩市、央行緊盯匯率",
       "sector": "總體情勢",
@@ -3633,76 +3584,6 @@
       "readable_sources": 1,
       "source_count": 1,
       "latest_at": "2026-11-25T07:32:28+00:00",
-      "taiwan_focus": false
-    },
-    {
-      "id": "article-2fd483a3a5b7f96c72a2",
-      "title": "臺灣選展館在越南硬體與手工具博覽會2026展出18家公司-www.torque-expo.com",
-      "sector": "機械與金屬加工",
-      "sectors": [
-        "機械與金屬加工",
-        "手工具"
-      ],
-      "preview": "臺灣選擇展館將在2026年越南硬體與手工具博覽會上展示18家臺灣公司, 展覽定於12月3日至5日在越南胡志明市西貢展覽和會議中心(SECC)舉行,第11期展覽作為一個商業平臺,連線國際供應商與越南進口商、分銷商、製造商和行業專業人員。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "2fd483a3a5b7f96c72a2"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-24T10:53:20+00:00",
-      "taiwan_focus": false
-    },
-    {
-      "id": "article-e87d33b4c6935891b370",
-      "title": "Ati Robotics 採用 Simscale AI 模擬,用於自主車輛開發",
-      "sector": "無人載具及機器人",
-      "sectors": [
-        "無人載具及機器人"
-      ],
-      "preview": "美國自主機器人公司Ati Robotics為工業環境開發智慧材料處理器,正在使用Simscale的AI-native雲模擬技術支援其Sherpa自主移動機器人(AMR)的硬體驗證。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "e87d33b4c6935891b370"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-24T09:03:17+00:00",
-      "taiwan_focus": false
-    },
-    {
-      "id": "article-282213cf24745405a78b",
-      "title": "在波士頓漁碼頭開放海洋機器人設施的大型機器人",
-      "sector": "機械與金屬加工",
-      "sectors": [
-        "機械與金屬加工",
-        "無人載具及機器人"
-      ],
-      "preview": "MassRobotics公司正在波士頓魚碼頭開發一個新的海洋機器人設施,為初創企業提供直接進入波士頓港測試水下機器人,自主船隻和其他海洋技術的通道. 該設施正同Massport公司合作開發,作為其藍邊倡議的一部分,該倡議支援該區域不斷發展的海洋技術部門。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "282213cf24745405a78b"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-24T07:30:39+00:00",
-      "taiwan_focus": false
-    },
-    {
-      "id": "article-8d35e7f1472960e0ba72",
-      "title": "ASRock 用於物理AI開發的工業 \" 機器人入盒 \"",
-      "sector": "無人載具及機器人",
-      "sectors": [
-        "無人載具及機器人"
-      ],
-      "preview": "ASRock Industrial是臺灣工業計算和邊緣AI解決方案的供應商,已宣佈推出RBK-100 Robotics-in-a-Box. RBK-100旨在簡化機器人AI開發,使研究人員,教育工作者和開發者更容易獲得實際操作的實驗,它是一",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "8d35e7f1472960e0ba72"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-24T06:26:57+00:00",
       "taiwan_focus": false
     }
   ]
