@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T03:41:39.077050+00:00",
+  "updated_at": "2026-12-26T03:16:43.306916+00:00",
   "retention_days": 30,
   "items": [
     {
@@ -8,7 +8,7 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jaHlFS0I3MFM5MjVRXzJ6bUlkRXF0UGxvTEVSOXNNZGxfTTJFV0wwTmpkbzE2dFpyY203N3lEOWVxaWwydjJabXluNWotVlV4U3BYOHA4QlpHbVF2emVB0gFkQVVfeXFMT1pkTDh1N3ZLSWpPVkpGSm5MLUtSQ1g4SEsyazBxbmZ6MmtLT05TMkt6bUxnUFk1eld1YTFPUkNfRXRKWnE3eGxlM3JrTnB3THpGOVhWUDBYVlBVMGV6UVd6LVllNA?oc=5",
       "source": "自由財經",
       "published_at": "2026-12-24T07:53:32+00:00",
-      "discovered_at": "2026-12-25T03:19:10.551851+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "無人載具及機器人"
       ],
@@ -39,12 +39,30 @@
       "excerpt": ""
     },
     {
+      "id": "4f4ec1d7a24770d235fb",
+      "title": "人形機器人迎爆發期 台灣精密零組件廠搶攻千億商機 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxNNThhYkVLZlVrZHpzVlI0WlllTF9hcWNZMHJQaXpsZ292dDI2blhLMWV0VllTanNsRE1hVDFnTmVTQ283OWVRN0RyZk93SFd1ejV5LW1ySnVjZUY1ZzRPTjRWOWpFUElQM1J6WVFILVZNY0lkQ2YyMllmNERJV1ZkNzM5RE8wQV9YQWtibXJ0dHRZbERlOXVWa25HSV8tc2ZGVkxKZjVXbGJaS0FLNl9FdzBpOWZ2T0Z4QXgtYVROcS1KOW9lVC1PZEdHZlBOR1AzeXVRQUtHMzNDS1VfZHBncy16ZjExNGREUzFRS2p2WmpCVHY0Q1BZdy0xRll4N1lJMGpNVk0yVm1KY1IxUHZDeXlvVFFMRnNHY2Z1TDhwdlU0dEVPdmVXZHh2eEQ3c2NMWFVob203dEdoRGMySVllNGJqckg3TC1hR2x5MG5DQXBBc1FaRWJ2MUY1WWMtXzFnM05tT3FhTXMzUFc4WjN3Vw?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-22T19:38:10+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "taiwan",
+      "region": "台灣",
+      "language_hint": null,
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
       "id": "4edbd93e7412e0828ffc",
       "title": "〈鈺創展望〉邊緣AI、機器人應用開花結果 無人機多項專案明年量產 - 鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBHcTIyendSX2pVOW95aDYxcFExYzB5bzZvR2RMMTlsd040VmVXenZWT1NqVkNTbnRLV0pPVVFyZ0d5c21QOUVtSFo2bkdCRUE?oc=5",
       "source": "鉅亨網",
       "published_at": "2026-12-22T10:08:59+00:00",
-      "discovered_at": "2026-12-25T03:19:10.551851+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "無人載具及機器人"
       ],
@@ -134,7 +152,7 @@
       "url": "https://news.google.com/rss/articles/CBMisAVBVV95cUxQZ2FPTEhJSERWdzduR3lSeXdCYmxnaWJxQU94MVU1bU5hOHZPRmxkRkZUbUdOcklMRG9XcXVucC1KMWdRNnBIdzgyQk8ta25vNWhqU0FTN1d4MGZKVG1iTm5SckRvRHpjSnkwdGJ5R2lKVmNOQzVMTmlQeGk1b0RlX0VSTUlCMmpfR1I1dGd3VnBGdkJLV2V0dTRJMUVSMUpXMENEX0t0UGhLczZVUXBPc3JRNy11YVdoM3l6RS1zRXhVanhhUXhPVElpMS1kQnhmVUoxOHVTc1J0LTNIOVZTd0phY0ptamNxOW5VTVJsS2otN2R5ZXAxdGZVc0xOSUhNaDJ3cDFhU3kwN2c3UWJsNXFBbFVzdEJzbUFiOHY3ZWhBUnhmYmpNUTJmOS1paXRwVFZla1NDZGhWb2stcnlnb1hkMjd0dkRab3kybnpUYk1Scmx6UVBzNlhEbEVROHpBN3lvZVdXOWxsdjcwM0pwNkxHcktoOUx2Szd2ZjctYldZcU45bnRBcU1pTGMwWHFleTNJbU12c0tEN25HVHNaemZaTXMtRXhUa0o5TzRKQjEyWGVxY2piVVdNTUhlSXJ4elZId29FdzJKUl9aNVFGVkdjRWl6eUtfekdyOWRIUGZMQ1ZfN1VDT0lqYUowVWdmNHpJSjFKRFZ3VE9vOTduLXE5UXQwQnlYWXp0Z1k4QmtYVWVPcEFFU1U1SDFCeUdONmtYR0RyRGZtZm5YSTVDZnJsRnQ2VktwdmVEQlZoZU9oWkEtMzZod0tWSWJTR0szcldnTklObGhGZXRUMm5xMUYwSlNhU3AwVXUxSktpdFltVG5oN3VvR3c3aE42Z2xkS01sQXFncDA4LTh6M1JjeUMzVktBZEpoVGpiVFRMcGxiSnI2WDB0Q2lVbWdrZ2Rn?oc=5",
       "source": "永豐金證券",
       "published_at": "2026-12-18T06:31:02+00:00",
-      "discovered_at": "2026-12-25T03:19:10.551851+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "無人載具及機器人"
       ],
@@ -209,34 +227,12 @@
       "translation_method": "argos_offline_machine_translation"
     },
     {
-      "id": "c57874474b34cdf9e7eb",
-      "title": "Tariff Man Strikes Again - Foreign Policy",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUXNFa3ppeXM1WkxmVU1tNDF4ZU55Ukg3dE9ZSEVjSmh2ZlFXTG9MQkEwb2E4c3FZeFhzRzZET1JrSmc0eGJ1bHJuVEpVSVU0NEE5dnMwRUFzR0xNQ2JPbDFLT3pjdXZNY3hGNVp1VnpubmFVbnhYYVFaak1kbmFBYkg3THlsSm05VjNQVDZHeXdtRjVVVFpTaXB3WjYxX0d5TWhxRkZUdG5XVkpVS2ticDFEeno?oc=5",
-      "source": "Foreign Policy",
-      "published_at": "2026-11-25T23:08:24+00:00",
-      "discovered_at": "2026-11-27T00:26:40.433449+00:00",
-      "industries": [
-        "總體情勢"
-      ],
-      "tags": [],
-      "priority": "international",
-      "region": "北美",
-      "language_hint": null,
-      "topic": "政策與貿易措施",
-      "access_status": "unresolved",
-      "excerpt": "",
-      "read_checked_at": "2026-12-01T00:57:35.046390+00:00",
-      "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article",
-      "title_zh": "關稅者再次罷工----外交政策",
-      "translation_method": "argos_offline_machine_translation"
-    },
-    {
       "id": "34436945004725ac48af",
       "title": "致伸攜手鴻準展開策略合作 推動台灣服務型機器人進軍日本市場 - 經濟日報",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IUjByTHl4bGxvc0NXQ2t3Si1reU9hSkNwTkhPRUNXYk10U0RGM2gzeDhKeUVtaGNyTlVyU2pyVDY5VEkwYzZMWmIwWkRBVzVEUkc2SGg3djNiUdIBX0FVX3lxTE9DVFZ5SkN5eUVLNGRfSHp3VEtKenFqcnV6M0o5Z3dkdHRiakZzTndnYVVWSGROTTF0TjA2R0ZPc0xZekxtUFBwZkJfdGdlcE01cXQ4bWkzcEdlcWlTaHNV?oc=5",
       "source": "經濟日報",
       "published_at": "2026-12-24T11:41:23+00:00",
-      "discovered_at": "2026-12-25T03:19:10.551851+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "無人載具及機器人"
       ],
@@ -245,6 +241,24 @@
       "region": "台灣",
       "language_hint": null,
       "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
+      "id": "7196bfaac35ebb9b12e6",
+      "title": "台系車用零組件廠跨足機器人關節供應鏈 明年商業化進展受矚 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tOC14S1JkS21fNXdrbVFXbTJVUDdBU2ZtN1RBY3FvNjNNME4tckJxNVd3NGFyNEsyazRMMldjaGlDQlRZa3hkRzBhSmQyWkpPRm9fSmdnVXdiUdIBX0FVX3lxTFBkbzFZaVg2LUFPNTVPdzIxTkRtellCalpYQ0xzLVpFNnotSEVPR0V4NVBNLUlDSkVEc1NjSUhGc25Kb2xWNXJpdXBlM2lsTUZ2OXE3V3loc2pEdTYwQ0pF?oc=5",
+      "source": "經濟日報",
+      "published_at": "2026-12-24T11:31:00+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "taiwan",
+      "region": "台灣",
+      "language_hint": null,
+      "topic": "供應鏈與原物料",
       "access_status": "not_verified",
       "excerpt": ""
     },
@@ -272,7 +286,7 @@
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QTm9fR3dVVWZST1RLQWtDVnZlX3dPcnhRVmRCNzZoX1BIVU5rcjdwUXUySTZ3YWFucW8wQURzMTJsMGFrcXhIU0FGX29yWm9jZDlyZXo3NHlLQdIBX0FVX3lxTFBtNnNySDBMUUlvX0JMRHNzMUZEMTVORGZaSTRpSEY4cHJxaXhMWDczNEYyUW9YSEg0b2NMWkp0cThaT2dxS2xnZ3QyS1pyd2NldHZWbnkwZU9mSUgxRkpv?oc=5",
       "source": "經濟日報",
       "published_at": "2026-12-23T16:00:00+00:00",
-      "discovered_at": "2026-12-25T03:19:10.551851+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "無人載具及機器人"
       ],
@@ -290,7 +304,7 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wZWdXaWhRXzVwT281TnlLVjBsTjRjUGE3WUdDWTBtMzlFSnl2NkR6Qlkxb1VTbFBZZzk2UXBZT1liSUdtcW9vcGYwNlR5WmJfLUR0a2oyQWNVTm5pMnBn?oc=5",
       "source": "工商時報",
       "published_at": "2026-12-23T13:06:00+00:00",
-      "discovered_at": "2026-12-25T03:19:10.551851+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "無人載具及機器人"
       ],
@@ -308,7 +322,7 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zbDcyS05fRGNaVmdvRnROc0V0eTd5SUw0NUU0aXpXU1pnWkdfSlBoeUtSelFvLTFWUzhjaEtPNmpfOElwMnlfQmU5RmNEQjc3RkZ1VWhNS2JPbkRrQnNv?oc=5",
       "source": "工商時報",
       "published_at": "2026-12-22T19:00:00+00:00",
-      "discovered_at": "2026-12-25T03:19:10.551851+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "無人載具及機器人"
       ],
@@ -380,7 +394,7 @@
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQSUtlWVdmRENZQjBfNDFIazBqeWYyMlJQRTJSQUZQTDVxQkpXVTlNY3o4ZFlHTE5WUlNvOXJSU29ZeUpTc0ZvdHd5bG11eU5MTXhGejZWWUNCVU4xYV80QWNscWg?oc=5",
       "source": "中央社好生活",
       "published_at": "2026-12-21T10:35:00+00:00",
-      "discovered_at": "2026-12-25T03:19:10.551851+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "汽配"
       ],
@@ -398,7 +412,7 @@
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wMW83QVAxaHRqZzc3SkV3dTMtanpJV1IzSWp2YVRwX1F0Wm9sdk5idVotcnRsZGVQdWQ3dUVPY3ZPcnQxdHZrbzZpVUJwdkhSaXdzVmhYLWRkZ9IBX0FVX3lxTE42OElRVnBjbTNHUUx4TFl4cU5LbWlmZC1mS1pHV1U2RG5nM2YwTEd1eVNMMXE0YTFYU0dPQWFBSnZmM3hpeDJ6bTFnNV9XN1NxWVd4MkFGUkRfTDRsTy1R?oc=5",
       "source": "經濟日報",
       "published_at": "2026-12-18T17:44:57+00:00",
-      "discovered_at": "2026-12-24T03:36:19.954742+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "無人載具及機器人"
       ],
@@ -416,7 +430,7 @@
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE96Zng3aFF0Vnl1LUpDREV3XzNyNVFxTzBiQTF2RzJXUU1uX3VkcXp2Q1VJUHNwdTJJbEVERlNLdzd3T3pSQ2dqZnBnMlhzVERmalJWMmFsSHdDSVdZM2c?oc=5",
       "source": "中央社 CNA",
       "published_at": "2026-12-18T11:27:00+00:00",
-      "discovered_at": "2026-12-25T03:19:10.551851+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "無人載具及機器人"
       ],
@@ -627,6 +641,79 @@
       "excerpt": ""
     },
     {
+      "id": "bbbc1fcc449fecb3a0cb",
+      "title": "南市府攜產學建跨域平台 加速無人載具產業發展|政經臺灣 - 僑新聞",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Idno4WGYtTnY2VUxFVUNQOWdBNkJjOHg5eXcyN2daYzh0eWhOU29FODBaNnhQVHdzOTdHNTUwa2pldThsSTlzdHFDaw?oc=5",
+      "source": "僑新聞",
+      "published_at": "2026-12-25T07:00:00+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "taiwan",
+      "region": "台灣",
+      "language_hint": null,
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
+      "id": "aeb5674bbbe72a9de1bf",
+      "title": "致伸鴻準聯手！推台灣服務型機器人 進軍日本餐旅市場 - TVBS新聞",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1fUF9JbVBoazFFZHZLRkJIRHVNRWQ1SUZMWGp1RnBVeS1Eb2ZscHplVkhWbTloeXpTTU1YUngtdG9pcVRqWnZNVGxBODlYN0U?oc=5",
+      "source": "TVBS新聞",
+      "published_at": "2026-12-25T04:27:00+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "taiwan",
+      "region": "台灣",
+      "language_hint": null,
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
+      "id": "d687880042ecc1b5d3ae",
+      "title": "台灣前11月機械業出口年增21.1%，上銀與和大拓展機器人業務-財經焦點情報站 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUEpDbWpfeTZPOWtKY0szaGpKN2VVUFlRdmVRN3VkQmJ0RGkwSW5UT1ZuR0Z0dmF4WXVQLWRXVzhwQnBNSDV6VVVfdFpmUGVGX0s5S1RMWjJOWXNqY2o4Q3MyVU9rMExUbHZwLVl3YzlwN2NnRXJlUzMwd011b202QTN3?oc=5",
+      "source": "CMoney投資網誌",
+      "published_at": "2026-12-24T23:37:05+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
+      "industries": [
+        "無人載具及機器人",
+        "機械與金屬加工"
+      ],
+      "tags": [],
+      "priority": "taiwan",
+      "region": "台灣",
+      "language_hint": null,
+      "topic": "進出口與訂單趨勢",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
+      "id": "ec291609e474d5594465",
+      "title": "《台灣核心供應鏈點將錄》打不垮的立體防禦網：低軌衛星韌性通訊、無人機反制系統與「平戰轉換」的產業生態系 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMirARBVV95cUxOaGJHUm8xVTJaNGUzdjI1NTNQVkdmd2ljQU1peGVCdk1MQms2QlNIVGVxTHAtWE9DSFZ4cXotVERlLU8tcWRuNW5ZNjJfeDMtTWdOOHV5LWZtRU9DNlVXZDBlMTZMc0VUdW5yME11OFdSVEpwbGJyNmxMYmlfUUpIU01BU0hER2ZZN2ZlWmhJV3JZbEJuMFNFNHAwMDlqRFlWUkRlUlNlV0RPcE5pNTgxV1JCRmI1eGNLUE5qTXJ5SXV1dFZYbWMya2Z5bXVoT01qUXNIS2pRdmtKZkQ3bDlGSDR5MXFscTFtSDZTQkdjV0M0Q2FWYWZ4ZnFZWnhKR21FUWUxQ0VCdmpGUFJZZnQtaFYwRTVjYWpFNlBrQjFVWHJkX2x2bUh0YlpjRk02SWYtZkNKMmFvZG1mV25nS3RwLTRyLXNIQ1pFd2dtMFpNMjdwSEt1dmEtZWh3VlhTMExIcG90Qlh6aUF2b0lZeDNlXzQyY0Q0Rl9UTzJZdXZycjkydjl5VEVvYkNxYkVhREFTdjhNUTBOU2ZIZWk1a2RZS2tqX0lQMldBb0lCdUFydF9VS19wTHVYMHZXOG5xc29lOWhyZ2FrY0dRM3VaZG9US2RkRHJ4elJIUUlUR3VGNUdnMlVzMVZxdWN3djBoTWZVZ2NVdGtySjVORU42YWlpMXlHSy0yNm92d25hUkFCR2x0N2xURFQ3TFJER0ZLekRBajdjdEdQUk5SbW9U?oc=5",
+      "source": "Yahoo新聞",
+      "published_at": "2026-12-24T21:34:43+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "taiwan",
+      "region": "台灣",
+      "language_hint": null,
+      "topic": "供應鏈與原物料",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
       "id": "7560fa4cd460236d4bbe",
       "title": "台灣致伸鴻準合推服務型機器人 2027量產攻日本 - TechRitual",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4RXR4Q05FOTRMWDJPVVhpWE5ibFhGenJSaE1rY3BYNk1lZW9BNjNMRVJESnVQZTQ3Z2hHTkJwVm1najZxVHhXZWd0NjIwR0RsUlF1WGpmVng1ZUpCSzJxdGMweldLdEk?oc=5",
@@ -668,7 +755,7 @@
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9UVWNGcXQzNTVPZ1dQekFoUWJuaVNZdFlSVFZ0LVhOT1JJVDVOQ0FJelIyZnVJRXpFUFlrOHlVOHE0NXpMN0FsODVucUwxdk1jVmlFeDdydw?oc=5",
       "source": "SayDigi | 點子生活",
       "published_at": "2026-12-24T08:35:47+00:00",
-      "discovered_at": "2026-12-25T03:19:10.551851+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "無人載具及機器人"
       ],
@@ -686,7 +773,7 @@
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0tMGs0T05wRURySk5UN0ZhUWduOUdCUVY4anNnZlpqbnZKR3pkdzU1WFZOa1pQSzdPMFVIdUdacms0Z2hldjQ4Q05UQ1VoNVRCZWlCOE9ab21hR01tXzhMRnNJTWI2ZURtdmtQdEVEMXMxTG5HcXFSa2lB?oc=5",
       "source": "BigGo 財經",
       "published_at": "2026-12-24T08:35:00+00:00",
-      "discovered_at": "2026-12-25T03:19:10.551851+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "無人載具及機器人"
       ],
@@ -704,7 +791,7 @@
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5LWkpiRWFrN05mal9FUXRCSHRieS16TkVyQThZWjdrZEtYZldUS0YxTndtLVpoT1dsX20yOFY3LVJVcWd3aEpDU01EN0JWdUtnTkVqRHNGaGE?oc=5",
       "source": "自由時報",
       "published_at": "2026-12-24T08:09:00+00:00",
-      "discovered_at": "2026-12-25T03:19:10.551851+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "無人載具及機器人"
       ],
@@ -722,7 +809,7 @@
       "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNMW9VMnBqUTRGNkRyTlZOZU9qT0ZJVGZBa0tqekN6Wkd6dlFLaEZjdXRSd2J6LTB2YjRjTDNveGxGVTlGU3YxWFl0YXZPOHk1Mm5pVE5rbFZpZ1cwTS00SFVCTGxfZTJRWHpXcGg1RmxDZDZXOGdRNVRJY0prYUZuUlY0YlNVcm52eGpxT3lQcGFFSTBJaXpWNzM3QlNyaDNEWUxMa19Ta1lrMTVHc2lVMHFGUU5SZk5waVQtaUFTdzV6cTN2YjFEdUE1cG1lV282b2s1eWppVWwyVjRLdXFaeHR3WGpoRzV0ZEVGbEdWQVhTeHVzVjlrYm1nbmlIWnU4WW1IV0x4VHYzc2p2TU5Uc2Q0dEY2aExIV1MzNlVOZTZwbjlGSXpSVHY0cmR4WWptOUQ5NFYybVhTQVBfVW1FaUR2a0VxbC04Tnc?oc=5",
       "source": "Yahoo新聞",
       "published_at": "2026-12-24T07:34:25+00:00",
-      "discovered_at": "2026-12-25T03:19:10.551851+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "無人載具及機器人"
       ],
@@ -740,7 +827,7 @@
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE04bjRTbnRrUVhiZWxld1FQQ2V0S1BMajg1N0lSTDF5Si1QYW1PTUV1cHB0c3V3VmwyXzlzdWtiMWJNT2lW?oc=5",
       "source": "CIO Taiwan",
       "published_at": "2026-12-24T07:31:12+00:00",
-      "discovered_at": "2026-12-25T03:19:10.551851+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "無人載具及機器人"
       ],
@@ -776,7 +863,7 @@
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE45aXVGWTRaTWZSUFVqNHA5aERvaXViN2JObERUWkNZN1lKei1kRTZ5TE1QRUM5YVdUYlJIU21maDZUR2tTUUlIdEJCMW02RktpMXJjRFdCaE9Jd3Iz?oc=5",
       "source": "太報 TaiSounds",
       "published_at": "2026-12-24T07:09:09+00:00",
-      "discovered_at": "2026-12-25T03:19:10.551851+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "無人載具及機器人"
       ],
@@ -794,7 +881,7 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE81MHlxU3lhT0YxOEhrMVl0MEpVeWhHV0N6RmhYQURQeVBwQkwzaEk0dDB1cUNPaGt4VnJSQXFpUGtCRDE2SnJJcC0wSW5EQ00?oc=5",
       "source": "鉅亨網",
       "published_at": "2026-12-24T06:24:03+00:00",
-      "discovered_at": "2026-12-25T03:19:10.551851+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "無人載具及機器人"
       ],
@@ -812,7 +899,7 @@
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5xaXRseThISjlPY3hDd0lYdl9keTl4MFVoX1ZkLWdCYjBMNEw4VWM2cmdDQUcyOVBhV0VSR3dqNi0xbjRmTVBCNVhhYw?oc=5",
       "source": "三立新聞",
       "published_at": "2026-12-24T03:35:28+00:00",
-      "discovered_at": "2026-12-25T03:19:10.551851+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "無人載具及機器人"
       ],
@@ -830,7 +917,7 @@
       "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE4ycTFiYnZibGJXOVJIYkNxSFlldjdlcHU5NUZNekg0ZW9lTVhieGlxSi03eHRtLXI0ZExJSW1n?oc=5",
       "source": "3kingtw.com",
       "published_at": "2026-12-23T10:14:30+00:00",
-      "discovered_at": "2026-12-25T03:19:10.551851+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "無人載具及機器人"
       ],
@@ -848,7 +935,7 @@
       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQOTRUWmN5bVhJaVlrOUhsTVJDWnl6NDZXMGQ3My1IS2hRYm00cVVEWDZ4THg0S2pzeUhzbE8zWVdVQ3BLM3oyaTNDVlNXNVZSSkJEU0pNZmJtcDRveTVqYVFkNXNpaTBGR0pELXpZX0hMQUFiSTlJTl85NTZXUkNORy05UER6NWhIMWtuUEJLVklmU2xLcklVNDVVRm9HbVZVOHJlSGpWSjI1d09NN2ktV19PVjVpY2F2eGRWbFVFYktKSHNzdkpLVzNJdnhVZkNJX0M5RnpRWHh6QzBiQkUtakJmWkhkMjJZdEFMYWRCS1dtZTZLLWdzSDhaM2hLdw?oc=5",
       "source": "台灣好新聞",
       "published_at": "2026-12-23T10:01:28+00:00",
-      "discovered_at": "2026-12-25T03:19:10.551851+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "無人載具及機器人"
       ],
@@ -866,7 +953,7 @@
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE02UkU0Zm5ZSHdIV2tBX1BDX1VCMmRqMTFmUEhqaVZmRGNGZnZWZUowQXF5R2NocS1FM292RmVkSUFWU1BISzZsYmJPOEI3UQ?oc=5",
       "source": "TVBS新聞",
       "published_at": "2026-12-23T09:23:00+00:00",
-      "discovered_at": "2026-12-24T03:36:19.954742+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "無人載具及機器人"
       ],
@@ -881,10 +968,10 @@
     {
       "id": "c72ca2bc90117e19ad40",
       "title": "機器人股由題材走向訂單驗證 - 台灣好新聞",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQbXdpOVVxTUFqUWFXSDNRaXhTTDFLSlJ1blFxV0tGUGNnbk8zYTBod0phY3otaENjWDU2UHpqaTNRanJVVHhyRjZaYkxzMEt0S1BhbHZRYmUtb3VKbXltZjFWYnpfNzNrelUzTWNhNHI2eUVmdnVkUUx1ekFOUlJycXpxbE0xMkZrS3FjZ3JSQzRCd0NMQUtMN2FXVXVMbmlZM1pGTDhjenRUbWNKMlFPUGdicjgtOUxIeXIwUTQwYVBLTnMxckNfbTExQUxSSTJRTEFsUVBDYVZKTGZDQTJJZmFDN2paUVZtaEdTcA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPeHVzTW9RaGYxOW1OM2wtaUJVcTNhamJfeTAza003dDhWSmdadDliSXVBR3hpSElZdTVCNFYwbWhlUFc2aGFhRHd3NDF3Z3UyR0lOYTRDX2VhOFBmeEg5a3M4Y2xnZXoxeTJSYXNkblFBT09aT0EtR1E5M0hXY01ZM2VFMWU1RG9PdllVSkI0MHdrbDFSMUlfT0VIdmUyN3NOUGhORjN3VVBkaHdVbHcwYnF1TmItR1JpVUdkbWllQ3dzWm1jWURoRUViRy0tcUFxZkF4Y1BiWl9penRaOVhtdHdiVWp2cUxnd2Z2cXN2LVY1WUlnaXBXcEhsRHdDeERkcjcwR0dvYnZkdmo0ZDdORjVFZjhKeVYxbzVxZmJia2JYaVI3cENyTE93?oc=5",
       "source": "台灣好新聞",
       "published_at": "2026-12-23T07:30:50+00:00",
-      "discovered_at": "2026-12-25T03:19:10.551851+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "無人載具及機器人"
       ],
@@ -974,7 +1061,7 @@
       "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxQM2lVYlk1aWxqYndnTV96VHM4TVlIOGdOZGNpcHAtUnVnYllsakFUNHFHMl9DSENoWVg3cFZtWnl6QjBkX2JtX2d3czNIcFhsMTB1blpMRlVSbExoNVpZcTZ5cXpkZURwZUVORGFwMU56d0JoZWFmUzJZLTd2NEJXU2pzZ09SeUFnZlNIbHNaTzNOTm1nWmwyYnBGMTE3bTF6aTRyQy00NmdUUFJVZzNqckEzMnVQU3RiR19ka25rNk5sUWItcGc3VDZpdjNseFk0VVBjUU5oNnFJRWc5a1BjdnJfMzJDOWxETGlBU1VyT01iY0I0NU80cC1Yc3VBTVVRb3d1XzhfbWhJdVZOMzE4SFJhUlNBNkxUUTc2WDdmeHdyRmphcVlES2xxUWM0Q0o2cXhZTmg5QTlBd2l0WWx4U0VPbTZvMGFjejFqOE5NYVBUdWdZQ0U1bTdFT1M4aThDSUtIUDJOdjlCVHA5UTNLbzc4Vmt3bjNkdEp6Y3ZrUWt0UzJPVGRlXzgwOWFxMlZoSjFYcEJwRWZGZw?oc=5",
       "source": "LIFE 生活網",
       "published_at": "2026-12-22T08:01:48+00:00",
-      "discovered_at": "2026-12-25T03:19:10.551851+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "無人載具及機器人"
       ],
@@ -1046,7 +1133,7 @@
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9tTHZOMG85RDBWcFpJdTRiZzA4bExPRlVhZkZaelgzMTRQVkpOQlVEZkdWMnJ1cEVYME1ILXVlLW9sVWZzZEUtbHdxYW1xQlhNdWNQSnNwMA?oc=5",
       "source": "海基會兩岸經貿網",
       "published_at": "2026-12-21T08:00:00+00:00",
-      "discovered_at": "2026-12-25T03:19:10.551851+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "無人載具及機器人"
       ],
@@ -1064,7 +1151,7 @@
       "url": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxQampQRlBFQkJnS1dZNlhlendRV21pX0ZsSzl2dlNOUVdCQmlDRzhXU0NiZ3N0XzVTaEJYS1lQQ1NsYnJub3g3N1RVWDZudUhvWTlOYXlyY3VlaVl6d2duSWV5N0tESUUzZzVWN0RaUzNDdzRXdXRwYWdMd2MteGl1VVp6UlY5NUdodFYyS3dnS1RHZ2ZhUVFRS0J3bUZ3aVZtR1pSWmllMmFxS1JsRURMc1pjTHhkOGE1QmhPTHBDU3ljcmFjZnJXaXZha0lPLXVPaDhqT1ZrMk1zaWNVNjBmbUpLR1Q0TFpKRDR1TzFtYWdjSkpuTkktYWNhTEpuLU9FZEdXaThZWElCM21fUEVhelpMa2YySEhNU2J2UldIYTRDbUUtaDlHbi1FSDV1VGRMNUdrN0JkdkhZeXhWQ3hWTmlkUW1wMk52NVFWekF1dEMxa09mOXFSR1lIdWl5ZjBxNHJqcV82RU5taVgxZWw2ME53N0hJN1c1Y09hTi1rR21VaGlaUFV4ZWdhdUZXaG5XSWFLSkxHMUc1cmhEODQtdTJlcVBwelpJOEFYbF9fU2VfWXFsUlVqSEhTeG1NN0cwczVyNWU5Z3hZbjRWb2tWR3pPNFEyRGJleFRmTTZQR1hRamZCZ1o0enhIOA?oc=5",
       "source": "永豐金證券",
       "published_at": "2026-12-21T07:57:48+00:00",
-      "discovered_at": "2026-12-25T03:19:10.551851+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "無人載具及機器人"
       ],
@@ -1100,7 +1187,7 @@
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5OTS1nVllUbFo1aWYyOFZnYjZxS2RER1N1NUhpR0FseXRoYzZtZ2JhQWZCbkJDZDdObFRveVFqTkZBNVFVTGNMdXRzbWw0TUhHQUZMMm5lN0pDMXZOMk5QTHloTWVWVklUNXY5Z3ZQbmcyQQ?oc=5",
       "source": "TechOrange 科技報橘",
       "published_at": "2026-12-21T02:52:43+00:00",
-      "discovered_at": "2026-12-25T03:19:10.551851+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "無人載具及機器人"
       ],
@@ -1117,8 +1204,8 @@
       "title": "台灣機器人產業鏈過於分散 業界盼強強聯手打入高階供應鏈 - DIGITIMES",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ09aQjBaUDR2MTdiQ0ZGb1V5VU9sWmQ1LTdlNV94aW9zRi1IMWhyd3Vrcm92ZmxSbkRCTHNCOFlybTNRNUFYSGdhZ3JwZnZuR2tCM2ptQ2xJRm5UOTE5S1k3aktuejVmV2pUbDVFQ0pjYmd1aE5PU2dNNU1Qc2tGQVdiVmxDSkpQdVRyeHdn?oc=5",
       "source": "DIGITIMES",
-      "published_at": "2026-12-20T18:09:00+00:00",
-      "discovered_at": "2026-12-25T03:19:10.551851+00:00",
+      "published_at": "2026-12-20T17:13:18+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "無人載具及機器人"
       ],
@@ -1442,7 +1529,7 @@
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE8yNThTMWppdGIyLXhaQlFwMVBPRHlWVmZQN3pIUkIwWFJnZzdIMFpfNHdFRWVJd1dEcDBjSnN6ZEJoZkZu?oc=5",
       "source": "CIO Taiwan",
       "published_at": "2026-12-18T09:22:27+00:00",
-      "discovered_at": "2026-12-24T03:36:19.954742+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "無人載具及機器人"
       ],
@@ -1802,8 +1889,8 @@
       "title": "台灣材料廠搶進國際機器人供應鏈 打入美系客戶出貨緩衝隔熱品 - Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMirANBVV95cUxNTlJmcTZyal9MT0hLd0s3VExfUzBjZVFBWXJ0bEhBTDhBSmc2SUJWelRMbzA0TlF6ZVNEX2VzeXlSZ1l0NDNEV1A2bktWa0dTQlEyMzhsTXdnWEszc1gwVFdxUjc5aGNMQzV0Y3NjRENrbWxpOS1LazR1OGU5MkFuLTJkYWg2ZU5PUjZ6X1VFcnROT1JSdXRncTJES29qcEMyc3I4SjVJY2k0cGNLdW4zc0lQQ3NkTDNRajdHSHh2TV8zdGdrMlZpZXBZMGszSGdtZGxwZ0gxQVV5cWNaMW91OWkxWjAwem5PdHZQNTJoemRlMkdJVkdBVFJ4VDFKX3VjR2V1MEctbnFLb0pReVFETklqUGNNWkZVNEJLU2NYMzhFbW9tb0hQQWZoaUEwZ1NWX1I4VjRVbksyQnBHZXM2bzhlVVBBeW9MaGRIUkl6NXVEQXpSNWNfMUh1R0FnWlZoTzhJbFg3UWtvdy1oMmh2Wkt1SWx4azFRV3Y5OFZHVlo2NkgxbWdqcTV3akV1QndyWklTNWhRd3NmTDFMMXB4cksyT2lZNDFObWdWSA?oc=5",
       "source": "Yahoo股市",
-      "published_at": "2026-12-16T16:32:39+00:00",
-      "discovered_at": "2026-12-24T03:36:19.954742+00:00",
+      "published_at": "2026-12-16T08:00:00+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "無人載具及機器人"
       ],
@@ -1911,7 +1998,7 @@
       "url": "https://news.google.com/rss/articles/CBMi3gRBVV95cUxNZDQtaTV3ODNYTVdMRnVSb05CU0xRTGszSnpPYnpLeWtTSlVnaXNJYzllMTFiNlIwRlpPa1NHVDYydWJGWGxRRTJ2cVVrRlBaRVhFRzl4cTJwVWRnclh2dE1iS0EweVkta0xqMlkyaFU1TzdqNFhjSEZTeHp6ZDhjUGVxNVgxNVZHai1CWkdPWkd4WmEyeXJLclNzOGNuLXFJd2ZtcnF3a1ZMbWFzNVlQSDBLdl9YdzVhdUxiQ1RtbEhaMS1BUGQxNXowcThwMzFWbklsSkxLNnhZcG1iTlNEYWNRd1NwM1k3R1FaZjJabHVQWDltQ29FM3R4UXp5N1lPWlhVZzQ3ZzQ5X3RWa0d0ejctaTNNd1g0R18xRTEtUUY2T1pnblhKblU5dXhlMlhtSTVGUW55RUUtaXZZUlhmMWZ3TGdkdUJCY2Y1X19wVzNVeUYxRVdWV1NQSTNTRkJwSjIwUnMzVHhXNW44Y2V0UHIzWklwTURxSkt6MWNWVnVSWGR2eXZMTWNUZnR0aDNDMmpuWE8zMzFwWFgxQXY4Z2RLQVRSRWt5LUFVeTNGdHpobzRmV0RVVFYyZlBqRzJzblc0cF9rdzlqbG9aVDhlYkxIZ0xnNC0tUW9CbUgwX1hfR05kZkJLWk5veGlnSmFqT0k0SjdkVUtmNjBpUUltUW5SeUE5ektreGhJS3A2ZV8zT21JeDdlTHhfdjcwZ2dzV3A3V0xzX3JTeFRfbzlhOEl6b2x4QjlQUWpKSGJJMjVjcHAyUlB1bDZkcV8yaGdIa0dCRE1xWl9keWUxMUE?oc=5",
       "source": "永豐金證券",
       "published_at": "2026-12-15T08:47:08+00:00",
-      "discovered_at": "2026-12-25T03:19:10.551851+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "無人載具及機器人"
       ],
@@ -1929,7 +2016,7 @@
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5paks4WElsbVc4VWNpMEdQNGZjb210d0hYaFlyaF9JN0hxU3g5OFZuQlpSZzdUWVdqUDhnUnpfdzNKeEloUnVuOUhGRUpRZw?oc=5",
       "source": "天下雜誌",
       "published_at": "2026-12-15T08:00:00+00:00",
-      "discovered_at": "2026-12-25T03:19:10.551851+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "無人載具及機器人"
       ],
@@ -2019,7 +2106,7 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdFRnYjBiOFNWb25haFdJYkNkZFI3RnlYd0N4Qmw2a29WUU1jMEt5eHBMUkN6c2xWM0ZGdWhlZDFFODFyRWZyVnAyajdLcWI2UVJ4c2ZtMFJ4b3JNSGJhN3YxX09NNlFwMjNkS0RVdHg2MFA5WnlIM0RuVEtWQ3R1STFwVHdCbENoWmg0RUxseHJHb1FaVk1XVkp2WVQ3UTRROTdMMk5pQXU0dnN0ekE?oc=5",
       "source": "TechNews 科技新報",
       "published_at": "2026-12-12T08:00:00+00:00",
-      "discovered_at": "2026-12-25T03:19:10.551851+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "無人載具及機器人"
       ],
@@ -2212,12 +2299,48 @@
       "excerpt": ""
     },
     {
-      "id": "31ab5e1765cf521d9a4c",
-      "title": "Trump signs documents imposing 100 percent tariff on anthracite coal - The Hill",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYzRLSnV6c2NRaGhpclJpRC1BdkVkS1l5N2tpMm1FMWtORzlLcHBHdlJNRnYzcE9NZ3hJdXdsUmRmaUlYM0tqSXBiTzVzSG5sYTAwdTVfMkdITm11UjRiN0htRVFXZUEwdWN1ZHZ3UDg0N1RtMmdQVTJsUEhWZkFoTkJScGtob2hEUXR6ajVVWGxGODZT0gGaAUFVX3lxTE9NLXdCOWNEWUFpN3VVdEppTEhfcXRCUlVKVC1PR1hvRWdGMWpqSm1fVTQ2OEVqeVlXMmFZVUwtT3dBTW0wVjZraEdzZEh6Q192UFB1Rk5GZnpXaW1OeEo4LVRaOWgwYkRHUkxHend2WDZtTzY0a1dSV2wtbzBvSkFtT3hSRC16LTN3Z0h6ZW5McDdTYWh6NWE4R0E?oc=5",
-      "source": "The Hill",
-      "published_at": "2026-12-25T00:38:00+00:00",
-      "discovered_at": "2026-12-25T03:19:10.551851+00:00",
+      "id": "ce3e70c237997ea38ee0",
+      "title": "Trump issues 100% tariff on imports of coal used in steelmaking for 'additional National Security' - New York Post",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSGtHUGcwVVZjX3RuNWNHU1N0ZXRmRXF1UzV0cTI1eXBwODItZ1hpWFNGcW5kb09oSlV0ZXNHaVFLODJ3eHR2Sjh6clZzU0RZVDd0QjZDSWZObjBYbFJqdEFfbk1LenFSZFZSVVBhZ1FYMWxNbFh3THNfWjFPUmhXeWxUZm9YRms5MFVwbjZYZzhreW1PU3VacjFrU05KcUVKcmh3YVdGNjU5TzhTUXZ0WEhPdl9MdVNkX3FmeUpXdnhabVVhOWotVk1Nb0xicXN3?oc=5",
+      "source": "New York Post",
+      "published_at": "2026-12-25T22:21:00+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "北美",
+      "language_hint": null,
+      "topic": "政策與貿易措施",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
+      "id": "bf2097a01381af2d9a0f",
+      "title": "Trump could soon double Canada's auto tariff. Why is no one panicking? - Politico",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcGF3Q25lclB1aE1FYy1pcTZDMVJnaGQ0ckpZMFBnNUdzd0xRZ0c4UTFBVGhZanFtU2k0ei1MaEp2VnZWcTR1VURwYlNKQTR6RjZDWWlKWWU2VVM5OVo5bVdfY2RhTlRaUHpGNzRwdHZ4LWRHOE9EOHNKOW5mTk8tVlZnblRad2xjR25XUUstSENxZ2YzbnhfUEc4TTlkdw?oc=5",
+      "source": "Politico",
+      "published_at": "2026-12-25T12:00:00+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "北美",
+      "language_hint": null,
+      "topic": "政策與貿易措施",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
+      "id": "63ee3955c373045032b7",
+      "title": "Why Has Trump Imposed a 100% Tariff on Anthracite Coal? - Open Magazine",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM1pFdm51WWVReEFFVVQ1VU1uYXBibVpjelJ4eGdMemt2YmxzeGxmaXl0Tk5oOUo3NG03My1JR0ptWkJUSlFBaE9SdlpUaThCdXhJaEJvTWlWV2VZdEprVkd5LWpCVmg1OTZ4cnNqd1FZcmhrS19SMmxfNUNKYnFaVzNNMkpUcG5Wcm5zcGVmaFE?oc=5",
+      "source": "Open Magazine",
+      "published_at": "2026-12-25T05:02:18+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "總體情勢"
       ],
@@ -2234,8 +2357,8 @@
       "title": "Computer numerical control machining trends for 2027 - Enlit World",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX3hpYVRjTXBJNWNjTmRwQ3UtWUNxa0JKNGpUQzAzZGEwUEtNUTE2VU93VWtmUnN5SjYtUWdUbHQ4c1ZjcVZLMTMzUUpRLXVFN2R4cWU2alhWcmVIZWUtOHM5RXBsZGViN3Bra3RxbTJqUHlxN3E4bmttNjJKTl9sNTA4NTRacTBOSlVBbA?oc=5",
       "source": "Enlit World",
-      "published_at": "2026-12-24T20:25:15+00:00",
-      "discovered_at": "2026-12-25T03:19:10.551851+00:00",
+      "published_at": "2026-12-25T02:25:15+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "機械與金屬加工"
       ],
@@ -2248,12 +2371,30 @@
       "excerpt": ""
     },
     {
+      "id": "31ab5e1765cf521d9a4c",
+      "title": "Trump signs documents imposing 100 percent tariff on anthracite coal - The Hill",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYzRLSnV6c2NRaGhpclJpRC1BdkVkS1l5N2tpMm1FMWtORzlLcHBHdlJNRnYzcE9NZ3hJdXdsUmRmaUlYM0tqSXBiTzVzSG5sYTAwdTVfMkdITm11UjRiN0htRVFXZUEwdWN1ZHZ3UDg0N1RtMmdQVTJsUEhWZkFoTkJScGtob2hEUXR6ajVVWGxGODZT0gGaAUFVX3lxTE9NLXdCOWNEWUFpN3VVdEppTEhfcXRCUlVKVC1PR1hvRWdGMWpqSm1fVTQ2OEVqeVlXMmFZVUwtT3dBTW0wVjZraEdzZEh6Q192UFB1Rk5GZnpXaW1OeEo4LVRaOWgwYkRHUkxHend2WDZtTzY0a1dSV2wtbzBvSkFtT3hSRC16LTN3Z0h6ZW5McDdTYWh6NWE4R0E?oc=5",
+      "source": "The Hill",
+      "published_at": "2026-12-25T00:38:00+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "北美",
+      "language_hint": null,
+      "topic": "政策與貿易措施",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
       "id": "16d7388cf1acc82824b3",
       "title": "日本の電動工具市場、2032年に33億2,000万米ドルへ コードレス化と建設現場の省人化が成長を後押し - ニコニコニュース",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE93bGxybDM2eElBQXJJeGhBX3Y2RW9PNlBIZzlyMGZEQVFCVE5LTWZ1S3c2ZHBKVnBsYTJZUGVkRndULWwwT0FnZUlwWXQwRklYeHVpTkJmMjdvc1FUQ2xIR1o1aWtpN1RYdm8xZ211LXVaSmhyVm9sU01DRQ?oc=5",
       "source": "ニコニコニュース",
       "published_at": "2026-12-24T02:36:15+00:00",
-      "discovered_at": "2026-12-25T03:19:10.551851+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "手工具"
       ],
@@ -2262,6 +2403,96 @@
       "region": "亞洲",
       "language_hint": "ja",
       "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
+      "id": "8c9aa21e8a6b04c03e54",
+      "title": "EU adopts around 800 harmonized machinery standards ahead of new regulations - Robotics & Automation News",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZVB2aUlMQk5uUnVFNERmWkxhMHBUcWFzcllPNXFJajktTGdBVHdZTllSaWJqSEszNHB1SVRqbDFnWkhzbjNYaVBLaTRPeWhpU3NKdktkdWpNQm1WdWJXNXV0UncybkdCczFvNEszZ1pTMkNnUk1VU29lM2lxRDd0WU9ET0d2a3RIVGd3cVBKNE9yejZTOW1JT1pXWERPYndZQkszV0t5S3ZxSUlkTFBPdkNBeFduRWRValJNcHdEWGFZMUhVcDFCMG5DZlRNUQ?oc=5",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-23T15:51:04+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": null,
+      "topic": "技術發展與產業轉型",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
+      "id": "eb6f78e5a420f251fc23",
+      "title": "Intertek CEA expects 25% tariff or a minimum import price on U.S. battery imports - pv magazine USA",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQTlzamNqdzZucjAwNURlWkRnZ3lPTXB0QjUwQWRmUkE2bjI2c1gwVTFwZjVqNTdhWk5KUGs2NmVUbjE3NWxFbW5iWkdBemNPVHpVNFFkMGM1QzE5dmVzTXdIU0pXUktKVlRLdVBndmhjb04wQ3VsRXdZNTl4eFdMV2dSM2Q3OUl3WGVJV2E2UmdPa2cxZ1RKbFhlWGthUEFUVTZqTXFCeUNIMlVhVlNN?oc=5",
+      "source": "pv magazine USA",
+      "published_at": "2026-12-23T13:22:54+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "北美",
+      "language_hint": null,
+      "topic": "政策與貿易措施",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
+      "id": "301014c61e5f5ffead28",
+      "title": "Quantum Systems reaches $11 billion valuation in Series D extension - Robotics & Automation News",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOUlQOXlULVpSbVc0VkxXUks1a2NwdUVlS3Y0T2xacTdUeUpzenlFV2tDTFBlNHVISmJXeFF4SDU2Y3JNeWNBbFdSZWdPZ2xGTnFEbVFkbTc4YXFselNnOEwtSWJwdVdUM056bS1VTlRxU1JDQ3N1MWdackFINWtFeXhOaDJ0U1ZNbWRVZ0ZCbXI4WkNRdzdndWs2R1VhSHpKU0RtYWdKZEdETEVoVWNrRlZfQ2xHLWZqYWViV0tjamw?oc=5",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-23T01:54:34+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": null,
+      "topic": "技術發展與產業轉型",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
+      "id": "b14e7b32b20b058e7c98",
+      "title": "Laser marking could help manufacturers meet new EU battery passport requirements - Robotics & Automation News",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMC1GYmU0dlZxcm5FcTR4TzZjVnJvSkJneG93S1BFdFlhMFlpOV9icEd6bVhnVXQ2OEdHM1BOYUxlakVuVnFJcU83c1JHNVdvR1Yxem1EUW1FWWwycGxKbTlFUldjT1QxQnhfdXVNV183NzEwMkRlQW1VekYyb29QeVhJM1dtZk9pQ3dMbWJwODB5azAwdkJudjlOOVpKQ2FQd0JpSXlMMVBmM0duZkxMWVlwRGcxX21mNlRRRGhvNDZodC1nb1g1QTZGMGdqZ0Q2RDFv?oc=5",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-23T01:53:14+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": null,
+      "topic": "技術發展與產業轉型",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
+      "id": "ac59e1b468584c9de396",
+      "title": "The Vitamin Shoppe selects Robust.AI robots for warehouse automation - Robotics & Automation News",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOM09zdXBQUmotczNXTFllbnlkemhBNVNLUFdsWTZBeEo4WnFnV25YZHE3bFk0QkkyRVU5VjBFUlNPWDgwaFMwNElMZkJTdXVhMzhpc0RUcXVMS21TTkxsS0g0amRIWEVBc1hJN1JVYktSWFFhNk5RX1ZzWE5ZeVdjT002SXczb0lHQ0taYm9VZzFrQjNBOFdXZl9yTEE5SXRvaEJLR0dwN2xGeHZEdU56WG9Ham9RbVdFSHRvU2hjcTBWaFE?oc=5",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-23T00:04:59+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": null,
+      "topic": "國際情勢與能源",
       "access_status": "not_verified",
       "excerpt": ""
     },
@@ -2428,6 +2659,114 @@
       "excerpt": ""
     },
     {
+      "id": "3de41ad037fb125bee85",
+      "title": "European construction trials assess the impact of robots, exoskeletons and digital twins on worker safety - Robotics & Automation News",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPWUE4eDJ0MUEtSGhtZnZYUFhZZ0VBc1Y3UjFzX1ExeW5wUHJ0SUFmamZqWXM4ZVVkbFhFQXFtbFNEektocWhCWGVMb1dWcEFzX2xxb2ZrbnppVWhERHQ0NjM3b1JQY1VwdEY0OWtoTjFScEJKeVJOMjQzdS0zRXhmQkFKUjNiYXRqZml5ajdRR1JwYVdIQ21FMEZhS1VpWC00SFlBZF80bmVDVHNCcHhNN3RmTTRJLTlMb204THgza3FpOTEzTzBsT0pTRHIxOGZKN0NQRVIxODdYY1ctNG9MUmVjb2Z0M3JQdkdGdkZMZVNmQmM?oc=5",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-20T20:19:57+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": null,
+      "topic": "技術發展與產業轉型",
+      "access_status": "not_verified",
+      "excerpt": "European construction trials assess the impact of robots, exoskeletons and digital twins on worker safety Robotics & Automation News"
+    },
+    {
+      "id": "040ab0c888ac419f39f6",
+      "title": "HERE Technologies helps BMW expand hands-free driving capabilities - Robotics & Automation News",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR3NoUVFmVGdYTGo0RmYwSHZ2QzRtTVJuRUh6cHBQdDJpcVNaYlJWTXpsSFl4TDlFRjVXNGhuWk5qME42LVpKWjVub0Z0RzBIYVJQRE1wdlRFQjRGd3dVOUdhc1Z2MFNmdWRsSERETnRYMlpuVmdrRW5iZkJSNmlUZ3F5S1ZnZUZhemF6X1NCalRRRnI0Q21xRW9SUzF0OE1LRFBaWkhCaEF6MWVfMi02VzlWWHFxU0U4Y3RNay1IS2k?oc=5",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-20T18:01:22+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": null,
+      "topic": "技術發展與產業轉型",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
+      "id": "5ec0c089215a713674eb",
+      "title": "Fanuc introduces high-accuracy robots for machining large metal components - Robotics & Automation News",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeDdyazk0aTVQT2pnMTBycGVOMzFzSElSbVNNSjNjV3F6MDZwRWdXOXkySnhlVzJ3VDlVV29oOGk3YVR0ZlhvMDUtRUZqNTg1NERGdVUtSHFnUVBfZy1FdExrU1NSZWptSTRXcmNxa0RTSmkwN1J3SVN4WERKQUY3M1pHYnczWGtFbzdoS2hISUNaRjdkMHJCUi05QlJCRjhMNkNSbnhCMkFwTkRUN05nekN3aDFJa3JrWDc3NnNoSDRLYzVFanpPWlRucw?oc=5",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-20T15:15:12+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": null,
+      "topic": "技術發展與產業轉型",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
+      "id": "e0514a1293337c08e8b1",
+      "title": "Rethinking the economics of last-mile delivery in 2027 - Robotics & Automation News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMzg1enVMRmQzNlhER01Mb29lei1PTkt1R3plTWNaZW5pTzY0ZjJ6b045WmRYblJheFU1ZkNHTDdwZnk0M3JWMVRQcHJ2V3NFUVZTYWQ5MTVVY0pKN09GdjUyMENLYkd5dDNRa0lKSno1ZTVXQnM1UmVjLWJKeWhNeTNCMnoyT3MtSFFzcmlPLXBhMDNXMDF3WV9qWEpIOFFXZV9rZlJBeWh1ZlJKb1AzWA?oc=5",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-19T23:27:52+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": null,
+      "topic": "技術發展與產業轉型",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
+      "id": "e58897fcb673f0353d77",
+      "title": "Tasq CEO identifies five trends in robot training and physical AI for 2027 - Robotics & Automation News",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPa2s2XzBiN2NMZEo0OFNydG15ZWJ0dzZ6OWFKYXRneUx0Y3d1dWJxR19nbjRpQm9ZMlEzWTBBTmk4YjhVRHh4WWh1ME4xMnRsdlBHbWFQS0xMbmd4emdyQXo4M1JMb19rM0dZVlJMdHdHeDdRRHU1N01zdWZra3lQbXRmNTRaT3FXd01mM0htWDRISV82V0hSX1VwSTZ2cFVRZ2R0cXBVVDVvdElCV3RIRGtqcm14RUZkRjE0SWtEZnVjVTI1TEN3MnpoMA?oc=5",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-19T22:52:31+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": null,
+      "topic": "技術發展與產業轉型",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
+      "id": "fc6a45699c34c9f4a6cd",
+      "title": "Coolshop to introduce pallet automation system with Geekplus and STL - Robotics & Automation News",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLXRaWkJaY2kxbmZYbHlfdGx4bmNoekE2VEJMYkN4OWF5dUEyWXd4UkZob3J5cENvVFVIZkg3UVE4MGpvVUc2NVo0R1p5Zlo0V24wTkstaE85Z3RudlJfTC0xS3FvdzN5UmtPdThHUmJqTnhfSTF1NW5DYXVMRm8tWHFRZkJ1aEF2RzVPQ2NyRmszZE1mU0xVYW1EYXp6c3lRaWpHNDVWaV8wR2xiSHZUVUplbHIteVhLcnZ2akhUVDd0STQ?oc=5",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-19T17:36:29+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": null,
+      "topic": "技術發展與產業轉型",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
       "id": "f9e314dcf0761081209a",
       "title": "Only 30% exports to face 17% additional US tariff: Comm secretary Rajesh Agrawal - The Times of India",
       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOdzlzclF0UFNQU0gzbjROamJuNlAxaDktZmUtUFduN0xNRURaMktscWd6VWVoV1ZEMGpQY0JOWHlONDdnSV9SMFZGMW9oTHJqX0lrTGRYdTZ2Q3BnZkd0S0FPYnR4LU4wcmhWdXI4MEwxa0FlTHdlYmNhVHRXUFQ0T0NqaXRPcjdvXzh5S0ZHVDVxV3BtWjY0MVJacGEwVVYtME4xcTdBdk4zQUlUZkl6ckY4d3lmeVFlYlJjYllHZXZMaWhtVVp1SmNzcXlnVmhJdm5wdXpTVllBaDI5b2hCRlcwMk1EQldWNUhnaVNNSDd3MlNUamfSAfsBQVVfeXFMT1g2WmJQMUhhWGIwVXByQVhoTzdBMjhHQzBRTEV4eGEyZGFEZ2p3TUM4dUgyWXRwalVDeWdUX3lDdUUwMmxjSWg2NkZPeEc1TGhpZW1HTlpmb1M5WDQwTXRKMjFxME95MzN4TlV3aV80TWVaa2FMN1VWVzctemJOb045MGxFTHdwNjlTRzUwVXdnVkJZb1ZwUHRRSFpKazJQSXNwd1Z4LWllS01kcVBrd1pXQ0Nob1JxanFadDdQeTh4b2ZKa0hJQlVVWUpBMkZFUDFLZ3VJUGx0R1FqYU9OVnZFNHdjOWxzTmtES3ZiRGQ1Z0pOdVYxVlF0SWc?oc=5",
@@ -2518,6 +2857,24 @@
       "excerpt": ""
     },
     {
+      "id": "308faf473ab01bfbba9d",
+      "title": "The Iconic to invest A$9 million in Sydney warehouse automation - Robotics & Automation News",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZ0xfTkVBU0hYUWQwTFRIS0R2RnI5d0RuSkI2aFhlcnBYcWswNkNtNFhXSlJXaXVwaUZMTGRCZzZJM0ZWZkVwY1FieHpGNWFNWmJsdEhNdFRvR0JONkdwQnJYUHZUYm53VkhDS29Oamt6WFZfOTJpQmNEdzYtYU9DSk9acHlBbmNjU3J4Tkx0R1ZHWTVnTHlIOHpaODlHeWFjOU1GNkhtQzJpdm81S1lJc09nMHY1MFRscmdR?oc=5",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-15T18:16:54+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": null,
+      "topic": "國際情勢與能源",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
       "id": "c4fb8e7514f2ef4bafb2",
       "title": "What Trump’s post-tariff playbook should look like with China - CNN",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VTWRoM2FhTVIxUjF1N2VteWVoV2szbHhkY01WRzV6WG95NGFmM0VaejQxRDV0b1YyMWpIUmtqYXdURUVncTQ5SV8xaVliOENYbDRJUzNhQXJDT0dpT01lMXpUclVjeHJvOEVGYzFldWY4VG1V?oc=5",
@@ -2577,7 +2934,7 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOXzQzOVMwTnRSdzZvQ3lTZjU2bVhWclU3MWJYREQwSS1SZ0JLejJ0REd4dktjc29WWWh5NmU1a3VPeU1BR0pfV0R2cTl4YzNVNHV6YktkYmdTbzRCUGxxbFNyWEtRc0trUFVSb3NJQnJOczVXNHI1XzBFblJwWDF6WTh1UXVmdnVWVkdGQVZ0Mm5mdzRjd3B3aG9MN2tIRzU5T3VQbzJR?oc=5",
       "source": "ETMM",
       "published_at": "2026-12-14T12:18:00+00:00",
-      "discovered_at": "2026-12-25T03:19:10.551851+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "機械與金屬加工"
       ],
@@ -2595,7 +2952,7 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUExOMHhhWkROMGNQN1pERTcycjhxUWZIVnAzZzBuR1NwMXlNZUlpWUJQZTlkNHJCejZpbGpDTVBjYV9tc0hVLXZaeUtlaFV3U0tNSGFOY3d3REUzWTV5Rjk3dW8tajNvN25jOHN3YXVZbFlKWW9Sakotd1dyOERncG1zSnBJSzh0TktXNmlvWngxYktQVHRCZ0hmTkxyZHdZbWRVWFUyT091ZEZ0b1owRFJ3?oc=5",
       "source": "ETMM",
       "published_at": "2026-12-13T11:12:00+00:00",
-      "discovered_at": "2026-12-25T03:19:10.551851+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "機械與金屬加工"
       ],
@@ -2950,48 +3307,6 @@
       "excerpt": ""
     },
     {
-      "id": "45d8d3f4e36eac55ef38",
-      "title": "Universal Robots and Inbolt make AI-powered 3D vision guidance easier to deploy and scale with native Gen 7 robot integration - Process and Control Today",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOY0dwOVJqR0JabnNFY3NFWF9pNmtkQk5ueWpWdTJXQVBoMFlCYlJsVzRsZHlnQW80emxKTWdpR2FTcDJta0owSmdPNWNHcmlBelFPbUs3bldFc0xlaWw2MnlSODc0RVhhNHY5YWdLRGdXazI3S195VzlHdlRvNXJ1QjBNNl94dHNCVE9TTExOTFRmMzF0NXExVkhwcWpZTG9PUlRkc1dNbHhPR2FVRDFyaFVmQ1lwU0F4MTJtdndTWDFoM2pYdXpqWXhkRmh1WmpXTE5wNmVCVzFRTk0wZmJSWDB0T0FzSnl0?oc=5",
-      "source": "Process and Control Today",
-      "published_at": "2026-11-25T05:03:33+00:00",
-      "discovered_at": "2026-11-27T00:26:40.433449+00:00",
-      "industries": [
-        "無人載具及機器人"
-      ],
-      "tags": [],
-      "priority": "international",
-      "region": "歐洲",
-      "language_hint": null,
-      "topic": "產業動態",
-      "access_status": "unresolved",
-      "excerpt": "Universal Robots and Inbolt make AI-powered 3D vision guidance easier to deploy and scale with native Gen 7 robot integration Process and Control Today",
-      "read_checked_at": "2026-12-01T00:57:27.492000+00:00",
-      "read_reason": "Encoded Google News URL could not be decoded; verified publisher search found no matching readable article",
-      "title_zh": "Universal Robots and Inbolt使AI動力的3D視覺指導更容易與原生的Gen 7機器人整合一起部署和規模化 - 程序與控制今日",
-      "translation_method": "argos_offline_machine_translation",
-      "excerpt_translation_zh": "Universal Robots and Inbolt 使得AI動力的3D視覺指導更容易與原生的Gen 7機器人整合過程和控制一起部署和規模化",
-      "excerpt_translation_status": "machine_translation_of_source_excerpt"
-    },
-    {
-      "id": "be4ca9e09eb51e5619b5",
-      "title": "臺中雙展聯手登場 展商大秀實力 國內外買主齊聚搶商機 | 智慧製造 | 商情 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TcXNjdXhPYlh4ZHh4Wk9PNW1rXzUyZ0xpazVRR3Q1SF84UmwzdnN3M0o4a3pIWGU0TUFHYVZCb0UtRDZ4a2dZSmRNUWNJUDBTSFM2eTU1LU1ZUQ?oc=5",
-      "source": "經濟日報",
-      "published_at": "2026-11-25T08:00:00+00:00",
-      "discovered_at": "2026-12-09T00:27:14.593095+00:00",
-      "industries": [
-        "無人載具及機器人"
-      ],
-      "tags": [],
-      "priority": "taiwan",
-      "region": "台灣",
-      "language_hint": null,
-      "topic": "技術發展與產業轉型",
-      "access_status": "not_verified",
-      "excerpt": ""
-    },
-    {
       "id": "6a7a5d7ee014c5624fc7",
       "title": "智通最高2,800萬美元投資大馬AIDC，獲威剛簽約承租-財經焦點情報站 - CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUEpDbWpfeTZPOWtKY0szaGpKN2VVUFlRdmVRN3VkQmJ0RGkwSW5UT1ZuR0Z0dmF4WXVQLWRXVzhwQnBNSDV6VVVfdFpmUGVGX0s5S1RMWjJOWXNqY2o4Q3MyVU9rMExUbHZwLVl3YzlwN2NnRXJlUzMwd011b202QTN3?oc=5",
@@ -3015,7 +3330,7 @@
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtWXl3VkdKR1dDVXJZb1V0NGV1c0JEYlEtQmh6S0dSbmJuM2pmMkM1ZlRkMWJJcVpvRlYycUJNdnNMQ2RXd3h2Sl9EbW53b0cydUJvMmhhSENQb2V0M001dzM4eVlDT2M4YXBr0gFwQVVfeXFMUFUzTVVoU293QXBXQkR0NWZzQ0Y3MnB0ZHlCSF91TU1wdGQ5bDhPckNIY2Z2UzRBdzBuMUc1S3d6czVRM2ozWmdPSUU4cE4xNWYtc1d2aXR0M2dBdmhfLVFmbXBhS1NyODRleXhWRUE4Tw?oc=5",
       "source": "好房網News",
       "published_at": "2026-12-23T09:43:00+00:00",
-      "discovered_at": "2026-12-25T03:19:10.551851+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "無人載具及機器人"
       ],
@@ -3136,6 +3451,42 @@
       "excerpt": ""
     },
     {
+      "id": "28eeaf98601f47a94218",
+      "title": "出荷額41.74兆円。自動車部品産業は完成車市場より大きい？ 数字で見る日本のクルマ産業の本当の主役 - モーターファン",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Ea2NGVnlwd2RSMXZLMDZ2ZDc5ai1GZ1ZOcGtQZUtlZ3lwQkFybEl4eERlMTl3XzVlZG1oWExScElFZmE1bFdOMTdiT29Sdw?oc=5",
+      "source": "モーターファン",
+      "published_at": "2026-12-25T09:38:00+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
+      "industries": [
+        "汽配"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "亞洲",
+      "language_hint": "ja",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
+      "id": "91de54a8389e41d6b0a2",
+      "title": "コーナン商事、神奈川県横須賀市に「コーナン横須賀店」12月23日オープン - ｄメニューニュース",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcEJqR1JXZVlVbUtTRGI1c0ppbHhKRzB5WEVXX1BNZFVBYVRTbW9BcGNnYm1GQlNfNWtqVmJ4WXRZOWpNSFVqMGp0X3BwUGxRUktRX1VHT096ejUxaGNFN0R5aWZwTGVyY3dBeXZnZGtqS2JuTFA3SllHc2lRS0ZyeNIBhgFBVV95cUxQbndqY3JST0xIVjgwZ1NSekNaaTJCSTRjRlc2RDVGMy1KV3l3NW1PaHRrcDE0UGg2TVNWZUQ4RGs4dzNRUHk5WWdPemlFbXBqb3VaNFgyZlZrRGdfWm54b3FVSUE5TkRRTHJrQUQxdU5NQzIwUjZXWi1zX05UZHhxa1ZIRk4zQQ?oc=5",
+      "source": "ｄメニューニュース",
+      "published_at": "2026-12-25T04:12:30+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
+      "industries": [
+        "手工具"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "亞洲",
+      "language_hint": "ja",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
       "id": "05e674bb1857092af00c",
       "title": "U.S. and China agree to extend their trade truce for 6 months - NPR",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9sNU9QYTdpSU9GUzNlejZjdnBUTk5ETlRYakVWZHZRZjJWZXdyZ0w2ak1GeC05ai1vMF9MMVJSQTJ3NW9TUVlkU1JCbG5VMTRGLWVTaXZWWXBDNFBfLUplZy1ZZ0h1aWt4a0ZyWG1lWlpqdnE5UE1vcDh0NG9XQQ?oc=5",
@@ -3149,6 +3500,24 @@
       "priority": "international",
       "region": "北美",
       "language_hint": null,
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": ""
+    },
+    {
+      "id": "8522896068bc2e3d715d",
+      "title": "車部品の輸入5年で7割増 中国製流入、トヨタ･日産提携交渉の背景に - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yNElZa05JdDdsRGdPS0dwbzZLdG1pbWRPZ1hiNGp6Z2VqQjg3SjBKQmdSME02eTgzbGZOVFBzdGFKZEZha3VJX3lnRGUyM0tPaDNkNGR0aGxLTU0zYkVTSG56a19iVHNsNjdmTg?oc=5",
+      "source": "日本経済新聞",
+      "published_at": "2026-12-24T02:00:00+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
+      "industries": [
+        "汽配"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "亞洲",
+      "language_hint": "ja",
       "topic": "產業動態",
       "access_status": "not_verified",
       "excerpt": ""
@@ -3177,7 +3546,7 @@
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNnc0QmxlWjVFTlR2U21RNVlQRzlsYkJYY1RkNDZsb3V3RVh3YzBJLWFvY19rMmUxdHdGUTRkVFVKVkFHNjRFMGtIdm1Tc2hMQlNzR1p1Z3RkMDBCdkZxM3RxU2FNMjdLVjRxNnVpbnJtZkxfLUwxd2d2LXNKOE55OEM3ZW1PMGNR0gGOAUFVX3lxTFB1OVp0blFNdjIzdU1ZbXNVaFRCOVYzY2lqVWlUemc5M2R3TXJSQlVXeG9lOW5BWTl2Vng2WnJnQ01YSjJPbE5VUFZ1YzhXWnpTMWR6dE1aaUdYSEtmTFJ0bHdRdGhnbGl3YVh6aklvQnRjR2dLRTNwOWJvRW5yUy1PQktDTVo4eUg5NFZacHc?oc=5",
       "source": "The Hill",
       "published_at": "2026-12-23T16:53:00+00:00",
-      "discovered_at": "2026-12-25T03:19:10.551851+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "總體情勢"
       ],
@@ -3213,7 +3582,7 @@
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VWTN6Smx2ckZ0Rnk1WWo2RU16LVRDdEdTSVVpYTVGSXFwMmtJX2lwME9jTno1Zkd2NkpJYWxiOEZ5T3J0VHg3N0RpODFJdnhnVllyd3JObVQ?oc=5",
       "source": "日刊工業新聞",
       "published_at": "2026-12-23T08:00:00+00:00",
-      "discovered_at": "2026-12-25T03:19:10.551851+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "機械與金屬加工"
       ],
@@ -3231,7 +3600,7 @@
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xdWlrdjJHTjQ3aW54bUxzMEdIRUpkQnFOVXNpUi1mMFZrekFvdTdqZXROZ05ZbXA4UWh2OUI5R2MxdFJDaGJtX3haaThoQXlnMUMyWmlmbExHdw?oc=5",
       "source": "Moomoo",
       "published_at": "2026-12-23T07:00:27+00:00",
-      "discovered_at": "2026-12-25T03:19:10.551851+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "汽配"
       ],
@@ -3249,7 +3618,7 @@
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWUNBV2VXLWpGVkZXYktZbWJqTE9SVWwyQnlCeG8yX2hlX2pqOTU2V2VRVmVOTmM5TUZSa19NcGZ5YnQ1RWJ3U21qeTluOG94dS1KNmlxMGNEdHNpam42NjNwZVFUNTM1OVdpUy1KckYtQWZNODlNdjJaY3pNRTNtVi1JdXB4VldCdmtDdTdjUVBhWl9qNTlKMmZqeWIzaFlxRHRJ?oc=5",
       "source": "BBJ - Budapest Business Journal",
       "published_at": "2026-12-23T07:00:00+00:00",
-      "discovered_at": "2026-12-25T03:19:10.551851+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "手工具"
       ],
@@ -3375,7 +3744,7 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzdV9xX2JETFh3aU9Pd2IyVWhNd1NKSTZOekwzc0VWREFCeEFSaE9NcXRnSXhkb1FwLURWN0NjRjBEWTNqUHhJZWZsc0ZaUVk?oc=5",
       "source": "Newscast.jp",
       "published_at": "2026-12-22T06:30:00+00:00",
-      "discovered_at": "2026-12-25T03:19:10.551851+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "自行車"
       ],
@@ -3393,7 +3762,7 @@
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zWHpkNUNEWkR0dmNNRGc0RHZTR1Q4SUJGdm5MT080QXkyTXEzR0tlVlJkWHJhR0RRc2p5VVlYc1RWRmJjR3YxVVVUXzhCQkxnOENfbnk2V1liMnRJaExMR0daQW5RTVlHb1E?oc=5",
       "source": "オルタナティブ・ブログ",
       "published_at": "2026-12-21T21:08:29+00:00",
-      "discovered_at": "2026-12-25T03:19:10.551851+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "總體情勢"
       ],
@@ -3609,7 +3978,7 @@
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9qU2paSldncEFjM0VBLXVBZFJqbVlDMExYRl9ObUloTTZDYWRMa0pNWEJXLTRsVy1JZERvNFZYMkFldlJKeTk4?oc=5",
       "source": "Newscast.jp",
       "published_at": "2026-12-19T00:30:00+00:00",
-      "discovered_at": "2026-12-25T03:19:10.551851+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "汽配"
       ],
@@ -3789,7 +4158,7 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTDM5S2dDX3pZejNCV2tVdm45UUVtek5Kc0tuU05tYmxtSUdGNFRsaU52X29vM0ZxOVl5ZnUtVEpOQXMwMjJ5anNyaDZnS21tUkdObFZ2bVM3X2R6NU1rTmNRWDB5N2FlWVJhX3JXOVd3aVlHSUlsM0JpNmtYWUFYTVpGR09PSWFMQ3Fxag?oc=5",
       "source": "SlashGear",
       "published_at": "2026-12-16T08:00:00+00:00",
-      "discovered_at": "2026-12-25T03:19:10.551851+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "手工具"
       ],
@@ -4041,7 +4410,7 @@
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZkpZazZIaHJqRjhzYlc5djhmSFkyVVBZNmkyYVhvUW5LZXNXQ19XU3lRajNqUFV6czdoaWJmWHlPaHRHVWFfa3hrczd3Nlk2RXFtb2dzQnFicEM1OGdoMVB3OEpsSzl3X0hRRW5Rd2E2ckxfczl4WmkyYVNldGZDMFlZTEh6cmpsRHI2VnZrNllZR2NFVmJFWUJRNGQ0NmtkMXhJakhMTWppOE1VUlptT1l4blFlbnJqNG1sRWFB?oc=5",
       "source": "GlobalChinaEV",
       "published_at": "2026-12-12T08:00:00+00:00",
-      "discovered_at": "2026-12-25T03:19:10.551851+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
         "汽配"
       ],
@@ -4134,385 +4503,6 @@
       "discovered_at": "2026-12-12T00:26:41.349644+00:00",
       "industries": [
         "汽配"
-      ],
-      "tags": [],
-      "priority": "international",
-      "region": "亞洲",
-      "language_hint": "ja",
-      "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": ""
-    },
-    {
-      "id": "628da356923c5745967c",
-      "title": "Trump Moves To Ban Canada From US Contracts As Trade Deal Drags On - Newsweek",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc2FHYmx4SmxlcnF6Zk5POHpXVjlLMVcxSzd4cXF0UGlqRzdWYURVaWJCeFJOWXF5emlVQi0wZEpMRFhxT0ttd0dueTlVY3VtbkZRSTBGWldNRTdUVmNyNmg1bVdYbTN6cm1FMW1hbmZ0Ymh4NDcyMmxadXM0VlRQd2o1bE9ncmNK?oc=5",
-      "source": "Newsweek",
-      "published_at": "2026-12-10T14:01:00+00:00",
-      "discovered_at": "2026-12-11T00:34:53.824754+00:00",
-      "industries": [
-        "總體情勢"
-      ],
-      "tags": [],
-      "priority": "international",
-      "region": "北美",
-      "language_hint": null,
-      "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": ""
-    },
-    {
-      "id": "1010a8bbbfe806e21d0c",
-      "title": "How Tariffs and Global Trade Shifts Move the Gold Price - Global Trade Magazine",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRXpOd0plNEo2X0VvM1NmeHZodU9SZ0RJYlVOR0o2bVdWb3B6Mnd6TENkSUJMZFRpWV8zcVVmSlZFYW1tdVZUa2dKVUItejN2cXJ0YUpYSGFyakNBYzIxM1gxUmNQQjhXekc4bktNaE9Sc0w1VXUxbHI3THBhZDVYNzl3aVVxWkNTMnNKRXVlUEk?oc=5",
-      "source": "Global Trade Magazine",
-      "published_at": "2026-12-10T10:02:49+00:00",
-      "discovered_at": "2026-12-13T00:32:46.885187+00:00",
-      "industries": [
-        "總體情勢"
-      ],
-      "tags": [],
-      "priority": "international",
-      "region": "北美",
-      "language_hint": null,
-      "topic": "政策與貿易措施",
-      "access_status": "not_verified",
-      "excerpt": ""
-    },
-    {
-      "id": "58c143298a036f0d283f",
-      "title": "工作機械2兆円突破 1-11月受注 前倒しで暦年目標達成 - 日刊工業新聞",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAwRjFYWGdnY0loNFAwMEVZX0IweFJETVlqWWpfTXZzWTI5YXpfM21nbHpNa1J5aFVCZkkwbHYyRlpGT2VKWWlaSG81MVpWTVVXcGVzZWJSYTM?oc=5",
-      "source": "日刊工業新聞",
-      "published_at": "2026-12-10T08:00:00+00:00",
-      "discovered_at": "2026-12-24T03:36:19.954742+00:00",
-      "industries": [
-        "機械與金屬加工"
-      ],
-      "tags": [],
-      "priority": "international",
-      "region": "亞洲",
-      "language_hint": "ja",
-      "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": ""
-    },
-    {
-      "id": "49f7cd820c7432f4cae1",
-      "title": "工作機械4社、11月受注32％増 米中好調維持・国内も伸び - 日刊工業新聞",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FMmxUdlNOUktPM1dnQzd3QVNVaWZ6QWhKWi1TcUd6ZEs5ZUF2a0lJV3NGb2c5Q3haSFprdFlpNGRZMGs3MVRKZUR3MGR1NDd6eDlrYmZ3UWg?oc=5",
-      "source": "日刊工業新聞",
-      "published_at": "2026-12-10T08:00:00+00:00",
-      "discovered_at": "2026-12-22T04:04:35.970499+00:00",
-      "industries": [
-        "機械與金屬加工"
-      ],
-      "tags": [],
-      "priority": "international",
-      "region": "亞洲",
-      "language_hint": "ja",
-      "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": ""
-    },
-    {
-      "id": "889376397b01d88bec5f",
-      "title": "Bubble or Laser? We Put Levels to Work on Real Projects to Find Out - BobVila.com",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1MTG5rRVdfV1R4MzdjREYzWmJ4VHFHTk1uc2JuUDJQM3lOYnN1TW5iRzg0bnJvZXVIaFFwZHY5VjhZVXZPT05nbW14UTVMRVlfZG5samRlTQ?oc=5",
-      "source": "BobVila.com",
-      "published_at": "2026-12-10T00:48:38+00:00",
-      "discovered_at": "2026-12-16T00:35:01.048642+00:00",
-      "industries": [
-        "手工具"
-      ],
-      "tags": [],
-      "priority": "international",
-      "region": "北美",
-      "language_hint": null,
-      "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": ""
-    },
-    {
-      "id": "b32ba335f328cf68ec2d",
-      "title": "自転車・オートバイ用チェーンの世界市場（2026年～2032年）、市場規模（自転車用チェーン、オートバイ用チェーン）・分析レポートを発表 - Newscast.jp",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5tNEczanFydU5jZHpRdUpSN2puUEZ4WkhER0F6clFKalRKMWllQTJRcmViR1hQWUZsRWtUUWZCTDBPTWtRMjhRcXBGV05FSE0?oc=5",
-      "source": "Newscast.jp",
-      "published_at": "2026-12-10T00:00:00+00:00",
-      "discovered_at": "2026-12-12T00:26:41.349644+00:00",
-      "industries": [
-        "自行車"
-      ],
-      "tags": [],
-      "priority": "international",
-      "region": "亞洲",
-      "language_hint": "ja",
-      "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": ""
-    },
-    {
-      "id": "5a3ab9ed5b5e27b7943e",
-      "title": "Tariffs Squeeze Factories Even as Confidence Grows - PlasticsToday",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcTdKcUZjUGlNVUt6dXV6azF6SnJjRmRIR0c4T1hHSTZzN2ZCSE14czFYSmFTdXQ3VTFvZkVuTEU4enpZS2hJX1c3SzN4NS12YlpJMldiRVA1SEZLX0RhXzBsTUQ4SkdLQWxaczlXanRXQldyd01fVW9LbVJXeUpsYUc2Z1E4cjdpZHBJeFlzT1ZfbXhoX2VLemtiSzZQT29F?oc=5",
-      "source": "PlasticsToday",
-      "published_at": "2026-12-09T15:57:46+00:00",
-      "discovered_at": "2026-12-11T00:34:53.824754+00:00",
-      "industries": [
-        "總體情勢"
-      ],
-      "tags": [],
-      "priority": "international",
-      "region": "北美",
-      "language_hint": null,
-      "topic": "政策與貿易措施",
-      "access_status": "not_verified",
-      "excerpt": ""
-    },
-    {
-      "id": "1ac8183772292abe92be",
-      "title": "1-11月の工作機械受注、2兆円 1カ月前倒しで達成 - 日刊工業新聞",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92d2l3eGg3WkpWQ1JTNENocTdrSW5oSHRYY2doRFhFNEx0aUFBNmxBMGVvZE8xRU4wVEtlSHk2cDNqbkhrbFJyUWRnYW15S0N2S0J4ajZzNmM?oc=5",
-      "source": "日刊工業新聞",
-      "published_at": "2026-12-09T11:20:00+00:00",
-      "discovered_at": "2026-12-23T03:31:12.709291+00:00",
-      "industries": [
-        "機械與金屬加工"
-      ],
-      "tags": [],
-      "priority": "international",
-      "region": "亞洲",
-      "language_hint": "ja",
-      "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": ""
-    },
-    {
-      "id": "61e36f56e7bd6acfa2dc",
-      "title": "Trump Must Postpone The January 2027 Tariffs - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQc1VUTEVjT1VJQWtrcVFUN0dxWjFxWmdIN0x0cDh4dVdhQUtGZGtyOXdwenlTV2lsRGZMZVJxbTJqSlBncmNLRU1fZFVDNFNhNGtuSGNMWnBEMU5nMVVoa1U5Um9aMExVUDNpM3FLZDlnQ0QyVGJ0UFBnVHkxWHE3bUhKOVZFMk1iSVFTeTc1ZVM2a1BxSUxxZ2tiX1hTWkE?oc=5",
-      "source": "Forbes",
-      "published_at": "2026-12-09T11:00:00+00:00",
-      "discovered_at": "2026-12-12T00:26:41.349644+00:00",
-      "industries": [
-        "總體情勢"
-      ],
-      "tags": [],
-      "priority": "international",
-      "region": "北美",
-      "language_hint": null,
-      "topic": "政策與貿易措施",
-      "access_status": "not_verified",
-      "excerpt": ""
-    },
-    {
-      "id": "4b44c2903d241f9f83c2",
-      "title": "BYD Wins Toyota Parts Tender, Blurring Auto Industry Boundaries into Semiconductors and Robots - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wSkdzR01vdks0Wkp6Ui1ZMy0tVDh4ZEo4eFRkcmJ1ejdnY2UxbkkwdjF5NFpsQ0NoTy1Ea01Semk0eVBTX1lGOUFXclBKdzZCdzdsS05RY3pxOFhVZFc4OXhwYm85Y3RhS0xUSDRhQ0hrWVB6cnc?oc=5",
-      "source": "BigGo Finance",
-      "published_at": "2026-12-09T08:00:00+00:00",
-      "discovered_at": "2026-12-23T03:31:12.709291+00:00",
-      "industries": [
-        "汽配"
-      ],
-      "tags": [],
-      "priority": "international",
-      "region": "歐洲",
-      "language_hint": null,
-      "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": ""
-    },
-    {
-      "id": "5d92994744025f948d3c",
-      "title": "K防衛産業、在来型兵器に代わり宇宙ロケット・ドローン・ロボット前面に - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUWFXeW1LWFNFOUp0TS1hSnJuT3BzazVKYjAxOWtYemNhQUg4SHdSNnRsNGJCZHZRTzFIQ0hFbTE1Z2s2RTNKWUNJeDdhSkRvX2tfeXFKQ1RTMEJmMWljU0thUktPNTYyTHgwUnlWSy1rWDFsVWFhWE55RlhoU2NlUQ?oc=5",
-      "source": "조선일보",
-      "published_at": "2026-12-09T08:00:00+00:00",
-      "discovered_at": "2026-12-23T03:31:12.709291+00:00",
-      "industries": [
-        "無人載具及機器人"
-      ],
-      "tags": [],
-      "priority": "international",
-      "region": "亞洲",
-      "language_hint": "ja",
-      "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": ""
-    },
-    {
-      "id": "1a094765c3fb93a3d95c",
-      "title": "工作機械受注11月46%増 AI特需の陰で航空向け伸長、「半導体超え」も - 日本経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PSXlTSHVhYWdRNXFRcWt0VGJxaDBBaDdMNlduT2E2T1NVRk5mNjN2OWUzQk9qRFpWT0NkUXRDVUh0X2VLSGVMck1YV0JBUHYzeS1qWndNazhodEF3WlRGaTM3dDhaZTRXTTBjYw?oc=5",
-      "source": "日本経済新聞",
-      "published_at": "2026-12-09T08:00:00+00:00",
-      "discovered_at": "2026-12-23T03:31:12.709291+00:00",
-      "industries": [
-        "機械與金屬加工"
-      ],
-      "tags": [],
-      "priority": "international",
-      "region": "亞洲",
-      "language_hint": "ja",
-      "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": ""
-    },
-    {
-      "id": "d7b4316e734e20884643",
-      "title": "日本の半導体サプライチェーン現地化市場：国内製造の拡大、輸入代替、新たな投資機会 - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56RmoxT3h0M0JXWnFVTm13TldfTXFWaUFibDV6QjJfMEkzQmw1WmNPRURwQmdLSkVadmhSMlItSkZHMTdOTHhSQ0ljaFhDS2RmWHYteUIyQXdYVHMwcjlQVDBiaklyYTBHMGFoRGIyUDNmZk5xYkE?oc=5",
-      "source": "ニコニコニュース",
-      "published_at": "2026-12-09T00:36:11+00:00",
-      "discovered_at": "2026-12-15T00:39:47.911221+00:00",
-      "industries": [
-        "總體情勢"
-      ],
-      "tags": [],
-      "priority": "international",
-      "region": "亞洲",
-      "language_hint": "ja",
-      "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": ""
-    },
-    {
-      "id": "4c84bcf6a1a799485837",
-      "title": "Opinion | Trump’s tariffs will leave the solar industry with a nasty burn - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORWpLYnZZMzFaRTFoaTd5NmJDSnFhd1d5MXhEeEZxejZMRWduZWhFTi1IS2gyRUJrRVIxZTNzc1dqRW9HRk1QWHhMNFVFSl9ZcmRXdEdfSENuQ19SSE4zZlMxaml1Q2p2Q2NwbVV4MFNRUGR6VDl2ZlpwSmZTRW5uTjlYbTZJLTJJVWs0Vmh6VlphZDhXVGg2V05ZN0lObTVMeHNLMUExRW9QM2RwQTVTc3d3?oc=5",
-      "source": "The Washington Post",
-      "published_at": "2026-12-08T23:31:03+00:00",
-      "discovered_at": "2026-12-12T00:26:41.349644+00:00",
-      "industries": [
-        "總體情勢"
-      ],
-      "tags": [],
-      "priority": "international",
-      "region": "北美",
-      "language_hint": null,
-      "topic": "政策與貿易措施",
-      "access_status": "not_verified",
-      "excerpt": ""
-    },
-    {
-      "id": "84c6f467c53ded4f1c7c",
-      "title": "Nearly 2 years after Trump's tariffs, what happened to car prices? - USA Today",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWTNJVWd2VGdXRmkzMVF6eVZySFR6UWVXV3NVTHZsdWlNd1B3NHE3OE5lbl9qWDRKT21IQ3R5VEJOTkdINzY0emtsUXZZY3ZCa29MV05jZ3MydUJNMTJJRnpTUjduZ0oxdkVZaG9PemJrNld1R2dyVTZGNWJQdEFXWjRsdDRNWndxeVpMUGM1bWhrTjFIMEhsNDFKbzVOTTduQVFTbmdTWVl4MmRKNFBmWFBVVklTU1ppQldj?oc=5",
-      "source": "USA Today",
-      "published_at": "2026-12-08T23:07:00+00:00",
-      "discovered_at": "2026-12-09T00:27:14.593095+00:00",
-      "industries": [
-        "總體情勢"
-      ],
-      "tags": [],
-      "priority": "international",
-      "region": "北美",
-      "language_hint": null,
-      "topic": "政策與貿易措施",
-      "access_status": "not_verified",
-      "excerpt": ""
-    },
-    {
-      "id": "858e7a3ff043439cf660",
-      "title": "These Tariffs Support America’s Backbone. - Daily Kos",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSDFEbFpuYk1QX0d0TmoycmVNNlFXTWNoWnJ3ZVN0T0pubEtZYXJLOUtSZlMwY2ZNZEpBWDlrR3JZeHZkbzVxeEs0VXVHQk1LdG4wMlFDOTYyZlptSk5lRmU2cVVnLTBFenBRTDYxN1lNY1JqSUkxbnBfTDBCS2JxNzluY1NWVjVqVzlvNUl2cDFIdFBfR2NremZ3UTJZWThUdEFVWXFR?oc=5",
-      "source": "Daily Kos",
-      "published_at": "2026-12-08T17:23:45+00:00",
-      "discovered_at": "2026-12-09T00:27:14.593095+00:00",
-      "industries": [
-        "總體情勢"
-      ],
-      "tags": [],
-      "priority": "international",
-      "region": "北美",
-      "language_hint": null,
-      "topic": "政策與貿易措施",
-      "access_status": "not_verified",
-      "excerpt": ""
-    },
-    {
-      "id": "4791a8bd293f4391d253",
-      "title": "World is getting used to Trump’s tariffs – and that’s the problem - Asia Times",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUXFTdG0zbnA3R2VwY1JoQ1YwN3ExOTN2R0t5TTVLWW5xN0RUMklyX2d5ajRFcE1rZUpBQlBLQWNwa1QxUjVlT0UtbFVPTkVBbHVzcHNuSjRPMi0wT3paazZ0bnhESk9RYjdiRG9UN1lKeWRET0RZdVdrYUhpZDBLczAwZm9QUjBTb3EwR1VEV2hmdVpqZXQ4?oc=5",
-      "source": "Asia Times",
-      "published_at": "2026-12-08T08:33:53+00:00",
-      "discovered_at": "2026-12-10T00:34:29.589533+00:00",
-      "industries": [
-        "總體情勢"
-      ],
-      "tags": [],
-      "priority": "international",
-      "region": "北美",
-      "language_hint": null,
-      "topic": "政策與貿易措施",
-      "access_status": "not_verified",
-      "excerpt": ""
-    },
-    {
-      "id": "c3b0c12ef53f5b3a6c64",
-      "title": "連載 世界物流のフロンティアを歩く 第10回：船は物流インフラである - 物流ニュースのLNEWS",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00Vm5fSWtUT2luWFZyb1dwU0V6alRjV21nOUN2ZDJYZjNwUEtLUTF0VTNXN1VxMkRnUVc4dkp6OHNZWWNyYjZJWHVIZGY5bUdVVEd5Qg?oc=5",
-      "source": "物流ニュースのLNEWS",
-      "published_at": "2026-12-08T08:00:00+00:00",
-      "discovered_at": "2026-12-22T04:04:35.970499+00:00",
-      "industries": [
-        "總體情勢"
-      ],
-      "tags": [],
-      "priority": "international",
-      "region": "亞洲",
-      "language_hint": "ja",
-      "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": ""
-    },
-    {
-      "id": "777a7d3ffd560996c325",
-      "title": "【新刊発売】欧州市場に浸透する中国産業機械メーカーの調査レポートを販売開始！FBCとの提携により欧州企業・先端技術の市場調査情報を国内展開 （株）シーエムシー・リサーチ - RBB TODAY",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE14WGdXSWJpQ3dOMW5uaTFuOFg0b19qcnV0V1BJR1l6eGdtRzYxWmVSX1NNSnFSVDZHT1pLV1pwQWFmM09iRkU3T2EweFNBYTEtSXFIczgzcUZHcVptUVJrSTVYZC1wN2x0cDF5c0RCbmJSNF9sakRjag?oc=5",
-      "source": "RBB TODAY",
-      "published_at": "2026-12-08T02:16:16+00:00",
-      "discovered_at": "2026-12-11T00:34:53.824754+00:00",
-      "industries": [
-        "總體情勢",
-        "機械與金屬加工"
-      ],
-      "tags": [],
-      "priority": "international",
-      "region": "亞洲",
-      "language_hint": "ja",
-      "topic": "技術發展與產業轉型",
-      "access_status": "not_verified",
-      "excerpt": ""
-    },
-    {
-      "id": "0b710d55771437c6422c",
-      "title": "Toyota calls for a return to free trade as auto industry struggles - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOW1OTVpDVVJDM2l6YWRyVm0xMXFvbFpGaF9fcDk4OTdnZGQ0aHhwTFFCVFJqY0xpM3ZlNkM1RWxrNWQ1VzZnZUVqX05WaVJsUW0wVFpDcUZVU0pUcjBPZlNocmQxczN1LUdlSzlGaGVNNG40Mk5zWDFOSTdESlY5SHdIMFQ3V0huWE43S28yaFNCXzNXM3Y0d3MwQkRad0ZlQm9za2NGVi1IMkdZd2ptRV9yVm9Xd2Y1?oc=5",
-      "source": "The Globe and Mail",
-      "published_at": "2026-12-07T11:00:00+00:00",
-      "discovered_at": "2026-12-09T00:27:14.593095+00:00",
-      "industries": [
-        "總體情勢"
-      ],
-      "tags": [],
-      "priority": "international",
-      "region": "北美",
-      "language_hint": null,
-      "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": ""
-    },
-    {
-      "id": "a72a70360e04c112a9aa",
-      "title": "韓国防衛産業、ドローン・無人車・無人艇で無人戦争市場を狙い撃ち - BigGo ファイナンス",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwMi1BcXNLUmFkWFFVVmxRLVAzLW13T1FXS1ZFRWdiOGdubzFRRzdGOUdGTXhBRGJZWGZOT2MxclVjNEwxWHQyNWNzclM3MXRyN2xray1LT1RVRjU4RkxOVFVQaDQwUWhkMGZLRjQ4ZkZNVFNz?oc=5",
-      "source": "BigGo ファイナンス",
-      "published_at": "2026-12-07T09:35:00+00:00",
-      "discovered_at": "2026-12-21T02:28:45.018074+00:00",
-      "industries": [
-        "無人載具及機器人"
       ],
       "tags": [],
       "priority": "international",
