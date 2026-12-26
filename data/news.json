@@ -227,6 +227,27 @@
       "read_reason": "Article body is behind subscription/login"
     },
     {
+      "id": "8c9aa21e8a6b04c03e54",
+      "title": "EU adopts around 800 harmonized machinery standards ahead of new regulations - Robotics & Automation News",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZVB2aUlMQk5uUnVFNERmWkxhMHBUcWFzcllPNXFJajktTGdBVHdZTllSaWJqSEszNHB1SVRqbDFnWkhzbjNYaVBLaTRPeWhpU3NKdktkdWpNQm1WdWJXNXV0UncybkdCczFvNEszZ1pTMkNnUk1VU29lM2lxRDd0WU9ET0d2a3RIVGd3cVBKNE9yejZTOW1JT1pXWERPYndZQkszV0t5S3ZxSUlkTFBPdkNBeFduRWRValJNcHdEWGFZMUhVcDFCMG5DZlRNUQ?oc=5",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-23T15:51:04+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": null,
+      "topic": "技術發展與產業轉型",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/23/eu-adopts-around-800-harmonized-machinery-standards-ahead-of-new-regulations/109371/",
+      "original_url_status": "publisher_title_verified",
+      "original_url_checked_at": "2026-12-26T06:41:33.714984+00:00"
+    },
+    {
       "id": "323f96ea22c9d3765cfd",
       "title": "南市府攜手三方結盟 搶攻無人載具商機",
       "url": "https://www.ctee.com.tw/news/20261223700104-430104",
@@ -250,6 +271,48 @@
       "summary_zh": "台南市政府搶攻全球無人載具與智慧製造商機，攜手台灣無人載具聯盟、安侯建業聯合會計師事務所簽署合作備忘錄，透過公部門、產業公協會與專業服務機構三方結盟，建構涵蓋產品驗證、供應鏈媒合到財稅投資評估的一站式跨域合作平台，加速在地製造業轉型並吸引國內外業者落腳台南。\n\n台南市長黃偉哲表示，無人載具是未來智慧科技、國防、物流、農業及公共服務等領域的核心應用產業，台南擁有完整的製造業基礎與產業聚落優勢，南市府除在公共服務面率先導入無人機輔助稅務航拍清查等實務應用外，更期盼透過此次三方跨域合作，協助在地傳統製造業者順利切入無人載具供應鏈，同時磁吸相關業者來台南投資設廠，進一步放大產業聚落效應。\n\n台南市經發局局長張婷媛指出，此次合作備忘錄建立起「公部門行政與場域支持、產業公協會技術與供應鏈媒合、專業機構制度與財務把關」的明確分工架構。南市府將扮演行政協調與資源整合角色，盤點業者投資需求並強化跨局處橫向聯繫；台灣無人載具聯盟則發揮產業技術與專業能量，協助產品測試驗證、技術交流與上下游供應鏈對接；安侯建業聯合會計師事務所則提供營運管理、風險治理等諮詢，並協助企業評估研發投資、供應鏈轉型及跨境營運相關財稅議題。\n\n張婷媛表示，透過此次平台串聯驗證場域與財稅治理資源，未來更可望結合國防、智慧農業及海洋科技等多元場域，成為帶動台灣無人載具產業鏈國際化與投資落地的重要引擎。",
       "summary_status": "source_excerpt_translated",
       "ai_summary_status": "generated_unreviewed"
+    },
+    {
+      "id": "301014c61e5f5ffead28",
+      "title": "Quantum Systems reaches $11 billion valuation in Series D extension - Robotics & Automation News",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOUlQOXlULVpSbVc0VkxXUks1a2NwdUVlS3Y0T2xacTdUeUpzenlFV2tDTFBlNHVISmJXeFF4SDU2Y3JNeWNBbFdSZWdPZ2xGTnFEbVFkbTc4YXFselNnOEwtSWJwdVdUM056bS1VTlRxU1JDQ3N1MWdackFINWtFeXhOaDJ0U1ZNbWRVZ0ZCbXI4WkNRdzdndWs2R1VhSHpKU0RtYWdKZEdETEVoVWNrRlZfQ2xHLWZqYWViV0tjamw?oc=5",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-23T01:54:34+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": null,
+      "topic": "技術發展與產業轉型",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/23/quantum-systems-reaches-11-billion-valuation-in-series-d-extension/109338/",
+      "original_url_status": "publisher_title_verified",
+      "original_url_checked_at": "2026-12-26T06:41:34.143672+00:00"
+    },
+    {
+      "id": "b14e7b32b20b058e7c98",
+      "title": "Laser marking could help manufacturers meet new EU battery passport requirements - Robotics & Automation News",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMC1GYmU0dlZxcm5FcTR4TzZjVnJvSkJneG93S1BFdFlhMFlpOV9icEd6bVhnVXQ2OEdHM1BOYUxlakVuVnFJcU83c1JHNVdvR1Yxem1EUW1FWWwycGxKbTlFUldjT1QxQnhfdXVNV183NzEwMkRlQW1VekYyb29QeVhJM1dtZk9pQ3dMbWJwODB5azAwdkJudjlOOVpKQ2FQd0JpSXlMMVBmM0duZkxMWVlwRGcxX21mNlRRRGhvNDZodC1nb1g1QTZGMGdqZ0Q2RDFv?oc=5",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-23T01:53:14+00:00",
+      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": null,
+      "topic": "技術發展與產業轉型",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/23/laser-marking-could-help-manufacturers-meet-new-eu-battery-passport-requirements/109337/",
+      "original_url_status": "publisher_title_verified",
+      "original_url_checked_at": "2026-12-26T06:41:34.558656+00:00"
     },
     {
       "id": "c717c96575074207b54d",

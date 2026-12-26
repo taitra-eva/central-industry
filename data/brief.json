@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T03:38:32.659468+00:00",
+  "generated_at": "2026-12-26T06:42:33.597426+00:00",
   "method": "rule_based_source_backed_grouping_no_generative_ai",
-  "articles_total": 223,
+  "articles_total": 226,
   "readable_total": 207,
   "sectors": [
     {
@@ -31,7 +31,7 @@
     },
     {
       "name": "無人載具及機器人",
-      "articles": 108,
+      "articles": 111,
       "readable": 89
     }
   ],

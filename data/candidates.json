@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T03:38:32.583794+00:00",
+  "updated_at": "2026-12-26T06:42:33.540856+00:00",
   "retention_days": 30,
   "items": [
     {
@@ -2407,24 +2407,6 @@
       "excerpt": ""
     },
     {
-      "id": "8c9aa21e8a6b04c03e54",
-      "title": "EU adopts around 800 harmonized machinery standards ahead of new regulations - Robotics & Automation News",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZVB2aUlMQk5uUnVFNERmWkxhMHBUcWFzcllPNXFJajktTGdBVHdZTllSaWJqSEszNHB1SVRqbDFnWkhzbjNYaVBLaTRPeWhpU3NKdktkdWpNQm1WdWJXNXV0UncybkdCczFvNEszZ1pTMkNnUk1VU29lM2lxRDd0WU9ET0d2a3RIVGd3cVBKNE9yejZTOW1JT1pXWERPYndZQkszV0t5S3ZxSUlkTFBPdkNBeFduRWRValJNcHdEWGFZMUhVcDFCMG5DZlRNUQ?oc=5",
-      "source": "Robotics & Automation News",
-      "published_at": "2026-12-23T15:51:04+00:00",
-      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
-      "industries": [
-        "無人載具及機器人"
-      ],
-      "tags": [],
-      "priority": "international",
-      "region": "歐洲",
-      "language_hint": null,
-      "topic": "技術發展與產業轉型",
-      "access_status": "not_verified",
-      "excerpt": ""
-    },
-    {
       "id": "eb6f78e5a420f251fc23",
       "title": "Intertek CEA expects 25% tariff or a minimum import price on U.S. battery imports - pv magazine USA",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQTlzamNqdzZucjAwNURlWkRnZ3lPTXB0QjUwQWRmUkE2bjI2c1gwVTFwZjVqNTdhWk5KUGs2NmVUbjE3NWxFbW5iWkdBemNPVHpVNFFkMGM1QzE5dmVzTXdIU0pXUktKVlRLdVBndmhjb04wQ3VsRXdZNTl4eFdMV2dSM2Q3OUl3WGVJV2E2UmdPa2cxZ1RKbFhlWGthUEFUVTZqTXFCeUNIMlVhVlNN?oc=5",
@@ -2439,42 +2421,6 @@
       "region": "北美",
       "language_hint": null,
       "topic": "政策與貿易措施",
-      "access_status": "not_verified",
-      "excerpt": ""
-    },
-    {
-      "id": "301014c61e5f5ffead28",
-      "title": "Quantum Systems reaches $11 billion valuation in Series D extension - Robotics & Automation News",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOUlQOXlULVpSbVc0VkxXUks1a2NwdUVlS3Y0T2xacTdUeUpzenlFV2tDTFBlNHVISmJXeFF4SDU2Y3JNeWNBbFdSZWdPZ2xGTnFEbVFkbTc4YXFselNnOEwtSWJwdVdUM056bS1VTlRxU1JDQ3N1MWdackFINWtFeXhOaDJ0U1ZNbWRVZ0ZCbXI4WkNRdzdndWs2R1VhSHpKU0RtYWdKZEdETEVoVWNrRlZfQ2xHLWZqYWViV0tjamw?oc=5",
-      "source": "Robotics & Automation News",
-      "published_at": "2026-12-23T01:54:34+00:00",
-      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
-      "industries": [
-        "無人載具及機器人"
-      ],
-      "tags": [],
-      "priority": "international",
-      "region": "歐洲",
-      "language_hint": null,
-      "topic": "技術發展與產業轉型",
-      "access_status": "not_verified",
-      "excerpt": ""
-    },
-    {
-      "id": "b14e7b32b20b058e7c98",
-      "title": "Laser marking could help manufacturers meet new EU battery passport requirements - Robotics & Automation News",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMC1GYmU0dlZxcm5FcTR4TzZjVnJvSkJneG93S1BFdFlhMFlpOV9icEd6bVhnVXQ2OEdHM1BOYUxlakVuVnFJcU83c1JHNVdvR1Yxem1EUW1FWWwycGxKbTlFUldjT1QxQnhfdXVNV183NzEwMkRlQW1VekYyb29QeVhJM1dtZk9pQ3dMbWJwODB5azAwdkJudjlOOVpKQ2FQd0JpSXlMMVBmM0duZkxMWVlwRGcxX21mNlRRRGhvNDZodC1nb1g1QTZGMGdqZ0Q2RDFv?oc=5",
-      "source": "Robotics & Automation News",
-      "published_at": "2026-12-23T01:53:14+00:00",
-      "discovered_at": "2026-12-26T03:16:09.036198+00:00",
-      "industries": [
-        "無人載具及機器人"
-      ],
-      "tags": [],
-      "priority": "international",
-      "region": "歐洲",
-      "language_hint": null,
-      "topic": "技術發展與產業轉型",
       "access_status": "not_verified",
       "excerpt": ""
     },
