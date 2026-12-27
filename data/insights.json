@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T03:38:31.923469+00:00",
+  "updated_at": "2026-12-27T03:07:45.992675+00:00",
   "method": "editorial_summary_based_on_extracted_publisher_content_not_automated_ai",
   "items": [
     {
@@ -4365,6 +4365,66 @@
       "generated_at": "2026-12-26T03:38:16.923321+00:00",
       "source_url": "https://www.ctee.com.tw/news/20261225700787-430104",
       "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "f0a19f0f3ac947871b05"
+      ],
+      "title": "中油：12/28起汽柴油價格不調整　累計吸收385億元",
+      "summary": "中油公司於12月28日起至2027年1月3日止，汽柴油價格將不再調整，並已於2月28日至12月27日期間吸收約新台幣385.8億元。此舉是為應對國際油價高檔震盪及地緣政治風險，並配合政府擴大貨物稅減徵。汽、柴油各自吸收5.1元及4.8元，並維持亞鄰最低價。當前零售價格為92無鉛汽油31.2元、95無鉛汽油32.7元、98無鉛汽油34.7元、超級柴油29.9元。",
+      "observation": "此公告顯示中油已在過去一年內透過吸收成本方式穩定油價，並將持續至2027年。觀察重點應包括：1) 2027年後油價是否會再次調整；2) 進一步的成本吸收是否足以抵消未來油價波動；3) 其他國內油品供應商是否會跟進同樣策略。證據僅來自本公告，未提及未來訂單或產能變動，故需持續追蹤後續公告。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-27T03:06:44.351437+00:00",
+      "source_url": "https://www.cna.com.tw/news/ahel/202612260116.aspx",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "8c9aa21e8a6b04c03e54"
+      ],
+      "title": "EU adopts around 800 harmonized machinery standards ahead of new regulations - Robotics & Automation News",
+      "summary": "歐盟委員會於12月16日採納了一項實施決定，涵蓋約800項協調標準，協助製造商符合即將於2027年1月20日生效的新機械規範（Regulation (EU) 2023/1230）。這些標準將於12月31日正式公布於《歐盟官方公報》。協調標準為製造商提供技術方法，降低符合性評估的時間、成本與不確定性，尤其對小型製造商有利。使用標準為自願，但符合已公布參考的標準可在適用的健康與安全要求上獲得合理推定。新規範亦納入AI安全功能與高風險設備的符合性評估，並新增網路安全標準EN 50742:2026，強調軟體與硬體安全的整合。",
+      "observation": "此決定對機械與金屬加工、汽配及無人載具及機器人等產業均有影響。製造商須在正式公布後審查具體標準編號、版本與適用範圍，以確保符合性評估。對於軟體與網路安全的新增要求，可能需要額外的驗證流程。應追蹤官方公報公布後的完整標準清單及各產業的實務落實情形。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-27T03:06:59.942909+00:00",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/23/eu-adopts-around-800-harmonized-machinery-standards-ahead-of-new-regulations/109371/",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "301014c61e5f5ffead28"
+      ],
+      "title": "Quantum Systems reaches $11 billion valuation in Series D extension - Robotics & Automation News",
+      "summary": "German unmanned systems developer Quantum Systems 宣布其在 2026 年 12 月 22 日完成 Series D 擴充的第一輪關閉，估值達 110 億美元。此前於 2026 年 7 月完成 12 億美元 Series D 之後，估值約 80 億美元。此次擴充未透露實際籌資金額或投資者名單，主要用於國際擴張、提升製造能量及研發無人系統與軟體。公司已擁有超過 2,000 名員工，服務防衛、安保與民用韌性客戶，並計畫在全球建立硬體、軟體與 AI 的製造基地。",
+      "observation": "Quantum Systems 的估值上升顯示歐洲無人系統市場的投資熱度。由於未披露實際籌資金額，無法評估資金規模對其產能擴張的具體影響。應追蹤公司 2027 年初完成擴充後的資金使用情況、產能增長數據及新產品上市進度。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-27T03:07:15.537607+00:00",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/23/quantum-systems-reaches-11-billion-valuation-in-series-d-extension/109338/",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "b14e7b32b20b058e7c98"
+      ],
+      "title": "Laser marking could help manufacturers meet new EU battery passport requirements - Robotics & Automation News",
+      "summary": "自2027年2月18日起，歐盟對特定類別電池（含電動自行車、電動滑板車、工業電池>2kWh及電動車電池）要求提供數位電池護照，內含QR碼連結唯一識別碼。Lithuanian laser製造商Litilit宣稱超快雷射標記能在不產生過熱的情況下，於電池或其包裝上產生耐久、高對比度的碼。雷射標記需確保在電池使用壽命內仍可讀取，並須在設計階段選擇合適位置與設定。",
+      "observation": "雷射標記技術可滿足歐盟規範對可讀、不可磨損標記的要求，但實際可行性仍需在不同電池材料與結構上進行測試。需追蹤Litilit的實際應用案例、成本效益與與現有印刷/雕刻技術的比較。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-27T03:07:30.992511+00:00",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/23/laser-marking-could-help-manufacturers-meet-new-eu-battery-passport-requirements/109337/",
+      "confidence": "中"
     }
   ]
 }

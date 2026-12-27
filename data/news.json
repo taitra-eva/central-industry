@@ -13,17 +13,21 @@
       "published_at": "2026-12-26T09:13:10+00:00",
       "discovered_at": "2026-12-27T02:43:52.830672+00:00",
       "industries": [
-        "總體情勢"
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "國際情勢與能源",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "中油：12/28起汽柴油價格不調整",
       "publisher_excerpt": "（中央社記者呂晏慈台北26日電）國際油價高檔震盪，台灣中油公司今天表示，自今年12月28日凌晨零時起至2027年1月3日晚上12時止，汽、柴油價格維持不調整；自今年2月28日至12月27日執行專案平穩各項措施，汽、柴油合計擴大吸收約新台幣385.8億元。",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-27T03:06:27.477133+00:00",
+      "body_length": 530,
+      "summary_zh": "（中央社記者呂晏慈台北26日電）國際油價高檔震盪，台灣中油公司今天表示，自今年12月28日凌晨零時起至2027年1月3日晚上12時止，汽、柴油價格維持不調整；自今年2月28日至12月27日執行專案平穩各項措施，汽、柴油合計擴大吸收約新台幣385.8億元。\n\n中油表示，為照顧國內民生與平穩物價，經整體評估，政府擴大貨物稅減徵，汽、柴油分別吸收3.7元及2.1元，且為維持亞鄰最低價並持續執行美伊戰爭專案平穩機制，12月28日至2027年1月3日台灣中油公司各再加碼吸收1.4元及2.7元，合計汽、柴油各共吸收5.1元及4.8元，國內汽、柴油價格維持不調整。\n\n各式油品參考零售價格，分別為92無鉛汽油每公升31.2元、95無鉛汽油每公升32.7元、98無鉛汽油每公升34.7元、超級柴油每公升29.9元。\n\n中油說明，自2月28日至12月27日執行專案平穩各項措施，汽、柴油合計擴大吸收約385.8億元；迄今國內油價已33度凍漲、6度緩漲。（編輯：楊蘭軒）1151226",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "27c101702a2bbdc4c146",
@@ -244,7 +248,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-26T03:38:01.402619+00:00",
+      "read_checked_at": "2026-12-27T03:06:28.063525+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -255,18 +259,22 @@
       "published_at": "2026-12-23T15:51:04+00:00",
       "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "歐洲",
       "language_hint": null,
       "topic": "技術發展與產業轉型",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "The European Commission has adopted an implementing decision covering around 800 harmonized standards to help manufacturers meet the safety requirements of the European Union’s new Machinery Regulation.\nThe decision was adopted on December 16, with its publication in the Official Journal of the European Union",
       "source_url": "https://roboticsandautomationnews.com/2026/12/23/eu-adopts-around-800-harmonized-machinery-standards-ahead-of-new-regulations/109371/",
       "original_url_status": "publisher_title_verified",
-      "original_url_checked_at": "2026-12-26T06:41:33.714984+00:00"
+      "original_url_checked_at": "2026-12-26T06:41:33.714984+00:00",
+      "read_checked_at": "2026-12-27T03:06:34.229493+00:00",
+      "body_length": 2970,
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "323f96ea22c9d3765cfd",
@@ -308,11 +316,14 @@
       "region": "歐洲",
       "language_hint": null,
       "topic": "技術發展與產業轉型",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "German unmanned systems developer Quantum Systems has reached a valuation of $11 billion following the first closing of an extension to its Series D funding round.\nThe company announced the agreement on December 22, saying the extension had attracted demand from both new investors and existing shareholders. It did not",
       "source_url": "https://roboticsandautomationnews.com/2026/12/23/quantum-systems-reaches-11-billion-valuation-in-series-d-extension/109338/",
       "original_url_status": "publisher_title_verified",
-      "original_url_checked_at": "2026-12-26T06:41:34.143672+00:00"
+      "original_url_checked_at": "2026-12-26T06:41:34.143672+00:00",
+      "read_checked_at": "2026-12-27T03:06:34.829656+00:00",
+      "body_length": 2014,
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "b14e7b32b20b058e7c98",
@@ -322,18 +333,22 @@
       "published_at": "2026-12-23T01:53:14+00:00",
       "discovered_at": "2026-12-26T03:16:09.036198+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "歐洲",
       "language_hint": null,
       "topic": "技術發展與產業轉型",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "Battery manufacturers preparing for new European Union traceability requirements face a practical engineering challenge: how to ensure that the codes linking batteries to their digital records remain readable throughout their working lives.\nFrom February 18, 2027, certain categories of battery placed on the EU market",
       "source_url": "https://roboticsandautomationnews.com/2026/12/23/laser-marking-could-help-manufacturers-meet-new-eu-battery-passport-requirements/109337/",
       "original_url_status": "publisher_title_verified",
-      "original_url_checked_at": "2026-12-26T06:41:34.558656+00:00"
+      "original_url_checked_at": "2026-12-26T06:41:34.558656+00:00",
+      "read_checked_at": "2026-12-27T03:06:35.442707+00:00",
+      "body_length": 3635,
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "c717c96575074207b54d",
@@ -523,7 +538,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-26T03:38:01.920984+00:00",
+      "read_checked_at": "2026-12-27T03:06:28.581675+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -542,7 +557,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-26T03:38:02.466435+00:00",
+      "read_checked_at": "2026-12-27T03:06:29.074846+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -561,7 +576,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-26T03:38:03.037382+00:00",
+      "read_checked_at": "2026-12-27T03:06:29.566378+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -1153,7 +1168,7 @@
       "excerpt": "",
       "publisher_excerpt": "",
       "publisher_excerpt_source": "",
-      "read_checked_at": "2026-12-26T03:38:03.777517+00:00",
+      "read_checked_at": "2026-12-27T03:06:30.027215+00:00",
       "read_reason": "Page retrieved but substantial article body not extracted"
     },
     {
@@ -1719,7 +1734,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-26T03:38:04.272133+00:00",
+      "read_checked_at": "2026-12-27T03:06:30.490004+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -1738,7 +1753,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-26T03:38:04.807207+00:00",
+      "read_checked_at": "2026-12-27T03:06:30.911310+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2079,7 +2094,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-26T03:38:05.326086+00:00",
+      "read_checked_at": "2026-12-27T03:06:31.392432+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2098,7 +2113,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-26T03:38:05.860227+00:00",
+      "read_checked_at": "2026-12-27T03:06:31.853131+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2117,7 +2132,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-26T03:38:06.362063+00:00",
+      "read_checked_at": "2026-12-27T03:06:32.303264+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -4334,7 +4349,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-26T03:38:06.888332+00:00",
+      "read_checked_at": "2026-12-27T03:06:32.759966+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -4357,7 +4372,7 @@
       "excerpt": "",
       "publisher_excerpt": "華新麗華（1605）說航太領域供不應求，規劃在英國擴產，原因是什麼，大家都很好奇。據悉，其中一個關鍵是，下游航太客戶需求強，現有產線做不夠。後續華新在各創新領域的利基，才是投資人最關注的地方，有哪些看點？",
       "publisher_excerpt_source": "official_rss",
-      "read_checked_at": "2026-12-26T03:38:07.652473+00:00",
+      "read_checked_at": "2026-12-27T03:06:33.425241+00:00",
       "read_reason": "Page retrieved but substantial article body not extracted",
       "ai_summary_status": "generated_unreviewed"
     },

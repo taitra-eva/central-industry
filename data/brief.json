@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-26T06:42:33.597426+00:00",
+  "generated_at": "2026-12-27T03:07:46.699083+00:00",
   "method": "rule_based_source_backed_grouping_no_generative_ai",
-  "articles_total": 226,
-  "readable_total": 207,
+  "articles_total": 212,
+  "readable_total": 200,
   "sectors": [
     {
       "name": "總體情勢",
-      "articles": 69,
-      "readable": 59
+      "articles": 63,
+      "readable": 56
     },
     {
       "name": "機械與金屬加工",
-      "articles": 108,
-      "readable": 99
+      "articles": 104,
+      "readable": 93
     },
     {
       "name": "自行車",
-      "articles": 4,
-      "readable": 4
+      "articles": 3,
+      "readable": 3
     },
     {
       "name": "汽配",
-      "articles": 20,
-      "readable": 17
+      "articles": 19,
+      "readable": 16
     },
     {
       "name": "手工具",
@@ -31,11 +31,28 @@
     },
     {
       "name": "無人載具及機器人",
-      "articles": 111,
-      "readable": 89
+      "articles": 105,
+      "readable": 84
     }
   ],
   "events": [
+    {
+      "id": "article-f0a19f0f3ac947871b05",
+      "title": "中油：12/28起汽柴油價格不調整　累計吸收385億元",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工"
+      ],
+      "preview": "（中央社記者呂晏慈台北26日電）國際油價高檔震盪，台灣中油公司今天表示，自今年12月28日凌晨零時起至2027年1月3日晚上12時止，汽、柴油價格維持不調整；自今年2月28日至12月27日執行專案平穩各項措施，汽、柴油合計擴大吸收約新台幣385.8億元。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "f0a19f0f3ac947871b05"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-26T09:13:10+00:00",
+      "taiwan_focus": true
+    },
     {
       "id": "article-27c101702a2bbdc4c146",
       "title": "首屆總統盃無人機競賽  逾400隊挑戰挑戰決賽",
@@ -1751,146 +1768,6 @@
       "taiwan_focus": true
     },
     {
-      "id": "article-c8f2d6c43d3ec66ef789",
-      "title": "工具機零組件出口年增27.4% 台灣精密 機械 供應鏈展現韌性",
-      "sector": "機械與金屬加工",
-      "sectors": [
-        "機械與金屬加工"
-      ],
-      "preview": "全球製造業投資與設備採購需求呈現區域分化，台灣工具機產業亦出現整機出口成長動能不足、關鍵零組件需求持續增加的不同走勢。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "c8f2d6c43d3ec66ef789"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-27T00:00:00+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-d61f57b8eae2c3dec329",
-      "title": "仁寶推進實體AI醫療應用 智慧物流帶動醫療機器人發展",
-      "sector": "無人載具及機器人",
-      "sectors": [
-        "無人載具及機器人"
-      ],
-      "preview": "隨著醫療照護人力短缺及醫院營運效率需求提高，智慧醫療正由資訊系統、輔助診斷延伸至具備自主移動與任務執行能力的實體機器人。仁寶電腦宣布，將於12月初舉辦的2026台灣醫療科技展展示自主研發的智慧醫療機器人平台PolyMedX，並結合國科會「2026 AI創新獎」頒獎活動，呈現實體人工智慧（Physical AI）與智慧醫院的整合應用成果。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "d61f57b8eae2c3dec329"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-27T00:00:00+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-7458bf344dc8d6fd3ef8",
-      "title": "愛立信推出ISAC系統 將無人機偵測功能導入行動網路",
-      "sector": "機械與金屬加工",
-      "sectors": [
-        "機械與金屬加工",
-        "無人載具及機器人"
-      ],
-      "preview": "具備感知功能的行動網路將是未來6G技術的一大重點。經過數月測試並成功驗證整合感測與通訊技術（ ISAC）後，愛立信正式推出「愛立信ISAC系統」，能透過現有行動網路補足在大範圍內偵測無人機等低空、高速飛行物件的技術缺口。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "7458bf344dc8d6fd3ef8"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-27T00:00:00+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-fab98c31381bd03d1327",
-      "title": "301 關稅效應 工具機、自行車等傳產接單面臨考驗",
-      "sector": "總體情勢",
-      "sectors": [
-        "總體情勢",
-        "機械與金屬加工",
-        "自行車"
-      ],
-      "preview": "美國新301關稅若上路，台灣傳產出口挑戰大。我輸美關稅恐由10%升至15%，若實行，工具機對日韓的關稅紅利將一夕歸零，機械、工具機、手工具、水五金、自行車等產業也面臨接單及獲利考驗。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "fab98c31381bd03d1327"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-26T16:00:00+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-16948a39b7bb0db9a071",
-      "title": "科技業躲過301關稅 PC品牌廠：持續多元布局",
-      "sector": "總體情勢",
-      "sectors": [
-        "總體情勢",
-        "機械與金屬加工"
-      ],
-      "preview": "美國新301關稅政策出爐，耳機、鋰離子電池、基地台、印表機、電視及電玩主機未列入豁免清單，惟相關產品多由中國大陸工廠出口，台廠營運主力PC及AI伺服器仍屬豁免範圍。宏碁（2353）、神達均表示，已透過多元產能布局因應關稅變局，整體衝擊有限。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "16948a39b7bb0db9a071"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-26T16:00:00+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-d5bda1e28f852c904763",
-      "title": "話題》美301關稅攤牌 台灣15％待遇藏隱憂 誰是贏家、誰成輸家？",
-      "sector": "機械與金屬加工",
-      "sectors": [
-        "機械與金屬加工"
-      ],
-      "preview": "美國301關稅終於攤牌！美國貿易代表署（USTR）公布14個經濟體的產能過剩調查結果，台灣擬適用最高15％、且不疊加MFN稅率，表面上守住關稅防線，背後卻暗藏全球製造業競爭版圖重新洗牌的危機。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "d5bda1e28f852c904763"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-26T12:31:09+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-55ea649929636b984768",
-      "title": "《經濟》美301調查 農業部：我重要農產品銷美仍豁免關稅",
-      "sector": "總體情勢",
-      "sectors": [
-        "總體情勢"
-      ],
-      "preview": "【時報記者張佳琪台北報導】美國公告301調查報告，由於美國是我國幾大高經濟價值農產品外銷重要市場，業界關注其影響及後續。農業部今（26）日指出，美方的建議稅率並非最終結果，需待相關法定程序完成後才會定案，目前我農產品銷美關稅仍為10%不疊加MFN。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "55ea649929636b984768"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-26T12:29:08+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-c77f242fd916c6522bf9",
-      "title": "越南印度被美課高關稅恐衝擊蘋果鏈　分析師：台廠隱形成本更難扛",
-      "sector": "機械與金屬加工",
-      "sectors": [
-        "機械與金屬加工"
-      ],
-      "preview": "（中央社記者吳家豪台北26日電）美國擬依301條款對14個經濟體加徵關稅，越南最高恐達35%，印度也面臨稅率變數，市場關注對蘋果供應鏈衝擊。分析師認為，台廠因配合大型客戶為主，直接承受關稅壓力有限，反而是當地法規、人員培訓與基建落後等隱形成本，讓台廠在印度與拉丁美洲布局短中期「基本上都會是個虧本的盤子」，相較之下越南情勢會好一些。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "c77f242fd916c6522bf9"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-26T11:43:48+00:00",
-      "taiwan_focus": true
-    },
-    {
       "id": "article-5e3b9126dd97ead0131b",
       "title": "限空令擋不住台股跌勢！卓榮泰提4點裁示 國安基金強化穩市、央行緊盯匯率",
       "sector": "總體情勢",
@@ -3306,59 +3183,6 @@
       "readable_sources": 1,
       "source_count": 1,
       "latest_at": "2026-11-27T12:03:09+00:00",
-      "taiwan_focus": false
-    },
-    {
-      "id": "article-9434ddc4982283da9c6f",
-      "title": "埃及水下機器人團隊激勵獲獎教育啟動",
-      "sector": "無人載具及機器人",
-      "sectors": [
-        "無人載具及機器人"
-      ],
-      "preview": "一個來自埃及亞歷山德里亞的學生水下機器人團隊正透過一個教育技術企業將工程經驗帶入學校教室,該企業在路易斯安那理工大學2026年Top Dog New Venture錦標賽上獲得了第一名. 在2026年MATE ROV世界錦標賽上,超流機器人",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "9434ddc4982283da9c6f"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-26T14:20:52+00:00",
-      "taiwan_focus": false
-    },
-    {
-      "id": "article-3353eecbfe1bb27254dc",
-      "title": "研究人員開發3D列印人造機器人手,成本低於650美元",
-      "sector": "機械與金屬加工",
-      "sectors": [
-        "機械與金屬加工",
-        "無人載具及機器人"
-      ],
-      "preview": "新澤西州理工學院(NJIT)的研究人員開發了一種可脫落的人造機器人手,可以使用負擔得起的3D印表機和零配件的現成部件進行製造,每部的用量不到650美元. 名為PHD-Hand – 簡稱為可列印的Humanoid Dexterous Hand",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "3353eecbfe1bb27254dc"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-26T14:08:47+00:00",
-      "taiwan_focus": false
-    },
-    {
-      "id": "article-4b6f97a4ca7c9dce7227",
-      "title": "沃爾沃汽車公司開始為工廠工作訓練六角人造機器人",
-      "sector": "汽配",
-      "sectors": [
-        "汽配",
-        "無人載具及機器人"
-      ],
-      "preview": "沃爾沃汽車公司已開始在比利時根特的製造廠培訓和測試六角機器人公司的AEON人造機器人,目的是在2027年中之前將這些機器引入生產業務. Ghent設施是第一個試驗人造機器人的沃爾沃汽車工廠,正在接受培訓,以便與工廠工人和現有的自動化系統一起執行重複和體力要求很高的任務。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "4b6f97a4ca7c9dce7227"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-26T11:49:48+00:00",
       "taiwan_focus": false
     }
   ]
