@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-27T03:07:46.699083+00:00",
+  "generated_at": "2026-12-28T03:41:12.338158+00:00",
   "method": "rule_based_source_backed_grouping_no_generative_ai",
-  "articles_total": 212,
-  "readable_total": 200,
+  "articles_total": 211,
+  "readable_total": 198,
   "sectors": [
     {
       "name": "總體情勢",
-      "articles": 63,
-      "readable": 56
+      "articles": 62,
+      "readable": 55
     },
     {
       "name": "機械與金屬加工",
-      "articles": 104,
-      "readable": 93
+      "articles": 103,
+      "readable": 92
     },
     {
       "name": "自行車",
@@ -31,11 +31,45 @@
     },
     {
       "name": "無人載具及機器人",
-      "articles": 105,
-      "readable": 84
+      "articles": 104,
+      "readable": 82
     }
   ],
   "events": [
+    {
+      "id": "article-a5bcc9b3040f75e359df",
+      "title": "新台幣開盤升0.3分　為32.04元",
+      "sector": "總體情勢",
+      "sectors": [
+        "總體情勢"
+      ],
+      "preview": "本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意上述規範。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "a5bcc9b3040f75e359df"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-28T01:06:12+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-7e17be53efa8f8039e4c",
+      "title": "鋼鐵業面臨內外夾擊困境 中鋼、燁輝等營運挑戰變大",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工"
+      ],
+      "preview": "全球鋼鐵產業陷入內外夾擊困境！大陸今年前11月鋼鐵業獲利大減25.4%，供過於求問題持續惡化，恐擠壓台灣內銷價格；加拿大對台部分鋼板進口配額提前用罄，且將進一步縮減配額，中鋼（2002）、燁輝（2023）、盛餘（2029）等台廠面臨低價競爭與出口受限的雙重挑戰。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "7e17be53efa8f8039e4c"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-27T18:06:02+00:00",
+      "taiwan_focus": true
+    },
     {
       "id": "article-f0a19f0f3ac947871b05",
       "title": "中油：12/28起汽柴油價格不調整　累計吸收385億元",
@@ -1734,40 +1768,6 @@
       "taiwan_focus": true
     },
     {
-      "id": "article-285be726853cbf7317be",
-      "title": "市場交投清淡　油價震盪收低",
-      "sector": "總體情勢",
-      "sectors": [
-        "總體情勢"
-      ],
-      "preview": "（中央社紐約27日綜合外電報導）中東能源基礎設施和油輪遭遇攻擊情形增加，投資人對供應的憂慮加深，市場交投清淡，油價今天震盪收低。 本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "285be726853cbf7317be"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-27T21:08:46+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-b84c7622ecfda97763ba",
-      "title": "路透：川普新關稅施壓各國劍指北京　圖重塑全球貿易秩序",
-      "sector": "總體情勢",
-      "sectors": [
-        "總體情勢"
-      ],
-      "preview": "（中央社新加坡／北京26日綜合外電報導）路透社報導，美國宣布最新一輪加徵關稅作為勢將加劇與中國的貿易緊張，讓北京成為華府透過施壓其他國家以懲罰這個世界工廠、進而重塑全球貿易秩序的主要目標。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "b84c7622ecfda97763ba"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-27T12:15:37+00:00",
-      "taiwan_focus": true
-    },
-    {
       "id": "article-5e3b9126dd97ead0131b",
       "title": "限空令擋不住台股跌勢！卓榮泰提4點裁示 國安基金強化穩市、央行緊盯匯率",
       "sector": "總體情勢",
@@ -3147,42 +3147,6 @@
       "readable_sources": 1,
       "source_count": 1,
       "latest_at": "2026-11-30T11:44:25+00:00",
-      "taiwan_focus": false
-    },
-    {
-      "id": "article-77a17efadb02895b13f8",
-      "title": "\" Iron \" 時代:XPeng準備大規模生產其人造機器人",
-      "sector": "機械與金屬加工",
-      "sectors": [
-        "機械與金屬加工",
-        "無人載具及機器人"
-      ],
-      "preview": "對於一個以製造智慧電動車輛為名的公司來說,每兩分半分鐘生產一款人造機器人的前景代表了其工業野心的顯著演變. 而這正是中國科技公司XPeng所致力於的. XPeng在廣州AI Day 2026活動上揭幕了最新一代通用人造機器人\"鐵\",概述了集",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "77a17efadb02895b13f8"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-27T19:14:21+00:00",
-      "taiwan_focus": false
-    },
-    {
-      "id": "article-bde028b1572f244fe2d4",
-      "title": "Neura Robotics與Costa Group合作,",
-      "sector": "機械與金屬加工",
-      "sectors": [
-        "機械與金屬加工",
-        "無人載具及機器人"
-      ],
-      "preview": "歐洲的工業實力傳統上建立在幾代積累的知識之上,這些知識是瞭解如何使用材料、操作機械、製造產品和管理複雜生產過程的人的專門知識。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "bde028b1572f244fe2d4"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-27T12:03:09+00:00",
       "taiwan_focus": false
     }
   ]

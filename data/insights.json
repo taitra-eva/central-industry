@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T03:07:45.992675+00:00",
+  "updated_at": "2026-12-28T03:41:11.662251+00:00",
   "method": "editorial_summary_based_on_extracted_publisher_content_not_automated_ai",
   "items": [
     {
@@ -4425,6 +4425,36 @@
       "generated_at": "2026-12-27T03:07:30.992511+00:00",
       "source_url": "https://roboticsandautomationnews.com/2026/12/23/laser-marking-could-help-manufacturers-meet-new-eu-battery-passport-requirements/109337/",
       "confidence": "中"
+    },
+    {
+      "article_ids": [
+        "a5bcc9b3040f75e359df"
+      ],
+      "title": "新台幣開盤升0.3分　為32.04元",
+      "summary": "新台幣於台北外匯市場於2026年12月28日開盤升0.3分，為32.04元／美元，交易區間為32.04元至32.06元。午盤後貶1.5分，暫收33.111元。",
+      "observation": "本日台幣對美元走勢呈現先升後貶的波動，開盤時升幅較小，午盤則顯著貶值。此變動可能受美國利率預期、台灣經濟數據或全球市場情緒影響。需持續追蹤台幣對主要貨幣的走勢、台灣外匯儲備變動及美國聯準會政策動向，以評估對進出口及投資成本的潛在影響。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-28T03:40:41.033399+00:00",
+      "source_url": "https://www.cna.com.tw/news/afe/202612280020.aspx",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "7e17be53efa8f8039e4c"
+      ],
+      "title": "鋼鐵業面臨內外夾擊困境 中鋼、燁輝等營運挑戰變大",
+      "summary": "全球鋼鐵產業正陷入內外夾擊困境。大陸前11月鋼鐵業獲利下降25.4%，供過於求問題惡化，可能壓低台灣內銷價格。加拿大對台鋼板進口配額提前用罄，並將進一步縮減配額，台灣鋼板單一國家季度配額將由6,931公噸降至6,453公噸，減幅約7%。中鋼、燁輝、盛餘等台廠面臨低價競爭與出口受限的雙重挑戰。大陸鋼廠減產難以去化庫存，12月中旬鋼材庫存達1,707萬公噸，較年初增加20.8%。美國熱軋鋼價已達每短噸1,480美元，而大陸唐山鋼胚價格降至每公噸人民幣2,790元，顯示北美與亞洲鋼市價格分歧。展望2027年，全球鋼鐵業可能面臨區域價格分歧、貿易壁壘升高及低價競爭加劇等挑戰。",
+      "observation": "此報導顯示台灣鋼鐵廠面臨內外雙重壓力：內部因大陸供過於求導致價格下跌，外部則因加拿大配額縮減及全球貿易壁壘升高造成出口受限。觀察重點應追蹤台灣鋼板配額變動、加拿大進口配額政策、以及大陸鋼材庫存與產量變化對台內銷價格的實際影響。報導未提及台灣廠商的具體應對措施或財務數據，故對於個別公司營運影響的推論需謹慎。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-28T03:40:56.662105+00:00",
+      "source_url": "https://money.udn.com/money/story/10871/9965260",
+      "confidence": "高"
     }
   ]
 }
