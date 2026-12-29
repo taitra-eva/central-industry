@@ -1,9 +1,72 @@
 {
-  "updated_at": "2026-12-28T03:05:56.757776+00:00",
-  "status": "partial",
+  "updated_at": "2026-12-29T04:54:28.062128+00:00",
+  "status": "ok",
   "sources_checked": 24,
-  "sources_successful": 22,
+  "sources_successful": 24,
   "items": [
+    {
+      "id": "6e3bf5979a16cb3b1923",
+      "title": "Humanoid or Purpose-Built? A Task-By-Task Test for Factory Managers",
+      "url": "https://roboticsandautomationnews.com/2026/12/29/humanoid-or-purpose-built-a-task-by-task-test-for-factory-managers/109456/",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/29/humanoid-or-purpose-built-a-task-by-task-test-for-factory-managers/109456/",
+      "source": "Robotics & Automation News",
+      "published_at": "2026-12-29T02:56:59+00:00",
+      "discovered_at": "2026-12-29T04:49:08.501349+00:00",
+      "industries": [
+        "無人載具及機器人"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "歐洲",
+      "language_hint": "en",
+      "topic": "產業動態",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "A humanoid robot walking across a factory floor is a persuasive sight. It has two arms, two legs and roughly the proportions of the people it works beside, so it is easy to imagine it taking on whatever they do. That image can lead a purchasing discussion in the wrong direction. A factory manager is […]",
+      "publisher_excerpt_source": "official_rss"
+    },
+    {
+      "id": "095966808e883cf7971e",
+      "title": "新台幣開盤貶1.9分　為33.05元",
+      "url": "https://www.cna.com.tw/news/afe/202612290025.aspx",
+      "source_url": "https://www.cna.com.tw/news/afe/202612290025.aspx",
+      "source": "中央社 CNA",
+      "published_at": "2026-12-29T01:06:20+00:00",
+      "discovered_at": "2026-12-29T04:49:08.501349+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "匯率與出口競爭力",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "",
+      "publisher_excerpt_source": ""
+    },
+    {
+      "id": "b87abe924c2c98c2be3e",
+      "title": "美元走強壓過地緣政治風險　國際油價下滑",
+      "url": "https://www.cna.com.tw/news/afe/202612290012.aspx",
+      "source_url": "https://www.cna.com.tw/news/afe/202612290012.aspx",
+      "source": "中央社 CNA",
+      "published_at": "2026-12-28T21:40:47+00:00",
+      "discovered_at": "2026-12-29T04:49:08.501349+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "國際情勢與能源",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "（中央社紐約28日綜合外電報導）儘管美國空襲古巴軍事設施和中東地區持續發生油輪遇襲事件，美元走強仍削弱了地緣政治風險對於油價的支撐，這使國際油價今天在交投清淡情況之下走低。",
+      "publisher_excerpt_source": "official_rss"
+    },
     {
       "id": "a5bcc9b3040f75e359df",
       "title": "新台幣開盤升0.3分　為32.04元",
@@ -38,7 +101,8 @@
       "published_at": "2026-12-27T18:06:02+00:00",
       "discovered_at": "2026-12-28T03:04:54.586844+00:00",
       "industries": [
-        "機械與金屬加工"
+        "機械與金屬加工",
+        "總體情勢"
       ],
       "tags": [],
       "priority": "international",
@@ -4779,83 +4843,6 @@
       "excerpt_translation_zh": "自2015年推出起,\"機器人與自動化新聞\"普遍避免報道機器人和人工智慧的軍事應用.\n原因之一是我們想對機器人學這個主題 保持相對輕心的態度 我們認為在寫作的時候",
       "excerpt_translation_status": "machine_translation_of_source_excerpt",
       "summary_zh": "自2015年推出起,\"機器人與自動化新聞\"普遍避免報道機器人和人工智慧的軍事應用.\n\n其中一個原因是,我們想對機器人學這個主題保持相對輕心的方法,我們覺得寫出軍事技術時有些事是不恰當的.\n\n然而,機器人和AI在最近的衝突中日益突出的作用,以及民用和軍事技術之間日益重疊,使得這一領域越來越難被忽略.\n\n作為涵蓋機器人和自動化發展的出版物,我們認為沒有它,我們的報道將是不完整的。\n\n因此,我們決定引入一個新的編輯類別——軍事AI和機器人。\n\n和我們覆蓋的其他領域一樣,我們的首要興趣將是技術,工程和開發技術的公司,雖然這個主題的性質必然需要不同的語氣.",
-      "summary_status": "source_excerpt_translated",
-      "ai_summary_status": "generated_unreviewed"
-    },
-    {
-      "id": "878c7bc18fe675781756",
-      "title": "台灣搶美無人機關稅利多　業者：拚進核心供應鏈",
-      "url": "https://www.cna.com.tw/news/afe/202611290032.aspx",
-      "source_url": "https://www.cna.com.tw/news/afe/202611290032.aspx",
-      "source": "中央社 CNA",
-      "published_at": "2026-11-29T01:40:07+00:00",
-      "discovered_at": "2026-11-30T00:14:44.764443+00:00",
-      "industries": [
-        "總體情勢",
-        "無人載具及機器人"
-      ],
-      "tags": [],
-      "priority": "international",
-      "region": "台灣",
-      "topic": "政策與貿易措施",
-      "access_status": "readable",
-      "excerpt": "台灣搶美無人機關稅利多",
-      "publisher_excerpt": "（中央社記者江明晏台北29日電）美國無人機關稅出爐，台灣與日韓、歐盟等國同享15%低稅率，相較其他競爭對手具優勢，為台廠搶攻美國非紅供應鏈開啟機會。台灣無人機業者指出，關稅利多只是入場券，進入核心供應鏈才是長期價值，「台灣要爭取的是不可取代的產業地位」。",
-      "publisher_excerpt_source": "official_rss",
-      "read_checked_at": "2026-11-30T00:38:14.226839+00:00",
-      "body_length": 1236,
-      "summary_zh": "（中央社記者江明晏台北29日電）美國無人機關稅出爐，台灣與日韓、歐盟等國同享15%低稅率，相較其他競爭對手具優勢，為台廠搶攻美國非紅供應鏈開啟機會。台灣無人機業者指出，關稅利多只是入場券，進入核心供應鏈才是長期價值，「台灣要爭取的是不可取代的產業地位」。\n\n美國政府依據「1962年貿易擴張法」第232條，針對全球進口無人機系統（UAS）及其零組件對美國國家安全的影響展開調查。台灣與日本、韓國、歐盟、瑞士等同列15%關稅組別，相較越南的25%至100.17%、中國的50%至125.17%，具備相對有利的出口條件。\n\n碳基科技執行長游沛文對中央社記者表示，美國將無人機定位為國安戰略產業，台灣取得相對有利的關稅條件，有助競爭力；不過，關稅讓台灣拿到入場券，能否站穩國際市場，更重要的是加速建立自主、可追溯且可信賴的供應鏈體系。\n\n她提醒，日本、韓國及歐盟同樣享有低關稅優惠，台灣若只停留在替代供應商的角色，很容易再次陷入價格競爭；「進入核心供應鏈才是長期價值。台灣要爭取的，不只是一張訂單，而是不可取代的產業地位。」\n\n此外，美國實施無人機關稅是否帶動美國本土製造，業者看法不一。漢翔表示，若美國客戶提出在地製造需求，且有實際訂單，會評估在美國生產無人機。\n\n國內無人機業者提醒，關稅政策具有保護美國本土產業、鼓勵供應鏈在地化的效果；但若美國本土業者的產品成本及競爭力尚不足以取代進口，提高關稅先受",
-      "summary_status": "source_excerpt_translated",
-      "ai_summary_status": "generated_unreviewed"
-    },
-    {
-      "id": "c7e6962bbb5f16ddeab0",
-      "title": "下周油價凍漲 中油累計吸收363.9億元",
-      "url": "https://www.ctee.com.tw/news/20261128700536-430104",
-      "source_url": "https://www.ctee.com.tw/news/20261128700536-430104",
-      "source": "工商時報",
-      "published_at": "2026-11-28T17:36:16+00:00",
-      "discovered_at": "2026-11-29T00:12:35.196623+00:00",
-      "industries": [
-        "機械與金屬加工"
-      ],
-      "tags": [],
-      "priority": "international",
-      "region": "台灣",
-      "topic": "國際情勢與能源",
-      "access_status": "readable",
-      "excerpt": "國際油價高檔震盪，國內油價持續凍漲！台灣中油28日宣布，為穩定國內物價及減輕民眾負擔，自30日凌晨零時起至12月6日午夜止，汽、柴油價格均維持不調整。中油自2月28日啟動專案平穩措施以來，累計吸收金額已達363.9億元。\n下周92無鉛汽油每公升維持31.2元、95無鉛汽油32.7元、98無鉛汽油34.7元，超級柴油則為29.9元。\n中油表示，近期中東地區能源設施及船舶遇襲事件頻傳，國際油價持續在高檔震盪。為降低國際油價波動對國內民生及物價的衝擊，政府擴大貨物稅減徵，汽、柴油每公升分別吸收3.7元及2.1元。\n此外，為維持亞鄰最低油價，並持續執行美伊戰爭專案平穩機制，中油下周將再加碼吸收汽油每公升1.8元、柴油3.2元，合計政府與中油",
-      "publisher_excerpt": "國際油價高檔震盪，國內油價持續凍漲！台灣中油28日宣布，為穩定國內物價及減輕民眾負擔，自30日凌晨零時起至12月6日午夜止，汽、柴油價格均維持不調整。中油自2月28日啟動專案平穩措施以來，累計吸收金額已達363.9億元。 下周92無鉛汽油每公升維持31.2元、95無鉛汽油32.7元、98無鉛汽油34.7元，超級柴油則為29.9元。 中油表示，近期中東地區能源設施及船舶遇襲事件頻傳，國際",
-      "publisher_excerpt_source": "official_rss",
-      "read_checked_at": "2026-11-29T00:33:49.229619+00:00",
-      "body_length": 440,
-      "summary_zh": "國際油價高檔震盪，國內油價持續凍漲！台灣中油28日宣布，為穩定國內物價及減輕民眾負擔，自30日凌晨零時起至12月6日午夜止，汽、柴油價格均維持不調整。中油自2月28日啟動專案平穩措施以來，累計吸收金額已達363.9億元。\n\n中油表示，近期中東地區能源設施及船舶遇襲事件頻傳，國際油價持續在高檔震盪。為降低國際油價波動對國內民生及物價的衝擊，政府擴大貨物稅減徵，汽、柴油每公升分別吸收3.7元及2.1元。\n\n此外，為維持亞鄰最低油價，並持續執行美伊戰爭專案平穩機制，中油下周將再加碼吸收汽油每公升1.8元、柴油3.2元，合計政府與中油分別吸收汽、柴油每公升5.5元及5.3元，使國內油價維持不變。\n\n據中油統計，自2月28日至11月29日，執行各項專案平穩措施，汽、柴油累計擴大吸收金額約363.9億元，國際油價高漲帶來的成本壓力持續攀升。",
-      "summary_status": "source_excerpt_translated",
-      "ai_summary_status": "generated_unreviewed"
-    },
-    {
-      "id": "74b105611bb52e14bde2",
-      "title": "中油：30日起汽柴油價格維持不調整",
-      "url": "https://www.cna.com.tw/news/ahel/202611280091.aspx",
-      "source_url": "https://www.cna.com.tw/news/ahel/202611280091.aspx",
-      "source": "中央社 CNA",
-      "published_at": "2026-11-28T09:11:05+00:00",
-      "discovered_at": "2026-11-29T00:12:35.196623+00:00",
-      "industries": [
-        "汽配",
-        "總體情勢"
-      ],
-      "tags": [],
-      "priority": "international",
-      "region": "台灣",
-      "topic": "國際情勢與能源",
-      "access_status": "readable",
-      "excerpt": "中油30日起汽柴油價格不調整\n（中央社記者曾筠庭台北28日電）台灣中油公司今天表示，為平穩物價及照顧民生，自11月30日凌晨零時起至12月6日晚上12時止，汽、柴油價格維持不調整；自2月28日至11月29日執行專案平穩各項措施期間，汽、柴油合計擴大吸收約新台幣363.9億元。\n11月30日至12月6日各式油品參考零售價格，分別為92無鉛汽油每公升31.2元、95無鉛汽油每公升32.7元、98無鉛汽油每公升34.7元、超級柴油每公升29.9元。\n中東地區能源設施及船舶遇襲事件不斷，國際油價高檔震盪。為照顧國內民生與平穩物價，經整體評估，政府擴大貨物稅減徵，汽、柴油分別吸收3.7元及2.1元，以維持亞鄰最低價並持續執行美伊戰爭專案平穩機",
-      "publisher_excerpt": "（中央社記者曾筠庭台北28日電）台灣中油公司今天表示，為平穩物價及照顧民生，自11月30日凌晨零時起至12月6日晚上12時止，汽、柴油價格維持不調整；自2月28日至11月29日執行專案平穩各項措施期間，汽、柴油合計擴大吸收約新台幣363.9億元。",
-      "publisher_excerpt_source": "official_rss",
-      "read_checked_at": "2026-11-29T00:33:51.588035+00:00",
-      "body_length": 455,
-      "summary_zh": "（中央社記者曾筠庭台北28日電）台灣中油公司今天表示，為平穩物價及照顧民生，自11月30日凌晨零時起至12月6日晚上12時止，汽、柴油價格維持不調整；自2月28日至11月29日執行專案平穩各項措施期間，汽、柴油合計擴大吸收約新台幣363.9億元。\n\n11月30日至12月6日各式油品參考零售價格，分別為92無鉛汽油每公升31.2元、95無鉛汽油每公升32.7元、98無鉛汽油每公升34.7元、超級柴油每公升29.9元。\n\n中東地區能源設施及船舶遇襲事件不斷，國際油價高檔震盪。為照顧國內民生與平穩物價，經整體評估，政府擴大貨物稅減徵，汽、柴油分別吸收3.7元及2.1元，以維持亞鄰最低價並持續執行美伊戰爭專案平穩機制。\n\n中油表示，11月30日至12月6日台灣中油公司各再加碼吸收1.8元及3.2元，合計汽、柴油各共吸收5.5元及5.3元，國內汽、柴油價格維持不調整。\n\n中油說明，將持續掌握國際政經情勢及油品市場供需變化，同時配合政府穩定物價政策滾動檢討。（編輯：林淑媛）1151128",
       "summary_status": "source_excerpt_translated",
       "ai_summary_status": "generated_unreviewed"
     },
