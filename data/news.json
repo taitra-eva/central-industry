@@ -13,17 +13,21 @@
       "published_at": "2026-12-29T02:56:59+00:00",
       "discovered_at": "2026-12-29T04:49:08.501349+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "歐洲",
       "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "A humanoid robot walking across a factory floor is a persuasive sight. It has two arms, two legs and roughly the proportions of the people it works beside, so it is easy to imagine it taking on whatever they do.\nThat image can lead a purchasing discussion in the wrong direction. A factory manager is not buying a",
       "publisher_excerpt": "A humanoid robot walking across a factory floor is a persuasive sight. It has two arms, two legs and roughly the proportions of the people it works beside, so it is easy to imagine it taking on whatever they do. That image can lead a purchasing discussion in the wrong direction. A factory manager is […]",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-29T05:07:27.240534+00:00",
+      "body_length": 8430,
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "095966808e883cf7971e",
@@ -39,12 +43,16 @@
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "匯率與出口競爭力",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "新台幣開盤貶1.9分 為33.05元\n（中央社台北29日電）台北外匯市場新台幣兌美元匯率今天以33.05元開盤，貶1.9分。1151229\n- 2026/12/29 12:06\n- 新台幣開盤貶1.9分 為33.05元2026/12/29 09:06\n- 2026/12/28 18:14\n- 2026/12/28 16:06\n請繼續下滑閱讀\n封關倒數成交量急凍　新台幣小升收33.031元\n本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意上述規範。\n Your browser does not appear to support Traditional Chinese.",
       "publisher_excerpt": "",
-      "publisher_excerpt_source": ""
+      "publisher_excerpt_source": "",
+      "read_checked_at": "2026-12-29T05:07:18.830860+00:00",
+      "body_length": 424,
+      "summary_zh": "本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意上述規範。\n\nYour browser does not appear to support Traditional Chinese. Would you like to go to CNA’s English website, “Focus Taiwan”?",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "b87abe924c2c98c2be3e",
@@ -60,12 +68,16 @@
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "國際情勢與能源",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "美元走強壓過地緣政治風險 國際油價下滑\n（中央社紐約28日綜合外電報導）儘管美國空襲古巴軍事設施和中東地區持續發生油輪遇襲事件，美元走強仍削弱了地緣政治風險對於油價的支撐，這使國際油價今天在交投清淡情況之下走低。\n紐約商品交易所西德州中級原油明年2月交割價下挫1.04美元或1.29%，來到每桶79.89美元。\n倫敦北海布倫特原油明年2月交割價下跌65美分或0.72%，來到每桶90.15美元。（編譯：陳彥鈞）1151229\n本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意上述規範。\n Your browser does not appear to support",
       "publisher_excerpt": "（中央社紐約28日綜合外電報導）儘管美國空襲古巴軍事設施和中東地區持續發生油輪遇襲事件，美元走強仍削弱了地緣政治風險對於油價的支撐，這使國際油價今天在交投清淡情況之下走低。",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-29T05:07:19.257574+00:00",
+      "body_length": 441,
+      "summary_zh": "（中央社紐約28日綜合外電報導）儘管美國空襲古巴軍事設施和中東地區持續發生油輪遇襲事件，美元走強仍削弱了地緣政治風險對於油價的支撐，這使國際油價今天在交投清淡情況之下走低。\n\n倫敦北海布倫特原油明年2月交割價下跌65美分或0.72%，來到每桶90.15美元。（編譯：陳彥鈞）1151229\n\n本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意上述規範。\n\nYour browser does not appear to support Traditional Chinese. Would you like to go to CNA’s English website, “Focus Taiwan”?",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "a5bcc9b3040f75e359df",
@@ -134,7 +146,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-28T03:40:26.890972+00:00",
+      "read_checked_at": "2026-12-29T05:07:19.631848+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -381,7 +393,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-28T03:40:27.393883+00:00",
+      "read_checked_at": "2026-12-29T05:07:20.103812+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -671,7 +683,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-28T03:40:27.856161+00:00",
+      "read_checked_at": "2026-12-29T05:07:20.493113+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -690,7 +702,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-28T03:40:28.410388+00:00",
+      "read_checked_at": "2026-12-29T05:07:20.926400+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -709,7 +721,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-28T03:40:28.895063+00:00",
+      "read_checked_at": "2026-12-29T05:07:21.346948+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -1301,7 +1313,7 @@
       "excerpt": "",
       "publisher_excerpt": "",
       "publisher_excerpt_source": "",
-      "read_checked_at": "2026-12-28T03:40:30.009902+00:00",
+      "read_checked_at": "2026-12-29T05:07:22.977830+00:00",
       "read_reason": "Page retrieved but substantial article body not extracted"
     },
     {
@@ -1867,7 +1879,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-28T03:40:30.561276+00:00",
+      "read_checked_at": "2026-12-29T05:07:23.446147+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -1886,7 +1898,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-28T03:40:31.069952+00:00",
+      "read_checked_at": "2026-12-29T05:07:23.823364+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2227,7 +2239,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-28T03:40:31.619356+00:00",
+      "read_checked_at": "2026-12-29T05:07:24.203223+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2246,7 +2258,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-28T03:40:32.175585+00:00",
+      "read_checked_at": "2026-12-29T05:07:24.644606+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2265,7 +2277,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-28T03:40:32.649255+00:00",
+      "read_checked_at": "2026-12-29T05:07:25.062024+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -4482,7 +4494,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-28T03:40:33.113750+00:00",
+      "read_checked_at": "2026-12-29T05:07:25.513667+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -4505,7 +4517,7 @@
       "excerpt": "",
       "publisher_excerpt": "華新麗華（1605）說航太領域供不應求，規劃在英國擴產，原因是什麼，大家都很好奇。據悉，其中一個關鍵是，下游航太客戶需求強，現有產線做不夠。後續華新在各創新領域的利基，才是投資人最關注的地方，有哪些看點？",
       "publisher_excerpt_source": "official_rss",
-      "read_checked_at": "2026-12-28T03:40:34.070531+00:00",
+      "read_checked_at": "2026-12-29T05:07:26.421762+00:00",
       "read_reason": "Page retrieved but substantial article body not extracted",
       "ai_summary_status": "generated_unreviewed"
     },

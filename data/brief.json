@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-28T03:41:12.338158+00:00",
+  "generated_at": "2026-12-29T05:08:20.701078+00:00",
   "method": "rule_based_source_backed_grouping_no_generative_ai",
   "articles_total": 211,
   "readable_total": 198,
   "sectors": [
     {
       "name": "總體情勢",
-      "articles": 62,
-      "readable": 55
+      "articles": 63,
+      "readable": 56
     },
     {
       "name": "機械與金屬加工",
       "articles": 103,
-      "readable": 92
+      "readable": 91
     },
     {
       "name": "自行車",
@@ -21,8 +21,8 @@
     },
     {
       "name": "汽配",
-      "articles": 19,
-      "readable": 16
+      "articles": 18,
+      "readable": 15
     },
     {
       "name": "手工具",
@@ -32,10 +32,44 @@
     {
       "name": "無人載具及機器人",
       "articles": 104,
-      "readable": 82
+      "readable": 81
     }
   ],
   "events": [
+    {
+      "id": "article-095966808e883cf7971e",
+      "title": "新台幣開盤貶1.9分　為33.05元",
+      "sector": "總體情勢",
+      "sectors": [
+        "總體情勢"
+      ],
+      "preview": "本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意上述規範。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "095966808e883cf7971e"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-29T01:06:20+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-b87abe924c2c98c2be3e",
+      "title": "美元走強壓過地緣政治風險　國際油價下滑",
+      "sector": "總體情勢",
+      "sectors": [
+        "總體情勢"
+      ],
+      "preview": "（中央社紐約28日綜合外電報導）儘管美國空襲古巴軍事設施和中東地區持續發生油輪遇襲事件，美元走強仍削弱了地緣政治風險對於油價的支撐，這使國際油價今天在交投清淡情況之下走低。 倫敦北海布倫特原油明年2月交割價下跌65美分或0.72%，來到每桶90.15美元。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "b87abe924c2c98c2be3e"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-28T21:40:47+00:00",
+      "taiwan_focus": true
+    },
     {
       "id": "article-a5bcc9b3040f75e359df",
       "title": "新台幣開盤升0.3分　為32.04元",
@@ -56,8 +90,9 @@
     {
       "id": "article-7e17be53efa8f8039e4c",
       "title": "鋼鐵業面臨內外夾擊困境 中鋼、燁輝等營運挑戰變大",
-      "sector": "機械與金屬加工",
+      "sector": "總體情勢",
       "sectors": [
+        "總體情勢",
         "機械與金屬加工"
       ],
       "preview": "全球鋼鐵產業陷入內外夾擊困境！大陸今年前11月鋼鐵業獲利大減25.4%，供過於求問題持續惡化，恐擠壓台灣內銷價格；加拿大對台部分鋼板進口配額提前用罄，且將進一步縮減配額，中鋼（2002）、燁輝（2023）、盛餘（2029）等台廠面臨低價競爭與出口受限的雙重挑戰。",
@@ -1712,59 +1747,6 @@
       "readable_sources": 1,
       "source_count": 1,
       "latest_at": "2026-11-30T16:00:00+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-878c7bc18fe675781756",
-      "title": "台灣搶美無人機關稅利多　業者：拚進核心供應鏈",
-      "sector": "總體情勢",
-      "sectors": [
-        "總體情勢",
-        "無人載具及機器人"
-      ],
-      "preview": "（中央社記者江明晏台北29日電）美國無人機關稅出爐，台灣與日韓、歐盟等國同享15%低稅率，相較其他競爭對手具優勢，為台廠搶攻美國非紅供應鏈開啟機會。台灣無人機業者指出，關稅利多只是入場券，進入核心供應鏈才是長期價值，「台灣要爭取的是不可取代的產業地位」。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "878c7bc18fe675781756"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-29T01:40:07+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-c7e6962bbb5f16ddeab0",
-      "title": "下周油價凍漲 中油累計吸收363.9億元",
-      "sector": "機械與金屬加工",
-      "sectors": [
-        "機械與金屬加工"
-      ],
-      "preview": "國際油價高檔震盪，國內油價持續凍漲！台灣中油28日宣布，為穩定國內物價及減輕民眾負擔，自30日凌晨零時起至12月6日午夜止，汽、柴油價格均維持不調整。中油自2月28日啟動專案平穩措施以來，累計吸收金額已達363.9億元。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "c7e6962bbb5f16ddeab0"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-28T17:36:16+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-74b105611bb52e14bde2",
-      "title": "中油：30日起汽柴油價格維持不調整",
-      "sector": "總體情勢",
-      "sectors": [
-        "總體情勢",
-        "汽配"
-      ],
-      "preview": "（中央社記者曾筠庭台北28日電）台灣中油公司今天表示，為平穩物價及照顧民生，自11月30日凌晨零時起至12月6日晚上12時止，汽、柴油價格維持不調整；自2月28日至11月29日執行專案平穩各項措施期間，汽、柴油合計擴大吸收約新台幣363.9億元。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "74b105611bb52e14bde2"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-28T09:11:05+00:00",
       "taiwan_focus": true
     },
     {

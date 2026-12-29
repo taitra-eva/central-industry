@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T03:41:11.662251+00:00",
+  "updated_at": "2026-12-29T05:08:20.246997+00:00",
   "method": "editorial_summary_based_on_extracted_publisher_content_not_automated_ai",
   "items": [
     {
@@ -4455,6 +4455,51 @@
       "generated_at": "2026-12-28T03:40:56.662105+00:00",
       "source_url": "https://money.udn.com/money/story/10871/9965260",
       "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "095966808e883cf7971e"
+      ],
+      "title": "新台幣開盤貶1.9分　為33.05元",
+      "summary": "新台幣於2026年12月29日開盤時兌美元匯率為33.05元，較前一交易日貶值1.9分。此變動於台北外匯市場報導，並未提及其他金融指標或市場動態。",
+      "observation": "本報僅提及新台幣開盤匯率及貶值幅度，未說明造成貶值的原因或後續影響。若需評估對進出口成本、投資流動或企業財務的實際影響，需追蹤後續匯率走勢、央行政策聲明及相關企業公告。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-29T05:07:34.196839+00:00",
+      "source_url": "https://www.cna.com.tw/news/afe/202612290025.aspx",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "b87abe924c2c98c2be3e"
+      ],
+      "title": "美元走強壓過地緣政治風險　國際油價下滑",
+      "summary": "美元走強削弱地緣政治風險對油價的支撐，導致國際油價下滑。紐約商品交易所西德州中級原油明年2月交割價跌1.04美元（1.29%）至每桶79.89美元；倫敦北海布倫特原油明年2月交割價跌0.65美元（0.72%）至每桶90.15美元。",
+      "observation": "美元走強可能對台灣製造業的進口原料成本產生影響，尤其是石油相關產品。需追蹤美元走勢與油價波動對台灣能源進口及成本結構的影響。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-29T05:07:49.520522+00:00",
+      "source_url": "https://www.cna.com.tw/news/afe/202612290012.aspx",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "6e3bf5979a16cb3b1923"
+      ],
+      "title": "Humanoid or Purpose-Built? A Task-By-Task Test for Factory Managers",
+      "summary": "本文探討工廠管理者在選擇機器人時，應以完成特定任務的可靠性、成本與品質為核心，而非單純追求人形機器人。作者提出六題測試法，根據任務變化、工作切換頻率、工作空間、人形工作環境、循環時間與容錯度等指標，將總分分為三個區間：低分（6-14）適合專用設備；中分（15-22）考慮移動機械人；高分（23-30）可考慮人形機器人。文中亦引用Boston Dynamics Atlas在Hyundai Motor Group的試驗（98%完成率）及Locus Robotics對倉儲人形機器人價值的預測，並強調成本比較、供應商責任與試點評估的重要性。",
+      "observation": "本文提供的六題測試法可作為工廠管理者評估人形機器人與專用設備的工具，可能有助於降低採購風險。觀察重點包括：1) 需實際測量任務變化與失敗容忍度；2) 需評估人形機器人電池充電與維護成本；3) 需追蹤Boston Dynamics Atlas在實際工廠環境中的失敗案例與維修頻率。證據不足於說明人形機器人已在台灣製造業廣泛應用，亦無具體數據顯示其成本優勢。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-29T05:08:05.246873+00:00",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/29/humanoid-or-purpose-built-a-task-by-task-test-for-factory-managers/109456/",
+      "confidence": "中"
     }
   ]
 }
