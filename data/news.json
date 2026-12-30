@@ -13,38 +13,22 @@
       "published_at": "2026-12-30T03:01:27+00:00",
       "discovered_at": "2026-12-30T03:37:54.760612+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "市場需求與景氣",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "達明機器人提前布局3層資安",
       "publisher_excerpt": "（中央社記者鍾榮峰台北30日電）資安議題成為產業關注焦點，達明機器人今天表示，近期已有半導體和高資安敏感度領域客戶提出資訊安全認證要求，已提前布局企業資訊安全管理、安全產品開發流程及產品資安防護3個層面，將資安管理延伸至企業營運、產品研發及設備部署，因應全球智慧製造採購門檻升級。",
-      "publisher_excerpt_source": "official_rss"
-    },
-    {
-      "id": "7ee2906e196a754840af",
-      "title": "美出口管制對台影響 中研院中性看待",
-      "url": "https://www.ctee.com.tw/news/20261230700086-430104",
-      "source_url": "https://www.ctee.com.tw/news/20261230700086-430104",
-      "source": "工商時報",
-      "published_at": "2026-12-30T03:00:00+00:00",
-      "discovered_at": "2026-12-30T03:37:54.760612+00:00",
-      "industries": [
-        "總體情勢"
-      ],
-      "tags": [],
-      "priority": "international",
-      "region": "台灣",
-      "language_hint": "en",
-      "topic": "政策與貿易措施",
-      "access_status": "not_verified",
-      "excerpt": "",
-      "publisher_excerpt": "美國出口管制箭在弦上，也將改變全球AI需求及投資配置，是為2027年經濟展望最大不確定因素。中研院經濟所合聘研究員林常青29日指出，此趨勢將帶來需求遞延跟破壞，對於提供硬體的高階晶片製造、封裝檢測的台灣AI供應鏈，目前說法都偏向負面、不利；實際上，需求的延宕跟破壞，是可能產生新的需求轉移及投資轉移，在正負面皆有情況下，中研院經濟所總經小組目前仍以中性看待，「且觀其瀾」。 林常青提醒，未來AI產",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-30T03:57:19.197593+00:00",
+      "body_length": 1203,
+      "summary_zh": "（中央社記者鍾榮峰台北30日電）資安議題成為產業關注焦點，達明機器人今天表示，近期已有半導體和高資安敏感度領域客戶提出資訊安全認證要求，已提前布局企業資訊安全管理、安全產品開發流程及產品資安防護3個層面，將資安管理延伸至企業營運、產品研發及設備部署，因應全球智慧製造採購門檻升級。\n\n觀察AI工業機器人資安趨勢，達明機器人透過新聞稿指出，人工智慧（AI）應用加速朝向實體應用，工業機器人正從單一自動化設備，演進為整合視覺感知、AI決策、實體執行與網路連結的智慧製造設備，AI應用深入產線，資安威脅影響不再侷限於資訊外洩，更可能涉及生產中斷、製程品質及營運安全，全球工業資安威脅升溫與國際法規日趨嚴格，資安能力已成為AI機器人規模化部署的重要競爭門檻。\n\n觀察客戶設備採購資安需求，達明機器人表示，近期已有半導體領域客戶提出IEC 62443工業資安認證需求，也有國防關鍵領域客戶提出ISO 27001資訊安全管理認證要求。\n\n達明機器人分析，企業對自動化設備及供應商的評估，正從傳統的產品效能、精度、穩定性及投資效益，延伸至產品資安、資訊安全管理與供應鏈信任，特別是在半導體、精密製造及國防等高資安敏感度產業，設備供應商除了提供智慧化與自動化能力，更須具備可驗證的資安防護能力。\n\n達明機器人營運長黃識忠表示，當AI真正進入實體世界，客戶關注的不只是機器人能完成什麼任務，更在於能否安心將其導入關鍵製",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "d114c570c96ae69ef8f5",
@@ -60,12 +44,41 @@
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "KPMG安侯建業聯合會計師事務所日前與台南市政府、台灣無人載具聯盟簽署合作備忘錄（MOU），結合政府行政資源、產業技術網絡及專業顧問服務，協助在地製造業切入無人載具產業價值鏈，並吸引國內外企業布局。\nKPMG安侯建業工業產業主持人陳其愷指出，隨著全球無人載具技術持續演進，應用領域逐步從空中延伸至地面與水面等多元場域，產業競爭已從單一產品與技術能力，轉向供應鏈韌性、系統整合及整體產業生態系的競爭。\n他表示，台灣憑藉半導體、資通訊及精密製造等既有優勢，具備參與國際無人載具供應鏈的重要基礎，進一步整合產業資源，強化關鍵模組、系統開發、產品驗證及量產交付能力，將是提升產業附加價值與國際競爭力的關鍵。\n陳其愷指出，無人載具產業聚落的發展，不應",
       "publisher_excerpt": "KPMG安侯建業聯合會計師事務所日前與台南市政府、台灣無人載具聯盟簽署合作備忘錄（MOU），結合政府行政資源、產業技術網絡及專業顧問服務，協助在地製造業切入無人載具產業價值鏈，並吸引國內外企業布局。 KPMG安侯建業工業產業主持人陳其愷指出，隨著全球無人載具技術持續演進，應用領域逐步從空中延伸至地面與水面等多元場域，產業競爭已從單一產品與技術能力，轉向供應鏈韌性、系統整合及整體產業生態系的競爭",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-30T03:57:21.968023+00:00",
+      "body_length": 730,
+      "summary_zh": "KPMG安侯建業聯合會計師事務所日前與台南市政府、台灣無人載具聯盟簽署合作備忘錄（MOU），結合政府行政資源、產業技術網絡及專業顧問服務，協助在地製造業切入無人載具產業價值鏈，並吸引國內外企業布局。\n\nKPMG安侯建業工業產業主持人陳其愷指出，隨著全球無人載具技術持續演進，應用領域逐步從空中延伸至地面與水面等多元場域，產業競爭已從單一產品與技術能力，轉向供應鏈韌性、系統整合及整體產業生態系的競爭。\n\n他表示，台灣憑藉半導體、資通訊及精密製造等既有優勢，具備參與國際無人載具供應鏈的重要基礎，進一步整合產業資源，強化關鍵模組、系統開發、產品驗證及量產交付能力，將是提升產業附加價值與國際競爭力的關鍵。\n\n陳其愷指出，無人載具產業聚落的發展，不應僅止於供應鏈廠商的聚集，更重要的是建立跨企業、跨技術領域的協作與產業化能力，台灣企業可從供應零組件拓展至提供模組、次系統及整體解決方案，提升供應鏈韌性與競爭力。\n\nKPMG安侯建業台南所長蘇彥達表示，南台灣擁有深厚的製造業基礎與產業聚落，具備發展無人載具產業鏈的重要條件，簽署MOU是要串聯政府、產業與專業服務資源，共同奠定產業鏈發展基礎。\n\n其中，台南市政府協助企業盤點投資需求、整合在地資源；台灣無人載具聯盟促進產品測試、技術交流及產業媒合；KPMG從企業經營角度，提供供應鏈管理、法規遵循、跨境營運及財稅規劃等專業諮詢。\n\nKPMG安侯建業表示，2",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
+    },
+    {
+      "id": "7ee2906e196a754840af",
+      "title": "美出口管制對台影響 中研院中性看待",
+      "url": "https://www.ctee.com.tw/news/20261230700086-430104",
+      "source_url": "https://www.ctee.com.tw/news/20261230700086-430104",
+      "source": "工商時報",
+      "published_at": "2026-12-30T03:00:00+00:00",
+      "discovered_at": "2026-12-30T03:37:54.760612+00:00",
+      "industries": [
+        "機械與金屬加工"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "topic": "政策與貿易措施",
+      "access_status": "readable",
+      "excerpt": "美國出口管制箭在弦上，也將改變全球AI需求及投資配置，是為2027年經濟展望最大不確定因素。中研院經濟所合聘研究員林常青29日指出，此趨勢將帶來需求遞延跟破壞，對於提供硬體的高階晶片製造、封裝檢測的台灣AI供應鏈，目前說法都偏向負面、不利；實際上，需求的延宕跟破壞，是可能產生新的需求轉移及投資轉移，在正負面皆有情況下，中研院經濟所總經小組目前仍以中性看待，「且觀其瀾」。\n林常青提醒，未來AI產業面臨的投資報酬與融資風險、基礎建設瓶頸、管制政策及資安威脅等不確定因素，將牽動未來AI投資的規模與成長速度。美國關稅政策及科技管制的演變，亦將影響全球貿易及企業投資布局。目前估測，2027年上半年經濟成長動能主要來自雲端大廠需求，下半年則須關",
+      "publisher_excerpt": "美國出口管制箭在弦上，也將改變全球AI需求及投資配置，是為2027年經濟展望最大不確定因素。中研院經濟所合聘研究員林常青29日指出，此趨勢將帶來需求遞延跟破壞，對於提供硬體的高階晶片製造、封裝檢測的台灣AI供應鏈，目前說法都偏向負面、不利；實際上，需求的延宕跟破壞，是可能產生新的需求轉移及投資轉移，在正負面皆有情況下，中研院經濟所總經小組目前仍以中性看待，「且觀其瀾」。 林常青提醒，未來AI產",
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-30T03:57:20.661167+00:00",
+      "body_length": 671,
+      "summary_zh": "美國出口管制箭在弦上，也將改變全球AI需求及投資配置，是為2027年經濟展望最大不確定因素。中研院經濟所合聘研究員林常青29日指出，此趨勢將帶來需求遞延跟破壞，對於提供硬體的高階晶片製造、封裝檢測的台灣AI供應鏈，目前說法都偏向負面、不利；實際上，需求的延宕跟破壞，是可能產生新的需求轉移及投資轉移，在正負面皆有情況下，中研院經濟所總經小組目前仍以中性看待，「且觀其瀾」。\n\n林常青提醒，未來AI產業面臨的投資報酬與融資風險、基礎建設瓶頸、管制政策及資安威脅等不確定因素，將牽動未來AI投資的規模與成長速度。美國關稅政策及科技管制的演變，亦將影響全球貿易及企業投資布局。目前估測，2027年上半年經濟成長動能主要來自雲端大廠需求，下半年則須關注AI應用能否持續擴大，帶動新一波需求。\n\n林常青亦提醒，要注意美國科技出口管制是否進一步影響台灣產業分化，先進製程封裝測試、生產線在台灣的部分，受到影響可定位是偏中性到正面；整機的輸出，如AI伺服器、機線、PCB、載板、散熱、電源等，會發生海外訂單延後，可能有些影響或利多抵銷。\n\n林常青認為，偏向負面的部分是成熟製程、一般電子零件和消費性AI的發展，提供中國設備及維修、高階IC設計等，未來影響最鉅。因此中研院經濟所把原先預估強勁的出口表現，此次改以保守看待。\n\n市場估測2028年經濟前景不確定性更高，林常青認為，可觀察2027年第一季各大雲端服務業者",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "a9c01338bc119ec0f2a6",
@@ -81,12 +94,16 @@
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "匯率與出口競爭力",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "新台幣開盤貶0.7分 為33.032元\n（中央社台北30日電）台北外匯市場新台幣兌美元匯率今天以33.032元開盤，貶0.7分。\n新台幣兌美元開盤交易區間為33.032元至33.05元。1151230\n- 新台幣開盤貶0.7分 為33.032元2026/12/30 09:16\n- 2026/12/29 18:24\n- 2026/12/29 16:04\n請繼續下滑閱讀\n新台幣連4升收33.025元　匯市成交量創今年新低\n本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意上述規範。\n Your browser does not appear to support",
       "publisher_excerpt": "",
-      "publisher_excerpt_source": ""
+      "publisher_excerpt_source": "",
+      "read_checked_at": "2026-12-30T03:57:23.566002+00:00",
+      "body_length": 439,
+      "summary_zh": "本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意上述規範。\n\nYour browser does not appear to support Traditional Chinese. Would you like to go to CNA’s English website, “Focus Taiwan”?",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "4460a5f0b8f9c70c7b8c",
@@ -102,12 +119,16 @@
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "國際情勢與能源",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "荷莫茲海峽能源運輸仍強勁 國際油價收低\n（中央社紐約29日綜合外電報導）儘管荷莫茲海峽（Strait of Hormuz）近來頻傳船隻遇襲，但航經該水道的能源運輸動依然強勁，國際油價今天收低。\n紐約商品交易所西德州中級原油2月交割價下跌96美分或1.2%，收報每桶78.93美元。\n倫敦北海布倫特原油2月交割價滑落78美分或0.87%，收在每桶89.37美元。（編譯：洪啓原）1151230\n本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意上述規範。\n Your browser does not appear to support Traditional Chinese.",
       "publisher_excerpt": "",
-      "publisher_excerpt_source": ""
+      "publisher_excerpt_source": "",
+      "read_checked_at": "2026-12-30T03:57:24.592070+00:00",
+      "body_length": 424,
+      "summary_zh": "（中央社紐約29日綜合外電報導）儘管荷莫茲海峽（Strait of Hormuz）近來頻傳船隻遇襲，但航經該水道的能源運輸動依然強勁，國際油價今天收低。\n\n本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意上述規範。\n\nYour browser does not appear to support Traditional Chinese. Would you like to go to CNA’s English website, “Focus Taiwan”?",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "9e763abbfe312b14a2d6",
@@ -118,17 +139,21 @@
       "published_at": "2026-12-29T20:03:00+00:00",
       "discovered_at": "2026-12-30T03:37:54.760612+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "歐洲",
       "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "FF EAI Robotics Ecosystem (FFR) says it has begun pilot production at its new robotics factory in San Bernardino, California, as it prepares to expand domestic robot manufacturing.\nIn a business update issued on December 28, the company said the facility is designed for an eventual annual production capacity of 10,000",
       "publisher_excerpt": "FF EAI Robotics Ecosystem (FFR) says it has begun pilot production at its new robotics factory in San Bernardino, California, as it prepares to expand domestic robot manufacturing. In a business update issued on December 28, the company said the facility is designed for an eventual annual production capacity of 10,000 robots and will be […]",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-30T03:57:32.732086+00:00",
+      "body_length": 1981,
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "9662e9ea6a64a6f5dde5",
@@ -139,17 +164,21 @@
       "published_at": "2026-12-29T19:58:43+00:00",
       "discovered_at": "2026-12-30T03:37:54.760612+00:00",
       "industries": [
-        "無人載具及機器人"
+        "無人載具及機器人",
+        "機械與金屬加工"
       ],
       "tags": [],
       "priority": "international",
       "region": "歐洲",
       "language_hint": "en",
       "topic": "國際情勢與能源",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "Anyware Robotics and Saddle Creek Logistics Services are using two identical mobile robots to carry out different tasks at a warehouse in Modesto, California, demonstrating an alternative to installing specialized machinery for individual operations.\nThe two Pixmo mobile manipulators can unload cases from trailers and",
       "publisher_excerpt": "Anyware Robotics and Saddle Creek Logistics Services are using two identical mobile robots to carry out different tasks at a warehouse in Modesto, California, demonstrating an alternative to installing specialized machinery for individual operations. The two Pixmo mobile manipulators can unload cases from trailers and shipping containers and stack cases onto pallets, using the same […]",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-30T03:57:33.278226+00:00",
+      "body_length": 1921,
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "c09e80c5a3b85a1ae007",
@@ -167,10 +196,13 @@
       "region": "歐洲",
       "language_hint": "en",
       "topic": "產業動態",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "Archon Robotics will introduce two technologies for humanoid robot development at CES 2027 – Horizon, a whole-body teleoperation system, and Capture, a wearable system for collecting human demonstrations as training data.\nThe Shanghai-based company is developing a method for teaching robots physical tasks by pairing",
       "publisher_excerpt": "Archon Robotics will introduce two technologies for humanoid robot development at CES 2027 – Horizon, a whole-body teleoperation system, and Capture, a wearable system for collecting human demonstrations as training data. The Shanghai-based company is developing a method for teaching robots physical tasks by pairing recordings of people undertaking those tasks with demonstrations performed using […]",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-30T03:57:33.818003+00:00",
+      "body_length": 3047,
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "aed35e17853a866f4b56",
@@ -186,12 +218,16 @@
       "tags": [],
       "priority": "international",
       "region": "台灣",
-      "language_hint": "en",
       "topic": "匯率與出口競爭力",
-      "access_status": "not_verified",
-      "excerpt": "",
+      "access_status": "readable",
+      "excerpt": "新台幣保單動能強",
       "publisher_excerpt": "（中央社記者蘇思云台北29日電）金管會統計顯示，壽險業2026年截至10月底外幣保單新契約保費收入折合約新台幣4515.98億元，年增33%。不過，新台幣保單今年銷售動能旺，外幣保單前10月新契約保費收入占整體新契約保費收入比率為35.04%，創2019年以來同期新低。",
-      "publisher_excerpt_source": "official_rss"
+      "publisher_excerpt_source": "official_rss",
+      "read_checked_at": "2026-12-30T03:57:25.056744+00:00",
+      "body_length": 649,
+      "summary_zh": "（中央社記者蘇思云台北29日電）金管會統計顯示，壽險業2026年截至10月底外幣保單新契約保費收入折合約新台幣4515.98億元，年增33%。不過，新台幣保單今年銷售動能旺，外幣保單前10月新契約保費收入占整體新契約保費收入比率為35.04%，創2019年以來同期新低。\n\n金管會今天公布2026年截至10月底外幣保單銷售情形。壽險業115年截至10月底外幣保單新契約保費收入折合約新台幣4515.98億元，創5年新高，年增33%，其中，投資型保單折合約新台幣876.36億元，年成長56%，傳統型保單折合約新台幣3639.62億元，年增28%。\n\n金管會保險局副局長蔡火炎表示，2026年前10月外幣保單新契約占整體新契約比率為35.04%，創2019年以來同期新低，不過，主要跟新台幣保單成長較多有關。以外幣保單來看，2026年整體銷售還是較去年同期成長。\n\n蔡火炎說明，美元投資型保單前10月新契約保費收入約26.75億美元，年增56%，主要是部分公司跟銀行推投資型保單，提升銷售動能。美元傳統型保單前10月新契約保費收入為113.32億美元，年成長25%，主因業者推出美元利率變動型保險、分紅保單等帶動買氣。\n\n根據金管會統計，壽險業美元投資型保單新契約保費收入前3名依序為國泰人壽、元大人壽與安聯人壽；美元傳統型保單新契約保費收入前3名，依序為富邦人壽、新光人壽與國泰人壽。（編輯：楊蘭軒）",
+      "summary_status": "source_excerpt_translated",
+      "ai_summary_status": "generated_unreviewed"
     },
     {
       "id": "6e3bf5979a16cb3b1923",
@@ -335,7 +371,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-29T05:07:19.631848+00:00",
+      "read_checked_at": "2026-12-30T03:57:25.637899+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -582,7 +618,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-29T05:07:20.103812+00:00",
+      "read_checked_at": "2026-12-30T03:57:26.165111+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -872,7 +908,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-29T05:07:20.493113+00:00",
+      "read_checked_at": "2026-12-30T03:57:26.747462+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -891,7 +927,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-29T05:07:20.926400+00:00",
+      "read_checked_at": "2026-12-30T03:57:27.234452+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -910,7 +946,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-29T05:07:21.346948+00:00",
+      "read_checked_at": "2026-12-30T03:57:27.765825+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -1502,7 +1538,7 @@
       "excerpt": "",
       "publisher_excerpt": "",
       "publisher_excerpt_source": "",
-      "read_checked_at": "2026-12-29T05:07:22.977830+00:00",
+      "read_checked_at": "2026-12-30T03:57:28.250868+00:00",
       "read_reason": "Page retrieved but substantial article body not extracted"
     },
     {
@@ -2068,7 +2104,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-29T05:07:23.446147+00:00",
+      "read_checked_at": "2026-12-30T03:57:28.759498+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2087,7 +2123,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-29T05:07:23.823364+00:00",
+      "read_checked_at": "2026-12-30T03:57:29.240472+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2428,7 +2464,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-29T05:07:24.203223+00:00",
+      "read_checked_at": "2026-12-30T03:57:29.750544+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2447,7 +2483,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-29T05:07:24.644606+00:00",
+      "read_checked_at": "2026-12-30T03:57:30.287236+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -2466,7 +2502,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-29T05:07:25.062024+00:00",
+      "read_checked_at": "2026-12-30T03:57:30.817882+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -4683,7 +4719,7 @@
       "access_status": "blocked",
       "discovery_source": "ITIS 每日重點新聞",
       "tags": [],
-      "read_checked_at": "2026-12-29T05:07:25.513667+00:00",
+      "read_checked_at": "2026-12-30T03:57:31.355267+00:00",
       "read_reason": "Article body is behind subscription/login"
     },
     {
@@ -4706,7 +4742,7 @@
       "excerpt": "",
       "publisher_excerpt": "華新麗華（1605）說航太領域供不應求，規劃在英國擴產，原因是什麼，大家都很好奇。據悉，其中一個關鍵是，下游航太客戶需求強，現有產線做不夠。後續華新在各創新領域的利基，才是投資人最關注的地方，有哪些看點？",
       "publisher_excerpt_source": "official_rss",
-      "read_checked_at": "2026-12-29T05:07:26.421762+00:00",
+      "read_checked_at": "2026-12-30T03:57:32.035076+00:00",
       "read_reason": "Page retrieved but substantial article body not extracted",
       "ai_summary_status": "generated_unreviewed"
     },

@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-29T05:08:20.701078+00:00",
+  "generated_at": "2026-12-30T04:00:03.160809+00:00",
   "method": "rule_based_source_backed_grouping_no_generative_ai",
-  "articles_total": 211,
-  "readable_total": 198,
+  "articles_total": 220,
+  "readable_total": 207,
   "sectors": [
     {
       "name": "總體情勢",
-      "articles": 63,
-      "readable": 56
+      "articles": 66,
+      "readable": 59
     },
     {
       "name": "機械與金屬加工",
-      "articles": 103,
-      "readable": 91
+      "articles": 107,
+      "readable": 93
     },
     {
       "name": "自行車",
@@ -31,11 +31,114 @@
     },
     {
       "name": "無人載具及機器人",
-      "articles": 104,
-      "readable": 81
+      "articles": 109,
+      "readable": 83
     }
   ],
   "events": [
+    {
+      "id": "article-e544a2fb5b29b8ffa9bf",
+      "title": "達明機器人提前布局3層資安　因應半導體與關鍵產業需求",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工",
+        "無人載具及機器人"
+      ],
+      "preview": "（中央社記者鍾榮峰台北30日電）資安議題成為產業關注焦點，達明機器人今天表示，近期已有半導體和高資安敏感度領域客戶提出資訊安全認證要求，已提前布局企業資訊安全管理、安全產品開發流程及產品資安防護3個層面，將資安管理延伸至企業營運、產品研發及設備部署，因應全球智慧製造採購門檻升級。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "e544a2fb5b29b8ffa9bf"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-30T03:01:27+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-d114c570c96ae69ef8f5",
+      "title": "KPMG：無人載具轉向生態系競爭",
+      "sector": "無人載具及機器人",
+      "sectors": [
+        "無人載具及機器人"
+      ],
+      "preview": "KPMG安侯建業聯合會計師事務所日前與台南市政府、台灣無人載具聯盟簽署合作備忘錄（MOU），結合政府行政資源、產業技術網絡及專業顧問服務，協助在地製造業切入無人載具產業價值鏈，並吸引國內外企業布局。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "d114c570c96ae69ef8f5"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-30T03:00:00+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-7ee2906e196a754840af",
+      "title": "美出口管制對台影響 中研院中性看待",
+      "sector": "機械與金屬加工",
+      "sectors": [
+        "機械與金屬加工"
+      ],
+      "preview": "美國出口管制箭在弦上，也將改變全球AI需求及投資配置，是為2027年經濟展望最大不確定因素。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "7ee2906e196a754840af"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-30T03:00:00+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-a9c01338bc119ec0f2a6",
+      "title": "新台幣開盤貶0.7分　為33.032元",
+      "sector": "總體情勢",
+      "sectors": [
+        "總體情勢"
+      ],
+      "preview": "本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意上述規範。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "a9c01338bc119ec0f2a6"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-30T01:16:24+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-4460a5f0b8f9c70c7b8c",
+      "title": "荷莫茲海峽能源運輸仍強勁　國際油價收低",
+      "sector": "總體情勢",
+      "sectors": [
+        "總體情勢"
+      ],
+      "preview": "（中央社紐約29日綜合外電報導）儘管荷莫茲海峽（Strait of Hormuz）近來頻傳船隻遇襲，但航經該水道的能源運輸動依然強勁，國際油價今天收低。 本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "4460a5f0b8f9c70c7b8c"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-29T21:03:37+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-aed35e17853a866f4b56",
+      "title": "新台幣保單動能強　壽險前10月外幣保單占比8年新低",
+      "sector": "總體情勢",
+      "sectors": [
+        "總體情勢"
+      ],
+      "preview": "（中央社記者蘇思云台北29日電）金管會統計顯示，壽險業2026年截至10月底外幣保單新契約保費收入折合約新台幣4515.98億元，年增33%。不過，新台幣保單今年銷售動能旺，外幣保單前10月新契約保費收入占整體新契約保費收入比率為35.04%，創2019年以來同期新低。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "aed35e17853a866f4b56"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-29T14:32:42+00:00",
+      "taiwan_focus": true
+    },
     {
       "id": "article-095966808e883cf7971e",
       "title": "新台幣開盤貶1.9分　為33.05元",
