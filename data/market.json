@@ -1,38 +1,38 @@
 {
-  "checked_at": "2026-12-31T00:15:58+08:00",
+  "checked_at": "2026-12-31T16:00:02+08:00",
   "fx": {
     "source": "玉山銀行",
     "quote_type": "即期買入",
-    "quote_time": "2026/12/31 00:16",
+    "quote_time": "2026/12/31 16:00",
     "source_url": "https://accessible.esunbank.com.tw/Accessibility/ForeignExchangeRate",
     "currency": "TWD",
     "rates": {
-      "CNY": 4.94,
-      "EUR": 34.88,
-      "JPY": 0.2018,
-      "USD": 33.02
+      "CNY": 4.941,
+      "EUR": 34.82,
+      "JPY": 0.2019,
+      "USD": 33.06
     },
     "data_status": "official_esun_spot_buying_board",
-    "fetched_at": "2026-12-31T00:15:58+08:00"
+    "fetched_at": "2026-12-31T16:00:02+08:00"
   },
   "oil": {
     "source": "EIA Brent 日現貨（DataHub 公開資料鏡像）",
     "benchmark": "Brent",
     "quote_type": "歐洲布蘭特原油現貨 FOB",
-    "quote_date": "2026-12-22",
-    "price_usd_per_barrel": 93.05,
+    "quote_date": "2026-12-29",
+    "price_usd_per_barrel": 88.09,
     "change_week": {
-      "pct": 11.66,
-      "base_date": "2026-12-15",
-      "base_price": 83.33
+      "pct": -5.33,
+      "base_date": "2026-12-22",
+      "base_price": 93.05
     },
     "change_month": {
-      "pct": 2.03,
-      "base_date": "2026-11-23",
-      "base_price": 91.2
+      "pct": -11.14,
+      "base_date": "2026-11-30",
+      "base_price": 99.13
     },
     "source_url": "https://datahub.io/core/oil-prices/_r/-/data/brent-daily.csv",
-    "fetched_at": "2026-12-31T00:15:58+08:00"
+    "fetched_at": "2026-12-31T16:00:02+08:00"
   },
   "fetch_failed": [],
   "status": "ok"
