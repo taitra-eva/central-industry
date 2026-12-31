@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T04:00:02.512871+00:00",
+  "updated_at": "2026-12-31T04:05:04.916973+00:00",
   "method": "editorial_summary_based_on_extracted_publisher_content_not_automated_ai",
   "items": [
     {
@@ -4634,6 +4634,66 @@
       "model": "openai/gpt-oss-20b",
       "generated_at": "2026-12-30T03:59:47.512737+00:00",
       "source_url": "https://roboticsandautomationnews.com/2026/12/29/archon-robotics-develops-whole-body-teleoperation-and-wearable-robot-training-system/109494/",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "5ffd118c0cd1325c55d2"
+      ],
+      "title": "新台幣開盤貶1分　為33.06元",
+      "summary": "台北外匯市場於2026年12月31日開盤，新台幣兌美元匯率為33.06元，較前一交易日貶值1分，開盤交易區間為33.06元至33.09元。",
+      "observation": "此報導僅提及匯率開盤變動，未涉及任何產業或企業的具體影響，故無法直接推論對台灣製造業的影響。若需評估匯率變動對進出口成本、原料進價或產品競爭力的影響，需追蹤相關企業的財報及市場動態。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-31T04:04:02.376334+00:00",
+      "source_url": "https://www.cna.com.tw/news/afe/202612310025.aspx",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "0bf73b498272300412dd"
+      ],
+      "title": "美原油庫存大增　國際油價續跌",
+      "summary": "美國原油庫存大幅增加，超過中東供應擔憂，導致國際油價持續下跌。紐約商品交易所西德州中級原油2月交割價下跌3.3%，收報每桶76.36美元；倫敦北海布倫特原油2月交割價滑落2.6%，收在每桶87.03美元。",
+      "observation": "美原油庫存大增可能進一步壓低油價，對台灣能源進口成本及相關產業（如石油化工、汽車零件）產生短期影響。需追蹤美國庫存變化趨勢、全球供需平衡及油價波動對台灣進口油品價格的影響。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-31T04:04:18.029987+00:00",
+      "source_url": "https://www.cna.com.tw/news/afe/202612310012.aspx",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "94e80f4e1812a71bc6c5"
+      ],
+      "title": "擷發科進軍 CES 秀無人機肌肉",
+      "summary": "擷發科（股票代號7796）於2024年12月30日於CES 2027展會宣布推出一站式AI無人機系統解決方案，主打歐美日市場。該系統整合飛行平台、機上AI運算、地面控制站與抗干擾加密通訊鏈路，並採用100%非紅供應鏈零件以符合資安與政府採購合規需求。全系列機型共用單一作業軟體與地面控制站，降低訓練與維運成本。擷發科亦將其AIMS智慧車載安全系統推向美國市場，並以德儀TDA4車規級系統單晶片為核心，整合ADAS、DMS與4G/5G車隊管理。",
+      "observation": "擷發科的無人機系統以非紅供應鏈為賣點，可能吸引對資安合規有高要求的歐美日客戶。系統整合與單一軟體平台可降低客戶部署成本，值得關注其實際市場接受度與合規審核進度。車載安全系統的美國推廣亦需觀察美國車市對德儀TDA4平台的接受度。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-31T04:04:33.701789+00:00",
+      "source_url": "https://money.udn.com/money/story/11074/9971642",
+      "confidence": "中"
+    },
+    {
+      "article_ids": [
+        "684db0e6429588964c6d"
+      ],
+      "title": "Agibot’s NORA humanoid explores a new business for robots: Entertainment",
+      "summary": "Agibot於12月29日在上海揭示其新型人形機器人NORA，身高1.74米、重量49公斤，具備舞蹈、歌唱、鋼琴演奏、武術表演及對話功能。NORA被定位為「具身AI偶像」，預計於2027年推出量產版，目標應用於主題樂園、酒店、商場、展覽及時尚活動等娛樂與宣傳場合。機器人擁有103個自由度，其中29個位於頭部，擁有超過40組人工面部肌肉，可重現30多種微表情，面部反應時間低於200毫秒，並搭載WITA-Omni多模態AI模型以協調語音、表情、目光與手勢。Agibot已於9月與中國奇隆集團合作，將300多台機器人投入奇隆太空船公園的表演與服務。",
+      "observation": "NORA的推出顯示人形機器人正從重複性工作轉向以娛樂為核心的商業模式。觀察重點包括：1) 成本與維護需求：目前未公布價格與營運成本，需追蹤2027年量產後的定價與維護費用；2) 互動與隱私：機器人能收集並記錄訪客資訊，需關注資料保護與隱私合規；3) 安全與監控：在公共場合長時間運作的安全性與監控需求；4) 內容更新頻率：表演內容的更新與維護頻率將影響客戶黏著度。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2026-12-31T04:04:49.916845+00:00",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/30/agibots-nora-humanoid-explores-a-new-business-for-robots-entertainment/109603/",
       "confidence": "高"
     }
   ]

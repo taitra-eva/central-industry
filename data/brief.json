@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-30T07:20:22.172620+00:00",
+  "generated_at": "2026-12-31T04:05:05.546608+00:00",
   "method": "rule_based_source_backed_grouping_no_generative_ai",
   "articles_total": 220,
-  "readable_total": 207,
+  "readable_total": 208,
   "sectors": [
     {
       "name": "總體情勢",
-      "articles": 66,
-      "readable": 59
+      "articles": 65,
+      "readable": 58
     },
     {
       "name": "機械與金屬加工",
       "articles": 107,
-      "readable": 93
+      "readable": 92
     },
     {
       "name": "自行車",
@@ -21,8 +21,8 @@
     },
     {
       "name": "汽配",
-      "articles": 18,
-      "readable": 15
+      "articles": 17,
+      "readable": 14
     },
     {
       "name": "手工具",
@@ -31,11 +31,62 @@
     },
     {
       "name": "無人載具及機器人",
-      "articles": 109,
+      "articles": 110,
       "readable": 83
     }
   ],
   "events": [
+    {
+      "id": "article-5ffd118c0cd1325c55d2",
+      "title": "新台幣開盤貶1分　為33.06元",
+      "sector": "總體情勢",
+      "sectors": [
+        "總體情勢"
+      ],
+      "preview": "首頁 / 產經 新台幣開盤貶1分 為33.06元 2026/12/31 09:07 請同意我們的隱私權規範，才能啟用聽新聞的功能。 （中央社台北31日電）台北外匯市場新台幣兌美元匯率今天以33.06元開盤，貶1分。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "5ffd118c0cd1325c55d2"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-31T01:07:21+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-0bf73b498272300412dd",
+      "title": "美原油庫存大增　國際油價續跌",
+      "sector": "總體情勢",
+      "sectors": [
+        "總體情勢"
+      ],
+      "preview": "本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意上述規範。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "0bf73b498272300412dd"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-30T21:05:47+00:00",
+      "taiwan_focus": true
+    },
+    {
+      "id": "article-94e80f4e1812a71bc6c5",
+      "title": "擷發科進軍 CES 秀無人機肌肉",
+      "sector": "無人載具及機器人",
+      "sectors": [
+        "無人載具及機器人"
+      ],
+      "preview": "CES 2027將在明年1月初登場，擷發科（7796）昨（30）日宣布，今年以雙展位規模出擊，現場首發鎖定歐美日市場具非紅供應鏈需求的「一站式AI無人機系統解決方案」，並以在印度商轉的車載AI安全系統進軍美國市場。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "94e80f4e1812a71bc6c5"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2026-12-30T15:33:22+00:00",
+      "taiwan_focus": true
+    },
     {
       "id": "article-e544a2fb5b29b8ffa9bf",
       "title": "達明機器人提前布局3層資安　因應半導體與關鍵產業需求",
@@ -1818,41 +1869,6 @@
       "taiwan_focus": true
     },
     {
-      "id": "article-6211f58d1b26a65e0d8b",
-      "title": "中東地區供應持續回升　國際油價下滑",
-      "sector": "總體情勢",
-      "sectors": [
-        "總體情勢"
-      ],
-      "preview": "（中央社紐約30日綜合外電報導）中東地區原油供應量持續回升，加上俄羅斯出口維持高檔，愈來愈多分析師預測全球石油市場將重現供應過剩的情況，使國際油價今天走跌。 倫敦北海布倫特原油2027年2月交割價下滑0.4%，來到每桶90.44美元。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "6211f58d1b26a65e0d8b"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-30T22:04:05+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-1fba69f74db6f9268085",
-      "title": "巴拿馬立場大轉彎 反對徵收航運碳稅 站隊沙國、美國陣線",
-      "sector": "總體情勢",
-      "sectors": [
-        "總體情勢",
-        "機械與金屬加工"
-      ],
-      "preview": "在航運界本周即將召開攸關減少碳排規範的重要會議前，全球最大船舶註冊國之一巴拿馬表態，反對徵收全球航運碳稅，與沙烏地阿拉伯及美國站在同一陣線。 英國金融時報報導，巴拿馬已向國際海事組織（IMO）表示，不支持透過向航運業者收取費用來籌措資金的方案。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "1fba69f74db6f9268085"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-30T16:00:00+00:00",
-      "taiwan_focus": true
-    },
-    {
       "id": "article-5e3b9126dd97ead0131b",
       "title": "限空令擋不住台股跌勢！卓榮泰提4點裁示 國安基金強化穩市、央行緊盯匯率",
       "sector": "總體情勢",
@@ -3197,41 +3213,6 @@
       "readable_sources": 1,
       "source_count": 1,
       "latest_at": "2026-12-01T13:08:05+00:00",
-      "taiwan_focus": false
-    },
-    {
-      "id": "article-87b15510eb2cfa911d9f",
-      "title": "你是什麼型別的市場領袖?",
-      "sector": "汽配",
-      "sectors": [
-        "汽配"
-      ],
-      "preview": "你的團隊給你帶來了一個問題 你的公司從來沒有遇到過。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "87b15510eb2cfa911d9f"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-12-01T00:00:00+00:00",
-      "taiwan_focus": false
-    },
-    {
-      "id": "article-5adb60f213868144028c",
-      "title": "編輯政策的改變:為什麼我們現在要報道軍事AI和機器人",
-      "sector": "總體情勢",
-      "sectors": [
-        "總體情勢",
-        "無人載具及機器人"
-      ],
-      "preview": "自2015年推出起,\"機器人與自動化新聞\"普遍避免報道機器人和人工智慧的軍事應用. 其中一個原因是,我們想對機器人學這個主題保持相對輕心的方法,我們覺得寫出軍事技術時有些事是不恰當的. 然而,機器人和AI在最近的衝突中日益突出的作用,以及民",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "5adb60f213868144028c"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-11-30T11:44:25+00:00",
       "taiwan_focus": false
     }
   ]
