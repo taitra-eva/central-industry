@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T04:05:04.916973+00:00",
+  "updated_at": "2027-01-01T04:23:19.949554+00:00",
   "method": "editorial_summary_based_on_extracted_publisher_content_not_automated_ai",
   "items": [
     {
@@ -4695,6 +4695,81 @@
       "generated_at": "2026-12-31T04:04:49.916845+00:00",
       "source_url": "https://roboticsandautomationnews.com/2026/12/30/agibots-nora-humanoid-explores-a-new-business-for-robots-entertainment/109603/",
       "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "04dc60d2f489ad5bd04c"
+      ],
+      "title": "白宮：對加拿大汽車及零組件關稅將提高至35%",
+      "summary": "白宮宣布將對進口至美國的加拿大汽車及汽車零組件加徵關稅，稅率從目前的25%調高至35%。此舉象徵美國總統川普對北方鄰國的施壓升級。關稅將於商務部在聯邦公報刊登公告後一週內生效，具體公告時間尚未公布。業界警告稱，調高進口關稅將對加拿大及美國造成災難性衝擊。",
+      "observation": "此政策變動將直接影響加拿大汽車製造商及零組件供應鏈，可能導致成本上升、供應鏈重組及市場需求波動。美國市場對加拿大車輛的依賴度高，關稅上升可能促使美國消費者轉向其他來源或本土替代品。需追蹤關稅實施後的貿易數據、加拿大汽車出口量變化及美國汽車銷售趨勢。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2027-01-01T04:22:03.015782+00:00",
+      "source_url": "https://www.cna.com.tw/news/aopl/202701010019.aspx",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "bdc8127040c4a8ce1c91"
+      ],
+      "title": "美伊戰爭推升油價　全年漲幅逾40%創2021年以來最大",
+      "summary": "美國總統川普高階國安官員討論伊朗戰爭後，全球油價大幅上漲。布倫特原油期貨今日上漲7.1%至90.33美元，全年漲幅約48%；美國西德州中級原油期貨上漲5.9%至80.87美元，全年漲幅41%。主要因美國與以色列於2月對伊朗開戰，葉門叛軍「青年運動」襲擊沙烏地阿拉伯亦加劇供應壓力。盛寶銀行策略主管韓森預測地緣政治不確定性可能持續支撐油價，並指出假期期間市場流動性低可能加劇波動。",
+      "observation": "油價上漲主要由美伊衝突及葉門衝突引發，對中東能源輸出造成壓力，可能影響全球供應鏈。需追蹤美國與以色列對伊朗軍事行動進展、葉門衝突升級程度，以及市場流動性變化對油價的短期影響。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2027-01-01T04:22:18.485563+00:00",
+      "source_url": "https://www.cna.com.tw/news/afe/202701010017.aspx",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "079dcfe1f9ca2f209bdd"
+      ],
+      "title": "航運業年終比一比 陽明獎酬上看11個月 萬海發放時間曝光",
+      "summary": "長榮集團公布航運業員工年終獎金資訊，陽明海運（2609）2026年員工紅利提撥1%，加上春節獎金及年度績效獎金，整體年終獎酬約11個月；萬海預計於農曆小年夜發放年終獎金。陽明海運年報顯示2026年前三季合併營收1,487.31億元，稅後淨利257.35億元，員工紅利約2.57億元，平均每人約17.13萬元。",
+      "observation": "此報導僅提供陽明海運與萬海的年終獎金預估，並未提及其他航運業者具體數字。觀察重點應追蹤陽明海運實際發放時間、萬海年終獎金發放日期及其他航運公司是否公布類似獎金方案。證據不足以推斷整體航運業獎金趨勢或對台灣廠商的直接影響。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2027-01-01T04:22:33.882949+00:00",
+      "source_url": "https://money.udn.com/money/story/10871/9974057",
+      "confidence": "中"
+    },
+    {
+      "article_ids": [
+        "9570c1733573027561e9"
+      ],
+      "title": "智邦獲確認不適用美出口管制　感謝台美協助釐清",
+      "summary": "智邦科技今日公布，美國商務部工業與安全局（BIS）正式公告確認智邦為獨立法人，並非華運國際物流（Fortune Global Logistics Co.）之別名，故不受美國實體出口管制名單限制。智邦感謝美台雙邊政府協助澄清誤植，並表示將持續遵守美國出口管理條例。BIS亦同意將Accton Technology Corporation從華運項目別名中移除，預計後續完成更正公告。此舉導致智邦股價強勢反彈，停牌後漲停至1875元。",
+      "observation": "此新聞顯示智邦已解除美國出口管制限制，對其國際貿易及供應鏈關係有正面影響。觀察重點包括：1) 監測BIS後續更正公告完成時間；2) 追蹤智邦股價及交易量變化；3) 評估此變動對其主要客戶及合作夥伴的實際影響。證據顯示目前僅為公告與股價反應，尚無具體營收或訂單數據。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2027-01-01T04:22:49.325166+00:00",
+      "source_url": "https://www.cna.com.tw/news/afe/202612310287.aspx",
+      "confidence": "高"
+    },
+    {
+      "article_ids": [
+        "8100131f5953b38219bf"
+      ],
+      "title": "All3 launches ambitious bid to industrialise construction through robotics",
+      "summary": "All3 是一家歐洲機器人與人工智慧公司，計畫於 2027 年在德國商業建築工地部署其自主建築機器人 Mantis。公司已於 2026 年 4 月籌得 2500 萬美元種子資金，並將建築流程拆分為 AI 參與設計、工廠製造零件、現場自主組裝三階段。Mantis 為四足電動移動機器人，重量 135 公斤，載重 100 公斤，已在 35° 斜坡上完成自主導航與螺絲安裝，並具備多功能工具以執行 68 種建築作業。All3 亦設計自家機器人設備與「Cellular Factory」工廠，主張可達 90% 自動化且保留單一建築的設計彈性。",
+      "observation": "All3 的計畫顯示機器人技術在建築產業的應用仍處於早期階段，尚未證實在商業工地的實際運作成效。公司宣稱已完成多項功能測試，但未提供具體商業案例或成本效益數據。觀察重點應追蹤：1) 2027 年德國工地的實際部署進度與成效；2) Mantis 在不同建築環境下的可靠性與維護成本；3) All3 的工廠製造流程是否能達到 90% 自動化且符合成本預期。證據不足時，應明確指出缺乏實際運營數據。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2027-01-01T04:23:04.949407+00:00",
+      "source_url": "https://roboticsandautomationnews.com/2027/01/01/all3-launches-with-a-plan-that-could-make-2027-the-year-robots-take-over-the-construction-industry/109611/",
+      "confidence": "中"
     }
   ]
 }
