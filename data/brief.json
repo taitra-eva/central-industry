@@ -1,18 +1,18 @@
 {
-  "generated_at": "2027-01-01T04:23:20.496403+00:00",
+  "generated_at": "2027-01-02T03:54:26.707650+00:00",
   "method": "rule_based_source_backed_grouping_no_generative_ai",
-  "articles_total": 216,
-  "readable_total": 203,
+  "articles_total": 212,
+  "readable_total": 201,
   "sectors": [
     {
       "name": "總體情勢",
       "articles": 65,
-      "readable": 58
+      "readable": 59
     },
     {
       "name": "機械與金屬加工",
-      "articles": 106,
-      "readable": 90
+      "articles": 104,
+      "readable": 89
     },
     {
       "name": "自行車",
@@ -31,11 +31,28 @@
     },
     {
       "name": "無人載具及機器人",
-      "articles": 104,
-      "readable": 76
+      "articles": 101,
+      "readable": 74
     }
   ],
   "events": [
+    {
+      "id": "article-00c29c6cfd33d52b0c65",
+      "title": "2027年首季新台幣難脫偏弱格局　AI前景成升貶關鍵",
+      "sector": "總體情勢",
+      "sectors": [
+        "總體情勢"
+      ],
+      "preview": "（中央社記者潘姿羽台北2日電）2026年新台幣匯率以33.088元封關，改寫23年最低封關價，展望今年第1季，新台幣匯率仍難擺脫偏弱格局。專家認為，隨著台灣金融國際化進入新階段，外資對匯市的影響加深，AI產業前景牽動台股表現及外資流向，對新台幣影響可能更甚於美國聯準會貨幣政策。",
+      "body_status": "publisher_excerpt_not_ai_summary",
+      "article_ids": [
+        "00c29c6cfd33d52b0c65"
+      ],
+      "readable_sources": 1,
+      "source_count": 1,
+      "latest_at": "2027-01-02T02:22:21+00:00",
+      "taiwan_focus": true
+    },
     {
       "id": "article-04dc60d2f489ad5bd04c",
       "title": "白宮：對加拿大汽車及零組件關稅將提高至35%",
@@ -73,8 +90,9 @@
     {
       "id": "article-079dcfe1f9ca2f209bdd",
       "title": "航運業年終比一比 陽明獎酬上看11個月 萬海發放時間曝光",
-      "sector": "機械與金屬加工",
+      "sector": "總體情勢",
       "sectors": [
+        "總體情勢",
         "機械與金屬加工"
       ],
       "preview": "長榮集團昨（31）日公布讓人羨慕年終獎金，市場開始關注各家航運業者年終獎金及員工分紅。業界推估，陽明海運（2609）2026年員工紅利提撥1%，加計春節獎金及年度績效獎金，整體年終獎酬有望上看約11個月；萬海預計農曆小年夜發放年終獎金。",
@@ -1765,40 +1783,6 @@
       "taiwan_focus": true
     },
     {
-      "id": "article-cde046c0506f1cc544f0",
-      "title": "打造安全可靠Physical AI 跨越機器人全生命週期",
-      "sector": "無人載具及機器人",
-      "sectors": [
-        "無人載具及機器人"
-      ],
-      "preview": "當實體Physical AI已開始從封閉的實驗室、工廠，跨入民生、服務業，包含物流、智慧巡檢、長照服務等開放場域應用，AI模型與雲端運算也突破虛擬邊界、直接驅動實體時，任何資安漏洞或動力異常都將轉化為真實世界的物理危害。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "cde046c0506f1cc544f0"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-12-03T00:00:00+00:00",
-      "taiwan_focus": true
-    },
-    {
-      "id": "article-95a4c3e6ba42943dcfb6",
-      "title": "中東地緣政治風險未歇　國際油價震盪收高",
-      "sector": "總體情勢",
-      "sectors": [
-        "總體情勢"
-      ],
-      "preview": "（中央社紐約2日綜合外電報導）交易員仔細研判好壞參雜的美國石油供應報告，同時評估中東地區持續存在的地緣政治風險，國際油價今天震盪收高。 本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "95a4c3e6ba42943dcfb6"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-12-02T21:03:34+00:00",
-      "taiwan_focus": true
-    },
-    {
       "id": "article-5e3b9126dd97ead0131b",
       "title": "限空令擋不住台股跌勢！卓榮泰提4點裁示 國安基金強化穩市、央行緊盯匯率",
       "sector": "總體情勢",
@@ -3107,24 +3091,6 @@
       "readable_sources": 1,
       "source_count": 1,
       "latest_at": "2026-12-03T19:22:34+00:00",
-      "taiwan_focus": false
-    },
-    {
-      "id": "article-acb5adad2f165ec23934",
-      "title": "如何快速轉動多氯聯苯組裝加速機器人發展",
-      "sector": "機械與金屬加工",
-      "sectors": [
-        "機械與金屬加工",
-        "無人載具及機器人"
-      ],
-      "preview": "機器人開發依賴於連續的硬體測試和設計迭代. PCB組裝的延遲可以減緩對運動控制電路,感測器介面,以及控制板的測試. 快速轉彎的PCB組裝有助於工程團隊在轉向低容量生產之前更快地構建原型,驗證硬體,並完善設計. 機器人系統通常使用三種多氯聯苯:控制板、運動控制板和感測器介面板。",
-      "body_status": "publisher_excerpt_not_ai_summary",
-      "article_ids": [
-        "acb5adad2f165ec23934"
-      ],
-      "readable_sources": 1,
-      "source_count": 1,
-      "latest_at": "2026-12-02T22:43:31+00:00",
       "taiwan_focus": false
     }
   ]

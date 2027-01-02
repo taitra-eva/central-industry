@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T04:23:19.949554+00:00",
+  "updated_at": "2027-01-02T03:54:25.448722+00:00",
   "method": "editorial_summary_based_on_extracted_publisher_content_not_automated_ai",
   "items": [
     {
@@ -4770,6 +4770,21 @@
       "generated_at": "2027-01-01T04:23:04.949407+00:00",
       "source_url": "https://roboticsandautomationnews.com/2027/01/01/all3-launches-with-a-plan-that-could-make-2027-the-year-robots-take-over-the-construction-industry/109611/",
       "confidence": "中"
+    },
+    {
+      "article_ids": [
+        "00c29c6cfd33d52b0c65"
+      ],
+      "title": "2027年首季新台幣難脫偏弱格局　AI前景成升貶關鍵",
+      "summary": "2027年首季新台幣仍難擺脫偏弱格局，AI產業前景被視為影響台股及外資流向的關鍵因素。2026年台灣因AI需求強勁，出口與投資雙引擎推動經濟成長率突破13%，創近半世紀新高，但新台幣匯率未同步上升，尤其下半年股災導致外資大幅撤出，全年貶值1.65元，貶幅4.99%。國泰世華首席經濟學家林啟超指出，台股市值快速膨脹、外資持股比例升至逾45%，使外資持有的新台幣資產規模成為匯率重要驅動力。AI多重利空於2026年10月引發股災，外資撤離，預測新台幣偏弱格局將延續至2027年第1季。",
+      "observation": "觀察重點：1) AI產業前景與台股表現對新台幣匯率的影響可能大於美聯儲貨幣政策；2) 外資持股比例升高及台股市值波動是新台幣貶值的主要驅動因素；3) 需追蹤AI技術發展、國際油價走勢及美國政治變動對美元及新台幣的影響。證據不足：無具體數據顯示AI投資對匯率的直接量化關係，亦未提供外資撤資的具體金額。",
+      "observation_type": "觀察重點",
+      "method": "groq_llm_from_publisher_body",
+      "evidence_type": "publisher_body",
+      "model": "openai/gpt-oss-20b",
+      "generated_at": "2027-01-02T03:54:10.448537+00:00",
+      "source_url": "https://www.cna.com.tw/news/afe/202701020040.aspx",
+      "confidence": "高"
     }
   ]
 }
