@@ -1,9 +1,30 @@
 {
-  "updated_at": "2027-01-01T04:00:29.161995+00:00",
-  "status": "partial",
+  "updated_at": "2027-01-02T03:42:53.197675+00:00",
+  "status": "ok",
   "sources_checked": 24,
-  "sources_successful": 23,
+  "sources_successful": 24,
   "items": [
+    {
+      "id": "00c29c6cfd33d52b0c65",
+      "title": "2027年首季新台幣難脫偏弱格局　AI前景成升貶關鍵",
+      "url": "https://www.cna.com.tw/news/afe/202701020040.aspx",
+      "source_url": "https://www.cna.com.tw/news/afe/202701020040.aspx",
+      "source": "中央社 CNA",
+      "published_at": "2027-01-02T02:22:21+00:00",
+      "discovered_at": "2027-01-02T03:37:32.908372+00:00",
+      "industries": [
+        "總體情勢"
+      ],
+      "tags": [],
+      "priority": "international",
+      "region": "台灣",
+      "language_hint": "en",
+      "topic": "匯率與出口競爭力",
+      "access_status": "not_verified",
+      "excerpt": "",
+      "publisher_excerpt": "（中央社記者潘姿羽台北2日電）2026年新台幣匯率以33.088元封關，改寫23年最低封關價，展望今年第1季，新台幣匯率仍難擺脫偏弱格局。專家認為，隨著台灣金融國際化進入新階段，外資對匯市的影響加深，AI產業前景牽動台股表現及外資流向，對新台幣影響可能更甚於美國聯準會貨幣政策。",
+      "publisher_excerpt_source": "official_rss"
+    },
     {
       "id": "8100131f5953b38219bf",
       "title": "All3 launches ambitious bid to industrialise construction through robotics",
@@ -88,7 +109,8 @@
       "published_at": "2026-12-31T19:31:01+00:00",
       "discovered_at": "2027-01-01T03:55:13.736635+00:00",
       "industries": [
-        "機械與金屬加工"
+        "機械與金屬加工",
+        "總體情勢"
       ],
       "tags": [],
       "priority": "international",
@@ -4847,131 +4869,6 @@
       "excerpt_translation_status": "machine_translation_of_source_excerpt",
       "summary_zh": "Cenotian是一個為機器人產業開發金融基礎設施的創業者,已經籌集了4800萬美元的種子前資金,幫助機器製造者承擔更多的專案,製造商加速全歐和美國的自動化.\n\n融資回合由Plural領導,由股本和債務組合組成,將用於擴大Cenotian的團隊,推出其AI動力承銷平臺,併為工業自動化專案融資.\n\nCenotian於2026年4月由Patric Hellermann和Shub Bhattacharya創立,旨在解決工業自動化的重大障礙 — — 獲得融資。\n\n定製的機器人系統和複雜的工程要求可能使傳統放款人難以評估自動化專案的技術和商業風險。\n\n機器製造者還常常必須在收到客戶付款前幾個月支付裝置和工程費用,這限制了他們開展額外專案的能力。\n\nCenotian的平臺將AI動力承銷與工業專家進行的技術驗證相結合.\n\n該平臺評估擬議的機器人系統是否能夠滿足製造商的生產要求。 Cenotian公司隨後為已核准的專案提供資金,使工程公司能夠提前收到付款,而製造商則將自動化費用分期支付。\n\nCenotian的創始人Patric Hellermann說 : “ 我們正在為機器人建造市場製造器,以便將資本重新投入工業,並加速整個歐洲和美國的自動化,因為硬體不再是瓶頸;部署就是瓶頸。 ”",
       "summary_status": "source_excerpt_translated",
-      "ai_summary_status": "generated_unreviewed"
-    },
-    {
-      "id": "cde046c0506f1cc544f0",
-      "title": "打造安全可靠Physical AI 跨越機器人全生命週期",
-      "url": "https://www.ctimes.com.tw/Physical-AI/機器人/2612031954EX.shtml",
-      "source_url": "https://www.ctimes.com.tw/Physical-AI/%E6%A9%9F%E5%99%A8%E4%BA%BA/2612031954EX.shtml",
-      "source": "CTIMES",
-      "published_at": "2026-12-03T00:00:00+00:00",
-      "discovered_at": "2026-12-05T00:22:56.374602+00:00",
-      "industries": [
-        "無人載具及機器人"
-      ],
-      "region": "台灣",
-      "priority": "taiwan",
-      "topic": "產業動態",
-      "tags": [],
-      "access_status": "readable",
-      "excerpt": "當實體Physical AI已開始從封閉的實驗室、工廠，跨入民生、服務業，包含物流、智慧巡檢、長照服務等開放場域應用，AI模型與雲端運算也突破虛擬邊界、直接驅動實體時，任何資安漏洞或動力異常都將轉化為真實世界的物理危害。\n如今Physical",
-      "publisher_excerpt": "",
-      "publisher_excerpt_source": "",
-      "source_content_policy": "",
-      "read_checked_at": "2026-12-05T00:52:37.461123+00:00",
-      "body_length": 4730,
-      "summary_zh": "當實體Physical AI已開始從封閉的實驗室、工廠，跨入民生、服務業，包含物流、智慧巡檢、長照服務等開放場域應用，AI模型與雲端運算也突破虛擬邊界、直接驅動實體時，任何資安漏洞或動力異常都將轉化為真實世界的物理危害。\n\n如今Physical AI資安不只是數位世界的問題，而是支撐實體系統安全、穩定，且可預期運作的關鍵基礎；進而加入軟硬體整合的合規需求，包含機器狗到人形機器人都不再只是單純執行重複動作的工具，而是具備感知、決策、行動力的物理攻防載體。\n\n因此，如何從底層動力系統、核心功能安全到上層資訊安全建立完整合規機制，並貫穿機器人設計、部署至退役的全生命週期，已成為產業規模化落地的首要關鍵。並透過產官學研結盟，協助企業理解AI機器人在部署前，應該如何評估資安對實體安全的影響。\n\n包含聚焦於AI感知、決策與行為鏈中的潛在攻擊面，識別可能影響系統穩定性、可預期性與安全邊界的風險；最終完成涵蓋隱私保護、資安合規與 AI 模型等關鍵面向的安全驗證。\n\n在今年10月舉行的「鴻海科技日」論壇上，工研院副院長胡竹生指出，因應目前大部份機器人應用已逐步從封閉場域的工廠，由受訓過的技術人員操作，移轉至半結構場域的商業服務、無論是否受過訓練的人員；以及非結構化場域的家庭服務、未受過訓練的一般民眾。他認為：「與人越來越接近的技能化、智慧化、擬人化、普及化程度越來越高，需求量最大，用來配合調適機器人",
-      "summary_status": "source_excerpt_translated",
-      "ai_summary_status": "generated_unreviewed"
-    },
-    {
-      "id": "acb5adad2f165ec23934",
-      "title": "How Quick Turn PCB Assembly Accelerates Robotics Development",
-      "url": "https://roboticsandautomationnews.com/2026/12/02/how-quick-turn-pcb-assembly-accelerates-robotics-development/107968/",
-      "source_url": "https://roboticsandautomationnews.com/2026/12/02/how-quick-turn-pcb-assembly-accelerates-robotics-development/107968/",
-      "source": "Robotics & Automation News",
-      "published_at": "2026-12-02T22:43:31+00:00",
-      "discovered_at": "2026-12-03T01:24:03.798805+00:00",
-      "industries": [
-        "無人載具及機器人",
-        "機械與金屬加工"
-      ],
-      "tags": [],
-      "priority": "international",
-      "region": "歐洲",
-      "language_hint": "en",
-      "topic": "產業動態",
-      "access_status": "readable",
-      "excerpt": "Robotics development relies on continuous hardware testing and design iterations. Delays in PCB assembly can slow the testing of motor-control circuits, sensor interfaces, and control boards.\nQuick turn PCB assembly helps engineering teams build prototypes faster, validate hardware, and refine designs before moving",
-      "publisher_excerpt": "Robotics development relies on continuous hardware testing and design iterations. Delays in PCB assembly can slow the testing of motor-control circuits, sensor interfaces, and control boards. Quick turn PCB assembly helps engineering teams build prototypes faster, validate hardware, and refine designs before moving into low-volume production. Robotics PCB Applications Robotics systems commonly use three types […]",
-      "publisher_excerpt_source": "official_rss",
-      "read_checked_at": "2026-12-03T01:47:35.808013+00:00",
-      "body_length": 8688,
-      "title_zh": "如何快速轉動多氯聯苯組裝加速機器人發展",
-      "translation_method": "argos_offline_machine_translation",
-      "excerpt_translation_zh": "機器人開發依賴於連續的硬體測試和設計迭代. PCB組裝的延遲可以減緩對運動控制電路,感測器介面,以及控制板的測試.\n快速轉彎PCB組裝有助於工程團隊在移動前更快地構建原型,驗證硬體,並完善設計.",
-      "excerpt_translation_status": "machine_translation_of_source_excerpt",
-      "summary_zh": "機器人開發依賴於連續的硬體測試和設計迭代. PCB組裝的延遲可以減緩對運動控制電路,感測器介面,以及控制板的測試.\n\n快速轉彎的PCB組裝有助於工程團隊在轉向低容量生產之前更快地構建原型,驗證硬體,並完善設計.\n\n機器人系統通常使用三種多氯聯苯:控制板、運動控制板和感測器介面板。 每個部分都有不同的元件和組裝要求.\n\n控制板協調機器人操作,處理感測器資料,管理電子模組之間的通訊. 它們一般包含處理器,記憶體裝置,通訊IC,電源管理元件,以及高密度聯結器.\n\n- 精細pitch元件:BGA和QFN包需要精確的solder-paste列印和元件放置.\n\n- 熱管理:電力管理部件需要適當的熱設計。\n\n- 聯結器對齊:電源和通訊聯結器必須匹配機械介面.\n\n運動控制板驅動馬達,助動器,和機器人關節. 它們通常包含MOSFET,閘門驅動器,電流感測器,保護電路,以及動力元件.",
-      "summary_status": "source_excerpt_translated",
-      "ai_summary_status": "generated_unreviewed"
-    },
-    {
-      "id": "95a4c3e6ba42943dcfb6",
-      "title": "中東地緣政治風險未歇　國際油價震盪收高",
-      "url": "https://www.cna.com.tw/news/afe/202612030014.aspx",
-      "source_url": "https://www.cna.com.tw/news/afe/202612030014.aspx",
-      "source": "中央社 CNA",
-      "published_at": "2026-12-02T21:03:34+00:00",
-      "discovered_at": "2026-12-03T01:24:03.798805+00:00",
-      "industries": [
-        "總體情勢"
-      ],
-      "tags": [],
-      "priority": "international",
-      "region": "台灣",
-      "topic": "國際情勢與能源",
-      "access_status": "readable",
-      "excerpt": "中東地緣政治風險未歇 國際油價震盪收高\n（中央社紐約2日綜合外電報導）交易員仔細研判好壞參雜的美國石油供應報告，同時評估中東地區持續存在的地緣政治風險，國際油價今天震盪收高。\n紐約商品交易所西德州中級原油2027年1月交割價上漲0.7%，來到每桶86.99美元。\n倫敦北海布倫特原油2027年2月交割價上揚0.6%，來到每桶95.33美元。（編譯：陳正健）1151203\n本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意上述規範。\n Your browser does not appear to support Traditional Chinese. Would you",
-      "publisher_excerpt": "",
-      "publisher_excerpt_source": "",
-      "read_checked_at": "2026-12-03T01:47:30.333379+00:00",
-      "body_length": 414,
-      "summary_zh": "（中央社紐約2日綜合外電報導）交易員仔細研判好壞參雜的美國石油供應報告，同時評估中東地區持續存在的地緣政治風險，國際油價今天震盪收高。\n\n本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意上述規範。\n\nYour browser does not appear to support Traditional Chinese. Would you like to go to CNA’s English website, “Focus Taiwan”?",
-      "summary_status": "source_excerpt_translated",
-      "ai_summary_status": "generated_unreviewed"
-    },
-    {
-      "id": "48b4779a6cc3f9962387",
-      "title": "客戶購買力降 301關稅衝擊機械業",
-      "url": "https://www.chinatimes.com/newspapers/20261203000663-260110?utm_source=iii_news&utm_medium=rss",
-      "source": "chinatimes.com（原刊別待確認）",
-      "published_at": "2026-12-02T16:00:00+00:00",
-      "date_precision": "itis_index_date_not_original_pubdate",
-      "discovered_at": "2026-12-03T01:24:42.281941+00:00",
-      "industries": [
-        "總體情勢"
-      ],
-      "region": "台灣",
-      "topic": "政策與貿易措施",
-      "access_status": "blocked",
-      "discovery_source": "ITIS 每日重點新聞",
-      "tags": [],
-      "read_checked_at": "2027-01-01T04:21:53.952153+00:00",
-      "read_reason": "Article body is behind subscription/login"
-    },
-    {
-      "id": "73d408fe0f8b1ff54921",
-      "title": "華新麗華航太材料賣到缺貨！英國廠產能拚翻倍 AI液冷、機器人商機接力",
-      "url": "https://money.udn.com/money/story/10871/9916566",
-      "source_url": "https://money.udn.com/money/story/10871/9916566",
-      "source": "經濟日報",
-      "published_at": "2026-12-02T14:51:54+00:00",
-      "discovered_at": "2026-12-03T01:24:03.798805+00:00",
-      "industries": [
-        "無人載具及機器人",
-        "機械與金屬加工"
-      ],
-      "tags": [],
-      "priority": "international",
-      "region": "台灣",
-      "topic": "產業動態",
-      "access_status": "insufficient_text",
-      "excerpt": "",
-      "publisher_excerpt": "華新麗華（1605）說航太領域供不應求，規劃在英國擴產，原因是什麼，大家都很好奇。據悉，其中一個關鍵是，下游航太客戶需求強，現有產線做不夠。後續華新在各創新領域的利基，才是投資人最關注的地方，有哪些看點？",
-      "publisher_excerpt_source": "official_rss",
-      "read_checked_at": "2027-01-01T04:21:54.554721+00:00",
-      "read_reason": "Page retrieved but substantial article body not extracted",
       "ai_summary_status": "generated_unreviewed"
     },
     {
